@@ -27,6 +27,7 @@ from venues import canonicalize, dedupe_shows  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "scraper" / "cities.json").read_text())
 RAW_DIR = ROOT / "docs" / "data" / "raw"
+HEALTH_FILE = ROOT / "docs" / "data" / "health.json"
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/128.0 Safari/537.36 GigAmp/0.1 (+https://github.com)")
@@ -122,14 +123,16 @@ def fetch(url: str, session: requests.Session, retries: int = 4) -> str:
         r = session.get(url, headers={"User-Agent": UA}, timeout=30)
         if r.status_code == 200:
             return r.text
-        if r.status_code in (429, 503):
-            time.sleep(int(r.headers.get("Retry-After", 0) or 15 * (attempt + 1)))
+        if r.status_code in (403, 429, 502, 503):   # Songkick turns away GitHub's runners about every other day
+            if attempt < retries - 1:
+                time.sleep(min(int(r.headers.get("Retry-After", 0) or 20 * (attempt + 1)), 90))
             continue
         r.raise_for_status()
-    raise RuntimeError(f"Failed to fetch {url}")
+    raise RuntimeError(f"HTTP {r.status_code} from {url} after {retries} tries")
 
 
-def scrape_city(city: dict, horizon_days: int, max_pages: int, fixture: Path | None = None) -> dict:
+def scrape_city(city: dict, horizon_days: int, max_pages: int, fixture: Path | None = None,
+                prev: dict | None = None) -> dict:
     now = datetime.now(timezone.utc)
     horizon = now + timedelta(days=horizon_days)
     base = f"https://www.songkick.com/metro-areas/{city['songkick_metro_id']}"
@@ -151,14 +154,23 @@ def scrape_city(city: dict, horizon_days: int, max_pages: int, fixture: Path | N
 
     # Second source: Do604 for the small rooms Songkick misses. Songkick wins on overlap
     # (same date + venue) because its artist data is structured.
+    sources = {"songkick": {"ok": True, "events": len(all_events), "error": None}}
     do604_added = 0
     if (city.get("do604") or {}).get("enabled") and not fixture:
         try:
             for e in scrape_do604(city, horizon_days):
                 all_events.append(e)
                 do604_added += 1
-        except Exception as ex:  # a Do604 outage must not sink the Songkick data
-            print(f"do604: failed, continuing with Songkick only ({ex})", file=sys.stderr)
+            sources["do604"] = {"ok": True, "events": do604_added, "error": None}
+        except Exception as ex:
+            # A Do604 outage must not sink the Songkick data, and must not quietly empty the
+            # small rooms either: keep the Do604 shows we already had, and record the failure
+            # so healthcheck.py can fail the run once it has gone on too long.
+            kept_prev = [e for e in (prev or {}).get("events", []) if e.get("source") == "do604"]
+            all_events.extend(kept_prev)
+            do604_added = len(kept_prev)
+            sources["do604"] = {"ok": False, "events": do604_added, "error": f"{type(ex).__name__}: {ex}"[:300]}
+            print(f"::warning::do604: failed, keeping {do604_added} earlier Do604 shows ({ex})", file=sys.stderr)
 
     # One venue id per room regardless of spelling/source, then one record per show.
     venues = canonicalize(all_events, city.get("venue_aliases"))
@@ -194,6 +206,7 @@ def scrape_city(city: dict, horizon_days: int, max_pages: int, fixture: Path | N
         "horizon_days": horizon_days,
         "pages_fetched": page,
         "do604_events": do604_added,
+        "sources": sources,
         "merged_duplicates": merged,
         "venues": venues,
         "events": kept,
@@ -211,24 +224,41 @@ def main():
     cities = [c for c in CONFIG["cities"] if not args.city or c["slug"] == args.city]
     if not cities:
         sys.exit(f"No city matching {args.city!r} in cities.json")
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    health = json.loads(HEALTH_FILE.read_text()) if HEALTH_FILE.exists() else {}
+    health.setdefault("cities", {})
     failures = 0
     for city in cities:
         out = RAW_DIR / f"{city['slug']}.json"
+        prev = json.loads(out.read_text()) if out.exists() else None
+        rec = health["cities"].setdefault(city["slug"], {}).setdefault("sources", {})
         try:
-            result = scrape_city(city, CONFIG["horizon_days"], CONFIG["max_pages"], args.fixture)
+            result = scrape_city(city, CONFIG["horizon_days"], CONFIG["max_pages"], args.fixture, prev)
         except Exception as ex:
-            # Keep yesterday's listings rather than failing the whole run (Songkick 429s, timeouts...).
+            # Keep the previous listings rather than emptying the site, but write the failure
+            # down. Before Dec 2026 this path left no trace and the run still went green.
             failures += 1
-            if out.exists():
-                print(f"::warning::{city['slug']}: scrape failed ({ex}); keeping previous raw data", file=sys.stderr)
-                continue
-            print(f"::error::{city['slug']}: scrape failed and no previous data ({ex})", file=sys.stderr)
+            sk = rec.setdefault("songkick", {})
+            sk.update({"ok": False, "error": f"{type(ex).__name__}: {ex}"[:300], "checked_at": now})
+            if prev and not sk.get("last_ok"):
+                sk["last_ok"] = prev["scraped_at"]
+            level = "warning" if prev else "error"
+            print(f"::{level}::{city['slug']}: Songkick scrape failed ({ex}); "
+                  f"{'keeping listings from ' + prev['scraped_at'][:10] if prev else 'no previous data'}", file=sys.stderr)
             continue
+        for name, src in result["sources"].items():
+            r = rec.setdefault(name, {})
+            r.update({"ok": src["ok"], "events": src["events"], "error": src["error"], "checked_at": now})
+            if src["ok"]:
+                r["last_ok"] = now
         out.write_text(json.dumps(result, indent=1, ensure_ascii=False))
         print(f"{city['slug']}: {len(result['events'])} events kept "
               f"({result['do604_events']} from Do604, {result['merged_duplicates']} duplicates merged, "
               f"{len(result['venues'])} venues), {len(result['skipped'])} skipped, "
               f"{result['pages_fetched']} Songkick page(s) -> {out.relative_to(ROOT)}")
+    if not args.fixture:
+        health["checked_at"] = now
+        HEALTH_FILE.write_text(json.dumps(health, indent=1))
     if failures and not any((RAW_DIR / f"{c['slug']}.json").exists() for c in cities):
         sys.exit(1)
 

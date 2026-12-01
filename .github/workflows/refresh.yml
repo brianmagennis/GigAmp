@@ -1,9 +1,14 @@
-name: Weekly refresh
+name: Daily refresh
 
 on:
   schedule:
-    # Daily at 07:30 Vancouver (PDT; 06:30 in PST) so the Spotify artist cache fills
-    # in gradually under Development Mode's daily quota. Playlists sync on Fridays.
+    # Daily, on purpose. Songkick turns GitHub's runners away roughly every other day, so
+    # a daily attempt is what keeps the listings less than a week old, and it lets the
+    # Spotify artist cache fill gradually under Development Mode's daily quota.
+    # GitHub starts scheduled runs late (5 to 9 hours late through Nov 2026), so this
+    # lands mid-afternoon in Vancouver, not at 06:30. Playlists sync on Fridays.
+    # No step here calls an LLM or a paid API: Songkick and Do604 pages, Last.fm and
+    # Spotify free tiers, plain Python.
     - cron: "30 14 * * *"
   workflow_dispatch:
     inputs:
@@ -62,3 +67,9 @@ jobs:
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN_BRIAN: ${{ secrets.SPOTIFY_REFRESH_TOKEN_BRIAN }}
         run: python sync/sync_playlists.py
+
+      # Last, and the only step allowed to fail the run. GitHub emails the repo owner on a
+      # failed scheduled run (Settings > Notifications > Actions > "failed workflows only").
+      - name: Fail if any source has gone stale
+        if: always()
+        run: python scraper/healthcheck.py

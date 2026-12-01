@@ -581,6 +581,14 @@ def main():
         done = {c["slug"] for c in index["cities"]}
         index["cities"] += [c for c in old.get("cities", []) if c["slug"] not in done]
     idx_path.write_text(json.dumps(index, indent=1))
+    # Measured, not guessed: how much of the Dev Mode daily quota a run really spends.
+    health_path = DATA_DIR / "health.json"
+    health = json.loads(health_path.read_text()) if health_path.exists() else {}
+    runs = (health.get("spotify") or {}).get("recent", [])
+    runs = (runs + [{"at": index["generated_at"], "calls": sp.calls, "quota_hit": quota_hit}])[-14:]
+    health["spotify"] = {"at": index["generated_at"], "calls": sp.calls, "lastfm_calls": lfm.calls,
+                         "quota_hit": quota_hit, "recent": runs}
+    health_path.write_text(json.dumps(health, indent=1))
     if quota_hit:
         print("::warning::Spotify daily quota reached; dataset is partial and will fill in on the next run.")
 

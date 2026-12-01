@@ -85,8 +85,62 @@ def test_reach_tiers_and_filter():
         {**_artist("Huge", [], 2), "reach": {"tier": 4, "listeners": 3_000_000, "tags": []}},
         {**_artist("Nobody", [], 3)}]}]}
     from common import artist_genres
-    assert artist_genres(data["events"][0]["artists"][0]) == ["noise rock"]     # Last.fm tags as genre fallback
+    assert artist_genres(data["events"][0]["artists"][0]) == ["noise"]          # Last.fm tags as genre fallback, through the canonical vocabulary
     small = select_tracks(data, days=30, today=date(2026, 9, 6), reach=(0, 2))
     assert small["shows"][0]["artists"] == ["Tiny", "Nobody"]
     big = select_tracks(data, days=30, today=date(2026, 9, 6), reach=(4, 4))
     assert big["shows"][0]["artists"] == ["Huge"]
+
+
+def test_do604_svelte_markup():
+    """The markup Do604 has served since Oct 2026. The old parser read zero events from it
+    for seven weeks and nothing noticed."""
+    from datetime import date as _d
+    from do604 import parse_page as do604_parse, scrape_do604, has_next, _start_from_text
+    day = _d(2026, 12, 4)
+    html = (ROOT / "tests" / "fixtures" / "do604_cards.html").read_text().replace("__DAY__", "Fri, Dec 4")
+    items = do604_parse(html, day, "America/Vancouver")
+    assert [i["venue"] for i in items] == ["Green Auto", "The Roxy", "The Pearl", "Rickshaw Theatre", "Rogers Arena"]
+    assert items[0]["start"] == "" and items[0]["banner"] == "through"       # multi-day run
+    assert items[1]["start"] == "" and items[1]["banner"] == "every"         # weekly
+    assert items[2]["start"] == "2026-12-04T19:00-0700"                      # the city's offset (BC is on -07:00 all year now), not the runner's
+    assert items[3]["start"] == "2026-12-04T18:30-0700"
+    assert items[2]["url"] == "/events/2026/12/4/daniel-james-mcfadyen-tickets"
+    assert items[3]["url"] == "/events/2026/12/4/guilt-trip-tickets"
+    assert has_next(html, 1) and not has_next(html, 2)
+    assert _start_from_text("Fri, Jul 3 | 8 pm", _d(2026, 7, 3), "Europe/London") == "2026-07-03T20:00+0100"
+    assert _start_from_text("Sat, Dec 5 | 8 pm", day, "America/Vancouver") == ""  # another day's listing
+
+    city = json.loads((ROOT / "scraper" / "cities.json").read_text())["cities"][0]
+    today = _d.today()
+    live = html.replace("Fri, Dec 4", today.strftime("%a, %b ") + str(today.day))
+    ev = scrape_do604(city, 35, fixture_html=live)
+    assert [e["venue"] for e in ev] == ["The Pearl", "Rickshaw Theatre"]     # run, weekly and arena dropped
+    assert ev[0]["url"].startswith("https://do604.com/events/")
+    assert [p["name"] for p in ev[0]["performers"]] == ["Daniel James Mcfadyen", "Kieran Campbell", "Dakota Cooney"]
+
+
+def test_do604_markup_change_is_loud():
+    import pytest
+    from do604 import scrape_do604, Do604Broken
+    city = json.loads((ROOT / "scraper" / "cities.json").read_text())["cities"][0]
+    with pytest.raises(Do604Broken):
+        scrape_do604(city, 35, fixture_html="<html><body><p>redesigned again</p></body></html>")
+
+
+def test_healthcheck():
+    from datetime import datetime, timezone, timedelta
+    from healthcheck import problems
+    now = datetime(2026, 12, 1, tzinfo=timezone.utc)
+    cfg = {"max_stale_days": 3, "cities": [{"slug": "vancouver", "do604": {"enabled": True}}, {"slug": "belfast"}]}
+    iso = lambda days: (now - timedelta(days=days)).isoformat()
+    fresh = {"cities": {
+        "vancouver": {"sources": {"songkick": {"ok": False, "error": "HTTP 403", "last_ok": iso(2), "events": 0},
+                                  "do604": {"ok": True, "last_ok": iso(0), "events": 200}}},
+        "belfast": {"sources": {"songkick": {"ok": True, "last_ok": iso(1), "events": 60}}}}}
+    assert problems(fresh, cfg, now) == []                    # one bad day is not an alarm
+    fresh["cities"]["vancouver"]["sources"]["songkick"]["last_ok"] = iso(4)
+    assert len(problems(fresh, cfg, now)) == 1 and "HTTP 403" in problems(fresh, cfg, now)[0]
+    del fresh["cities"]["vancouver"]["sources"]["do604"]
+    assert any("do604: has never succeeded" in p for p in problems(fresh, cfg, now))
+    assert len(problems({}, cfg, now)) == 3

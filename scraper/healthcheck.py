@@ -1,0 +1,69 @@
+"""
+GigAmp health check: the last step of the refresh workflow, and the only one allowed to
+turn the run red.
+
+scrape.py and enrich.py never fail on a bad day. A site that turns the runner away keeps
+yesterday's listings, and that is the right call for one day. This script is what stops
+it being the right call for three weeks: it fails the run when any source a city relies
+on has not produced fresh listings for max_stale_days, so GitHub emails the repo owner.
+
+Reads docs/data/health.json (written by scrape.py and enrich.py). No network, no secrets.
+
+Usage:
+  python scraper/healthcheck.py
+"""
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = json.loads((ROOT / "scraper" / "cities.json").read_text())
+HEALTH_FILE = ROOT / "docs" / "data" / "health.json"
+
+
+def expected_sources(city: dict) -> list[str]:
+    out = ["songkick"]
+    if (city.get("do604") or {}).get("enabled"):
+        out.append("do604")
+    return out
+
+
+def problems(health: dict, config: dict, now: datetime) -> list[str]:
+    limit = config.get("max_stale_days", 3)
+    out = []
+    for city in config["cities"]:
+        sources = ((health.get("cities") or {}).get(city["slug"]) or {}).get("sources") or {}
+        for name in expected_sources(city):
+            rec = sources.get(name) or {}
+            last_ok = rec.get("last_ok")
+            if not last_ok:
+                out.append(f"{city['slug']}/{name}: has never succeeded. Last error: {rec.get('error') or 'none recorded'}")
+                continue
+            age = (now - datetime.fromisoformat(last_ok)).total_seconds() / 86400
+            if age > limit:
+                out.append(f"{city['slug']}/{name}: no fresh listings for {age:.1f} days (limit {limit}). "
+                           f"Last error: {rec.get('error') or 'none recorded'}")
+            elif rec.get("ok") and not rec.get("events"):
+                out.append(f"{city['slug']}/{name}: fetched but returned zero events")
+    return out
+
+
+def main():
+    if not HEALTH_FILE.exists():
+        sys.exit("::error::docs/data/health.json is missing: scrape.py did not run")
+    health = json.loads(HEALTH_FILE.read_text())
+    found = problems(health, CONFIG, datetime.now(timezone.utc))
+    sp = health.get("spotify") or {}
+    if sp:
+        print(f"Spotify: {sp.get('calls')} calls this run, quota {'HIT' if sp.get('quota_hit') else 'not hit'}; "
+              f"Last.fm: {sp.get('lastfm_calls')} calls")
+    for line in found:
+        print(f"::error::{line}")
+    if found:
+        sys.exit(1)
+    print("All sources fresh.")
+
+
+if __name__ == "__main__":
+    main()
