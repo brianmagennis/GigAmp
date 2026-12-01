@@ -12,7 +12,7 @@ pub nights, comedy and festivals). The curated list is the recommended mode.
 """
 import re
 import time
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 import requests
 from bs4 import BeautifulSoup
@@ -101,9 +101,72 @@ def norm_venue(v: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", v).strip()
 
 
-def parse_page(html: str) -> list[dict]:
+class Do604Broken(RuntimeError):
+    """Pages came back but nothing on them parsed: the markup has changed again."""
+
+
+MONTHS = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+DAY_RE = re.compile(r"^[A-Za-z]{3},\s+([A-Za-z]{3})[a-z]*\s+(\d{1,2})\b")
+TIME_RE = re.compile(r"\b(\d{1,2})(?::(\d{2}))?\s*(am|pm)\b", re.I)
+
+
+def _utc_offset(day: date, tz: str | None) -> str:
+    """'-0800' for the city's own zone on that day, so times never depend on the runner's clock."""
+    if not tz:
+        return ""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime(day.year, day.month, day.day, 12, tzinfo=ZoneInfo(tz)).strftime("%z")
+    except Exception:
+        return ""
+
+
+def _start_from_text(text: str, day: date, tz: str | None) -> str:
+    """'Fri, Dec 4 | 7 pm' -> '2026-12-04T19:00-0800'. Date ranges and weeklies return ''."""
+    m = DAY_RE.match(text.strip())
+    if not m or MONTHS.get(m.group(1).lower()) != day.month or int(m.group(2)) != day.day:
+        return ""
+    t = TIME_RE.search(text.split("|", 1)[1] if "|" in text else "")
+    if not t:
+        return day.isoformat()
+    hour = int(t.group(1)) % 12 + (12 if t.group(3).lower() == "pm" else 0)
+    return f"{day.isoformat()}T{hour:02d}:{t.group(2) or '00'}{_utc_offset(day, tz)}"
+
+
+def parse_page(html: str, day: date | None = None, tz: str | None = None) -> list[dict]:
+    """Listings on one day page. Do604 moved to a SvelteKit front end in Oct 2026: each
+    listing is now a [data-card-kind="event"] card (h3 title, p.date, then the venue in a
+    class-less p). The pre-October .ds-listing microdata is still parsed as a fallback."""
     soup = BeautifulSoup(html, "html.parser")
+    day = day or date.today()
     out = []
+    for card in soup.select('[data-card-kind="event"]'):
+        title_el = card.select_one("h3")
+        date_el = card.select_one("p.date")
+        if not (title_el and date_el):
+            continue
+        when = date_el.get_text(" ", strip=True)
+        venue = ""
+        for sib in date_el.find_next_siblings("p"):
+            if not ({"eyebrow", "enrichment", "date"} & set(sib.get("class") or [])):
+                venue = sib.get_text(" ", strip=True)
+                break
+        if not venue:
+            continue
+        link = card.select_one('a[href*="/events/"]')
+        href = (link.get("href") if link else "") or ""
+        href = "/" + href.split("#")[0].split("?")[0].lstrip("./")
+        start = _start_from_text(when, day, tz)
+        out.append({
+            "title": title_el.get_text(" ", strip=True),
+            "venue": venue,
+            "start": start,
+            # no single-day start = a weekly ("Every Friday") or a multi-day run
+            "banner": "" if start else ("every" if re.match(r"every\b", when, re.I) else "through"),
+            "url": href if href != "/" else "",
+        })
+    if out:
+        return out
     for li in soup.select(".ds-listing"):
         name_el = li.select_one(".ds-listing-event-title-text") or li.select_one('[itemprop="name"]')
         venue_el = li.select_one(".ds-venue-name")
@@ -123,11 +186,11 @@ def parse_page(html: str) -> list[dict]:
     return out
 
 
-def has_next(html: str) -> bool:
-    return "Next Page" in html or 'rel="next"' in html
+def has_next(html: str, page: int = 1) -> bool:
+    return f"page={page + 1}" in html or "Next Page" in html or 'rel="next"' in html
 
 
-def fetch_day(d: date, session: requests.Session) -> list[dict]:
+def fetch_day(d: date, session: requests.Session, tz: str | None = None) -> list[dict]:
     items, page = [], 1
     while page <= 6:
         url = BASE.format(d=d) + (f"?page={page}" if page > 1 else "")
@@ -135,8 +198,9 @@ def fetch_day(d: date, session: requests.Session) -> list[dict]:
         if r.status_code == 404:
             break
         r.raise_for_status()
-        items += parse_page(r.text)
-        if not has_next(r.text):
+        found = parse_page(r.text, d, tz)
+        items += found
+        if not found or not has_next(r.text, page):
             break
         page += 1
         time.sleep(1.0)
@@ -149,10 +213,12 @@ def scrape_do604(city: dict, horizon_days: int, fixture_html: str | None = None)
     wanted = {norm_venue(v) for v in cfg.get("venues", [])}
     today = date.today()
     session = requests.Session()
-    events, seen = [], set()
+    tz = city.get("timezone")
+    events, seen, listings_seen = [], set(), 0
     days = [today + timedelta(days=i) for i in range(horizon_days + 1)]
     for d in days:
-        items = parse_page(fixture_html) if fixture_html else fetch_day(d, session)
+        items = parse_page(fixture_html, today, tz) if fixture_html else fetch_day(d, session, tz)
+        listings_seen += len(items)
         if not fixture_html:
             time.sleep(1.2)
         for it in items:
@@ -186,4 +252,8 @@ def scrape_do604(city: dict, horizon_days: int, fixture_html: str | None = None)
             })
         if fixture_html:
             break
+    if not listings_seen:
+        # Five weeks of a city's music listings is never empty. Zero parsed cards means the
+        # markup changed, which is how this source silently died from Oct to Nov 2026.
+        raise Do604Broken("no listings parsed on any day page: Do604 markup has probably changed")
     return events
