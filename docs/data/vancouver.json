@@ -3,28 +3,16 @@
  "city_name": "Vancouver, BC",
  "market": "CA",
  "timezone": "America/Vancouver",
- "generated_at": "2026-11-29T21:51:51+00:00",
- "scraped_at": "2026-11-28T21:48:30+00:00",
+ "generated_at": "2026-12-01T04:49:21+00:00",
+ "scraped_at": "2026-12-01T04:48:41+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/27398-canada-vancouver",
  "venues": {
-  "hollywood-theatre": {
-   "name": "Hollywood Theatre",
+  "doug-mitchell-thunderbird-sports-centre": {
+   "name": "Doug Mitchell Thunderbird Sports Centre",
    "aliases": [],
-   "lat": 49.26444,
-   "lng": -123.17453
-  },
-  "village-studios": {
-   "name": "Village Studios",
-   "aliases": [],
-   "lat": 49.27939,
-   "lng": -123.13002
-  },
-  "celebrities": {
-   "name": "Celebrities",
-   "aliases": [],
-   "lat": 49.27942,
-   "lng": -123.12994
+   "lat": 49.26036,
+   "lng": -123.24196
   },
   "rickshaw-theatre": {
    "name": "Rickshaw Theatre",
@@ -33,68 +21,6 @@
    ],
    "lat": 49.28102,
    "lng": -123.09853
-  },
-  "fortune-sound-club": {
-   "name": "Fortune Sound Club",
-   "aliases": [
-    "Fortune Night Club"
-   ],
-   "lat": 49.28053,
-   "lng": -123.10075
-  },
-  "brentwood-presbyterian-church": {
-   "name": "Brentwood Presbyterian Church",
-   "aliases": [],
-   "lat": 49.26967,
-   "lng": -122.99221
-  },
-  "clarke-theatre": {
-   "name": "Clarke Theatre",
-   "aliases": [],
-   "lat": 49.14434,
-   "lng": -122.29198
-  },
-  "the-stores": {
-   "name": "The Stores",
-   "aliases": [],
-   "lat": null,
-   "lng": null
-  },
-  "remedy-tattoo": {
-   "name": "Remedy Tattoo",
-   "aliases": [],
-   "lat": 49.04839,
-   "lng": -122.29015
-  },
-  "tireland": {
-   "name": "Tireland",
-   "aliases": [],
-   "lat": 49.26759,
-   "lng": -123.1002
-  },
-  "tradex": {
-   "name": "Tradex",
-   "aliases": [],
-   "lat": 49.02407,
-   "lng": -122.38133
-  },
-  "vogue-theatre": {
-   "name": "Vogue Theatre",
-   "aliases": [],
-   "lat": 49.27981,
-   "lng": -123.12164
-  },
-  "the-hargrove": {
-   "name": "The Hargrove",
-   "aliases": [],
-   "lat": null,
-   "lng": null
-  },
-  "doug-mitchell-thunderbird-sports-centre": {
-   "name": "Doug Mitchell Thunderbird Sports Centre",
-   "aliases": [],
-   "lat": 49.26036,
-   "lng": -123.24196
   },
   "bell-performing-arts-centre": {
    "name": "Bell Performing Arts Centre",
@@ -114,6 +40,14 @@
    "lat": 49.28065,
    "lng": -123.12089
   },
+  "fortune-sound-club": {
+   "name": "Fortune Sound Club",
+   "aliases": [
+    "Fortune Night Club"
+   ],
+   "lat": 49.28053,
+   "lng": -123.10075
+  },
   "christ-church-cathedral": {
    "name": "Christ Church Cathedral",
    "aliases": [],
@@ -122,9 +56,17 @@
   },
   "chan-centre-for-the-performing-arts": {
    "name": "Chan Centre for the Performing Arts",
-   "aliases": [],
+   "aliases": [
+    "The Chan Centre"
+   ],
    "lat": 49.26831,
    "lng": -123.25789
+  },
+  "hollywood-theatre": {
+   "name": "Hollywood Theatre",
+   "aliases": [],
+   "lat": 49.26444,
+   "lng": -123.17453
   },
   "casino-vancouver": {
    "name": "Casino Vancouver",
@@ -143,6 +85,18 @@
    "aliases": [],
    "lat": null,
    "lng": null
+  },
+  "celebrities": {
+   "name": "Celebrities",
+   "aliases": [],
+   "lat": 49.27942,
+   "lng": -123.12994
+  },
+  "vogue-theatre": {
+   "name": "Vogue Theatre",
+   "aliases": [],
+   "lat": 49.27981,
+   "lng": -123.12164
   },
   "trickster-s-hideout": {
    "name": "Trickster's Hideout",
@@ -213,6 +167,12 @@
    "lat": 49.26644,
    "lng": -123.1113
   },
+  "pacific-coliseum": {
+   "name": "Pacific Coliseum",
+   "aliases": [],
+   "lat": 49.28549,
+   "lng": -123.04361
+  },
   "massey-theatre": {
    "name": "Massey Theatre",
    "aliases": [],
@@ -224,6 +184,12 @@
    "aliases": [],
    "lat": null,
    "lng": null
+  },
+  "village-studios": {
+   "name": "Village Studios",
+   "aliases": [],
+   "lat": 49.27939,
+   "lng": -123.13002
   },
   "elgin-hall": {
    "name": "Elgin Hall",
@@ -301,17 +267,11 @@
    "lat": null,
    "lng": null
   },
-  "pacific-coliseum": {
-   "name": "Pacific Coliseum",
+  "the-indian-club-house": {
+   "name": "The Indian Club House",
    "aliases": [],
-   "lat": 49.28549,
-   "lng": -123.04361
-  },
-  "inlet-theatre": {
-   "name": "Inlet Theatre",
-   "aliases": [],
-   "lat": 49.28255,
-   "lng": -122.82986
+   "lat": null,
+   "lng": null
   },
   "river-rock-casino-resort": {
    "name": "River Rock Casino Resort",
@@ -356,1506 +316,15 @@
    "aliases": [],
    "lat": null,
    "lng": null
+  },
+  "the-hargrove": {
+   "name": "The Hargrove",
+   "aliases": [],
+   "lat": null,
+   "lng": null
   }
  },
  "events": [
-  {
-   "id": "43414893",
-   "name": "Baby Jane (US) @ Fortune Sound Club",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28",
-   "venue": "Fortune Sound Club",
-   "venue_id": "fortune-sound-club",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43414893-baby-jane-us-at-fortune-sound-club",
-   "also_listed": [],
-   "lat": 49.28053,
-   "lng": -123.10075,
-   "headliner": "Baby Jane (US)",
-   "artists": [
-    {
-     "name": "Baby Jane (US)",
-     "spotify_name": "Baby Jane",
-     "spotify_id": "3scHMUcB85BflinC8FclbI",
-     "url": "https://open.spotify.com/artist/3scHMUcB85BflinC8FclbI",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17816a51c087b943bc4fc102011",
-     "tracks": [
-      {
-       "id": "4WHxXLh62FcCgkyezi5oLi",
-       "uri": "spotify:track:4WHxXLh62FcCgkyezi5oLi",
-       "name": "Eternal Embrace - Sped Up",
-       "popularity": null,
-       "album": "A Grave Marked Strange (Sped Up)",
-       "album_type": "album",
-       "release_date": "2025-07-10",
-       "duration_ms": 135912,
-       "explicit": false
-      },
-      {
-       "id": "57uu1B5DIyK5up9PfYYn9I",
-       "uri": "spotify:track:57uu1B5DIyK5up9PfYYn9I",
-       "name": "End of the Night - Sped Up",
-       "popularity": null,
-       "album": "A Grave Marked Strange (Sped Up)",
-       "album_type": "album",
-       "release_date": "2025-07-10",
-       "duration_ms": 129935,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "0bb18188-3e8d-4f1c-b29d-91502732a92e",
-     "reach": {
-      "listeners": 173188,
-      "playcount": 3422931,
-      "tags": [
-       "hard rock",
-       "sleaze rock",
-       "sleaze",
-       "electropop"
-      ],
-      "tier": 3,
-      "lastfm_url": "https://www.last.fm/music/Baby+Jane",
-      "mbid": "0bb18188-3e8d-4f1c-b29d-91502732a92e"
-     },
-     "genres_canon": [
-      "rock",
-      "synth-pop"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43501995",
-   "name": "Unfaithful Servants @ Clarke Theatre",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28",
-   "venue": "Clarke Theatre",
-   "venue_id": "clarke-theatre",
-   "locality": "Mission",
-   "url": "https://www.songkick.com/concerts/43501995-unfaithful-servants-at-clarke-theatre",
-   "also_listed": [],
-   "lat": 49.14434,
-   "lng": -122.29198,
-   "headliner": "Unfaithful Servants",
-   "artists": [
-    {
-     "name": "Unfaithful Servants",
-     "spotify_name": "The Unfaithful Servants",
-     "spotify_id": "0v9uQOajhyyrOcjteB5BGJ",
-     "url": "https://open.spotify.com/artist/0v9uQOajhyyrOcjteB5BGJ",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178d46eb3c254eddb607a0fc7ab",
-     "tracks": [
-      {
-       "id": "5PwVcJXFckqRPAzeTm3Hyt",
-       "uri": "spotify:track:5PwVcJXFckqRPAzeTm3Hyt",
-       "name": "Real to Touch",
-       "popularity": null,
-       "album": "Fallen Angel",
-       "album_type": "album",
-       "release_date": "2025-10-17",
-       "duration_ms": 214204,
-       "explicit": false
-      },
-      {
-       "id": "2vCAyNSwjywmymtdvmkAdk",
-       "uri": "spotify:track:2vCAyNSwjywmymtdvmkAdk",
-       "name": "Never Leave You Again",
-       "popularity": null,
-       "album": "Fallen Angel",
-       "album_type": "album",
-       "release_date": "2025-10-17",
-       "duration_ms": 265667,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "74c9e060-6bd0-46b7-a81c-9ec05776dce8",
-     "reach": {
-      "listeners": 16,
-      "playcount": 86,
-      "tags": [],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Unfaithful+Servants",
-      "mbid": "74c9e060-6bd0-46b7-a81c-9ec05776dce8"
-     },
-     "genres_canon": []
-    },
-    {
-     "name": "Shari Ulrich",
-     "spotify_name": "Shari Ulrich",
-     "spotify_id": "6jkynKLYD5oRF63ii7qUn0",
-     "url": "https://open.spotify.com/artist/6jkynKLYD5oRF63ii7qUn0",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178eff00aa1f8ccb98a44270469",
-     "tracks": [
-      {
-       "id": "2qGj6Xr8NTuXXx95CBAbRP",
-       "uri": "spotify:track:2qGj6Xr8NTuXXx95CBAbRP",
-       "name": "Flying",
-       "popularity": null,
-       "album": "The Best of Shari Ulrich",
-       "album_type": "compilation",
-       "release_date": "2002-01-01",
-       "duration_ms": 226933,
-       "explicit": false
-      },
-      {
-       "id": "3bu0YHhmwjOvdwMHMSXNiJ",
-       "uri": "spotify:track:3bu0YHhmwjOvdwMHMSXNiJ",
-       "name": "She Remembers",
-       "popularity": null,
-       "album": "The Best of Shari Ulrich",
-       "album_type": "compilation",
-       "release_date": "2002-01-01",
-       "duration_ms": 204160,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "3104991f-0daf-49fc-993f-adac44978b62",
-     "reach": {
-      "listeners": 305,
-      "playcount": 3616,
-      "tags": [
-       "aor"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Shari+Ulrich",
-      "mbid": "3104991f-0daf-49fc-993f-adac44978b62"
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "435126702026",
-   "name": "Dreamstate Vancouver 2026 @ Tradex",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28",
-   "venue": "Tradex",
-   "venue_id": "tradex",
-   "locality": "Abbotsford",
-   "url": "https://www.songkick.com/festivals/2943989-dreamstate-vancouver/id/43512670-dreamstate-vancouver-2026",
-   "also_listed": [],
-   "lat": 49.02407,
-   "lng": -122.38133,
-   "headliner": "Tiësto",
-   "artists": [
-    {
-     "name": "Tiësto",
-     "spotify_name": "Tiësto",
-     "spotify_id": "2o5jDhtHVPhrJdv3cEQ99Z",
-     "url": "https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z",
-     "genres": [],
-     "songkick_genres": [
-      "electronic",
-      "pop"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178f4973f7346a2f35e56b63d57",
-     "tracks": [
-      {
-       "id": "36gcliMRX1vCpgnrZE3dFZ",
-       "uri": "spotify:track:36gcliMRX1vCpgnrZE3dFZ",
-       "name": "10:35",
-       "popularity": null,
-       "album": "DRIVE",
-       "album_type": "album",
-       "release_date": "2023-04-21",
-       "duration_ms": 172252,
-       "explicit": false
-      },
-      {
-       "id": "3j11iDncb7ZeDMw7lFucqM",
-       "uri": "spotify:track:3j11iDncb7ZeDMw7lFucqM",
-       "name": "The Motto",
-       "popularity": null,
-       "album": "DRIVE",
-       "album_type": "album",
-       "release_date": "2023-04-21",
-       "duration_ms": 164818,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "aabb1d9f-be12-45b3-a84d-a1fc3e8181fd",
-     "reach": {
-      "listeners": 2836393,
-      "playcount": 71498233,
-      "tags": [
-       "trance",
-       "electronic",
-       "dance",
-       "techno"
-      ],
-      "tier": 4,
-      "lastfm_url": "https://www.last.fm/music/+noredirect/Ti%C3%ABsto",
-      "mbid": "aabb1d9f-be12-45b3-a84d-a1fc3e8181fd"
-     },
-     "genres_canon": [
-      "trance",
-      "electronic",
-      "techno"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43466245",
-   "name": "Teresa Marie @ Brentwood Presbyterian Church",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28T14:30:00",
-   "venue": "Brentwood Presbyterian Church",
-   "venue_id": "brentwood-presbyterian-church",
-   "locality": "Burnaby",
-   "url": "https://www.songkick.com/concerts/43466245-teresa-marie-at-brentwood-presbyterian-church",
-   "also_listed": [],
-   "lat": 49.26967,
-   "lng": -122.99221,
-   "headliner": "Teresa Marie",
-   "artists": [
-    {
-     "name": "Teresa Marie",
-     "spotify_name": "Teresa Marie",
-     "spotify_id": "4j2hemrpVr6iqFafUgNOq4",
-     "url": "https://open.spotify.com/artist/4j2hemrpVr6iqFafUgNOq4",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1788bad8dab9ecd94a0d2cd4d4d",
-     "tracks": [
-      {
-       "id": "3HGknh37ogAimdTvGRzxZ8",
-       "uri": "spotify:track:3HGknh37ogAimdTvGRzxZ8",
-       "name": "Anxious Attachment",
-       "popularity": null,
-       "album": "Anxious Attachment",
-       "album_type": "single",
-       "release_date": "2025-01-25",
-       "duration_ms": 192191,
-       "explicit": false
-      },
-      {
-       "id": "0mHI15mwnlZW2bZKeMgRrD",
-       "uri": "spotify:track:0mHI15mwnlZW2bZKeMgRrD",
-       "name": "Losing Sleep",
-       "popularity": null,
-       "album": "Losing Sleep",
-       "album_type": "single",
-       "release_date": "2024-03-10",
-       "duration_ms": 274012,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm+search",
-     "mbid": "d93d4bbe-4c5d-4ab3-aa0b-e7efca324a2e",
-     "reach": {
-      "listeners": 634,
-      "playcount": 2096,
-      "tags": [],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Teresa+Marie",
-      "mbid": "d93d4bbe-4c5d-4ab3-aa0b-e7efca324a2e"
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43535184",
-   "name": "Punitive Damage @ Tireland",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28T17:30:00",
-   "venue": "Tireland",
-   "venue_id": "tireland",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43535184-punitive-damage-at-tireland",
-   "also_listed": [],
-   "lat": 49.26759,
-   "lng": -123.1002,
-   "headliner": "Punitive Damage",
-   "artists": [
-    {
-     "name": "Punitive Damage",
-     "spotify_name": "Punitive Damage",
-     "spotify_id": "32puPZDhSygVTfmi1hQUlQ",
-     "url": "https://open.spotify.com/artist/32puPZDhSygVTfmi1hQUlQ",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178c04c636f274aa19aab156479",
-     "tracks": [
-      {
-       "id": "12454WBQfGkB7P1jZk9LmU",
-       "uri": "spotify:track:12454WBQfGkB7P1jZk9LmU",
-       "name": "Drawn Lines",
-       "popularity": null,
-       "album": "This is the Blackout",
-       "album_type": "album",
-       "release_date": "2022-10-14",
-       "duration_ms": 59698,
-       "explicit": true
-      },
-      {
-       "id": "3Q9ij6ldRZZBa1Gz8GtjSL",
-       "uri": "spotify:track:3Q9ij6ldRZZBa1Gz8GtjSL",
-       "name": "Legacy",
-       "popularity": null,
-       "album": "Strike Back",
-       "album_type": "single",
-       "release_date": "2021-10-05",
-       "duration_ms": 52864,
-       "explicit": true
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "c119ee5f-1477-423e-8917-c6985d79866b",
-     "reach": {
-      "listeners": 20141,
-      "playcount": 269464,
-      "tags": [
-       "hardcore punk",
-       "hardcore",
-       "punk",
-       "female vocal"
-      ],
-      "tier": 2,
-      "lastfm_url": "https://www.last.fm/music/Punitive+Damage",
-      "mbid": "c119ee5f-1477-423e-8917-c6985d79866b"
-     },
-     "genres_canon": [
-      "hardcore",
-      "punk"
-     ]
-    },
-    {
-     "name": "Ghaul",
-     "spotify_name": "Ghaul",
-     "spotify_id": "3eYxsiEfJnGzQpReI6oTpc",
-     "url": "https://open.spotify.com/artist/3eYxsiEfJnGzQpReI6oTpc",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178fc2af7fdd7fd434a47fc8b93",
-     "tracks": [
-      {
-       "id": "6marcKr8h4WTaUbfb0KJjL",
-       "uri": "spotify:track:6marcKr8h4WTaUbfb0KJjL",
-       "name": "Heavy Chains",
-       "popularity": null,
-       "album": "Frozen",
-       "album_type": "single",
-       "release_date": "2022-11-22",
-       "duration_ms": 146000,
-       "explicit": false
-      },
-      {
-       "id": "6U1g4x5HXQaN5dPyH5HeKd",
-       "uri": "spotify:track:6U1g4x5HXQaN5dPyH5HeKd",
-       "name": "At The Vein",
-       "popularity": null,
-       "album": "At The Vein",
-       "album_type": "single",
-       "release_date": "2025-02-08",
-       "duration_ms": 121077,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "92e0500b-d567-435a-9f29-4f55bae09acd",
-     "reach": {
-      "listeners": 534,
-      "playcount": 12595,
-      "tags": [
-       "deathcore",
-       "hardcore"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Ghaul",
-      "mbid": "92e0500b-d567-435a-9f29-4f55bae09acd"
-     },
-     "genres_canon": [
-      "hardcore"
-     ]
-    },
-    {
-     "name": "Body Double",
-     "spotify_name": "Body Double",
-     "spotify_id": "4C3szt4NmArzExglcCgMXj",
-     "url": "https://open.spotify.com/artist/4C3szt4NmArzExglcCgMXj",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d00004851e4b78d4c02e553a511ca0364",
-     "tracks": [
-      {
-       "id": "4xAaqM2J5Ji85YYfNphBll",
-       "uri": "spotify:track:4xAaqM2J5Ji85YYfNphBll",
-       "name": "Dot Dot Dot",
-       "popularity": null,
-       "album": "Chandra Mixtape, Vol. 2",
-       "album_type": "compilation",
-       "release_date": "2022-03-05",
-       "duration_ms": 199238,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": "05e41771-12d8-4b17-af13-f355b6a3035e",
-     "reach": {
-      "listeners": 3033,
-      "playcount": 13055,
-      "tags": [
-       "uk garage",
-       "house",
-       "techno",
-       "post-punk"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Body+Double",
-      "mbid": "05e41771-12d8-4b17-af13-f355b6a3035e"
-     },
-     "genres_canon": [
-      "bass / dnb",
-      "house",
-      "techno"
-     ]
-    },
-    {
-     "name": "Every Effort Made",
-     "spotify_name": "Every Effort Made",
-     "spotify_id": "6eY7wiT7nfD7NQ1EcxLbMQ",
-     "url": "https://open.spotify.com/artist/6eY7wiT7nfD7NQ1EcxLbMQ",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d00004851ede8971530e98b1356ee8c3b",
-     "tracks": [
-      {
-       "id": "0G4OSDaarDXh0wWlqG3rqZ",
-       "uri": "spotify:track:0G4OSDaarDXh0wWlqG3rqZ",
-       "name": "It Doesn't Mean A Thing",
-       "popularity": null,
-       "album": "Demo 2026",
-       "album_type": "single",
-       "release_date": "2026-07-07",
-       "duration_ms": 105830,
-       "explicit": true
-      },
-      {
-       "id": "3cjAFHU6zIF6YxBMiNOAC6",
-       "uri": "spotify:track:3cjAFHU6zIF6YxBMiNOAC6",
-       "name": "Intro",
-       "popularity": null,
-       "album": "Demo 2026",
-       "album_type": "single",
-       "release_date": "2026-07-07",
-       "duration_ms": 54050,
-       "explicit": true
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": null,
-     "reach": {
-      "listeners": 147,
-      "playcount": 1351,
-      "tags": [
-       "the cure",
-       "the smiths",
-       "fireworks",
-       "lemuria"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Every+Effort+Made",
-      "mbid": null
-     },
-     "genres_canon": []
-    },
-    {
-     "name": "Grunt",
-     "spotify_name": "GRÜNT",
-     "spotify_id": "4UdvcLUa8CjOWrQdZNm9vS",
-     "url": "https://open.spotify.com/artist/4UdvcLUa8CjOWrQdZNm9vS",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178608c9088c762b6ee997f8d72",
-     "tracks": [
-      {
-       "id": "4YrKV9HjXUpUtFSdAN9scU",
-       "uri": "spotify:track:4YrKV9HjXUpUtFSdAN9scU",
-       "name": "À CŒUR OUVERT",
-       "popularity": null,
-       "album": "GRÜNT #74",
-       "album_type": "album",
-       "release_date": "2026-05-29",
-       "duration_ms": 106308,
-       "explicit": true
-      },
-      {
-       "id": "0DFF98dTLrtneZff7gvycW",
-       "uri": "spotify:track:0DFF98dTLrtneZff7gvycW",
-       "name": "762 MOTO",
-       "popularity": null,
-       "album": "GRÜNT #74",
-       "album_type": "album",
-       "release_date": "2026-05-29",
-       "duration_ms": 168250,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": "286c5486-7522-46a0-abf2-5a2eb1ece045",
-     "reach": {
-      "listeners": 10064,
-      "playcount": 285084,
-      "tags": [
-       "power electronics",
-       "noise",
-       "death industrial",
-       "industrial"
-      ],
-      "tier": 2,
-      "lastfm_url": "https://www.last.fm/music/Grunt",
-      "mbid": "286c5486-7522-46a0-abf2-5a2eb1ece045"
-     },
-     "genres_canon": [
-      "noise",
-      "metal",
-      "industrial"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43408224",
-   "name": "Pointed Sticks @ Rickshaw Theatre",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28T18:30:00",
-   "venue": "Rickshaw Theatre",
-   "venue_id": "rickshaw-theatre",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43408224-pointed-sticks-at-rickshaw-theatre",
-   "also_listed": [],
-   "lat": 49.28102,
-   "lng": -123.09853,
-   "headliner": "Pointed Sticks",
-   "artists": [
-    {
-     "name": "Pointed Sticks",
-     "spotify_name": "Pointed Sticks",
-     "spotify_id": "6QAY7XWmuu8RwRlmhgpFpO",
-     "url": "https://open.spotify.com/artist/6QAY7XWmuu8RwRlmhgpFpO",
-     "genres": [],
-     "songkick_genres": [
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/316d4b09784914eb8559a5f85c95f7d989bd7383",
-     "tracks": [
-      {
-       "id": "3AcqekfIKwQYcLyOU2K555",
-       "uri": "spotify:track:3AcqekfIKwQYcLyOU2K555",
-       "name": "Out Of Luck",
-       "popularity": null,
-       "album": "Waiting For The Real Thing",
-       "album_type": "compilation",
-       "release_date": "2024-02-26",
-       "duration_ms": 152605,
-       "explicit": false
-      },
-      {
-       "id": "08OlP2rGM0Wm7XbzciNuxT",
-       "uri": "spotify:track:08OlP2rGM0Wm7XbzciNuxT",
-       "name": "What Do You Want Me To Do",
-       "popularity": null,
-       "album": "Waiting For The Real Thing",
-       "album_type": "compilation",
-       "release_date": "2024-02-26",
-       "duration_ms": 146591,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "bf54cfc1-7e78-4287-b4ad-a4fab56b9b27",
-     "reach": {
-      "listeners": 20545,
-      "playcount": 258143,
-      "tags": [
-       "power pop",
-       "pop punk",
-       "punk rock",
-       "punk"
-      ],
-      "tier": 2,
-      "lastfm_url": "https://www.last.fm/music/Pointed+Sticks",
-      "mbid": "bf54cfc1-7e78-4287-b4ad-a4fab56b9b27"
-     },
-     "genres_canon": [
-      "indie pop",
-      "punk",
-      "rock"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43516848",
-   "name": "The Sylvia Platters @ Remedy Tattoo",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28T19:00:00",
-   "venue": "Remedy Tattoo",
-   "venue_id": "remedy-tattoo",
-   "locality": "Abbotsford",
-   "url": "https://www.songkick.com/concerts/43516848-sylvia-platters-at-remedy-tattoo",
-   "also_listed": [],
-   "lat": 49.04839,
-   "lng": -122.29015,
-   "headliner": "The Sylvia Platters",
-   "artists": [
-    {
-     "name": "The Sylvia Platters",
-     "spotify_name": "The Sylvia Platters",
-     "spotify_id": "0QZhUa2i81fuppXatvcXCO",
-     "url": "https://open.spotify.com/artist/0QZhUa2i81fuppXatvcXCO",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1789c0bd723581c6956f35d2460",
-     "tracks": [
-      {
-       "id": "5BIMze3YXD6tQ1mG0lpvpr",
-       "uri": "spotify:track:5BIMze3YXD6tQ1mG0lpvpr",
-       "name": "Kool Aid Blue",
-       "popularity": null,
-       "album": "Kool Aid Blue",
-       "album_type": "single",
-       "release_date": "2024-01-19",
-       "duration_ms": 187951,
-       "explicit": false
-      },
-      {
-       "id": "1k72SU0fXXg2W8lUwqAsxH",
-       "uri": "spotify:track:1k72SU0fXXg2W8lUwqAsxH",
-       "name": "Blue Juniper",
-       "popularity": null,
-       "album": "Blue Juniper",
-       "album_type": "single",
-       "release_date": "2022-05-20",
-       "duration_ms": 169726,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "84c81321-c9d6-4a81-9df2-44564eb65162",
-     "reach": {
-      "listeners": 480,
-      "playcount": 3488,
-      "tags": [
-       "surf",
-       "power pop",
-       "west coast",
-       "indie rock"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/The+Sylvia+Platters",
-      "mbid": "84c81321-c9d6-4a81-9df2-44564eb65162"
-     },
-     "genres_canon": [
-      "garage rock",
-      "indie pop",
-      "indie"
-     ]
-    },
-    {
-     "name": "Big Deal (Canada)",
-     "spotify_name": "Big Deal",
-     "spotify_id": "4Ospdb83qozqZ8RXrWGHVN",
-     "url": "https://open.spotify.com/artist/4Ospdb83qozqZ8RXrWGHVN",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d00004851f462fe5f27604f81de94216a",
-     "tracks": [
-      {
-       "id": "54knJto23iy9l6ZG57PuD7",
-       "uri": "spotify:track:54knJto23iy9l6ZG57PuD7",
-       "name": "Diamond Girl",
-       "popularity": null,
-       "album": "Non Sufficient Funds",
-       "album_type": "album",
-       "release_date": "2007-01-01",
-       "duration_ms": 210400,
-       "explicit": false
-      },
-      {
-       "id": "5AGUXDv6MiO0QBMQjm3z0s",
-       "uri": "spotify:track:5AGUXDv6MiO0QBMQjm3z0s",
-       "name": "No Big Deal",
-       "popularity": null,
-       "album": "Non Sufficient Funds",
-       "album_type": "album",
-       "release_date": "2007-01-01",
-       "duration_ms": 218466,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": "83e368f0-6e75-4050-a779-ecbf60a917ec",
-     "reach": {
-      "listeners": 97576,
-      "playcount": 1060884,
-      "tags": [
-       "folk",
-       "hardcore",
-       "dream pop"
-      ],
-      "tier": 3,
-      "lastfm_url": "https://www.last.fm/music/Big+Deal",
-      "mbid": "83e368f0-6e75-4050-a779-ecbf60a917ec"
-     },
-     "genres_canon": [
-      "folk",
-      "hardcore",
-      "dream pop"
-     ]
-    },
-    {
-     "name": "Goblin Vessel",
-     "spotify_name": "Goblin Vessel",
-     "spotify_id": "0MFwPV5a4XqEPyP1YHWsPQ",
-     "url": "https://open.spotify.com/artist/0MFwPV5a4XqEPyP1YHWsPQ",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d0000485106fc23a789f026e1c0b5269f",
-     "tracks": [
-      {
-       "id": "6IhRbqlfca0xbOA0K2QB5U",
-       "uri": "spotify:track:6IhRbqlfca0xbOA0K2QB5U",
-       "name": "Cosmic Yawn",
-       "popularity": null,
-       "album": "COSMIC YAWN",
-       "album_type": "single",
-       "release_date": "2026-07-03",
-       "duration_ms": 391790,
-       "explicit": false
-      },
-      {
-       "id": "3hn9fkUH7aUgLNHZp9KBrP",
-       "uri": "spotify:track:3hn9fkUH7aUgLNHZp9KBrP",
-       "name": "Saturns Ritual",
-       "popularity": null,
-       "album": "COSMIC YAWN",
-       "album_type": "single",
-       "release_date": "2026-07-03",
-       "duration_ms": 330647,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": null,
-     "reach": {
-      "listeners": 4,
-      "playcount": 19,
-      "tags": [],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Goblin+Vessel",
-      "mbid": null
-     },
-     "genres_canon": []
-    },
-    {
-     "name": "Daniel Sparrow with the Visions",
-     "spotify_name": "Daniel Sparrow with The Visions",
-     "spotify_id": "7ISAqP5reWUZfqlSXh4pDg",
-     "url": "https://open.spotify.com/artist/7ISAqP5reWUZfqlSXh4pDg",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178f59d95cbbd7877864802d788",
-     "tracks": [
-      {
-       "id": "5faatxguaShZBGVPXWscsC",
-       "uri": "spotify:track:5faatxguaShZBGVPXWscsC",
-       "name": "Holy Ghost",
-       "popularity": null,
-       "album": "Untitled",
-       "album_type": "single",
-       "release_date": "2024-09-20",
-       "duration_ms": 205023,
-       "explicit": false
-      },
-      {
-       "id": "30f8msngrTfAcAbnWzzmSJ",
-       "uri": "spotify:track:30f8msngrTfAcAbnWzzmSJ",
-       "name": "Let's Drive",
-       "popularity": null,
-       "album": "Untitled",
-       "album_type": "single",
-       "release_date": "2024-09-20",
-       "duration_ms": 197645,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": null,
-     "reach": {
-      "listeners": 211,
-      "playcount": 804,
-      "tags": [],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Daniel+Sparrow+with+The+Visions",
-      "mbid": null
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43383430",
-   "name": "Tiga @ Village Studios",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28T21:00:00",
-   "venue": "Village Studios",
-   "venue_id": "village-studios",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43383430-tiga-at-village-studios",
-   "also_listed": [],
-   "lat": 49.27939,
-   "lng": -123.13002,
-   "headliner": "Tiga",
-   "artists": [
-    {
-     "name": "Tiga",
-     "spotify_name": "Tiga",
-     "spotify_id": "5l9wiTZVfqQTfMDOt0HtwC",
-     "url": "https://open.spotify.com/artist/5l9wiTZVfqQTfMDOt0HtwC",
-     "genres": [],
-     "songkick_genres": [
-      "electronic",
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1784cadec9a07cd964d1420a7bc",
-     "tracks": [
-      {
-       "id": "0CcPV65brh51r2uzntQsLx",
-       "uri": "spotify:track:0CcPV65brh51r2uzntQsLx",
-       "name": "You Gonna Want Me",
-       "popularity": null,
-       "album": "Sexor",
-       "album_type": "album",
-       "release_date": "2006-08-29",
-       "duration_ms": 238373,
-       "explicit": false
-      },
-      {
-       "id": "6Itu7BfKollr0TKVRImYgh",
-       "uri": "spotify:track:6Itu7BfKollr0TKVRImYgh",
-       "name": "Pleasure From The Bass",
-       "popularity": null,
-       "album": "Sexor",
-       "album_type": "album",
-       "release_date": "2006-08-29",
-       "duration_ms": 230626,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "58e5332d-383e-414c-9917-776d7b1493a2",
-     "reach": {
-      "listeners": 743186,
-      "playcount": 9044697,
-      "tags": [
-       "electronic",
-       "electroclash",
-       "electro",
-       "house"
-      ],
-      "tier": 4,
-      "lastfm_url": "https://www.last.fm/music/Tiga",
-      "mbid": "58e5332d-383e-414c-9917-776d7b1493a2"
-     },
-     "genres_canon": [
-      "electronic",
-      "synth-pop",
-      "techno"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43333189",
-   "name": "Whipped Cream @ Celebrities",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28T21:00:00",
-   "venue": "Celebrities",
-   "venue_id": "celebrities",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43333189-whipped-cream-at-celebrities",
-   "also_listed": [],
-   "lat": 49.27942,
-   "lng": -123.12994,
-   "headliner": "Whipped Cream",
-   "artists": [
-    {
-     "name": "Whipped Cream",
-     "spotify_name": "WHIPPED CREAM",
-     "spotify_id": "5CMaNobmJYgXcfiT0zYOwi",
-     "url": "https://open.spotify.com/artist/5CMaNobmJYgXcfiT0zYOwi",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178d27d3a00b8270e82f2e81814",
-     "tracks": [
-      {
-       "id": "4tXEnFoEqCGAZCHRuKNQNx",
-       "uri": "spotify:track:4tXEnFoEqCGAZCHRuKNQNx",
-       "name": "So Thick (feat. Baby Goth)",
-       "popularity": null,
-       "album": "WHO IS WHIPPED CREAM?",
-       "album_type": "album",
-       "release_date": "2020-08-21",
-       "duration_ms": 131402,
-       "explicit": true
-      },
-      {
-       "id": "3jMeoTAxDrZfkVxMmWcWCg",
-       "uri": "spotify:track:3jMeoTAxDrZfkVxMmWcWCg",
-       "name": "Light of Mine",
-       "popularity": null,
-       "album": "Light of Mine",
-       "album_type": "single",
-       "release_date": "2021-10-21",
-       "duration_ms": 150250,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "15ab9ddb-5521-4f06-9245-def17d70ccda",
-     "reach": {
-      "listeners": 218435,
-      "playcount": 2147721,
-      "tags": [
-       "shoegaze",
-       "rap",
-       "edm"
-      ],
-      "tier": 3,
-      "lastfm_url": "https://www.last.fm/music/Whipped+Cream",
-      "mbid": "15ab9ddb-5521-4f06-9245-def17d70ccda"
-     },
-     "genres_canon": [
-      "shoegaze",
-      "hip hop",
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43515701",
-   "name": "BELLZ @ The Stores",
-   "source": "songkick",
-   "date": "2026-11-28",
-   "start": "2026-11-28T21:00:00",
-   "venue": "The Stores",
-   "venue_id": "the-stores",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43515701-bellz-at-stores",
-   "also_listed": [],
-   "lat": null,
-   "lng": null,
-   "headliner": "Nead",
-   "artists": [
-    {
-     "name": "Nead",
-     "spotify_name": "nead",
-     "spotify_id": "7G530JswiWEdrow3dmNvzW",
-     "url": "https://open.spotify.com/artist/7G530JswiWEdrow3dmNvzW",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17842e0203d5f23fa283c0ea6d2",
-     "tracks": [
-      {
-       "id": "5d4Vyk8PQm0fjaUq6lIyNa",
-       "uri": "spotify:track:5d4Vyk8PQm0fjaUq6lIyNa",
-       "name": "Destination",
-       "popularity": null,
-       "album": "Destination",
-       "album_type": "single",
-       "release_date": "2024-08-02",
-       "duration_ms": 132923,
-       "explicit": false
-      },
-      {
-       "id": "6xu6ubSZLY1sjeqaNPGOkR",
-       "uri": "spotify:track:6xu6ubSZLY1sjeqaNPGOkR",
-       "name": "Green Lofi",
-       "popularity": null,
-       "album": "Lofi Greenery",
-       "album_type": "single",
-       "release_date": "2023-11-17",
-       "duration_ms": 114346,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": null,
-     "reach": {
-      "listeners": 2198,
-      "playcount": 8168,
-      "tags": [],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Nead",
-      "mbid": null
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43382636",
-   "name": "Yung Gravy @ Vogue Theatre",
-   "source": "songkick",
-   "date": "2026-11-29",
-   "start": "2026-11-29T20:00:00",
-   "venue": "Vogue Theatre",
-   "venue_id": "vogue-theatre",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43382636-yung-gravy-at-vogue-theatre",
-   "also_listed": [],
-   "lat": 49.27981,
-   "lng": -123.12164,
-   "headliner": "Yung Gravy",
-   "artists": [
-    {
-     "name": "Yung Gravy",
-     "spotify_name": "Yung Gravy",
-     "spotify_id": "2YOYua8FpudSEiB9s88IgQ",
-     "url": "https://open.spotify.com/artist/2YOYua8FpudSEiB9s88IgQ",
-     "genres": [],
-     "songkick_genres": [
-      "electronic",
-      "hip_hop"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1788dc00f46b0a4814a02e1dba4",
-     "tracks": [
-      {
-       "id": "1JCrXIeI6a9qRIkfAEz7J1",
-       "uri": "spotify:track:1JCrXIeI6a9qRIkfAEz7J1",
-       "name": "Betty (Get Money)",
-       "popularity": null,
-       "album": "Marvelous",
-       "album_type": "album",
-       "release_date": "2022-10-28",
-       "duration_ms": 145300,
-       "explicit": false
-      },
-      {
-       "id": "5GxnROd93Y7NGt2ci0TwBw",
-       "uri": "spotify:track:5GxnROd93Y7NGt2ci0TwBw",
-       "name": "Mr. Clean",
-       "popularity": null,
-       "album": "Snow Cougar",
-       "album_type": "album",
-       "release_date": "2018-05-04",
-       "duration_ms": 211149,
-       "explicit": true
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "20b034b2-35a1-40be-908f-22d1b5681572",
-     "reach": {
-      "listeners": 1082408,
-      "playcount": 32337153,
-      "tags": [
-       "rap",
-       "hip-hop",
-       "hip hop",
-       "comedy"
-      ],
-      "tier": 4,
-      "lastfm_url": "https://www.last.fm/music/Yung+Gravy",
-      "mbid": "20b034b2-35a1-40be-908f-22d1b5681572"
-     },
-     "genres_canon": [
-      "hip hop",
-      "comedy / spoken",
-      "electronic"
-     ]
-    },
-    {
-     "name": "Terror Reid",
-     "spotify_name": "Terror Reid",
-     "spotify_id": "5No9X0ZejwFDnD1dVllwQA",
-     "url": "https://open.spotify.com/artist/5No9X0ZejwFDnD1dVllwQA",
-     "genres": [],
-     "songkick_genres": [
-      "electronic",
-      "hip_hop"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17893815403be02f75c5974e7c7",
-     "tracks": [
-      {
-       "id": "2ic2Y8tMXUifmU4XMrILSk",
-       "uri": "spotify:track:2ic2Y8tMXUifmU4XMrILSk",
-       "name": "UPPERCUTS",
-       "popularity": null,
-       "album": "Uppercuts",
-       "album_type": "single",
-       "release_date": "2017-04-07",
-       "duration_ms": 180000,
-       "explicit": true
-      },
-      {
-       "id": "25CsRgrRrklI9mqm4MvNU8",
-       "uri": "spotify:track:25CsRgrRrklI9mqm4MvNU8",
-       "name": "Dead To Me",
-       "popularity": null,
-       "album": "Dead To Me",
-       "album_type": "single",
-       "release_date": "2017-11-17",
-       "duration_ms": 192000,
-       "explicit": true
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": null,
-     "reach": {
-      "listeners": 231409,
-      "playcount": 6970389,
-      "tags": [
-       "rap",
-       "hip-hop",
-       "hip hop",
-       "underground rap"
-      ],
-      "tier": 3,
-      "lastfm_url": "https://www.last.fm/music/TERROR+REID",
-      "mbid": null
-     },
-     "genres_canon": [
-      "hip hop",
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43537284",
-   "name": "Meredith Bates @ The Hargrove",
-   "source": "songkick",
-   "date": "2026-11-29",
-   "start": "2026-11-29T20:00:00",
-   "venue": "The Hargrove",
-   "venue_id": "the-hargrove",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43537284-meredith-bates-at-hargrove",
-   "also_listed": [],
-   "lat": null,
-   "lng": null,
-   "headliner": "Meredith Bates",
-   "artists": [
-    {
-     "name": "Meredith Bates",
-     "spotify_name": "Meredith Bates",
-     "spotify_id": "5KdDd4yJycj9d2LK9KNctX",
-     "url": "https://open.spotify.com/artist/5KdDd4yJycj9d2LK9KNctX",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178a7ec583e5cd2a43aa407f0dd",
-     "tracks": [
-      {
-       "id": "4KtQNMMQs5d6DTAJLvCrXw",
-       "uri": "spotify:track:4KtQNMMQs5d6DTAJLvCrXw",
-       "name": "Book I - 2nd Incantation (disillusionment)",
-       "popularity": null,
-       "album": "The Observer Effect",
-       "album_type": "album",
-       "release_date": "2026-03-13",
-       "duration_ms": 2046906,
-       "explicit": false
-      },
-      {
-       "id": "7foDkooQaDd7OHHCjqnMKJ",
-       "uri": "spotify:track:7foDkooQaDd7OHHCjqnMKJ",
-       "name": "Disturbance",
-       "popularity": null,
-       "album": "Tesseract",
-       "album_type": "album",
-       "release_date": "2023-06-02",
-       "duration_ms": 501160,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "2259de0c-e6c2-4050-8f7c-8edf8135141e",
-     "reach": {
-      "listeners": 522,
-      "playcount": 1917,
-      "tags": [
-       "contemporary classical",
-       "experimental",
-       "jazz",
-       "instrumental"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Meredith+Bates",
-      "mbid": "2259de0c-e6c2-4050-8f7c-8edf8135141e"
-     },
-     "genres_canon": [
-      "classical",
-      "experimental",
-      "jazz"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43365616",
-   "name": "Steve Lacy @ Doug Mitchell Thunderbird Sports Centre",
-   "source": "songkick",
-   "date": "2026-11-30",
-   "start": "2026-11-30T20:00:00",
-   "venue": "Doug Mitchell Thunderbird Sports Centre",
-   "venue_id": "doug-mitchell-thunderbird-sports-centre",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43365616-steve-lacy-at-doug-mitchell-thunderbird-sports-centre",
-   "also_listed": [],
-   "lat": 49.26036,
-   "lng": -123.24196,
-   "headliner": "Steve Lacy",
-   "artists": [
-    {
-     "name": "Steve Lacy",
-     "spotify_name": "Steve Lacy",
-     "spotify_id": "57vWImR43h4CaDao012Ofp",
-     "url": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp",
-     "genres": [],
-     "songkick_genres": [
-      "r_and_b"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1787e3150cffbfda40c6eaf28dd",
-     "tracks": [
-      {
-       "id": "3EaJDYHA0KnX88JvDhL9oa",
-       "uri": "spotify:track:3EaJDYHA0KnX88JvDhL9oa",
-       "name": "Dark Red",
-       "popularity": null,
-       "album": "Dark Red",
-       "album_type": "single",
-       "release_date": "2017-02-20",
-       "duration_ms": 173104,
-       "explicit": false
-      },
-      {
-       "id": "4k6Uh1HXdhtusDW5y8Gbvy",
-       "uri": "spotify:track:4k6Uh1HXdhtusDW5y8Gbvy",
-       "name": "Bad Habit",
-       "popularity": null,
-       "album": "Gemini Rights",
-       "album_type": "album",
-       "release_date": "2022-07-15",
-       "duration_ms": 232114,
-       "explicit": true
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "ca9766a0-1c30-43e6-a213-bac1334efc4a",
-     "reach": {
-      "listeners": 3377557,
-      "playcount": 317772385,
-      "tags": [
-       "free jazz",
-       "jazz",
-       "rnb",
-       "saxophone"
-      ],
-      "tier": 4,
-      "lastfm_url": "https://www.last.fm/music/Steve+Lacy",
-      "mbid": "ca9766a0-1c30-43e6-a213-bac1334efc4a"
-     },
-     "genres_canon": [
-      "jazz",
-      "r&b"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43395296",
-   "name": "Amorphis @ Rickshaw Theatre",
-   "source": "songkick",
-   "date": "2026-11-30",
-   "start": "2026-11-30T20:30:00",
-   "venue": "Rickshaw Theatre",
-   "venue_id": "rickshaw-theatre",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43395296-amorphis-at-rickshaw-theatre",
-   "also_listed": [],
-   "lat": 49.28102,
-   "lng": -123.09853,
-   "headliner": "Amorphis",
-   "artists": [
-    {
-     "name": "Amorphis",
-     "spotify_name": "Amorphis",
-     "spotify_id": "2UOVgpgiNTC6KK0vSC77aD",
-     "url": "https://open.spotify.com/artist/2UOVgpgiNTC6KK0vSC77aD",
-     "genres": [],
-     "songkick_genres": [
-      "metal"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1781c268fd10eb0a74442dd947e",
-     "tracks": [
-      {
-       "id": "6Jyb8wWV7Dk5229Lk2IWSh",
-       "uri": "spotify:track:6Jyb8wWV7Dk5229Lk2IWSh",
-       "name": "House of Sleep",
-       "popularity": null,
-       "album": "Eclipse",
-       "album_type": "album",
-       "release_date": "2006-02-17",
-       "duration_ms": 255529,
-       "explicit": false
-      },
-      {
-       "id": "5dnWuNRDarJhJEFabsbg8u",
-       "uri": "spotify:track:5dnWuNRDarJhJEFabsbg8u",
-       "name": "Black Winter Day",
-       "popularity": null,
-       "album": "Tales From The Thousand Lakes",
-       "album_type": "album",
-       "release_date": "1994-09-11",
-       "duration_ms": 230893,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "efaefde1-e09b-4d49-9d8e-b1304d2ece8d",
-     "reach": {
-      "listeners": 564288,
-      "playcount": 45632755,
-      "tags": [
-       "progressive metal",
-       "melodic death metal",
-       "death metal",
-       "doom metal"
-      ],
-      "tier": 4,
-      "lastfm_url": "https://www.last.fm/music/Amorphis",
-      "mbid": "efaefde1-e09b-4d49-9d8e-b1304d2ece8d"
-     },
-     "genres_canon": [
-      "metal"
-     ]
-    },
-    {
-     "name": "Insomnium",
-     "spotify_name": "Insomnium",
-     "spotify_id": "3uIgLG971oRM5fe6v8lvQS",
-     "url": "https://open.spotify.com/artist/3uIgLG971oRM5fe6v8lvQS",
-     "genres": [],
-     "songkick_genres": [
-      "metal"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1783b95f1ad54c985355c6b4542",
-     "tracks": [
-      {
-       "id": "64VLqyvVCCAXyqKCqs40z8",
-       "uri": "spotify:track:64VLqyvVCCAXyqKCqs40z8",
-       "name": "While We Sleep",
-       "popularity": null,
-       "album": "Shadows of the Dying Sun",
-       "album_type": "album",
-       "release_date": "2014-04-29",
-       "duration_ms": 380613,
-       "explicit": false
-      },
-      {
-       "id": "1s8ocCVu8Cl4LKNUb5Nsjo",
-       "uri": "spotify:track:1s8ocCVu8Cl4LKNUb5Nsjo",
-       "name": "Mortal Share",
-       "popularity": null,
-       "album": "Above The Weeping World",
-       "album_type": "album",
-       "release_date": "2006-09-08",
-       "duration_ms": 239840,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "c1f8e226-75ea-4fe6-83ce-59c122bcbca4",
-     "reach": {
-      "listeners": 286879,
-      "playcount": 27624458,
-      "tags": [
-       "melodic death metal",
-       "death metal",
-       "metal",
-       "finnish metal"
-      ],
-      "tier": 3,
-      "lastfm_url": "https://www.last.fm/music/Insomnium",
-      "mbid": "c1f8e226-75ea-4fe6-83ce-59c122bcbca4"
-     },
-     "genres_canon": [
-      "metal"
-     ]
-    }
-   ]
-  },
   {
    "id": "43404875",
    "name": "Tommy Fleece @ Fortune Sound Club",
@@ -5479,6 +3948,66 @@
      "genres_canon": [
       "folk"
      ]
+    }
+   ]
+  },
+  {
+   "id": "43547019",
+   "name": "Nedim Jahic @ Pacific Coliseum",
+   "source": "songkick",
+   "date": "2026-12-09",
+   "start": "2026-12-09",
+   "venue": "Pacific Coliseum",
+   "venue_id": "pacific-coliseum",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43547019-nedim-jahic-at-pacific-coliseum",
+   "also_listed": [],
+   "lat": 49.28549,
+   "lng": -123.04361,
+   "headliner": "Nedim Jahic",
+   "artists": [
+    {
+     "name": "Nedim Jahic",
+     "spotify_name": "Nedim Jahić",
+     "spotify_id": "4eZMuItD3bPcABPVYGHuVY",
+     "url": "https://open.spotify.com/artist/4eZMuItD3bPcABPVYGHuVY",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178f5e5bce3ad893e9832bbb530",
+     "tracks": [
+      {
+       "id": "0NPVKrR14qKTwfJcvtY7Dj",
+       "uri": "spotify:track:0NPVKrR14qKTwfJcvtY7Dj",
+       "name": "Umoran Od Veza",
+       "popularity": null,
+       "album": "Umoran Od Veza",
+       "album_type": "single",
+       "release_date": "2020-04-14",
+       "duration_ms": 64118,
+       "explicit": false
+      },
+      {
+       "id": "3UyaDhgGXiL1Q7oQMwIHVO",
+       "uri": "spotify:track:3UyaDhgGXiL1Q7oQMwIHVO",
+       "name": "Tišina bez suza",
+       "popularity": null,
+       "album": "Tišina bez suza",
+       "album_type": "single",
+       "release_date": "2026-07-03",
+       "duration_ms": 192360,
+       "explicit": false
+      }
+     ],
+     "rank_source": "lastfm",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -9485,132 +8014,6 @@
    ]
   },
   {
-   "id": "43436155",
-   "name": "Dawn Pemberton @ Inlet Theatre",
-   "source": "songkick",
-   "date": "2026-12-19",
-   "start": "2026-12-19",
-   "venue": "Inlet Theatre",
-   "venue_id": "inlet-theatre",
-   "locality": "Port Moody",
-   "url": "https://www.songkick.com/concerts/43436155-dawn-pemberton-at-inlet-theatre",
-   "also_listed": [],
-   "lat": 49.28255,
-   "lng": -122.82986,
-   "headliner": "Dawn Pemberton",
-   "artists": [
-    {
-     "name": "Dawn Pemberton",
-     "spotify_name": "Dawn Pemberton",
-     "spotify_id": "1nhMHvacUcBwhNToEU4WV7",
-     "url": "https://open.spotify.com/artist/1nhMHvacUcBwhNToEU4WV7",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178f1eb6fe5994836fec77cad1e",
-     "tracks": [
-      {
-       "id": "3mKVWlklRx7InZVjh4xmgV",
-       "uri": "spotify:track:3mKVWlklRx7InZVjh4xmgV",
-       "name": "Deeper",
-       "popularity": null,
-       "album": "Say Somethin'",
-       "album_type": "album",
-       "release_date": "2014-10-31",
-       "duration_ms": 191573,
-       "explicit": false
-      },
-      {
-       "id": "6LFVo9IwLTLMDPpR2odlI0",
-       "uri": "spotify:track:6LFVo9IwLTLMDPpR2odlI0",
-       "name": "For You",
-       "popularity": null,
-       "album": "Say Somethin'",
-       "album_type": "album",
-       "release_date": "2014-10-31",
-       "duration_ms": 243893,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "59bea280-8c18-4b16-ba7d-e18e2892630d",
-     "reach": {
-      "listeners": 296,
-      "playcount": 1940,
-      "tags": [
-       "soul",
-       "rnb",
-       "indie soul",
-       "soulful voices that ought to be cherished"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Dawn+Pemberton",
-      "mbid": "59bea280-8c18-4b16-ba7d-e18e2892630d"
-     },
-     "genres_canon": [
-      "soul",
-      "r&b",
-      "indie"
-     ]
-    },
-    {
-     "name": "Jodi Proznick",
-     "spotify_name": "Jodi Proznick",
-     "spotify_id": "2spdlVyq7KgDP7s3EVQcDO",
-     "url": "https://open.spotify.com/artist/2spdlVyq7KgDP7s3EVQcDO",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1783a596aed4e1cdce5b6e09571",
-     "tracks": [
-      {
-       "id": "0rPQ4rMDWP2jq1BHed0T82",
-       "uri": "spotify:track:0rPQ4rMDWP2jq1BHed0T82",
-       "name": "All Too Soon",
-       "popularity": null,
-       "album": "Foundations",
-       "album_type": "album",
-       "release_date": "2007-03-06",
-       "duration_ms": 389880,
-       "explicit": false
-      },
-      {
-       "id": "1ber1HL0imiOPhsO1taPht",
-       "uri": "spotify:track:1ber1HL0imiOPhsO1taPht",
-       "name": "Help Me",
-       "popularity": null,
-       "album": "Foundations",
-       "album_type": "album",
-       "release_date": "2007-03-06",
-       "duration_ms": 380933,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": "c5b0e1fb-12c7-48a0-8c69-46ad285b90f3",
-     "reach": {
-      "listeners": 1551,
-      "playcount": 8214,
-      "tags": [
-       "bass",
-       "jazz",
-       "tenor-sax",
-       "contrebasse"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Jodi+Proznick",
-      "mbid": "c5b0e1fb-12c7-48a0-8c69-46ad285b90f3"
-     },
-     "genres_canon": [
-      "bass / dnb",
-      "jazz"
-     ]
-    }
-   ]
-  },
-  {
    "id": "43495998",
    "name": "Disney @ Orpheum",
    "source": "songkick",
@@ -11327,38 +9730,85 @@
      ]
     }
    ]
+  },
+  {
+   "id": "43353394",
+   "name": "Lord Huron @ Orpheum Theatre",
+   "source": "songkick",
+   "date": "2027-01-05",
+   "start": "2027-01-05T20:00:00",
+   "venue": "Orpheum Theatre",
+   "venue_id": "orpheum-theatre",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43353394-lord-huron-at-orpheum-theatre",
+   "also_listed": [],
+   "lat": 49.2798,
+   "lng": -123.12042,
+   "headliner": "Lord Huron",
+   "artists": [
+    {
+     "name": "Lord Huron",
+     "spotify_name": "Lord Huron",
+     "spotify_id": "6ltzsmQQbmdoHHbLZ4ZN25",
+     "url": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25",
+     "genres": [],
+     "songkick_genres": [
+      "indie_alternative",
+      "country",
+      "folk_blues"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1780d4d3bb72e9375017fd94f71",
+     "tracks": [
+      {
+       "id": "5yJaXWIErrrsjQ3J0eR5aK",
+       "uri": "spotify:track:5yJaXWIErrrsjQ3J0eR5aK",
+       "name": "The Night We Met",
+       "popularity": null,
+       "album": "Strange Trails",
+       "album_type": "album",
+       "release_date": "2015-04-07",
+       "duration_ms": 208226,
+       "explicit": false
+      },
+      {
+       "id": "0iMt8ZMe2BsNvsF9LFDOAn",
+       "uri": "spotify:track:0iMt8ZMe2BsNvsF9LFDOAn",
+       "name": "Ends of the Earth",
+       "popularity": null,
+       "album": "Lonesome Dreams (Bonus Track Version)",
+       "album_type": "album",
+       "release_date": "2012-10-09",
+       "duration_ms": 284146,
+       "explicit": false
+      }
+     ],
+     "rank_source": "lastfm",
+     "mbid": "51c76d97-0635-433c-b26d-66beb81657f8",
+     "reach": {
+      "listeners": 2439730,
+      "playcount": 78652309,
+      "tags": [
+       "folk",
+       "psychedelic",
+       "indie pop",
+       "indie folk"
+      ],
+      "tier": 4,
+      "lastfm_url": "https://www.last.fm/music/Lord+Huron",
+      "mbid": "51c76d97-0635-433c-b26d-66beb81657f8"
+     },
+     "genres_canon": [
+      "folk",
+      "psychedelic",
+      "indie pop"
+     ]
+    }
+   ]
   }
  ],
  "unmatched": [
-  {
-   "artist": "Drugs and Hatred",
-   "event": "Punitive Damage @ Tireland",
-   "date": "2026-11-28",
-   "reason": "no_match",
-   "candidates": [
-    "Caustic Fog",
-    "Necromonger",
-    "Body Double"
-   ]
-  },
-  {
-   "artist": "Civil Event",
-   "event": "Punitive Damage @ Tireland",
-   "date": "2026-11-28",
-   "reason": "no_match",
-   "candidates": [
-    "The Civil Acts",
-    "The Civil Wars",
-    "Civil War"
-   ]
-  },
-  {
-   "artist": "BELLZ",
-   "event": "BELLZ @ The Stores",
-   "date": "2026-11-28",
-   "reason": "no_tracks",
-   "candidates": []
-  },
   {
    "artist": "DJ Shub",
    "event": "DJ Shub @ Vancouver",
@@ -11425,12 +9875,6 @@
  "stopped_reason": null,
  "skipped": [
   {
-   "name": "The Lord of the Rings in Concert 2026 @ Bell Performing Arts Centre",
-   "date": "2026-11-30",
-   "venue": "Bell Performing Arts Centre",
-   "reason": "no_performers"
-  },
-  {
    "name": "Jimbo @ Rio Theatre",
    "date": "2026-12-06",
    "venue": "Rio Theatre",
@@ -11447,6 +9891,12 @@
    "date": "2026-12-18",
    "venue": "Rickshaw Theatre",
    "reason": "no_performers"
+  },
+  {
+   "name": "Asif Ali @ The Indian Club House",
+   "date": "2026-12-19",
+   "venue": "The Indian Club House",
+   "reason": "non_music"
   },
   {
    "name": "TVB Power Of Live 2026 @ River Rock Casino Resort",
