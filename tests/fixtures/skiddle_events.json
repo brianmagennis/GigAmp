@@ -1,0 +1,121 @@
+{
+ "error": 0,
+ "totalcount": "5",
+ "pagecount": 5,
+ "results": [
+  {
+   "id": "41000001",
+   "EventCode": "LIVE",
+   "eventname": "Problem Patterns + Mucker",
+   "cancelled": "0",
+   "venue": {
+    "id": 1,
+    "name": "Ulster Sports Club",
+    "town": "Belfast",
+    "latitude": 54.6001,
+    "longitude": -5.9262,
+    "type": "Live music venue"
+   },
+   "link": "https://www.skiddle.com/whats-on/Belfast/Ulster-Sports-Club/Problem-Patterns/41000001/?sktag=1",
+   "date": "2026-12-11",
+   "startdate": "2026-12-11T19:30:00+00:00",
+   "openingtimes": {
+    "doorsopen": "19:30",
+    "doorsclose": "23:00"
+   },
+   "entryprice": "\u00a311.00",
+   "artists": [
+    {
+     "artistid": "1",
+     "name": "Problem Patterns"
+    },
+    {
+     "artistid": "2",
+     "name": "Mucker"
+    }
+   ]
+  },
+  {
+   "id": "41000002",
+   "EventCode": "LIVE",
+   "eventname": "Wynona Bleach w/ Gender Chores",
+   "cancelled": "0",
+   "venue": {
+    "id": 2,
+    "name": "Voodoo Belfast",
+    "town": "Belfast",
+    "latitude": 54.6005,
+    "longitude": -5.9321
+   },
+   "link": "https://www.skiddle.com/whats-on/Belfast/Voodoo/Wynona-Bleach/41000002/",
+   "date": "2026-12-12",
+   "startdate": "",
+   "openingtimes": {
+    "doorsopen": "20:00"
+   },
+   "entryprice": "8",
+   "artists": []
+  },
+  {
+   "id": "41000003",
+   "EventCode": "LIVE",
+   "eventname": "Definitely Oasis - Belfast",
+   "cancelled": "0",
+   "venue": {
+    "id": 3,
+    "name": "The Beehive Belfast",
+    "town": "Belfast",
+    "latitude": 54.5921,
+    "longitude": -5.9601
+   },
+   "link": "https://www.skiddle.com/whats-on/Belfast/The-Beehive/Definitely-Oasis/41000003/",
+   "date": "2026-12-13",
+   "startdate": "2026-12-13T19:00:00+00:00",
+   "entryprice": "\u00a315 advance, more on the door on the night",
+   "artists": []
+  },
+  {
+   "id": "41000004",
+   "EventCode": "LIVE",
+   "eventname": "Cancelled Band",
+   "cancelled": "1",
+   "venue": {
+    "id": 4,
+    "name": "Oh Yeah Music Centre",
+    "town": "Belfast",
+    "latitude": 54.6021,
+    "longitude": -5.9265
+   },
+   "link": "https://www.skiddle.com/x/41000004/",
+   "date": "2026-12-14",
+   "startdate": "2026-12-14T19:00:00+00:00",
+   "artists": [
+    {
+     "name": "Cancelled Band"
+    }
+   ]
+  },
+  {
+   "id": "41000005",
+   "EventCode": "LIVE",
+   "eventname": "Ryan McMullan",
+   "cancelled": "0",
+   "venue": {
+    "id": 5,
+    "name": "Island Arts Centre",
+    "town": "Lisburn",
+    "latitude": 54.5126,
+    "longitude": -6.0352
+   },
+   "link": "https://www.skiddle.com/x/41000005/",
+   "date": "2026-12-15",
+   "startdate": "2026-12-15T20:00:00+00:00",
+   "entryprice": "0",
+   "artists": [
+    {
+     "name": "Ryan McMullan"
+    }
+   ]
+  }
+ ]
+}
