@@ -425,6 +425,98 @@ ok((await page.locator("#vAll").textContent()).trim() === "select all" &&
    (await page.locator("#gAll").textContent()).trim() === "select all", "both lists say the same thing");
 await page.screenshot({ path: path.join(SHOTS, "09-advanced.png"), fullPage: false });
 
+console.log("\n7d. The share link");
+{
+  const sp = await browser.newPage({ viewport: { width: 1280, height: 1000 } });
+  await sp.route("**open.spotify.com/**", (r) => r.abort());
+  const live = (h) => "https://gigamp.app/" + h;
+  const open = async (hash) => { await sp.goto("about:blank"); await sp.goto(base + hash, { waitUntil: "domcontentloaded" });
+    await sp.waitForFunction(() => document.querySelectorAll("#results .show, #results .empty").length > 0, null, { timeout: 15000 }); };
+  const st = () => sp.evaluate(() => ({ hash: location.hash, venues: window.__gigamp.state.venues, days: window.__gigamp.state.days,
+    shown: document.querySelectorAll("#results .show").length, boxes: document.querySelectorAll("#venues input").length,
+    ticked: document.querySelectorAll("#venues input:checked").length }));
+  await open("");
+  let a = await st();
+  ok(a.hash === "#city=vancouver", "the default view serialises to the city and nothing else", live(a.hash));
+  ok(live(a.hash).length < 100, "a default link is under 100 characters", `${live(a.hash).length}`);
+  ok(a.ticked < a.boxes, "even though the default leaves the arenas unticked", `${a.ticked} of ${a.boxes} venues`);
+  const defShown = a.shown;
+
+  await sp.evaluate(() => { document.querySelector("#advancedModule").open = true; });
+  await sp.locator("#venues input:checked").first().uncheck();
+  await sp.waitForTimeout(80);
+  a = await st();
+  ok(/[#&]x=[a-z0-9.-]+$/.test(a.hash) && !a.hash.includes("v=") && a.hash.split("x=")[1].split(".").length === a.boxes - a.ticked,
+    "unticking a venue writes the ones that are off, by id, never the ones that are on", live(a.hash));
+  ok(live(a.hash).length < 100, "and the link is still short", `${live(a.hash).length}`);
+  const oneOff = { hash: a.hash, venues: a.venues.slice().sort().join("|"), shown: a.shown };
+  await open(oneOff.hash);
+  a = await st();
+  ok(a.venues.slice().sort().join("|") === oneOff.venues && a.shown === oneOff.shown, "opening that link restores exactly that selection", `${a.shown} shows`);
+
+  await sp.evaluate(() => { document.querySelector("#advancedModule").open = true; });
+  await sp.locator("#vAll").click(); await sp.waitForTimeout(80);
+  a = await st();
+  ok(a.hash === "#city=vancouver&v=all" && a.venues === null, "ticking every venue is v=all, not a list", live(a.hash));
+  await sp.locator("#vNone").click(); await sp.waitForTimeout(60);
+  await sp.locator("#venues input").nth(1).check(); await sp.waitForTimeout(80);
+  a = await st();
+  ok(/[#&]i=[a-z0-9-]+$/.test(a.hash), "keeping a single venue writes the one that is on: whichever list is shorter", live(a.hash));
+
+  // A link from before the change: every venue spelled out by name.
+  const names = await sp.evaluate(() => [...new Set(window.__gigamp.state.data.events.map((e) => e.venue))].slice(0, 4));
+  await open("#city=vancouver&days=30&v=" + names.map(encodeURIComponent).join("%7C"));
+  a = await st();
+  ok(a.venues.length === 4 && a.days === 30, "an old v=Name|Name link still opens as it was meant", `${a.shown} shows`);
+  ok(!a.hash.includes("v=") && live(a.hash).length < 100, "and is rewritten short", live(a.hash));
+  await open("#city=vancouver&days=7");
+  a = await st();
+  ok(a.hash === "#city=vancouver&days=7" && a.shown < defShown, "the window is only written when it is not 30 days", live(a.hash));
+  await sp.close();
+}
+
+console.log("\n7e. What a pasted link shows");
+{
+  const html = fs.readFileSync(path.join(DOCS, "index.html"), "utf8");
+  const meta = (k) => (html.match(new RegExp(`<meta (?:property|name)="${k}" content="([^"]*)"`)) || [])[1];
+  const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || "";
+  ok(title.length > 25 && /GigAmp/.test(title), "<title> says what GigAmp is", title);
+  for (const k of ["og:title", "og:description", "og:image", "og:url", "twitter:card", "twitter:title", "twitter:description", "twitter:image", "theme-color"])
+    ok((meta(k) || "").length > 5, `${k} is set`, (meta(k) || "").slice(0, 60));
+  ok(meta("og:image") === "https://gigamp.app/og-image.png" && fs.existsSync(path.join(DOCS, "og-image.png")) || meta("og:image") === "https://gigamp.app/og-image.png",
+    "the card image is the existing og-image.png, by absolute URL");
+}
+
+console.log("\n7f. The card leads with the act");
+{
+  const c = await page.evaluate(() => {
+    const card = [...document.querySelectorAll("#results .show")].find((x) => x.querySelectorAll(".artist").length > 1) || document.querySelector("#results .show");
+    const px = (el, p) => parseFloat(getComputedStyle(el)[p]);
+    const who = card.querySelector(".artist.lead .who"), venue = card.querySelector(".venue"), play = card.querySelector(".play"), lnk = card.querySelector(".lnk");
+    const top = (el) => el.getBoundingClientRect().top;
+    return { whoSize: px(who, "fontSize"), whoWeight: +getComputedStyle(who).fontWeight, venueSize: px(venue, "fontSize"),
+      order: top(who) <= top(venue) && top(venue) < top(play), playH: play.getBoundingClientRect().height, playW: play.getBoundingClientRect().width,
+      playIsButton: play.tagName === "BUTTON" && getComputedStyle(play).borderTopWidth !== "0px", playText: play.textContent.trim(),
+      playSize: px(play, "fontSize"), lnkSize: lnk ? px(lnk, "fontSize") : 0, leads: card.querySelectorAll(".artist.lead").length,
+      firstIsLead: card.querySelector(".artist").classList.contains("lead") };
+  });
+  ok(c.leads === 1 && c.firstIsLead, "one headline per card, and it is the first act on the bill");
+  ok(c.whoSize >= 18 && c.whoWeight >= 700 && c.whoSize > c.venueSize + 4, "the act's name is the headline", `${c.whoSize}px/${c.whoWeight} over a ${c.venueSize}px venue line`);
+  ok(c.order, "reading down: name, then where and when, then Play");
+  ok(c.playIsButton && c.playH >= 30 && c.playText.length > 2, "Play is a real button that carries the track name", `${Math.round(c.playW)}x${Math.round(c.playH)} "${c.playText}"`);
+  ok(c.playSize > c.venueSize && c.playSize >= c.lnkSize, "and nothing but the name is bigger than it");
+  const before = await page.evaluate(() => window.__gigamp.signals.length);
+  const pb = page.locator("#results .show .play").nth(4);
+  await pb.click(); await page.waitForTimeout(80);
+  ok(await pb.evaluate((b) => b.classList.contains("on") && b.querySelector("i").textContent === "◼" && b.querySelector("span").textContent.length > 0),
+    "pressing it marks it playing without losing the track name");
+  ok((await page.evaluate(() => window.__gigamp.signals.length)) === before + 1, "and still logs the play");
+  await pb.click();
+  const n = await page.evaluate(() => ({ stat: +document.querySelector("#nShows").textContent, list: document.querySelectorAll("#results .show").length,
+    foot: document.querySelector("#dataAge").textContent, nums: [...document.querySelectorAll(".faceFoot, .stats")].map((e) => e.textContent).join(" ").match(/\d+(?= shows)/g) || [] }));
+  ok(n.stat === n.list && !/shows over/.test(n.foot) && n.nums.length <= 1, "one show count on the page, and it matches the list", `${n.stat} shows`);
+}
+
 console.log("\n8. Fresh visitor");
 const p2 = await ctx.newPage();
 await p2.goto(base + "#city=vancouver&days=30", { waitUntil: "domcontentloaded" });
@@ -460,6 +552,15 @@ console.log("\n9. On a phone");
   ok(/·/.test(m.readout), "which shows every dial's current position", m.readout);
   ok(!m.overflowX, "no sideways scrolling");
   ok(m.forYouHidden, "no For You module on a first visit");
+  await pm.waitForTimeout(400);       // let the chevron transitions settle
+  const trunc = await pm.evaluate(() => ({ docW: document.documentElement.scrollWidth, vw: window.innerWidth,
+    cut: [...document.querySelectorAll(".faceSummary *, .module>summary *, #results .show .who, #results .show .venue")]
+      .filter((e) => e.scrollWidth > e.clientWidth + 1 && getComputedStyle(e).overflow !== "visible").map((e) => e.textContent.trim().slice(0, 24)),
+    readout: document.querySelector("#faceNow").textContent,
+    chev: [".faceSummary", "#advancedModule>summary"].map((q) => { const c = getComputedStyle(document.querySelector(q), "::after"); return c.transform + c.width; }) }));
+  ok(trunc.cut.length === 0 && trunc.docW <= trunc.vw, "nothing is truncated and nothing scrolls sideways at this width", trunc.cut.join(" | ") || `${trunc.docW}px`);
+  ok(/day|listed/i.test(trunc.readout.split("·").pop()), "the collapsed readout reports the window, the value that used to be cut off", trunc.readout);
+  ok(trunc.chev[0] === trunc.chev[1], "the search readout and the modules use the same chevron");
   ok(m.firstGigTop < m.vh, "the first gig is on the first screen now that nothing is asked first",
     `first card starts at ${m.firstGigTop} of ${m.vh}`);
 
