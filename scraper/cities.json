@@ -114,6 +114,262 @@
         "Red Gate Arts Society": [
           "Red Gate"
         ]
+      },
+      "big_venues": []
+    },
+    {
+      "slug": "belfast",
+      "name": "Belfast, NI",
+      "country": "GB",
+      "market": "GB",
+      "timezone": "Europe/London",
+      "songkick_metro_id": "24523-uk-belfast",
+      "centre": {
+        "lat": 54.5973,
+        "lng": -5.9301
+      },
+      "radius_km": 10,
+      "notes": "Songkick's Belfast metro area reaches Lisburn, Bangor and Whitehead; the 10 km radius keeps the city. Skiddle is the second source for self-promoted and small-room shows. Starter lists below: edit freely.",
+      "skiddle": {
+        "enabled": true
+      },
+      "big_venues": [
+        "SSE Arena",
+        "The O2 Belfast",
+        "Ormeau Park",
+        "Boucher Playing Fields",
+        "Custom House Square",
+        "Belsonic",
+        "Feile Marquee, Falls Park",
+        "Waterfront Hall"
+      ],
+      "venue_denylist": [
+        "Sofar Sounds"
+      ],
+      "venue_aliases": {
+        "Limelight 1": [
+          "The Limelight",
+          "Limelight",
+          "The Limelight Belfast",
+          "Limelight Belfast",
+          "Limelight Complex"
+        ],
+        "Limelight 2": [
+          "The Limelight 2"
+        ],
+        "Black Box": [
+          "The Black Box",
+          "The Black Box Belfast"
+        ],
+        "Empire Music Hall": [
+          "The Empire",
+          "Belfast Empire",
+          "The Belfast Empire",
+          "The Empire Music Hall",
+          "Belfast Empire Music Hall"
+        ],
+        "Oh Yeah Music Centre": [
+          "Oh Yeah",
+          "Oh Yeah Centre",
+          "Oh Yeah Belfast"
+        ],
+        "SSE Arena": [
+          "SSE Arena Belfast",
+          "The SSE Arena Belfast",
+          "The SSE Arena"
+        ],
+        "Waterfront Hall": [
+          "ICC Belfast (Waterfront Hall)",
+          "Belfast Waterfront Hall",
+          "Belfast Waterfront"
+        ],
+        "The Deer's Head": [
+          "Deer's Head Music Hall",
+          "The Deers Head",
+          "Deers Head"
+        ],
+        "The Belfast Barge": [
+          "The Barge MV Confiance",
+          "The Barge"
+        ],
+        "The Duncairn": [
+          "Duncairn Arts Centre",
+          "Duncairn"
+        ],
+        "The American Bar": [
+          "American Bar"
+        ],
+        "Sunflower Public House": [
+          "The Sunflower",
+          "Sunflower",
+          "Sunflower Bar"
+        ],
+        "Voodoo": [
+          "Voodoo Belfast"
+        ],
+        "Telegraph Building": [
+          "The Telegraph Building",
+          "Telegraph Building Belfast"
+        ],
+        "Ulster Sports Club": [
+          "The Ulster Sports Club"
+        ]
+      }
+    },
+    {
+      "slug": "glasgow",
+      "name": "Glasgow, Scotland",
+      "country": "GB",
+      "market": "GB",
+      "timezone": "Europe/London",
+      "songkick_metro_id": "24473-uk-glasgow",
+      "centre": {
+        "lat": 55.8642,
+        "lng": -4.2518
+      },
+      "radius_km": 9,
+      "notes": "Songkick's Glasgow metro area reaches Paisley, Stirling, Falkirk and Oban; the 9 km radius keeps the city (Paisley is just outside it). Skiddle is the second source. Starter lists below: edit freely.",
+      "skiddle": {
+        "enabled": true
+      },
+      "big_venues": [
+        "OVO Hydro",
+        "SEC Armadillo",
+        "SEC Centre",
+        "Barclays Hampden",
+        "Hampden Park",
+        "Bellahouston Park",
+        "Glasgow Green",
+        "Queen's Park Recreation Ground",
+        "Glasgow Royal Concert Hall"
+      ],
+      "venue_denylist": [
+        "Glee Club - Glasgow",
+        "Glee Club",
+        "The Glee Club"
+      ],
+      "venue_aliases": {
+        "Saint Luke's": [
+          "St Luke's",
+          "St. Luke's",
+          "St Luke's & The Winged Ox",
+          "Saint Luke's & The Winged Ox"
+        ],
+        "The Hug & Pint": [
+          "Hug and Pint",
+          "The Hug and Pint",
+          "Hug & Pint"
+        ],
+        "Nice N Sleazy": [
+          "Nice n' Sleazy",
+          "Nice 'N' Sleazy",
+          "Nice N Sleazys",
+          "Sleazy's"
+        ],
+        "King Tut's Wah Wah Hut": [
+          "King Tut's",
+          "King Tuts",
+          "King Tuts Wah Wah Hut"
+        ],
+        "The Glad Cafe": [
+          "Glad Café",
+          "The Glad Café",
+          "Glad Cafe"
+        ],
+        "McChuills": [
+          "McChuill's",
+          "McChuills Bar"
+        ],
+        "Barrowland Ballroom": [
+          "Barrowlands",
+          "Barrowland",
+          "The Barrowland Ballroom",
+          "The Barrowlands"
+        ],
+        "Òran Mór": [
+          "Oran Mor",
+          "Oran Mor Auditorium"
+        ],
+        "The Garage": [
+          "Garage Glasgow",
+          "The Garage Glasgow"
+        ],
+        "G2": [
+          "G2 The Garage",
+          "G2 (The Garage Glasgow)"
+        ],
+        "Slay": [
+          "Slay Glasgow",
+          "Slay Glasgow, Scotland"
+        ],
+        "The Classic Grand": [
+          "Classic Grand",
+          "Classic Grand, Glasgow"
+        ],
+        "The Art School": [
+          "Art School, Glasgow",
+          "Glasgow School Of Art",
+          "The Art School Glasgow"
+        ],
+        "Queen Margaret Union": [
+          "Queen Margaret Union (QMU)",
+          "QMU"
+        ],
+        "Galvanizers, SWG3": [
+          "Galvanizers SWG3",
+          "SWG3 Galvanizers"
+        ],
+        "Poetry Club, SWG3": [
+          "The Poetry Club",
+          "SWG3 Poetry Club"
+        ],
+        "OVO Hydro": [
+          "The OVO Hydro",
+          "SSE Hydro",
+          "The SSE Hydro",
+          "The Hydro"
+        ],
+        "SEC Armadillo": [
+          "Armadillo",
+          "The Armadillo"
+        ],
+        "SEC Centre": [
+          "Sec Glasgow",
+          "SEC Glasgow"
+        ],
+        "Sub Club": [
+          "Subclub"
+        ],
+        "Cathouse Rock Club": [
+          "Cathouse",
+          "The Cathouse"
+        ],
+        "Stereo": [
+          "Stereo Glasgow"
+        ],
+        "Audio": [
+          "Audio Glasgow"
+        ],
+        "Glasgow Royal Concert Hall": [
+          "Royal Concert Hall.",
+          "Royal Concert Hall",
+          "Glasgow Royal Concert Halls"
+        ],
+        "The Old Hairdresser's": [
+          "Old Hairdressers",
+          "The Old Hairdressers",
+          "Old Hairdresser's"
+        ],
+        "Bloc+": [
+          "Bloc",
+          "Bloc +"
+        ],
+        "The Flying Duck": [
+          "Flying Duck"
+        ],
+        "The Rum Shack": [
+          "Rum Shack"
+        ]
       }
     }
   ],

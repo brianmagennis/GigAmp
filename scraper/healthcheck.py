@@ -24,8 +24,9 @@ HEALTH_FILE = ROOT / "docs" / "data" / "health.json"
 
 def expected_sources(city: dict) -> list[str]:
     out = ["songkick"]
-    if (city.get("do604") or {}).get("enabled"):
-        out.append("do604")
+    for name in ("do604", "skiddle"):
+        if (city.get(name) or {}).get("enabled"):
+            out.append(name)
     return out
 
 
@@ -38,7 +39,12 @@ def problems(health: dict, config: dict, now: datetime) -> list[str]:
             rec = sources.get(name) or {}
             last_ok = rec.get("last_ok")
             if not last_ok:
-                out.append(f"{city['slug']}/{name}: has never succeeded. Last error: {rec.get('error') or 'none recorded'}")
+                # A new city or source gets the same grace as a stale one before it is an alarm,
+                # so adding Belfast does not turn the first run red.
+                first = rec.get("first_seen")
+                waited = (now - datetime.fromisoformat(first)).total_seconds() / 86400 if first else limit + 1
+                if not rec or waited > limit:
+                    out.append(f"{city['slug']}/{name}: has never succeeded. Last error: {rec.get('error') or 'none recorded'}")
                 continue
             age = (now - datetime.fromisoformat(last_ok)).total_seconds() / 86400
             if age > limit:

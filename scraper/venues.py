@@ -161,7 +161,7 @@ def dedupe_shows(events: list[dict]) -> tuple[list[dict], int]:
     """Merge records of the same show. Same venue_id + date and overlapping acts
     (or a common headliner) = same show. Songkick's record wins; extra acts from
     the other record are appended (kept strict so they still need an exact match)."""
-    order = {"songkick": 0, "do604": 1}
+    order = {"songkick": 0, "do604": 1, "skiddle": 1}
     events = sorted(events, key=lambda e: (e.get("start") or "", order.get(e.get("source", "songkick"), 2)))
     groups = {}
     for e in events:
