@@ -960,8 +960,7 @@
     const many = state.index.cities.length > 6;
     $("#citySelectWrap").hidden = !many;
     if (many) { const sel = $("#city"); sel.innerHTML = state.index.cities.map((c) => `<option value="${c.slug}">${esc(c.name)}</option>`).join(""); sel.value = state.city; }
-    const gen = new Date(state.data.generated_at);
-    $("#faceCount").textContent = `updated ${gen.toLocaleDateString(undefined, { month: "short", day: "numeric" })}`;
+    $("#faceCount").textContent = refreshedText();
     // The collapsed phone readout: every dial's current position on one line.
     $("#faceNow").textContent = KNOBS.map((k) => {
       const i = k.index();
@@ -1204,9 +1203,20 @@
     if (!r.shows.length && state.savedOnly) $("#results").innerHTML = `<div class="empty">No saved shows in this window. Tap ☆ on a show to save it.</div>`;
     const um = state.data.unmatched?.length || 0;
     $("#unmatched").textContent = um ? ` ${um} billed act${um === 1 ? "" : "s"} had no Spotify match and ${um === 1 ? "was" : "were"} left out.` : "";
-    const gen = new Date(state.data.generated_at);
     const pend = state.data.pending?.length || 0;
+    const rf = $("#refreshed"); if (rf) rf.textContent = ` ${refreshedText()}.`;
     $("#dataAge").textContent = `${state.data.events.length} shows over ${state.data.horizon_days} days` + (pend ? ` · ${pend} acts still being matched` : "");
+  }
+  // When the listings were last actually fetched (scraped_at), in the city's own time.
+  // Not generated_at: that is re-stamped on every run, including runs where the scrape
+  // failed and yesterday's listings were kept, which is how a stale page claimed to be fresh.
+  function refreshedText() {
+    const d = state.data || {};
+    const at = new Date(d.scraped_at || d.generated_at);
+    if (isNaN(at)) return "";
+    const day = at.toLocaleDateString(undefined, { day: "numeric", month: "short", timeZone: d.timezone || undefined });
+    const ageDays = (Date.now() - at.getTime()) / 864e5;
+    return `Listings refreshed ${day}` + (ageDays > 3 ? " · the refresh is running behind" : "");
   }
   function renderReach() {
     const [lo, hi] = state.reach;
