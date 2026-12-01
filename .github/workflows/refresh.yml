@@ -73,6 +73,12 @@ jobs:
           SPOTIFY_REFRESH_TOKEN_BRIAN: ${{ secrets.SPOTIFY_REFRESH_TOKEN_BRIAN }}
         run: python sync/sync_playlists.py
 
+      # Reads one row so the free Supabase project behind the optional sign-in is never
+      # idle long enough to be paused. Does nothing until docs/config.js has the project URL.
+      - name: Keep the sign-in database awake
+        if: always()
+        run: python scraper/keepalive.py
+
       # Last, and the only step allowed to fail the run. GitHub emails the repo owner on a
       # failed scheduled run (Settings > Notifications > Actions > "failed workflows only").
       - name: Fail if any source has gone stale
