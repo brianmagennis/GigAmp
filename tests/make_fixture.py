@@ -151,14 +151,46 @@ def main():
         "generated_at": f"{today.isoformat()}T09:00:00Z", "scraped_at": f"{today.isoformat()}T09:00:00Z",
         "horizon_days": 45,
         "venues": {vid: {"name": vname, "lat": 49.28, "lng": -123.12, "aliases": []} for vid, vname, _ in VENUES},
+        "sources": ["do604", "songkick"], "big_venues": [],
         "events": events, "unmatched": [], "pending": [],
     }
     out = ROOT / "docs" / "data"
     out.mkdir(parents=True, exist_ok=True)
     (out / "vancouver.json").write_text(json.dumps(data))
+    # Two UK cities, small on purpose: enough to check the City control, per-city files,
+    # the city's own timezone, the Skiddle source, a price, and an act not matched yet.
+    def uk_city(slug, name, rooms, big, offset):
+        evs = []
+        for i, (vid, vname, source) in enumerate(rooms * 3):
+            an, ag, at, al = ACTS[(offset + i * 5) % len(ACTS)]
+            d = today + timedelta(days=1 + i * 2)
+            art = {"name": an, "spotify_name": an, "spotify_id": f"sp{abs(hash(an)) % 10**20:020d}"[:22],
+                   "url": f"https://open.spotify.com/artist/{abs(hash(an)) % 10**20:020d}", "genres": ag, "songkick_genres": [],
+                   "image": "", "tracks": [track(offset + i, k, an) for k in range(2)], "rank_source": "lastfm", "mbid": None,
+                   "reach": {"listeners": al, "tier": at, "tags": ag, "lastfm_url": "", "mbid": None}, "genres_canon": ag, "also_billed": []}
+            arts = [art]
+            if i == 1:      # an act the Spotify cap has not reached yet
+                arts.append({"name": "Unseen Support Act", "pending": True, "spotify_name": None, "spotify_id": None, "url": None,
+                             "genres": [], "songkick_genres": [], "image": None, "tracks": [], "genres_canon": [],
+                             "reach": {"listeners": 0, "tier": 0, "tags": []}})
+            evs.append({"id": f"{slug}{i}", "name": f"{an} at {vname}", "source": source, "date": d.isoformat(),
+                        "start": d.isoformat() + "T19:30:00+00:00", "venue": vname, "venue_id": vid, "locality": name.split(",")[0],
+                        "url": f"https://example.invalid/{slug}/{i}", "also_listed": [], "price": "£8" if source == "skiddle" else None,
+                        "lat": 55.0, "lng": -5.0, "headliner": an, "artists": arts})
+        (out / f"{slug}.json").write_text(json.dumps({
+            "city": slug, "city_name": name, "market": "GB", "timezone": "Europe/London",
+            "generated_at": f"{today.isoformat()}T09:00:00Z", "scraped_at": f"{today.isoformat()}T09:00:00Z", "horizon_days": 35,
+            "venues": {}, "big_venues": big, "sources": ["skiddle", "songkick"], "events": evs, "unmatched": [], "pending": ["Unseen Support Act"]}))
+    uk_city("belfast", "Belfast, NI", [("ulster-sports-club", "Ulster Sports Club", "skiddle"), ("voodoo", "Voodoo", "songkick"),
+                                       ("limelight-2", "Limelight 2", "songkick"), ("custom-house-square", "Custom House Square", "songkick")],
+            ["Custom House Square"], 3)
+    uk_city("glasgow", "Glasgow, Scotland", [("the-hug-pint", "The Hug & Pint", "skiddle"), ("stereo", "Stereo", "songkick"),
+                                              ("mono", "Mono", "skiddle"), ("ovo-hydro", "OVO Hydro", "songkick")],
+            ["OVO Hydro"], 11)
     (out / "index.json").write_text(json.dumps({"cities": [
-        {"slug": "vancouver", "name": "Vancouver, BC"},
-        {"slug": "victoria", "name": "Victoria, BC"},
+        {"slug": "vancouver", "name": "Vancouver, BC", "timezone": "America/Vancouver"},
+        {"slug": "belfast", "name": "Belfast, NI", "timezone": "Europe/London"},
+        {"slug": "glasgow", "name": "Glasgow, Scotland", "timezone": "Europe/London"},
     ]}))
 
     stale = ROOT / "docs" / "seed-artists.json"      # the comparison game's pool, removed Dec 2026

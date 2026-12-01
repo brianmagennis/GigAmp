@@ -144,3 +144,84 @@ def test_healthcheck():
     del fresh["cities"]["vancouver"]["sources"]["do604"]
     assert any("do604: has never succeeded" in p for p in problems(fresh, cfg, now))
     assert len(problems({}, cfg, now)) == 3
+    # A source added today is not an alarm until it has had max_stale_days to succeed.
+    fresh["cities"]["belfast"]["sources"]["skiddle"] = {"ok": False, "error": "SKIDDLE_API_KEY is not set", "first_seen": iso(1)}
+    cfg["cities"][1]["skiddle"] = {"enabled": True}
+    assert not any("skiddle" in p for p in problems(fresh, cfg, now))
+    fresh["cities"]["belfast"]["sources"]["skiddle"]["first_seen"] = iso(4)
+    assert any("belfast/skiddle: has never succeeded" in p and "SKIDDLE_API_KEY" in p for p in problems(fresh, cfg, now))
+
+
+def _city(slug):
+    return next(c for c in json.loads((ROOT / "scraper" / "cities.json").read_text())["cities"] if c["slug"] == slug)
+
+
+def test_three_cities_configured():
+    cfg = json.loads((ROOT / "scraper" / "cities.json").read_text())
+    assert [c["slug"] for c in cfg["cities"]] == ["vancouver", "belfast", "glasgow"]
+    for slug in ("belfast", "glasgow"):
+        c = _city(slug)
+        assert c["timezone"] == "Europe/London" and c["market"] == "GB"
+        assert c["centre"]["lat"] and c["centre"]["lng"] and 5 <= c["radius_km"] <= 20
+        assert c["skiddle"]["enabled"] and c["venue_aliases"] and c["venue_denylist"] and c["big_venues"]
+        assert c["songkick_metro_id"].endswith("uk-" + slug)
+
+
+def test_skiddle_source():
+    from skiddle import parse_events, _price
+    ev = parse_events(json.loads((ROOT / "tests" / "fixtures" / "skiddle_events.json").read_text()))
+    assert [e["venue"] for e in ev] == ["Ulster Sports Club", "Voodoo Belfast", "The Beehive Belfast", "Island Arts Centre"]  # cancelled dropped
+    a, b, c, d = ev
+    assert a["source"] == "skiddle" and a["id"] == "skiddle-41000001" and "?" not in a["url"]
+    assert a["start"] == "2026-12-11T19:30:00+00:00" and a["price"] == "£11"
+    assert [p["name"] for p in a["performers"]] == ["Problem Patterns", "Mucker"]
+    assert not any(p.get("strict") for p in a["performers"])              # promoter-tagged names are trusted
+    assert b["start"] == "2026-12-12T20:00" and b["price"] == "£8"         # no startdate: date plus doors
+    assert [p["name"] for p in b["performers"]] == ["Wynona Bleach", "Gender Chores"]
+    assert all(p["strict"] for p in b["performers"])                      # names guessed from a title must match exactly
+    assert c["price"] is None                                             # an essay is not a price
+    assert d["price"] is None and d["locality"] == "Lisburn"
+    assert _price("£10 adv") == "£10 adv" and _price("") is None
+
+
+def test_radius_and_denylist():
+    from scrape import in_city, denied, km_between
+    from skiddle import parse_events
+    belfast, glasgow, vancouver = _city("belfast"), _city("glasgow"), _city("vancouver")
+    ev = parse_events(json.loads((ROOT / "tests" / "fixtures" / "skiddle_events.json").read_text()))
+    assert [in_city(e, belfast) for e in ev] == [True, True, True, False]   # Lisburn is outside the 10 km circle
+    # An untagged tribute is not caught by name. It is held to a strict match instead, with
+    # the city trimmed off the end so the name is at least the act's own.
+    assert [p["name"] for p in ev[2]["performers"]] == ["Definitely Oasis"] and ev[2]["performers"][0]["strict"]
+    tagged = {"results": [{"id": 9, "eventname": "The Smyths", "date": "2026-12-20", "genres": [{"name": "Tribute Bands"}],
+                           "venue": {"name": "The Garage", "town": "Glasgow"}}]}
+    assert parse_events(tagged) == []
+    assert 5 < km_between(55.8642, -4.2518, 55.8456, -4.4239) < 12           # Glasgow to Paisley
+    assert in_city({"lat": 55.8553, "lng": -4.2368}, glasgow)               # Barrowland
+    assert not in_city({"lat": 55.8456, "lng": -4.4239}, glasgow)           # Paisley Town Hall
+    assert not in_city({"lat": 56.1165, "lng": -3.9369}, glasgow)           # Stirling
+    assert in_city({"lat": None, "lng": None, "locality": "Glasgow, UK"}, glasgow)
+    assert not in_city({"locality": "Oban, UK"}, glasgow)
+    assert in_city({"lat": 49.05, "lng": -122.3}, vancouver)                # no radius set: whole metro area, as before
+    assert denied({"venue": "Glee Club - Glasgow"}, glasgow) and not denied({"venue": "Stereo"}, glasgow)
+
+
+def test_unlooked_up_acts_keep_their_show():
+    """With a per-run Spotify cap, a new city's acts arrive over several days. A show whose
+    acts have not been looked up yet is still listed, without tracks."""
+    from enrich import build_city, norm
+    raw = {"scraped_at": "2026-12-01T00:00:00+00:00", "horizon_days": 35, "source": "x", "events": [
+        {"id": "1", "name": "A", "start": "2026-12-05T19:30:00+00:00", "venue": "Voodoo", "venue_id": "voodoo", "locality": "Belfast",
+         "url": "u", "source": "skiddle", "price": "£8", "performers": [{"name": "Not Yet Seen"}, {"name": "Known Act"}]},
+        {"id": "2", "name": "B", "start": "2026-12-06T19:30:00+00:00", "venue": "Voodoo", "venue_id": "voodoo", "locality": "Belfast",
+         "url": "u", "performers": [{"name": "Looked Up No Match"}]}]}
+    cache = {norm("Known Act"): {"spotify_id": "k1", "spotify_name": "Known Act", "url": "u", "genres": ["punk"],
+                                 "tracks": [{"id": "t", "uri": "spotify:track:t", "name": "T"}], "reach": {"listeners": 10, "tier": 1, "tags": []}},
+             norm("Looked Up No Match"): {"spotify_id": None, "fetched_at": "2026-12-01T00:00:00+00:00"}}
+    out = build_city(_city("belfast"), raw, cache, ["Not Yet Seen"], "cap")
+    assert len(out["events"]) == 1 and out["events"][0]["price"] == "£8"
+    arts = out["events"][0]["artists"]
+    assert [a["name"] for a in arts] == ["Not Yet Seen", "Known Act"]
+    assert arts[0]["pending"] and arts[0]["tracks"] == [] and not arts[1].get("pending")
+    assert out["unmatched"][0]["artist"] == "Looked Up No Match"           # looked up and unmatched is still left out
+    assert out["sources"] == ["skiddle"] and "SSE Arena" in out["big_venues"] and out["timezone"] == "Europe/London"

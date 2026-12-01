@@ -517,6 +517,70 @@ console.log("\n7f. The card leads with the act");
   ok(n.stat === n.list && !/shows over/.test(n.foot) && n.nums.length <= 1, "one show count on the page, and it matches the list", `${n.stat} shows`);
 }
 
+console.log("\n7g. Three cities");
+{
+  const mk = async (timezoneId) => {
+    const c = await browser.newContext({ viewport: { width: 1280, height: 1000 }, timezoneId });
+    await c.route("**open.spotify.com/**", (r) => r.abort());
+    const pg = await c.newPage(); const reqs = [];
+    pg.on("request", (r) => reqs.push(r.url().replace(base, "")));
+    return { c, pg, reqs };
+  };
+  const ready = (pg) => pg.waitForFunction(() => document.querySelectorAll("#results .show").length > 0, null, { timeout: 15000 });
+  const { c, pg, reqs } = await mk("America/Vancouver");
+  await pg.goto(base, { waitUntil: "domcontentloaded" }); await ready(pg);
+  const dial = pg.locator('[data-knob="city"]');
+  ok((await pg.locator('[data-knob="city"] ~ .knobOpts .knobOpt, .knob:has([data-knob="city"]) .knobOpt').allTextContents()).join("|").replace(/\s+/g, " ").match(/Vancouver.*Belfast.*Glasgow/) !== null,
+    "the City dial offers Vancouver, Belfast and Glasgow");
+  ok(reqs.some((u) => u.startsWith("data/vancouver.json")) && !reqs.some((u) => /data\/(belfast|glasgow)\.json/.test(u)), "only the selected city's file is loaded",
+    reqs.filter((u) => /^data\//.test(u)).join(", "));
+  await dial.focus(); await pg.keyboard.press("ArrowRight");
+  await pg.waitForFunction(() => window.__gigamp?.state?.data?.city === "belfast" && document.querySelectorAll("#results .show").length > 0, null, { timeout: 15000 });
+  ok(reqs.some((u) => u.startsWith("data/belfast.json")) && !reqs.some((u) => u.startsWith("data/glasgow.json")), "turning the dial fetches that city and no other");
+  const hash = await pg.evaluate(() => location.hash);
+  ok(hash === "#city=belfast" && ("https://gigamp.app/" + hash).length < 100, "the share link carries the city and stays short", "https://gigamp.app/" + hash);
+
+  const b = await pg.evaluate(() => {
+    const cards = [...document.querySelectorAll("#results .show")];
+    const sk = cards.find((x) => /Skiddle/.test(x.querySelector(".lnk")?.textContent || ""));
+    const pend = [...document.querySelectorAll("#results .artist")].find((x) => /tracks on the way/.test(x.textContent));
+    return { n: cards.length, total: window.__gigamp.state.data.events.length,
+      big: [...document.querySelectorAll("#venues input")].filter((i) => !i.checked).map((i) => i.dataset.v),
+      skiddle: sk && { lnk: sk.querySelector(".lnk").textContent.trim(), price: sk.querySelector(".price")?.textContent, pill: !!sk.querySelector(".pill") },
+      pending: pend && { name: pend.querySelector(".who").textContent, plays: pend.querySelectorAll(".play").length, links: pend.querySelectorAll(".who a").length,
+        cardActs: pend.closest(".show").querySelectorAll(".artist").length, cardPlays: pend.closest(".show").querySelectorAll(".play").length },
+      foot: document.querySelector("#srcLine").textContent, times: cards.slice(0, 3).map((x) => x.querySelector(".time").textContent),
+      days: [...document.querySelectorAll("#results .day")].slice(0, 3).map((d) => d.textContent), dataAge: document.querySelector("#dataAge").textContent };
+  });
+  ok(b.big.join() === "Custom House Square" && b.n < b.total, "the city's own big rooms are unticked by default, like the arenas in Vancouver", b.big.join());
+  ok(b.skiddle && b.skiddle.lnk.startsWith("Tickets on Skiddle") && b.skiddle.price === "£8" && b.skiddle.pill, "a Skiddle show is marked local, links to Skiddle and shows its price in pounds",
+    JSON.stringify(b.skiddle));
+  ok(/Songkick and Skiddle/.test(b.foot) && /Belfast/.test(b.foot) && !/Do604/.test(b.foot), "the footer credits this city's sources", b.foot);
+  ok(b.pending && b.pending.plays === 0 && b.pending.links === 0 && b.pending.cardActs === 2 && b.pending.cardPlays === 2 && !/Last\.fm/.test(b.pending.name),
+    "an act not matched yet stays on the bill, without tracks, and its show is still listed", b.pending && b.pending.name.trim());
+  ok(/still being matched/.test(b.dataAge), "and the page says matching is still under way", b.dataAge);
+
+  await pg.reload({ waitUntil: "domcontentloaded" }); await ready(pg);
+  ok((await pg.evaluate(() => window.__gigamp.state.city)) === "belfast", "the visitor's last city is remembered");
+  const again = await c.newPage();
+  await again.goto(base, { waitUntil: "domcontentloaded" }); await ready(again);
+  ok((await again.evaluate(() => window.__gigamp.state.city)) === "belfast", "including on a fresh tab with no link");
+  await again.close();
+
+  // The same Belfast page seen from the other side of the world.
+  const far = await mk("Asia/Tokyo");
+  await far.pg.goto(base + "#city=belfast", { waitUntil: "domcontentloaded" }); await ready(far.pg);
+  const f = await far.pg.evaluate(() => ({ times: [...document.querySelectorAll("#results .show")].slice(0, 3).map((x) => x.querySelector(".time").textContent),
+    days: [...document.querySelectorAll("#results .day")].slice(0, 3).map((d) => d.textContent), n: document.querySelectorAll("#results .show").length }));
+  ok(b.times.every((t) => t === "7:30 pm") && f.times.join() === b.times.join(), "door times are Belfast's, whether the visitor is in Vancouver or Tokyo", f.times.join(", "));
+  ok(f.days.join() === b.days.join() && f.n === b.n, "and so are the dates and the list", f.days.join(" | "));
+  await far.pg.goto(base + "#city=glasgow", { waitUntil: "domcontentloaded" });
+  await far.pg.waitForFunction(() => window.__gigamp?.state?.data?.city === "glasgow" && document.querySelectorAll("#results .show").length > 0, null, { timeout: 15000 });
+  ok((await far.pg.locator("#venues input:not(:checked)").evaluateAll((els) => els.map((i) => i.dataset.v))).join() === "OVO Hydro",
+    "pasting a Glasgow link into the open tab switches to Glasgow, Hydro unticked");
+  await far.c.close(); await c.close();
+}
+
 console.log("\n8. Fresh visitor");
 const p2 = await ctx.newPage();
 await p2.goto(base + "#city=vancouver&days=30", { waitUntil: "domcontentloaded" });
