@@ -45,7 +45,10 @@ CACHE_TTL_DAYS = 30          # re-check an artist's tracks roughly monthly
 MISS_TTL_DAYS = 14           # re-try artists we couldn't match after two weeks
 MATCHER_VERSION = 4          # v4: Last.fm listener ranking picks the songs; Spotify only resolves IDs          # bump when matching logic improves: cached misses get retried
 TRACKS_PER_ARTIST = 2
-MAX_CALLS_PER_RUN = int(os.environ.get("GIGAMP_MAX_CALLS", "0")) or None  # optional hard cap
+# Hard cap on Spotify requests per run, across all cities. A new city brings hundreds of
+# unseen acts at once; the cap spreads them over several days instead of tripping the
+# Development Mode daily quota (the one measured trip was after 682 calls in a run).
+MAX_CALLS_PER_RUN = int(os.environ.get("GIGAMP_MAX_CALLS", "0")) or None
 
 API = "https://api.spotify.com/v1"
 
@@ -453,7 +456,15 @@ def build_city(city: dict, raw: dict, cache: dict, pending: list[str], stopped_r
                     "reach": a.get("reach") or {"listeners": 0, "tier": 0, "tags": []},
                 })
                 artists[-1]["genres_canon"] = canonical_genres(artists[-1])
-            elif a and p["name"] not in {u["artist"] for u in unmatched}:   # looked up, no usable match
+            elif a is None:
+                # Not looked up yet: the per-run Spotify cap or the daily quota stopped us first.
+                # Keep the act on the bill without tracks so the show is still listed; the next
+                # run fills it in. (An act we looked up and could not match is left out below.)
+                artists.append({"name": p["name"], "pending": True, "spotify_name": None, "spotify_id": None,
+                                "url": None, "genres": [], "songkick_genres": p.get("songkick_genres", []),
+                                "image": None, "tracks": [], "genres_canon": canonical_genres({"songkick_genres": p.get("songkick_genres", [])}),
+                                "reach": {"listeners": 0, "tier": 0, "tags": []}})
+            elif p["name"] not in {u["artist"] for u in unmatched}:   # looked up, no usable match
                 unmatched.append({"artist": p["name"], "event": e["name"], "date": e["start"][:10],
                                   "reason": a.get("skip_reason") or ("no_tracks" if a.get("spotify_id") else "no_match"),
                                   "candidates": a.get("candidates", [])})
@@ -463,7 +474,7 @@ def build_city(city: dict, raw: dict, cache: dict, pending: list[str], stopped_r
                 "id": e["id"], "name": e["name"], "source": e.get("source", "songkick"),
                 "date": e["start"][:10], "start": e["start"],
                 "venue": e["venue"], "venue_id": e.get("venue_id"), "locality": e["locality"], "url": e["url"],
-                "also_listed": e.get("also_listed", []),
+                "also_listed": e.get("also_listed", []), "price": e.get("price"),
                 "lat": e.get("lat"), "lng": e.get("lng"),
                 "headliner": artists[0]["name"], "artists": artists,
             })
@@ -477,6 +488,8 @@ def build_city(city: dict, raw: dict, cache: dict, pending: list[str], stopped_r
         "horizon_days": raw["horizon_days"],
         "source": raw["source"],
         "venues": raw.get("venues", {}),
+        "big_venues": city.get("big_venues", []),
+        "sources": sorted({e["source"] for e in events_out}),
         "events": events_out,
         "unmatched": unmatched,
         "pending": pending,                     # acts not yet looked up (quota); next run continues
@@ -528,7 +541,7 @@ def enrich_city(sp: Spotify, city: dict, cache: dict, lfm: LastFM | None = None)
             lookup_artist(sp, name, market, cache, strict, lfm)
         except QuotaExceeded as e:
             stopped = str(e)
-            pending = [n for n, _ in queue[i:]]
+            pending = [n for n, _ in queue[i:] if norm(n) not in cache]   # only the acts still unseen
             break
     return build_city(city, raw, cache, pending, stopped)
 
