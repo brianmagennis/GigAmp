@@ -168,34 +168,38 @@ def test_three_cities_configured():
 
 
 def test_skiddle_source():
-    from skiddle import parse_events, _price
-    ev = parse_events(json.loads((ROOT / "tests" / "fixtures" / "skiddle_events.json").read_text()))
-    assert [e["venue"] for e in ev] == ["Ulster Sports Club", "Voodoo Belfast", "The Beehive Belfast", "Island Arts Centre"]  # cancelled dropped
-    a, b, c, d = ev
-    assert a["source"] == "skiddle" and a["id"] == "skiddle-41000001" and "?" not in a["url"]
-    assert a["start"] == "2026-12-11T19:30:00+00:00" and a["price"] == "£11"
-    assert [p["name"] for p in a["performers"]] == ["Problem Patterns", "Mucker"]
-    assert not any(p.get("strict") for p in a["performers"])              # promoter-tagged names are trusted
-    assert b["start"] == "2026-12-12T20:00" and b["price"] == "£8"         # no startdate: date plus doors
-    assert [p["name"] for p in b["performers"]] == ["Wynona Bleach", "Gender Chores"]
-    assert all(p["strict"] for p in b["performers"])                      # names guessed from a title must match exactly
-    assert c["price"] is None                                             # an essay is not a price
-    assert d["price"] is None and d["locality"] == "Lisburn"
-    assert _price("£10 adv") == "£10 adv" and _price("") is None
+    """Fixture: real titles from the live API on 1 Dec 2026 (which returns no artist names),
+    plus two made-up entries for the documented artists and genres arrays."""
+    from skiddle import parse_events, clean_title, _price
+    ev = {e["name"]: e for e in parse_events(json.loads((ROOT / "tests" / "fixtures" / "skiddle_events.json").read_text()))}
+    acts = lambda title: [p["name"] for p in ev[title]["performers"]]
+    assert acts("Nxbodies Live at Voodoo") == ["Nxbodies"]
+    assert acts("KEG Belfast") == ["KEG"]
+    assert acts("NuMuze Presents: Disorder + XL Poncho & Penny's Band") == ["Disorder", "XL Poncho", "Penny's Band"]
+    assert acts("Sweet Unrest Glasgow Headline") == ["Sweet Unrest"]
+    assert acts("Room 2 Events Presents... Lussa") == ["Lussa"]
+    assert acts("Unholy Communion II: Uru Gana + Evil Home Stereo + Eat The Friek") == ["Uru Gana", "Evil Home Stereo", "Eat The Friek"]
+    assert acts("Deltamanic @ Room 2, Glasgow") == ["Deltamanic"]
+    assert all(p["strict"] for e in ev.values() if e["name"] != "Problem Patterns + Mucker" for p in e["performers"])  # guessed names must match exactly
+    assert acts("Problem Patterns + Mucker") == ["Problem Patterns", "Mucker"] and not any(p.get("strict") for p in ev["Problem Patterns + Mucker"]["performers"])
+    # Not gigs, tributes by tag, tributes by name, cancelled.
+    for gone in ("Christmas with The Motown Sensations", "5th Element Battle of the Bands", "Definitely Oasis & The Complete Stone Roses", "Cancelled Band", "The Smyths"):
+        assert gone not in ev
+    a = ev["KEG Belfast"]
+    assert a["source"] == "skiddle" and a["id"] == "skiddle-42577386" and "?" not in a["url"] and a["locality"] == "Belfast"
+    assert a["start"] == "2026-12-10T20:00:00+00:00" and a["price"] == "£11"
+    b = ev["NuMuze Presents: Disorder + XL Poncho & Penny's Band"]
+    assert b["start"] == "2026-12-12T19:30" and b["price"] == "£8"          # no startdate: date plus doors
+    assert ev["Nxbodies Live at Voodoo"]["price"] is None and ev["Ryan McMullan"]["price"] is None
+    assert clean_title("Zaimie live") == "Zaimie live" and _price("£10 adv") == "£10 adv" and _price("") is None
 
 
 def test_radius_and_denylist():
     from scrape import in_city, denied, km_between
     from skiddle import parse_events
     belfast, glasgow, vancouver = _city("belfast"), _city("glasgow"), _city("vancouver")
-    ev = parse_events(json.loads((ROOT / "tests" / "fixtures" / "skiddle_events.json").read_text()))
-    assert [in_city(e, belfast) for e in ev] == [True, True, True, False]   # Lisburn is outside the 10 km circle
-    # An untagged tribute is not caught by name. It is held to a strict match instead, with
-    # the city trimmed off the end so the name is at least the act's own.
-    assert [p["name"] for p in ev[2]["performers"]] == ["Definitely Oasis"] and ev[2]["performers"][0]["strict"]
-    tagged = {"results": [{"id": 9, "eventname": "The Smyths", "date": "2026-12-20", "genres": [{"name": "Tribute Bands"}],
-                           "venue": {"name": "The Garage", "town": "Glasgow"}}]}
-    assert parse_events(tagged) == []
+    ev = {e["name"]: e for e in parse_events(json.loads((ROOT / "tests" / "fixtures" / "skiddle_events.json").read_text()))}
+    assert in_city(ev["KEG Belfast"], belfast) and not in_city(ev["Ryan McMullan"], belfast)   # Lisburn is outside the 10 km circle
     assert 5 < km_between(55.8642, -4.2518, 55.8456, -4.4239) < 12           # Glasgow to Paisley
     assert in_city({"lat": 55.8553, "lng": -4.2368}, glasgow)               # Barrowland
     assert not in_city({"lat": 55.8456, "lng": -4.4239}, glasgow)           # Paisley Town Hall
@@ -203,7 +207,7 @@ def test_radius_and_denylist():
     assert in_city({"lat": None, "lng": None, "locality": "Glasgow, UK"}, glasgow)
     assert not in_city({"locality": "Oban, UK"}, glasgow)
     assert in_city({"lat": 49.05, "lng": -122.3}, vancouver)                # no radius set: whole metro area, as before
-    assert denied({"venue": "Glee Club - Glasgow"}, glasgow) and not denied({"venue": "Stereo"}, glasgow)
+    assert denied({"venue": "The Glee Club Glasgow"}, glasgow) and denied({"venue": "Bluedog"}, glasgow) and not denied({"venue": "Stereo"}, glasgow)
 
 
 def test_unlooked_up_acts_keep_their_show():
