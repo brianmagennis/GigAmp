@@ -1,6 +1,6 @@
-/* GigAmp front end. Static: reads data/*.json produced by the weekly GitHub Action.
-   No sign-in of any kind. Taste is learned anonymously in this browser from the
-   artist comparison game and from what you play, and powers the For You layer.
+/* GigAmp front end. Static: reads data/*.json produced by the daily GitHub Action.
+   No sign-in of any kind. For You is built from what the visitor does in this
+   browser (stars, plays, ticket links, opened bills) and from nothing they are asked.
    For You RANKS the event list; it never removes anything from All Gigs. */
 (() => {
   const CFG = window.GIGAMP_CONFIG || {};
@@ -17,13 +17,11 @@
       reachRange: () => { const wrap = document.createElement("div"); wrap.hidden = true; wrap.innerHTML =
         `<div class="range" id="reachRange"><div class="track"></div><div class="fill" id="reachFill"></div><input type="range" id="reachMin" min="0" max="4" value="0"><input type="range" id="reachMax" min="0" max="4" value="4"></div><div id="reachLabel"></div>`;
         document.body.appendChild(wrap); },
-      onboard: () => { const s = document.createElement("section"); s.id = "onboard"; s.hidden = true;
-        ($("#results") || document.body).insertAdjacentElement("beforebegin", s); },
       forYou: () => { const s = document.createElement("section"); s.id = "forYou"; s.hidden = true;
         ($("#results") || document.body).insertAdjacentElement("beforebegin", s); },
       city: () => { const sel = document.createElement("select"); sel.id = "city"; sel.hidden = true; document.body.appendChild(sel); },
       personalModule: () => { const d = document.createElement("details"); d.id = "personalModule"; d.className = "module"; d.hidden = true;
-        d.innerHTML = `<summary><h2 id="fyTitle">For you</h2><span class="modSub" id="fySub"></span></summary><div class="modBody"><section id="onboard"></section><div id="forYou"></div></div>`;
+        d.innerHTML = `<summary><h2 id="fyTitle">For you</h2><span class="modSub" id="fySub"></span></summary><div class="modBody"><div id="forYou"></div></div>`;
         ($("#results") || document.body).insertAdjacentElement("beforebegin", d); },
       advancedModule: () => { const d = document.createElement("details"); d.id = "advancedModule"; d.className = "module"; document.body.appendChild(d); },
       facePanel: () => { const d = document.createElement("details"); d.id = "facePanel"; d.className = "faceplate"; d.open = true;
@@ -32,7 +30,7 @@
     };
     for (const [id, make] of Object.entries(need)) if (!document.getElementById(id)) { try { make(); } catch {} }
     for (const id of ["status", "results", "unmatched", "dataAge", "nShows", "nArtists", "nTracks", "allGigsHead",
-      "tuneBtn", "copyList", "knobs", "fySub", "fyTitle", "filterSummary", "faceCount", "citySelectWrap", "forYou", "faceNow"])
+      "copyList", "knobs", "fySub", "fyTitle", "filterSummary", "faceCount", "citySelectWrap", "forYou", "faceNow"])
       if (!document.getElementById(id)) { const el = document.createElement("div"); el.id = id; el.hidden = true; document.body.appendChild(el); }
   })();
 
@@ -48,109 +46,28 @@
   };
 
   /* ===================================================================== */
-  /* Taste model                                                            */
+  /* Signals: what the visitor actually did                                 */
   /* ===================================================================== */
-  /* Seven axes. Six come from genre, the seventh from the Last.fm reach tier.
-     Every value is -1..+1. This is a fixed table, not a model: the whole V1
-     recommender is arithmetic over these numbers, so it is reproducible and
-     debuggable. Change a row here and every profile recomputes from raw
-     interactions on the next boot (derived state is never the source of truth). */
-  const AXES = ["guitar", "energy", "pop", "urban", "roots", "dance", "reach"];
-  const AXIS_LABEL = {
-    guitar: "guitars vs machines", energy: "loud vs gentle", pop: "pop vs leftfield",
-    urban: "hip hop / r&b", roots: "roots & acoustic", dance: "dancefloor vs listening",
-    reach: "big names vs underground",
-  };
-  const AXIS_W = { guitar: 1.15, energy: 1.0, pop: 1.05, urban: 1.1, roots: 0.85, dance: 0.95, reach: 0.7 };
-
-  //                       guitar energy   pop  urban  roots  dance
-  const GENRE_AXES = {
-    "post-punk":         [ 0.90,  0.40, -0.40, -0.80, -0.30,  0.00],
-    "hardcore":          [ 1.00,  1.00, -0.80, -0.80, -0.40, -0.30],
-    "emo":               [ 0.90,  0.50, -0.10, -0.80, -0.20, -0.40],
-    "punk":              [ 1.00,  0.90, -0.40, -0.80, -0.20, -0.20],
-    "metal":             [ 1.00,  1.00, -0.60, -0.90, -0.30, -0.40],
-    "grunge":            [ 1.00,  0.70, -0.20, -0.90, -0.10, -0.40],
-    "shoegaze":          [ 0.80,  0.10, -0.40, -0.90, -0.30, -0.50],
-    "dream-pop":         [ 0.40, -0.50,  0.10, -0.70, -0.20, -0.40],
-    "psychedelic":       [ 0.70,  0.00, -0.40, -0.80,  0.00, -0.30],
-    "garage":            [ 1.00,  0.70, -0.20, -0.80,  0.10, -0.10],
-    "noise":             [ 0.60,  0.90, -1.00, -0.80, -0.30, -0.50],
-    "post-rock":         [ 0.80,  0.00, -0.70, -0.90, -0.10, -0.60],
-    "prog":              [ 0.80,  0.20, -0.60, -0.90, -0.10, -0.50],
-    "indie":             [ 0.80,  0.00,  0.00, -0.80,  0.00, -0.30],
-    "alternative":       [ 0.80,  0.30,  0.10, -0.70, -0.10, -0.20],
-    "indie-pop":         [ 0.50, -0.10,  0.40, -0.70,  0.00, -0.10],
-    "synth-pop":         [-0.40,  0.10,  0.60, -0.50, -0.50,  0.40],
-    "rock":              [ 1.00,  0.50,  0.20, -0.80,  0.00, -0.20],
-    "pop":               [-0.10,  0.10,  1.00, -0.10, -0.20,  0.30],
-    "house":             [-0.90,  0.30,  0.10,  0.10, -0.70,  1.00],
-    "techno":            [-1.00,  0.60, -0.50, -0.20, -0.80,  0.90],
-    "bass":              [-0.90,  0.70, -0.20,  0.20, -0.80,  0.90],
-    "trance":            [-1.00,  0.40,  0.20, -0.30, -0.80,  0.90],
-    "ambient":           [-0.60, -1.00, -0.60, -0.50, -0.30, -0.90],
-    "industrial":        [-0.20,  0.90, -0.70, -0.60, -0.60,  0.20],
-    "experimental":      [-0.10,  0.10, -1.00, -0.40, -0.20, -0.60],
-    "electronic":        [-0.90,  0.20,  0.10, -0.10, -0.70,  0.60],
-    "hip-hop":           [-0.60,  0.40,  0.30,  1.00, -0.40,  0.40],
-    "rnb":               [-0.40, -0.30,  0.50,  0.90, -0.20,  0.20],
-    "soul":              [ 0.10, -0.10,  0.40,  0.80,  0.30,  0.20],
-    "funk":              [ 0.20,  0.40,  0.20,  0.80,  0.20,  0.70],
-    "disco":             [-0.20,  0.30,  0.60,  0.50, -0.10,  1.00],
-    "jazz":              [ 0.20, -0.20, -0.40,  0.40,  0.50, -0.20],
-    "blues":             [ 0.80,  0.00, -0.10,  0.40,  0.80, -0.10],
-    "americana":         [ 0.80, -0.20,  0.00, -0.30,  1.00, -0.30],
-    "country":           [ 0.70,  0.00,  0.40, -0.40,  0.90, -0.10],
-    "folk":              [ 0.60, -0.70, -0.10, -0.40,  1.00, -0.60],
-    "singer-songwriter": [ 0.50, -0.80,  0.20, -0.30,  0.80, -0.70],
-    "latin":             [ 0.10,  0.40,  0.40,  0.30,  0.50,  0.80],
-    "reggae":            [ 0.20,  0.00,  0.20,  0.60,  0.40,  0.50],
-    "world":             [ 0.10,  0.00, -0.10,  0.10,  0.80,  0.20],
-    "classical":         [ 0.00, -0.60, -0.40, -0.60,  0.60, -0.90],
-    "spoken":            [ 0.00, -0.50,  0.00,  0.00,  0.00, -0.90],
-  };
-  // Canonical genres reach the browser as labels; the axis table is keyed by id.
-  const LABEL_TO_ID = {
-    "dream pop": "dream-pop", "garage rock": "garage", "indie pop": "indie-pop",
-    "bass / dnb": "bass", "hip hop": "hip-hop", "r&b": "rnb", "reggae / dub": "reggae",
-    "comedy / spoken": "spoken",
-  };
-  for (const id of Object.keys(GENRE_AXES)) if (!(id in LABEL_TO_ID)) LABEL_TO_ID[id] = id;
-  // Tier 0 unknown, 1 underground, 2 emerging, 3 established, 4 big.
-  const TIER_REACH = [0, -1, -0.4, 0.5, 1];
-
-  const genreId = (label) => LABEL_TO_ID[String(label || "").toLowerCase()] || null;
-
-  /** Seven-axis vector for one artist: mean of its genres, plus the reach axis. */
-  function artistVector(a) {
-    const acc = [0, 0, 0, 0, 0, 0]; let n = 0;
-    for (const label of artistGenres(a)) {
-      const row = GENRE_AXES[genreId(label)];
-      if (!row) continue;
-      for (let i = 0; i < 6; i++) acc[i] += row[i];
-      n++;
-    }
-    if (n) for (let i = 0; i < 6; i++) acc[i] /= n;
-    acc.push(TIER_REACH[tierOf(a)] ?? 0);
-    return { v: acc, known: n > 0 };
-  }
-
-  /* ---- persisted taste: explicit / behaviour / derived, kept apart ------- */
-  const TASTE_KEY = "gigamp:taste";
+  /* For You is built from four things someone does on this page and nothing they
+     are asked. Each is logged with enough about the act (genres, audience tier,
+     venue, who else was on the bill) that it still means something after the gig
+     has left the listings.
+       ticket  opened the ticket link                      strongest
+       star    saved the show
+       play    played one of the act's tracks
+       expand  opened the rest of a bill, or the act's page  weakest
+     Recent actions count for more: a signal's weight halves every halfLifeDays.
+     Signals live in this browser (gigamp:signals). gigamp:anon is the key they
+     will be merged under if the visitor ever signs in. */
+  const FY = Object.assign({ minSignals: 3, halfLifeDays: 30, maxSignals: 400 }, CFG.forYou || {});
+  FY.weights = Object.assign({ ticket: 3, star: 2, play: 1, expand: 0.5 }, (CFG.forYou || {}).weights || {});
+  const RAIL = Object.assign({ size: 2, expanded: 6, seedPool: 6 }, CFG.rails || {});
+  const SIGNALS_KEY = "gigamp:signals";
   const UI_KEY = "gigamp:ui";          // which modules the visitor left open
   const ROT_KEY = "gigamp:rot";        // rotates the "because you liked" seed per visit
-  const blankTaste = () => ({
-    v: 1,
-    // What the user told us.
-    explicit: { comparisons: [], savedArtists: [] },
-    // What they did.
-    behaviour: { plays: {}, ticketClicks: {}, dismissed: [] },
-    // What we calculated. Always rebuildable from the two above.
-    derived: { axes: {}, artistAffinity: {}, genreAffinity: {}, updatedAt: null },
-    onboarding: { done: false, rounds: 0, startedAt: null, completedAt: null, skipped: false, targetRounds: 0 },
-  });
-  let taste = blankTaste();
-  const saveTaste = () => store.set(TASTE_KEY, taste);
+  const DAY_MS = 864e5;
+  let signals = [];
+  let profile = null;
 
   function anonId() {
     let id = store.get("gigamp:anon", null);
@@ -164,102 +81,75 @@
     return id;
   }
 
-  /** Recompute every derived number from the raw explicit + behaviour records.
-      Called on boot and after each answer, so a change to the scoring here
-      upgrades existing profiles without ever re-asking the user anything. */
-  function recomputeDerived() {
-    const axes = {};
-    for (const k of AXES) axes[k] = { num: 0, den: 0, value: 0, conf: 0 };
-    const artistAffinity = {}, genreAffinity = {};
-    const bump = (obj, k, by) => { if (k) obj[k] = (obj[k] || 0) + by; };
+  const venueKey = (e) => e.venue_id || norm(e.venue);
+  const leadOf = (e) => { const arts = collapseSameSpotify(e.artists || []); return arts.find((a) => a.tracks?.length) || arts[0] || null; };
+  const actOn = (e, key) => collapseSameSpotify(e.artists || []).find((a) => artistKey(a) === key) || leadOf(e);
 
-    for (const c of taste.explicit.comparisons) {
-      if (!c.chose) continue;
-      const win = c.chose === c.a.key ? c.a : c.b;
-      const lose = c.chose === c.a.key ? c.b : c.a;
-      if (!win?.v || !lose?.v) continue;
+  /** Record one thing the visitor did. `at` is only passed by the migration and tests. */
+  function logSignal(type, e, a, at = Date.now()) {
+    if (!e || !a || !(type in FY.weights)) return false;
+    const key = artistKey(a), sk = showKey(e);
+    // One of each kind per act per day. Replaying a track ten times is one signal.
+    if (signals.some((s) => s.t === type && s.a === key && Math.abs(at - s.at) < DAY_MS
+      && (type === "play" || type === "expand" || s.s === sk))) return false;
+    const bill = collapseSameSpotify(e.artists || []).map(artistKey).filter((k) => k !== key).slice(0, 6);
+    signals.push({ t: type, a: key, n: a.name, s: sk, c: state.city, v: venueKey(e), vn: e.venue || "",
+      g: artistGenres(a).slice(0, 4), r: tierOf(a), b: bill, at });
+    if (signals.length > FY.maxSignals) signals = signals.slice(-FY.maxSignals);
+    store.set(SIGNALS_KEY, signals);
+    recomputeProfile();
+    return true;
+  }
+  function dropSignals(match) {
+    signals = signals.filter((s) => !match(s));
+    store.set(SIGNALS_KEY, signals);
+    recomputeProfile();
+  }
 
-      // Playback nudges the weight of the round. The explicit choice is always
-      // the strong signal: these multipliers stay inside 0.8..1.25 on purpose.
-      const pw = c.plays?.[win.key] || 0, pl = c.plays?.[lose.key] || 0;
-      let w = 1;
-      if (pw && pl) w = 1.25;                   // heard both, then chose: a considered answer
-      else if (!pw && pl) w = 0.8;              // only played the one they rejected: curiosity, not preference
-      else if (pw && !pl) w = 1.1;
-
-      for (let i = 0; i < AXES.length; i++) {
-        const k = AXES[i];
-        const d = win.v[i] - lose.v[i], m = Math.abs(d);
-        if (m < 0.15) continue;                 // they agree on this axis: it teaches nothing
-        axes[k].num += w * m * Math.sign(d);
-        axes[k].den += w * m;
+  /** Everything For You knows, rebuilt from the raw log every time so that changing a
+      weight here re-ranks existing visitors without touching what is stored. */
+  function recomputeProfile(now = Date.now()) {
+    const genre = {}, venue = {}, venueNames = {}, venueVia = {}, artist = {}, acts = {}, billmates = {};
+    let tierNum = 0, tierDen = 0;
+    for (const s of signals) {
+      const w = (FY.weights[s.t] || 0) * Math.pow(0.5, Math.max(0, now - s.at) / (FY.halfLifeDays * DAY_MS));
+      if (!w) continue;
+      artist[s.a] = (artist[s.a] || 0) + w;
+      const act = acts[s.a] || (acts[s.a] = { key: s.a, name: s.n, genres: [], bill: new Set(), top: null, topW: 0, shows: new Set() });
+      for (const g of s.g || []) { genre[g] = (genre[g] || 0) + w / s.g.length; if (!act.genres.includes(g)) act.genres.push(g); }
+      for (const k of s.b || []) { act.bill.add(k); if (!billmates[k] || billmates[k].w < w) billmates[k] = { w, via: s.n }; }
+      if (FY.weights[s.t] > act.topW) { act.topW = FY.weights[s.t]; act.top = s.t; }
+      if (s.t === "star" || s.t === "ticket") {
+        act.shows.add(s.s);
+        // A venue is somewhere they go only once they have saved or gone to buy there.
+        if (s.v) { venue[s.v] = (venue[s.v] || 0) + w; venueNames[s.v] = s.vn; if (venueVia[s.v] !== "ticket") venueVia[s.v] = s.t; }
       }
-      bump(artistAffinity, win.key, 1);
-      bump(artistAffinity, lose.key, -0.35);
-      for (const g of win.genres || []) bump(genreAffinity, g, 1 / Math.max(1, (win.genres || []).length));
-      for (const g of lose.genres || []) bump(genreAffinity, g, -0.35 / Math.max(1, (lose.genres || []).length));
+      if (s.r > 0) { tierNum += w * s.r; tierDen += w; }
     }
-    for (const k of AXES) {
-      axes[k].value = axes[k].den ? axes[k].num / axes[k].den : 0;
-      // Confidence is evidence *times consistency*: answering both ways on an axis
-      // keeps it uncertain, which is what makes a muddled visitor get a couple of
-      // extra comparisons while a decisive one is finished at five.
-      const evidence = 1 - Math.exp(-axes[k].den / 2.4);
-      axes[k].conf = evidence * (0.35 + 0.65 * Math.abs(axes[k].value));
-    }
-    // Behaviour: real but weaker than a stated choice.
-    for (const [key, n] of Object.entries(taste.behaviour.plays || {})) bump(artistAffinity, key, Math.min(0.4, 0.2 * n));
-    for (const [key, n] of Object.entries(taste.behaviour.ticketClicks || {})) bump(artistAffinity, key, Math.min(0.6, 0.3 * n));
-    for (const key of taste.explicit.savedArtists || []) bump(artistAffinity, key, 0.8);
-    for (const [key, w] of savedArtistWeights()) bump(artistAffinity, key, w);
+    profile = { n: signals.length, genre, genreMax: Math.max(0, ...Object.values(genre)),
+      venue, venueMax: Math.max(0, ...Object.values(venue)), venueNames, venueVia, artist, acts, billmates,
+      tier: tierDen ? tierNum / tierDen : null };
+  }
+  const hasHistory = () => signals.length >= FY.minSignals;
 
-    taste.derived = { axes, artistAffinity, genreAffinity, updatedAt: Date.now() };
+  /** One-off: carry stars and plays from before Dec 2026 into the signal log, then
+      drop the comparison-game profile. Needs the city data, so it runs after loadCity. */
+  function migrateOldProfile() {
+    const stored = store.get(SIGNALS_KEY, null);
+    if (Array.isArray(stored)) { signals = stored.filter((s) => s && s.t && s.a && s.at); return; }
+    signals = [];
+    const old = store.get("gigamp:taste", null);
+    const byAct = new Map();
+    for (const e of state.data?.events || []) {
+      if (saved.has(showKey(e)) && leadOf(e)) logSignal("star", e, leadOf(e));
+      for (const a of collapseSameSpotify(e.artists || [])) if (!byAct.has(artistKey(a))) byAct.set(artistKey(a), [e, a]);
+    }
+    for (const [type, bag] of [["play", old?.behaviour?.plays], ["ticket", old?.behaviour?.ticketClicks]])
+      for (const k of Object.keys(bag || {})) if (byAct.has(k)) logSignal(type, ...byAct.get(k));
+    store.set(SIGNALS_KEY, signals);
+    try { localStorage.removeItem("gigamp:taste"); } catch {}
   }
 
-  /** Artists on the shows the visitor starred. Starring is a stronger statement of
-      intent than anything the survey can ask, so it feeds the same affinity score. */
-  function savedArtistWeights() {
-    const out = new Map();
-    if (!state.data) return out;
-    for (const e of state.data.events) {
-      if (!saved.has(showKey(e))) continue;
-      const arts = collapseSameSpotify(e.artists);
-      arts.forEach((a, i) => {
-        // The act on the poster is why the show was starred; the rest of the bill
-        // counts, but not enough on its own to become a "because you liked" seed.
-        const w = i === 0 ? 0.9 : 0.45;
-        const k = artistKey(a);
-        out.set(k, Math.max(out.get(k) || 0, w));
-      });
-    }
-    return out;
-  }
-  const savedArtistKeys = () => new Set([...savedArtistWeights()].filter(([, w]) => w >= 0.9).map(([k]) => k));
-
-  const beliefOf = (k) => taste.derived.axes[k]?.value || 0;
-  const confOf = (k) => taste.derived.axes[k]?.conf || 0;
-  // How many dimensions we now hold a definite view on. This, not a mean, is the
-  // stop rule: someone whose taste sits on two axes is understood as soon as those
-  // two are settled, while someone answering inconsistently never settles any.
-  const settledAxes = () => AXES.filter((k) => confOf(k) >= OB.settledConf).length;
-  const hasTaste = () => AXES.some((k) => confOf(k) > 0.2);
-
-  /** Confidence-weighted agreement between an artist vector and the user, -1..1. */
-  function tasteSim(v) {
-    let num = 0, den = 0;
-    for (let i = 0; i < AXES.length; i++) {
-      const k = AXES[i], c = confOf(k), b = beliefOf(k);
-      num += c * b * v[i];
-      den += c * Math.abs(b);
-    }
-    return den > 0.001 ? num / den : 0;
-  }
-  /** Plain similarity between two artists, used for "because you liked X". */
-  function vecSim(a, b) {
-    let dot = 0, na = 0, nb = 0;
-    for (let i = 0; i < AXES.length; i++) { const w = AXIS_W[AXES[i]]; dot += a[i] * b[i] * w; na += a[i] * a[i] * w; nb += b[i] * b[i] * w; }
-    return na && nb ? dot / Math.sqrt(na * nb) : 0;
-  }
 
   // ---------- state ----------
   const state = {
@@ -268,12 +158,11 @@
     reach: [0, 4],    // inclusive tier range: 0 unknown, 1 underground, 2 emerging, 3 established, 4 big
     savedOnly: false,
     index: null, data: null,
-    seeds: [],        // well-known acts from docs/seed-artists.json, no local gig required
-    pool: [],         // comparison pool: seeds plus local acts
+    pool: [],         // every act with a gig in this city and a playable track
     poolByKey: new Map(),
-    round: null,      // the comparison on screen: { n, a, b, plays:{} }
-    onboarding: false,
+    showByKey: new Map(),
     railOpen: new Set(),
+    billOpen: new Set(),   // rail cards whose full bill has been opened
   };
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k) ?? "null") ?? d; } catch { return d; } },
@@ -315,7 +204,6 @@
       const v = await (await fetch("genres.json", { cache: "no-cache" })).json();
       VOCAB = { max: v.max_per_artist || 3, junk: (v.junk || []).map((p) => new RegExp(p, "i")),
         genres: v.genres.map((g) => ({ id: g.id, label: g.label, pats: g.match.map((p) => new RegExp(p, "i")) })) };
-      for (const g of VOCAB.genres) LABEL_TO_ID[g.label.toLowerCase()] = g.id;
     } catch { VOCAB = null; }
   }
   function mapTag(tag) {
@@ -383,243 +271,53 @@
   /* ===================================================================== */
   /* Artist pool                                                            */
   /* ===================================================================== */
-  /* Built from the whole city file, never from the user's filters, so the
-     comparison game and For You can see acts the sidebar is currently hiding. */
+  /* Built from the whole city file, never from the visitor's filters, so For You
+     can see acts the filters are currently hiding. */
   function buildPool() {
-    const by = new Map();
-    // Local acts first: anything with a gig in this city, whatever its size.
+    const by = new Map(), shows = new Map();
     for (const e of state.data.events) {
+      shows.set(showKey(e), e);
       for (const a of collapseSameSpotify(e.artists)) {
         if (!a.tracks || !a.tracks.length) continue;         // needs a track so Play works
         const key = artistKey(a);
         let p = by.get(key);
         if (!p) {
-          const { v, known } = artistVector(a);
           p = { key, name: a.name, image: a.image, url: a.url, tracks: a.tracks,
-            tier: tierOf(a), listeners: a.reach?.listeners || 0, genres: artistGenres(a),
-            v, known, local: true, events: [], nextDate: null };
+            tier: tierOf(a), listeners: a.reach?.listeners || 0, genres: artistGenres(a), events: [], nextDate: null };
           by.set(key, p);
         }
-        p.local = true;
         p.events.push(e);
         if (!p.nextDate || e.date < p.nextDate) p.nextDate = e.date;
       }
     }
-    // Then the seed pool. These are the measuring instrument for the taste game and
-    // are deliberately NOT required to be playing here; they never enter the rails,
-    // which only ever rank real gigs.
-    for (const a of state.seeds) {
-      if (!a.tracks || !a.tracks.length) continue;
-      const key = artistKey(a);
-      if (by.has(key)) continue;                             // already here with a real gig
-      const { v, known } = artistVector(a);
-      by.set(key, { key, name: a.name, image: a.image, url: a.url, tracks: a.tracks,
-        tier: tierOf(a), listeners: a.reach?.listeners || 0, genres: artistGenres(a),
-        v, known, local: false, events: [], nextDate: null });
-    }
-    state.pool = [...by.values()].filter((p) => p.known);
+    state.pool = [...by.values()];
     state.poolByKey = by;
-  }
-  // How likely someone is to recognise the name at all. Early rounds need this;
-  // later rounds deliberately stop caring. Calibrated so ~50k listeners is still
-  // obscure (0.3) and only millions read as a household name.
-  const familiarity = (p) => Math.max(
-    p.tier / 4,
-    p.listeners > 1000 ? Math.max(0, Math.min(1, (Math.log10(p.listeners) - 3.5) / 3.2)) : 0
-  );
-
-  /* ===================================================================== */
-  /* Adaptive comparison selection                                          */
-  /* ===================================================================== */
-  const OB = Object.assign({ minRounds: 5, maxRounds: 8, settledAxes: 4, settledConf: 0.5,
-    tuneRounds: 3, maxPasses: 6 }, CFG.onboarding || {});
-  const RAIL = Object.assign({ size: 2, expanded: 6, seedPool: 6 }, CFG.rails || {});
-  const SEP_MAX = 2.2, SEP_MIN = 0.55;
-
-  const shownKeys = () => {
-    const s = new Set();
-    for (const c of taste.explicit.comparisons) { s.add(c.a.key); s.add(c.b.key); }
-    if (state.round) { s.add(state.round.a.key); s.add(state.round.b.key); }
-    return s;
-  };
-
-  /** Pick the next pair. Round number is 0-indexed.
-      Early: maximum contrast between recognisable acts, on the axes we know least about.
-      Late:  a close call between two acts that both sit near the emerging profile. */
-  function nextPair(round) {
-    const used = shownKeys();
-    const progress = Math.min(1, round / Math.max(1, OB.maxRounds - 2));
-    const targetSep = SEP_MAX + (SEP_MIN - SEP_MAX) * progress;
-    const alignW = round < 2 ? 0 : Math.min(1.8, 0.6 * (round - 1));
-    const famW = Math.max(0, 1.2 - 0.32 * round);
-    const emergingRound = round >= 4;
-
-    let cands = state.pool.filter((p) => !used.has(p.key));
-    if (cands.length < 2) {
-      // Someone who keeps tuning eventually sees every act in the pool. Rather than
-      // stopping dead, let the ones they saw longest ago come round again.
-      const lastSeen = new Map();
-      taste.explicit.comparisons.forEach((c, i) => { lastSeen.set(c.a.key, i); lastSeen.set(c.b.key, i); });
-      cands = [...state.pool]
-        .filter((p) => !state.round || (p.key !== state.round.a.key && p.key !== state.round.b.key))
-        .sort((a, b) => (lastSeen.get(a.key) ?? -1) - (lastSeen.get(b.key) ?? -1))
-        .slice(0, 80);
-    }
-    if (cands.length < 2) return null;
-
-    // The first rounds are only useful if the visitor recognises both names, so
-    // they are drawn from the well-known end of the pool outright rather than
-    // left to a soft weight. From round 3 the whole pool is back in play.
-    if (round < 3) {
-      const known = cands.filter((p) => familiarity(p) >= 0.55);
-      if (known.length >= 12) cands = known;
-    }
-
-    // Keep the pairwise pass small and relevant.
-    const rank = round < 2
-      ? (p) => familiarity(p)
-      : (p) => 0.55 * tasteSim(p.v) + 0.45 * familiarity(p) * Math.max(0, 1 - 0.25 * round);
-    cands = cands.sort((x, y) => rank(y) - rank(x)).slice(0, 130);
-
-    let best = null, bestScore = -Infinity;
-    for (let i = 0; i < cands.length; i++) {
-      for (let j = i + 1; j < cands.length; j++) {
-        const a = cands[i], b = cands[j];
-        let info = 0, sep2 = 0;
-        for (let k = 0; k < AXES.length; k++) {
-          const d = a.v[k] - b.v[k], m = Math.abs(d);
-          sep2 += d * d;
-          info += m * (1 - confOf(AXES[k])) * AXIS_W[AXES[k]];
-        }
-        const sep = Math.sqrt(sep2);
-        let score = info - 1.4 * Math.abs(sep - targetSep);
-        score += famW * (familiarity(a) + familiarity(b)) / 2;
-        if (alignW) score += alignW * (tasteSim(a.v) + tasteSim(b.v)) / 2;
-        // Late on, a rising local act opposite something known is the interesting
-        // question, and it is the one place the game itself can surface a discovery.
-        if (emergingRound) {
-          const lo = (p) => p.tier > 0 && p.tier <= 2;
-          if (lo(a) !== lo(b)) score += 0.45;
-          if (lo(a) && lo(b)) score += 0.2;
-          if (a.local !== b.local) score += 0.35;
-          if ((a.local && a.tier <= 2) || (b.local && b.tier <= 2)) score += 0.3;
-        }
-        // Two acts with identical genre vectors teach nothing.
-        if (sep < 0.12) score -= 3;
-        if (score > bestScore) { bestScore = score; best = [a, b]; }
-      }
-    }
-    if (!best) return null;
-    // Put the more familiar act on the left about half the time, deterministically
-    // by round, so there is no positional bias to learn from.
-    return round % 2 ? [best[1], best[0]] : best;
-  }
-
-  const answeredCount = () => taste.explicit.comparisons.filter((c) => c.chose).length;
-  const shownCount = () => taste.explicit.comparisons.length;
-
-  function onboardingComplete() {
-    const n = answeredCount();
-    // A "tune" run sets a target a few rounds above where the profile already is.
-    // Without this the stop rule is satisfied the moment the run starts and the
-    // whole thing finishes before a single question is drawn.
-    // A tune run asks for a fixed number more, counted from where it started, and
-    // NOTHING else applies while it is running. The old fallback to a lifetime
-    // ceiling meant that once someone had answered maxRounds + tuneRounds across
-    // all their visits, every later tune finished before drawing a question -
-    // which looked exactly like the button doing nothing.
-    if (taste.onboarding.targetRounds) return n >= taste.onboarding.targetRounds;
-    if (n >= OB.maxRounds) return true;
-    if (n >= OB.minRounds && settledAxes() >= OB.settledAxes) return true;
-    return false;
-  }
-
-  /** mode: undefined = first run, "tune" = a few more questions on what is least certain. */
-  function startOnboarding(mode) {
-    if (!state.pool.length) return;
-    if (mode === "tune") {
-      taste.onboarding.done = false;
-      taste.onboarding.skipped = false;
-      taste.onboarding.targetRounds = answeredCount() + OB.tuneRounds;
-    }
-    if (!taste.onboarding.startedAt) taste.onboarding.startedAt = Date.now();
-    state.onboarding = true;
-    state.runShown = 0;              // pass guard counts this run, not a lifetime
-    nextRound();
-  }
-  function nextRound() {
-    const n = answeredCount();
-    if (onboardingComplete()) return finishOnboarding();
-    // Somebody who passes on everything would otherwise loop forever through the pool.
-    // Counted per run: a lifetime count would strand a returning visitor.
-    const cap = (taste.onboarding.targetRounds ? OB.tuneRounds : OB.maxRounds) + OB.maxPasses;
-    if ((state.runShown || 0) >= cap) return finishOnboarding();
-    const pair = nextPair(n);
-    if (!pair) return finishOnboarding();
-    state.runShown = (state.runShown || 0) + 1;
-    state.round = { n, a: pair[0], b: pair[1], shownAt: Date.now(), plays: {} };
-    $("#personalModule").hidden = false;
-    applyUiState();
-    renderOnboard();
-    syncPersonalHeader();
-  }
-  /** Neither act means anything to them. Record it so the pair never returns, but
-      write no preference: a guessed answer is worse than no answer. */
-  function passRound() {
-    const r = state.round; if (!r) return;
-    const snap = (p) => ({ key: p.key, name: p.name, v: p.v, genres: p.genres, tier: p.tier });
-    taste.explicit.comparisons.push({
-      round: r.n, a: snap(r.a), b: snap(r.b), chose: null, passed: true,
-      shownAt: r.shownAt, answeredAt: Date.now(), plays: { ...r.plays },
-    });
-    state.round = null;
-    saveTaste();
-    nextRound();
-  }
-  function answerRound(key) {
-    const r = state.round; if (!r) return;
-    const snap = (p) => ({ key: p.key, name: p.name, v: p.v, genres: p.genres, tier: p.tier });
-    taste.explicit.comparisons.push({
-      round: r.n, a: snap(r.a), b: snap(r.b), chose: key,
-      shownAt: r.shownAt, answeredAt: Date.now(), plays: { ...r.plays },
-    });
-    taste.onboarding.rounds = answeredCount();
-    state.round = null;
-    recomputeDerived(); saveTaste();
-    nextRound();
-    renderForYou();
-  }
-  function finishOnboarding(skipped) {
-    state.onboarding = false; state.round = null;
-    taste.onboarding.done = true;
-    taste.onboarding.skipped = !!skipped;
-    taste.onboarding.targetRounds = 0;
-    taste.onboarding.completedAt = Date.now();
-    recomputeDerived(); saveTaste();
-    renderOnboard(); renderForYou();
-    $("#tuneBtn").hidden = false;
-    if (!skipped && hasTaste()) {
-      const fy = $("#forYou");
-      if (fy && !fy.hidden) fy.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
+    state.showByKey = shows;
   }
 
   /* ===================================================================== */
   /* Recommendations. A ranking over the existing events, never a filter.    */
   /* ===================================================================== */
-  function artistScore(p) {
-    const sim = tasteSim(p.v);
-    const ga = (p.genres || []).reduce((s, g) => s + (taste.derived.genreAffinity[g] || 0), 0) / Math.max(1, (p.genres || []).length);
-    const aff = taste.derived.artistAffinity[p.key] || 0;
-    let s = 0.78 * sim + 0.22 * Math.max(-1, Math.min(1, ga));
-    if (aff > 0) s += Math.min(0.35, 0.18 * aff);
-    if (aff < 0) s += Math.max(-0.4, 0.3 * aff);          // rejected acts sink, they are not banned
-    return s;
+  /* Four ways a gig can resemble what someone went for: the act shares genres with
+     acts they engaged with, draws a similar size of audience, plays a room they go
+     to, or has shared a bill with an act they liked. */
+  const SCORE_W = { genre: 0.5, tier: 0.15, venue: 0.2, bill: 0.15 };
+  function genreFit(genres) {
+    if (!genres?.length || !profile.genreMax) return 0;
+    const fits = genres.map((g) => (profile.genre[g] || 0) / profile.genreMax);
+    // Mostly the best match, tempered by the rest: one shared genre out of four still counts.
+    return 0.6 * Math.max(...fits) + 0.4 * (fits.reduce((s, x) => s + x, 0) / fits.length);
+  }
+  const tierFit = (tier) => profile.tier == null || !tier ? 0.5 : 1 - Math.min(1, Math.abs(tier - profile.tier) / 3);
+  const venueFit = (e) => profile.venueMax ? (profile.venue[venueKey(e)] || 0) / profile.venueMax : 0;
+  function artistScore(p, e) {
+    return SCORE_W.genre * genreFit(p.genres) + SCORE_W.tier * tierFit(p.tier)
+      + SCORE_W.venue * (e ? venueFit(e) : 0) + SCORE_W.bill * (profile.billmates[p.key] ? 1 : 0);
   }
 
-  /** Candidate events for the personalised rails: same city, window and sources
-      as All Gigs, but deliberately ignoring the genre / venue / audience-size
-      filters, because For You is a layer over the database and not a view of it. */
+  /** Candidate events for the rails: same city, window and sources as All Gigs, but
+      deliberately ignoring the genre / venue / audience-size filters, because For You
+      is a layer over the listings and not a view of them. */
   function recommendCandidates() {
     const [t0, t1] = windowBounds(Math.max(state.days, 14));
     const out = [];
@@ -631,8 +329,8 @@
       let best = null, bestScore = -Infinity;
       for (const a of arts) {
         const p = state.poolByKey.get(artistKey(a));
-        if (!p || !p.known) continue;
-        const s = artistScore(p);
+        if (!p) continue;
+        const s = artistScore(p, e);
         if (s > bestScore) { bestScore = s; best = p; }
       }
       if (!best) continue;
@@ -645,42 +343,15 @@
   /* Rails. Two dedupe rules run across the whole For You block: an event appears
      at most once, and so does an ARTIST. Three nights of the same band is a
      calendar, not discovery. Each rail shows RAIL.size cards with a link to open
-     the rest, so the section stays short without throwing away good matches. */
-  /** Which act this visit's rail is built around. Every act they picked in the
-      survey or starred a show for is a candidate; the rail rotates through them
-      one per page load, so the section is not the same two gigs every time. */
+     the rest, and each rail says in one line why it is there. */
+  const DID = { ticket: "went for tickets to", star: "starred", play: "played", expand: "looked at" };
+  /** The acts a "Because you liked" rail can be built around: whatever they engaged
+      with most, recency included. Rotated one per page load. */
   function becauseSeeds() {
-    // Two sources, both newest first: acts they starred a show for, and acts they
-    // picked in the survey. They are interleaved rather than ranked, because a star
-    // from this morning should not queue behind eight survey answers, and eight
-    // stars should not bury the survey either.
-    const stars = [];
-    const headliner = new Map();
-    if (state.data) {
-      for (const e of state.data.events) {
-        const arts = collapseSameSpotify(e.artists).filter((a) => a.tracks?.length);
-        if (arts.length) headliner.set(showKey(e), artistKey(arts[0]));
-      }
-    }
-    for (const k of [...saved].reverse()) {
-      const a = headliner.get(k);
-      if (a && !stars.includes(a)) stars.push(a);
-    }
-    const picks = [];
-    for (let i = taste.explicit.comparisons.length - 1; i >= 0; i--) {
-      const c = taste.explicit.comparisons[i];
-      if (c.chose && !picks.includes(c.chose)) picks.push(c.chose);
-    }
-    const out = [], seen = new Set();
-    for (let i = 0; i < Math.max(stars.length, picks.length) && out.length < RAIL.seedPool; i++) {
-      for (const k of [stars[i], picks[i]]) {
-        if (!k || seen.has(k) || out.length >= RAIL.seedPool) continue;
-        const p = state.poolByKey.get(k);
-        if (!p) continue;
-        seen.add(k); out.push(p);
-      }
-    }
-    return out;
+    return Object.values(profile.acts)
+      .filter((a) => profile.artist[a.key] >= 0.5 * FY.weights.play)
+      .sort((a, b) => profile.artist[b.key] - profile.artist[a.key])
+      .slice(0, RAIL.seedPool);
   }
   function railBecause(cands, ctx) {
     const seeds = becauseSeeds();
@@ -689,125 +360,82 @@
     const spin = store.get(ROT_KEY, 0);
     for (let n = 0; n < seeds.length; n++) {
       const seed = seeds[(spin + n) % seeds.length];
-      const pool = cands.filter((c) => free(c, ctx)).map((c) => ({ ...c, rel: vecSim(seed.v, c.lead.v) }));
-      const own = pool.filter((c) => c.lead.key === seed.key).sort((a, b) => a.e.start.localeCompare(b.e.start))[0];
-      const others = pool.filter((c) => c.lead.key !== seed.key && c.rel > 0.55)
-        .sort((a, b) => (b.rel * 0.6 + b.score * 0.4) - (a.rel * 0.6 + a.score * 0.4));
-      const items = dedupeByArtist([...(own ? [own] : []), ...others], ctx, RAIL.expanded);
-      if (items.length < RAIL.size) continue;
+      const pool = [];
+      for (const c of cands) {
+        if (!free(c, ctx)) continue;
+        if (c.lead.key === seed.key) {
+          // Their own gig, unless they have already starred it or gone for tickets.
+          if (!seed.shows.has(showKey(c.e)) && !saved.has(showKey(c.e))) pool.push({ ...c, own: true, rank: 2 });
+          continue;
+        }
+        const shared = (c.lead.genres || []).filter((g) => seed.genres.includes(g));
+        const billed = seed.bill.has(c.lead.key);
+        if (!shared.length && !billed) continue;
+        const rel = shared.length / Math.max(1, Math.min(c.lead.genres.length, seed.genres.length));
+        pool.push({ ...c, shared, billed, rank: 0.5 * rel + (billed ? 0.3 : 0) + 0.3 * c.score });
+      }
+      pool.sort((a, b) => b.rank - a.rank || a.e.start.localeCompare(b.e.start));
+      const items = dedupeByArtist(pool, ctx, RAIL.expanded);
+      if (!items.filter((it) => !it.own).length) continue;
       for (const it of items) {
         claim(it, ctx);
-        // The rail heading already says "Because you liked X". Repeating it on every
-        // card just reads as noise, so a card says what the link actually is.
-        if (it.lead.key === seed.key) { it.reason = "The act you picked — playing here"; continue; }
-        const shared = (it.lead.genres || []).filter((g) => (seed.genres || []).includes(g));
-        it.reason = shared.length ? `Also ${shared.slice(0, 2).join(" and ")}`
-          : it.rel > 0.8 ? "Very close to that" : "In the same corner";
+        // The rail heading already says "Because you liked X", so a card says what the link is.
+        it.reason = it.own ? `${seed.name}, playing here`
+          : it.billed ? `Shared a bill with ${seed.name}`
+          : `Also ${it.shared.slice(0, 2).join(" and ")}`;
       }
-      return [{ id: "because", title: `Because you liked ${seed.name}`, items, seedKey: seed.key }];
+      return [{ id: "because", title: `Because you liked ${seed.name}`, items, seedKey: seed.key,
+        blurb: `You ${DID[seed.top] || "liked"} ${seed.name}.` }];
     }
     return [];
   }
-  function railEmerging(cands, ctx) {
-    // Only acts the visitor has given no sign of already knowing: anything they
-    // were shown in the game, picked, played or saved is not a discovery.
-    const known = shownKeys();
-    for (const k of Object.keys(taste.behaviour.plays || {})) known.add(k);
-    for (const k of taste.explicit.savedArtists || []) known.add(k);
-    const items = dedupeByArtist(
-      cands.filter((c) => free(c, ctx))
-        .filter((c) => c.lead.tier > 0 && c.lead.tier <= 2 && c.score > 0.18 && !known.has(c.lead.key))
-        .sort((a, b) => b.score - a.score), ctx, RAIL.expanded);
+  function railVenues(cands, ctx) {
+    const rooms = Object.keys(profile.venue).sort((a, b) => profile.venue[b] - profile.venue[a]).slice(0, 4);
+    if (!rooms.length) return null;
+    const pool = cands.filter((c) => free(c, ctx) && rooms.includes(venueKey(c.e)) && !saved.has(showKey(c.e)))
+      .sort((a, b) => b.score - a.score || a.e.start.localeCompare(b.e.start));
+    const items = dedupeByArtist(pool, ctx, RAIL.expanded);
     if (!items.length) return null;
-    // The act of theirs this one most resembles, never the act itself.
+    const said = new Set();
+    for (const it of items) {
+      claim(it, ctx);
+      const v = venueKey(it.e), name = it.e.venue || profile.venueNames[v];
+      it.reason = said.has(v) ? `Also at ${name}`
+        : profile.venueVia[v] === "ticket" ? `You went for tickets at ${name}` : `You starred a show at ${name}`;
+      said.add(v);
+    }
+    return { id: "venues", title: "More at venues you go to", items,
+      blurb: "Other nights in rooms you have starred or gone for tickets at." };
+  }
+  function railEmerging(cands, ctx) {
+    // Only acts the visitor has shown no sign of knowing: anything they have played,
+    // starred or opened is not a discovery.
+    const pool = cands.filter((c) => free(c, ctx) && c.lead.tier > 0 && c.lead.tier <= 2
+      && !profile.artist[c.lead.key] && genreFit(c.lead.genres) >= 0.3)
+      .sort((a, b) => b.score - a.score);
+    const items = dedupeByArtist(pool, ctx, RAIL.expanded);
+    if (!items.length) return null;
+    // The act of theirs this one sits nearest, by shared genres.
     const nearest = (p) => {
-      let bk = null, bs = 0;
-      for (const [k, sc] of Object.entries(taste.derived.artistAffinity)) {
-        if (sc <= 0.5 || k === p.key) continue;
-        const q = state.poolByKey.get(k); if (!q) continue;
-        const sim = vecSim(p.v, q.v);
-        if (sim > bs) { bs = sim; bk = q; }
+      let best = null, bs = 0;
+      for (const a of Object.values(profile.acts)) {
+        const n = a.genres.filter((g) => (p.genres || []).includes(g)).length * (profile.artist[a.key] || 0);
+        if (n > bs) { bs = n; best = a; }
       }
-      return bk;
+      return best;
     };
-    // Only the first card makes the full argument; repeating "You liked X" on every
-    // card in the rail just drones.
     items.forEach((it, i) => {
       claim(it, ctx);
       const seed = nearest(it.lead);
-      if (i === 0) {
-        it.reason = seed ? `You liked ${seed.name}. Catch ${it.lead.name} first.`
-          : `${TIER_NAMES[it.lead.tier]} act that fits your picks`;
-        return;
-      }
-      const shared = seed ? (it.lead.genres || []).filter((g) => (seed.genres || []).includes(g)) : [];
-      it.reason = shared.length ? `Also ${shared.slice(0, 2).join(" and ")}, and barely known yet`
-        : `${TIER_NAMES[it.lead.tier]} act that fits your picks`;
+      const shared = seed ? seed.genres.filter((g) => (it.lead.genres || []).includes(g)) : [];
+      // Only the first card makes the full argument; repeating it on every card drones.
+      it.reason = i === 0 && seed ? `You liked ${seed.name}. Catch ${it.lead.name} first.`
+        : shared.length ? `${cap(TIER_NAMES[it.lead.tier])}, and ${shared.slice(0, 2).join(" and ")}`
+        : `${cap(TIER_NAMES[it.lead.tier])} act near what you go for`;
     });
-    return { id: "emerging", title: "Before they blow up", items, blurb: "Smaller acts that match your picks, playing here soon." };
+    return { id: "emerging", title: "Before they blow up", items, blurb: "Small acts close to what you have been going for." };
   }
-
-  /* Words for each end of each axis. Two sets, because the sentence needs
-     "You lean <from>. This one is <to>." to read like English in both directions.
-     An axis with no usable phrase on the side we need is simply not used. */
-  const AXIS_POLES = {
-    guitar: { from: ["electronic music", "guitars"], to: ["electronic", "guitar music"] },
-    energy: { from: ["the gentler stuff", "loud and fast"], to: ["gentler", "louder"] },
-    pop:    { from: ["leftfield", "big hooks"], to: ["more leftfield", "poppier"] },
-    urban:  { from: ["", "hip hop and r&b"], to: ["", "hip hop"] },
-    roots:  { from: ["", "roots and acoustic"], to: ["", "roots music"] },
-    dance:  { from: ["music to listen to", "music to dance to"], to: ["for listening", "made for dancing"] },
-    reach:  { from: ["smaller rooms", "the big names"], to: ["a much smaller act", "a much bigger name"] },
-  };
-  /** Something a little different: agrees with the profile on most axes but sits
-      a real distance away on exactly one confident axis. Not the leftovers rail —
-      if nothing is genuinely a stretch, this shows nothing at all. */
-  function railStretch(cands, ctx) {
-    const axes = AXES.map((k, i) => ({ k, i, b: beliefOf(k), c: confOf(k) }))
-      .filter((x) => x.c >= 0.45 && Math.abs(x.b) >= 0.35);
-    if (!axes.length) return null;
-    const scored = [];
-    for (const c of cands) {
-      if (!free(c, ctx)) continue;
-      let best = null;
-      for (const ax of axes) {
-        const poles = AXIS_POLES[ax.k];
-        if (!poles.from[ax.b > 0 ? 1 : 0] || !poles.to[c.lead.v[ax.i] > 0 ? 1 : 0]) continue;
-        const away = Math.abs(c.lead.v[ax.i] - ax.b);
-        if (away < 0.9) continue;                        // not actually a stretch
-        if (Math.sign(c.lead.v[ax.i]) === Math.sign(ax.b)) continue;
-        // Agreement on everything except the axis we are stretching.
-        let num = 0, den = 0;
-        for (let j = 0; j < AXES.length; j++) {
-          if (j === ax.i) continue;
-          const cf = confOf(AXES[j]), bl = beliefOf(AXES[j]);
-          num += cf * bl * c.lead.v[j];
-          den += cf * Math.abs(bl);
-        }
-        const rest = den > 0.001 ? num / den : 0;
-        if (rest < 0.15) continue;                       // otherwise it is just unrelated
-        const s = rest * 0.6 + Math.min(1, away / 2) * 0.4;
-        if (!best || s > best.s) best = { s, ax, away, rest };
-      }
-      if (best) scored.push({ ...c, stretch: best });
-    }
-    if (!scored.length) return null;
-    scored.sort((a, b) => b.stretch.s - a.stretch.s);
-    const items = dedupeByArtist(scored, ctx, RAIL.expanded);
-    if (!items.length) return null;
-    items.forEach((it, i) => {
-      claim(it, ctx);
-      const ax = it.stretch.ax, poles = AXIS_POLES[ax.k];
-      const toward = poles.to[it.lead.v[ax.i] > 0 ? 1 : 0];
-      const from = poles.from[ax.b > 0 ? 1 : 0];
-      if (!toward) { it.reason = "Further from your usual"; return; }
-      // The first card explains the contrast; the rest just state it.
-      it.reason = i === 0 && from ? `You lean ${from}. ${it.lead.name} is ${toward}.`
-        : `${it.lead.name} is ${toward}`;
-    });
-    return { id: "stretch", title: "Something a little different", items,
-      blurb: "Close to your taste in every way but one." };
-  }
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   // Shared dedupe bookkeeping for the rails above.
   // Only the lead act is rendered on a rail card, so that is what must not repeat.
   const free = (c, ctx) => !ctx.events.has(showKey(c.e)) && !ctx.artists.has(c.lead.key);
@@ -822,26 +450,6 @@
     return out;
   }
 
-  function tasteLine() {
-    const parts = [];
-    const strong = AXES.map((k) => ({ k, b: beliefOf(k), c: confOf(k) }))
-      .filter((x) => x.c > 0.35 && Math.abs(x.b) > 0.25)
-      .sort((x, y) => Math.abs(y.b) * y.c - Math.abs(x.b) * x.c);
-    const words = {
-      guitar: ["machines and production", "guitars and bands"],
-      energy: ["slower and gentler", "loud and fast"],
-      pop: ["left of the dial", "big hooks"],
-      urban: ["", "hip hop and r&b"],
-      roots: ["", "roots and acoustic"],
-      dance: ["made for listening", "made for dancing"],
-      reach: ["small rooms and rising acts", "the big names"],
-    };
-    for (const x of strong.slice(0, 3)) {
-      const w = words[x.k][x.b > 0 ? 1 : 0];
-      if (w) parts.push(w);
-    }
-    return parts.length ? parts.join(", ") + "." : "Still forming a picture — a couple more picks will sharpen it.";
-  }
 
   // ---------- rendering ----------
   /* ---- the faceplate: four click-to-step dials ----------------------------
@@ -1031,55 +639,6 @@
     $("#headliners").checked = state.headliners;
   }
 
-  /* ---- the comparison game ---- */
-  function artistCard(p, side) {
-    const t = p.tracks[0];
-    const on = playing && t && playing.trackId === t.id;
-    return `<div class="vsCard" data-side="${side}">
-      <div class="vsArt">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy">` : ""}</div>
-      <div class="vsName">${esc(p.name)}</div>
-      <div class="vsMeta">${(p.genres || []).slice(0, 2).map((g) => `<span class="pill">${esc(g)}</span>`).join(" ")}${p.listeners ? `<span class="reach">${fmtListeners(p.listeners)} listeners</span>` : ""}</div>
-      ${t ? `<button class="btn ghost vsPlay${on ? " on" : ""}" data-play="${esc(t.id)}" data-key="onboard:${esc(p.key)}" data-artist="${esc(p.name)}" data-track="${esc(t.name)}" data-pool="${esc(p.key)}">${on ? "◼ Playing" : "▶ Play top track"}</button>` : `<span class="vsNoTrack">No track</span>`}
-      <button class="btn primary vsChoose" data-choose="${esc(p.key)}">Choose</button>
-    </div>`;
-  }
-  function renderOnboard() {
-    const el = $("#onboard");
-    if (!state.onboarding || !state.round) {
-      // Done, skipped, or never started.
-      if (taste.onboarding.done && hasTaste()) { el.hidden = true; el.innerHTML = ""; return; }
-      if (taste.onboarding.done) {
-        el.hidden = false;
-        el.innerHTML = `<div class="obDone"><b>No problem.</b> Everything below is every gig in town. <button class="btn ghost" id="obRestart">Try the taste game</button></div>`;
-        $("#obRestart").onclick = () => startOnboarding("tune");
-        return;
-      }
-      el.hidden = true; el.innerHTML = ""; return;
-    }
-    const r = state.round;
-    const tuning = (taste.onboarding.targetRounds || 0) > 0;
-    const dots = Array.from({ length: tuning ? OB.tuneRounds : OB.maxRounds }, (_, i) => {
-      const base = tuning ? taste.onboarding.targetRounds - OB.tuneRounds : 0;
-      const at = r.n - base;
-      return `<span class="obDot${i < at ? " done" : i === at ? " now" : ""}"></span>`;
-    }).join("");
-    el.hidden = false;
-    el.innerHTML = `
-      <div class="obHead"><div class="obKicker">${tuning ? "A few more to sharpen this" : r.n === 0 ? "Let's figure out what you might want to see live" : r.n >= 4 ? "Getting harder" : "Which would you rather see live?"}</div></div>
-      <div class="vsRow">
-        ${artistCard(r.a, "a")}
-        <div class="vsOr">vs</div>
-        ${artistCard(r.b, "b")}
-      </div>
-      <div class="obFoot">
-        <span class="obProg">${dots}</span>
-        <button class="btn ghost obPass" id="obPass">Neither</button>
-        <button class="btn ghost obSkip" id="obSkip">${tuning ? "Done" : "Skip survey"}</button>
-      </div>`;
-    $("#obSkip").onclick = () => finishOnboarding(!tuning);
-    $("#obPass").onclick = passRound;
-  }
-
   /* ---- For You ---- */
   /** The one show card on the site. All Gigs and every For You rail render this,
       so the two can never drift apart; the rails just pass a reason line and a
@@ -1097,7 +656,7 @@
         </div>
       </div>
       ${artists.map((a) => artistRow(a, k)).join("")}
-      ${opts.more ? `<div class="alsoOn">+${opts.more} more on the bill</div>` : ""}
+      ${opts.more ? `<button class="alsoOn" data-bill="${esc(k)}">+${opts.more} more on the bill</button>` : ""}
     </article>`;
   }
   function artistRow(a, k) {
@@ -1114,6 +673,7 @@
      tap away in the list below, so the card names it and moves on. */
   const gigCard = (item) => {
     const lead = item.artists.find((a) => artistKey(a) === item.lead.key) || item.artists[0];
+    if (state.billOpen.has(showKey(item.e))) return showCard(item.e, item.artists, { why: item.reason, withDate: true });
     return showCard(item.e, [lead],
       { why: item.reason, withDate: true, more: Math.max(0, item.artists.length - 1) });
   };
@@ -1127,41 +687,32 @@
     $("#advancedModule").open = ui.advancedModule !== undefined ? ui.advancedModule : false;
     state.applyingUi = false;
   }
-  function syncPersonalHeader(done) {
-    const running = state.onboarding && state.round;
-    if (running) {
-      $("#fyTitle").textContent = "For you";
-      const n = answeredCount() + 1;
-      $("#fySub").textContent = `${(taste.onboarding.targetRounds ? "tuning" : "question")} ${n}${taste.onboarding.targetRounds ? "" : ` of about ${OB.minRounds}`} · collapse to skip straight to the listings`;
-      return;
-    }
-    if (done === undefined) done = taste.onboarding.done;
-    $("#fyTitle").textContent = hasTaste() && done ? "We've got your vibe" : "For you";
-    // The taste line lives in the body; repeating it in the header just doubles it up.
+  function syncPersonalHeader() {
     const t = state.fyCount || 0;
+    $("#fyTitle").textContent = "For you";
     $("#fySub").textContent = t ? `${t} show${t === 1 ? "" : "s"} picked for you` : "";
   }
 
+  /** For You does not exist for a visitor with no history: no empty state, no
+      placeholder, no invitation. It appears once there are FY.minSignals signals. */
   function renderForYou() {
     const mod = $("#personalModule"), el = $("#forYou");
-    // The module still has to show while the survey is running, even with no taste yet.
-    const hide = () => { el.innerHTML = ""; mod.hidden = !state.onboarding; $("#allGigsHead").hidden = true; syncPersonalHeader(); };
-    if (!state.data || !hasTaste()) return hide();
+    const hide = () => { el.innerHTML = ""; mod.hidden = true; $("#allGigsHead").hidden = true; state.fyCount = 0; };
+    if (!state.data || !profile || !hasHistory()) return hide();
     const cands = recommendCandidates();
     const ctx = { events: new Set(), artists: new Set() };
     const rails = [...railBecause(cands, ctx)];
+    const vn = railVenues(cands, ctx); if (vn) rails.push(vn);
     const em = railEmerging(cands, ctx); if (em) rails.push(em);
-    const st = railStretch(cands, ctx); if (st) rails.push(st);
     if (!rails.length) return hide();
 
     mod.hidden = false;
     applyUiState();
-    const done = taste.onboarding.done && !state.onboarding;
-    const total = rails.reduce((n, r) => n + Math.min(r.items.length, RAIL.size), 0);
-    state.fyCount = total;
-    syncPersonalHeader(done);
+    state.fyCount = rails.reduce((n, r) => n + Math.min(r.items.length, RAIL.size), 0);
+    syncPersonalHeader();
+    const n = signals.length;
     el.innerHTML = `
-      <p class="fyLine">${esc(tasteLine())} <button class="railMore" id="fyTune" style="margin-left:6px">${done ? "tune this" : "keep going"}</button></p>
+      <p class="fyLine">From ${n} thing${n === 1 ? "" : "s"} you have starred, played or opened in this browser. <button class="railMore" id="fyClear" style="margin-left:6px">forget these</button></p>
       ${rails.map((r) => {
         const open = state.railOpen.has(r.id + "|" + r.title);
         const shown = open ? r.items : r.items.slice(0, RAIL.size);
@@ -1174,13 +725,11 @@
           <div class="railItems">${shown.map(gigCard).join("")}</div>
         </div>`;
       }).join("")}`;
-    $("#fyTune").onclick = (ev) => {
-      ev.preventDefault();
-      startOnboarding("tune");
-      $("#onboard").scrollIntoView({ behavior: "smooth", block: "start" });
-    };
+    // Stars stay: they are the visitor's list, not our guess about them.
+    $("#fyClear").onclick = (ev) => { ev.preventDefault(); dropSignals(() => true); renderForYou(); };
     $("#allGigsHead").hidden = false;
   }
+
 
   function renderResults() {
     const r = select();
@@ -1239,7 +788,7 @@
   function renderSources() { for (const b of document.querySelectorAll("[data-src]")) b.checked = state.sources.includes(b.dataset.src); }
   function renderAll() {
     renderSources(); renderKnobs(); renderVenues(); renderGenres(); renderReach();
-    renderFilterSummary(); renderOnboard(); renderForYou(); renderResults(); writeHash();
+    renderFilterSummary(); renderForYou(); renderResults(); writeHash();
   }
   /** One line on the collapsed filters module, so nothing is silently narrowing the list. */
   function renderFilterSummary() {
@@ -1303,7 +852,7 @@
   $("#dockClose").onclick = closeDock;
 
   /** One play path for the whole site: gig cards, For You cards and the
-      comparison game all go through this, so there is a single audio system. */
+      rails go through this, so there is a single audio system. */
   function handlePlayClick(pb) {
     const id = pb.dataset.play;
     const poolKey = pb.dataset.pool;
@@ -1315,12 +864,8 @@
     showDock(pb.dataset.artist, pb.dataset.track);
     dockPlay(`spotify:track:${id}`);
     syncPlayButtons();
-    if (poolKey) {
-      taste.behaviour.plays[poolKey] = (taste.behaviour.plays[poolKey] || 0) + 1;
-      if (state.round && (poolKey === state.round.a.key || poolKey === state.round.b.key))
-        state.round.plays[poolKey] = (state.round.plays[poolKey] || 0) + 1;
-      recomputeDerived(); saveTaste();
-    }
+    const e = state.showByKey.get(pb.dataset.key);
+    if (e && poolKey) logSignal("play", e, actOn(e, poolKey));
   }
   function handleSaveClick(sb) {
     // Toggle in place: no re-render, so nothing playing is interrupted.
@@ -1334,29 +879,39 @@
       b.closest(".show,.rec")?.classList.toggle("saved", on);
     }
     $("#savedBtn").textContent = `★ My shows${saved.size ? ` (${saved.size})` : ""}`;
-    // Starring is taste. Fold it in now; the rails pick it up on the next load rather
-    // than rearranging themselves under the hand that just tapped one.
-    recomputeDerived(); saveTaste();
+    // Starring is the clearest thing a visitor tells us. It is logged now; the rails pick
+    // it up on the next render rather than rearranging under the hand that just tapped.
+    const e = state.showByKey.get(k);
+    if (on && e && leadOf(e)) logSignal("star", e, leadOf(e));
+    if (!on) dropSignals((s) => s.t === "star" && s.s === k);
   }
   function delegate(root) {
     root.addEventListener("click", (e) => {
       const pb = e.target.closest("[data-play]"); if (pb) return handlePlayClick(pb);
       const sb = e.target.closest("[data-save]");
       if (sb) { handleSaveClick(sb); if (state.savedOnly) renderResults(); return; }
-      const ch = e.target.closest("[data-choose]"); if (ch) return answerRound(ch.dataset.choose);
       const mb = e.target.closest("[data-more]");
       if (mb) {
         const k = mb.dataset.more;
         if (state.railOpen.has(k)) state.railOpen.delete(k); else state.railOpen.add(k);
         renderForYou(); return;
       }
+      const card = e.target.closest(".show"), show = card && state.showByKey.get(card.dataset.key);
+      const bl = e.target.closest("[data-bill]");
+      if (bl) {
+        if (show && leadOf(show)) logSignal("expand", show, leadOf(show));
+        state.billOpen.add(bl.dataset.bill); renderForYou(); return;
+      }
+      if (!show) return;
+      // Links are left to open normally; we only note that they were followed.
       const tk = e.target.closest("[data-ticket]");
-      if (tk) { const k = tk.dataset.ticket; if (k) { taste.behaviour.ticketClicks[k] = (taste.behaviour.ticketClicks[k] || 0) + 1; recomputeDerived(); saveTaste(); } }
+      if (tk) return void logSignal("ticket", show, actOn(show, tk.dataset.ticket));
+      const who = e.target.closest(".who a");
+      if (who) logSignal("expand", show, actOn(show, who.closest(".artist")?.dataset.artistId));
     });
   }
-  delegate($("#results")); delegate($("#onboard")); delegate($("#forYou"));
+  delegate($("#results")); delegate($("#forYou"));
   $("#savedBtn").onclick = () => { state.savedOnly = !state.savedOnly; renderResults(); };
-  $("#tuneBtn").onclick = () => { startOnboarding("tune"); $("#onboard").scrollIntoView({ behavior: "smooth", block: "start" }); };
   // Remember a manual collapse of For You so a re-render does not reopen it.
   // Collapsing the whole personalised block is remembered, so someone who only wants
   // the listings gets them straight away on every visit.
@@ -1444,17 +999,6 @@
     state.index = await r.json();
     if (!state.city || !state.index.cities.some((c) => c.slug === state.city)) state.city = CFG.defaultCity || state.index.cities[0]?.slug;
   }
-  /** The taste-game pool. Optional: an older deploy, or a repo whose pipeline has
-      not run seed_artists.py yet, has no such file and simply falls back to the
-      acts playing in the city, which is how v0.9 behaved. */
-  async function loadSeeds() {
-    try {
-      const r = await fetch("seed-artists.json", { cache: "no-cache" });
-      if (!r.ok) return;
-      const j = await r.json();
-      state.seeds = Array.isArray(j.artists) ? j.artists : [];
-    } catch { state.seeds = []; }
-  }
   async function loadCity() {
     const r = await fetch(`data/${state.city}.json`, { cache: "no-cache" });
     if (!r.ok) throw new Error(`No data for ${state.city}`);
@@ -1474,30 +1018,25 @@
       // Old Spotify callback links may still carry ?code= / ?error=; drop them.
       if (/[?&](code|error)=/.test(location.search)) history.replaceState(null, "", location.pathname + location.hash);
       anonId();
-      taste = Object.assign(blankTaste(), store.get(TASTE_KEY, null) || {});
-      taste.explicit = Object.assign({ comparisons: [], savedArtists: [] }, taste.explicit);
-      taste.behaviour = Object.assign({ plays: {}, ticketClicks: {}, dismissed: [] }, taste.behaviour);
-      taste.onboarding = Object.assign({ done: false, rounds: 0, startedAt: null, completedAt: null, skipped: false, targetRounds: 0 }, taste.onboarding);
-      recomputeDerived();                       // derived state is always rebuilt, never trusted from storage
 
       if (!location.hash) { try { const s = localStorage.getItem("gigamp:sel"); if (s) history.replaceState(null, "", s); } catch {} }
       const firstVisit = !location.hash;
       readHash();
-      await Promise.all([loadIndex(), loadVocab(), loadSeeds()]); await loadCity();
+      await Promise.all([loadIndex(), loadVocab()]); await loadCity();
       if (firstVisit && state.venues === null) {
         const small = [...new Set(state.data.events.map((e) => e.venue))].filter((v) => v && !ARENA_RE.test(v));
         if (small.length < new Set(state.data.events.map((e) => e.venue)).size) state.venues = small;
       }
       buildPool();
-      recomputeDerived();                      // starred shows only resolve once the city data is in
+      migrateOldProfile();                     // needs the city data to resolve old stars
+      recomputeProfile();
       store.set(ROT_KEY, (store.get(ROT_KEY, 0) + 1) % 997);   // next visit leads with a different act
-      $("#tuneBtn").hidden = !(taste.onboarding.done || hasTaste());
-      if (!taste.onboarding.done && CFG.onboardingEnabled !== false && state.pool.length >= 8) startOnboarding();
       renderAll();
     } catch (e) { status(esc(e.message), true); console.error("GigAmp failed to start:", e); }
   })();
   window.addEventListener("error", (ev) => { const el = $("#status"); if (el && !el.textContent) { el.textContent = "Something broke on this page: " + (ev.message || "unknown error") + ". Try a hard refresh (Cmd+Shift+R)."; el.className = "status err"; } });
 
   // Exposed for the node test harness in tests/. No behaviour depends on it.
-  window.__gigamp = { AXES, GENRE_AXES, LABEL_TO_ID, TIER_REACH, state, get taste() { return taste; }, nextPair, recomputeDerived, tasteSim, artistScore };
+  window.__gigamp = { FY, state, get signals() { return signals; }, get profile() { return profile; },
+    logSignal, dropSignals, recomputeProfile, artistScore, recommendCandidates, renderForYou };
 })();
