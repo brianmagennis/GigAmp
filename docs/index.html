@@ -3,19 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GigAmp</title>
-<meta name="description" content="Hear the acts playing your city in the next month, and find the ones you didn't know you wanted to see.">
+<title>GigAmp - hear who's playing your city before you go</title>
+<meta name="description" content="Every gig in Vancouver, Belfast and Glasgow for the next month, with two tracks from each act so you can hear them first. Find a band you didn't know and go and see them.">
 <meta name="theme-color" content="#0A0A0A">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<meta property="og:title" content="GigAmp">
-<meta property="og:description" content="Hear the acts playing your city in the next month, and find the ones you didn't know you wanted to see.">
+<meta property="og:title" content="GigAmp - hear who's playing your city before you go">
+<meta property="og:description" content="Every gig in Vancouver, Belfast and Glasgow for the next month, with two tracks from each act so you can hear them first. Find a band you didn't know and go and see them.">
 <meta property="og:image" content="https://gigamp.app/og-image.png">
 <meta property="og:url" content="https://gigamp.app/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="GigAmp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GigAmp: hear who's playing near you, before they play">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GigAmp - hear who's playing your city before you go">
+<meta name="twitter:description" content="Every gig in Vancouver, Belfast and Glasgow for the next month, with two tracks from each act so you can hear them first. Find a band you didn't know and go and see them.">
+<meta name="twitter:image" content="https://gigamp.app/og-image.png">
+<link rel="canonical" href="https://gigamp.app/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap">
@@ -105,12 +113,14 @@ header{display:flex;align-items:center;justify-content:space-between;gap:16px;pa
   .faceSummary{display:flex;align-items:center;gap:10px;padding:11px 13px;cursor:pointer;
     list-style:none;font-size:13px;color:var(--text);user-select:none}
   .faceSummary::-webkit-details-marker{display:none}
-  .faceSummary::after{content:"";margin-left:auto;width:7px;height:7px;flex:none;
+  /* Same chevron as every .module: down when closed, up when open. */
+  .faceSummary::after{content:"";margin-left:auto;width:8px;height:8px;flex:none;
     border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
     transform:rotate(45deg) translateY(-2px);transition:transform .18s}
-  .faceplate[open] .faceSummary::after{transform:rotate(225deg) translateY(-2px)}
+  .faceplate[open]>.faceSummary::after{transform:rotate(225deg) translateY(-2px)}
   .faceLabel{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);flex:none}
-  #faceNow{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+  /* Wraps rather than truncates: the readout exists to report all four dials. */
+  #faceNow{min-width:0;font-weight:600;line-height:1.35}
   .knobs{grid-template-columns:repeat(2,1fr);gap:14px 8px;padding:2px 13px 13px}
   .knobOpts{min-height:0}
   .faceFoot{margin:0 13px;padding-bottom:11px}
@@ -157,7 +167,9 @@ select,input[type=text]{width:100%;background:var(--panel-2);color:var(--text);b
 .reach-label b{color:var(--text);font-weight:600}
 
 @media (max-width:640px){
-  .module>summary{padding:9px 12px}
+  .module>summary{padding:9px 12px;flex-wrap:wrap;row-gap:2px}
+  .module>summary::after{flex:none}
+  .modSub{white-space:normal}
   .modBody{padding:0 12px 11px}
 }
 
@@ -172,7 +184,7 @@ select,input[type=text]{width:100%;background:var(--panel-2);color:var(--text);b
 /* Rail items are the same stacked show cards as All Gigs, not a second card design. */
 .railItems{display:block}
 .show .why{font-size:12px;color:var(--accent);margin:0 0 8px;line-height:1.35}
-.show .alsoOn{color:var(--muted);font-size:12px;margin-top:7px;padding:0 0 0 48px;background:none;border:0;text-decoration:underline;cursor:pointer}
+.show .alsoOn{color:var(--muted);font-size:12px;margin-top:9px;padding:0 0 0 56px;background:none;border:0;text-decoration:underline;cursor:pointer}
 
 /* ---------- all gigs ---------- */
 .allHead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:22px 0 10px}
@@ -191,17 +203,22 @@ select,input[type=text]{width:100%;background:var(--panel-2);color:var(--text);b
 .day::after{content:"";flex:1;height:1px;background:var(--line)}
 .show{display:block;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:8px}
 .show .venue{color:var(--muted);font-size:13px}
-.showhead{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.showhead{display:flex;align-items:center;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;margin-top:3px}
 .showhead .vname{color:var(--text);font-weight:600}
 .showhead .vdate{color:var(--text);font-weight:600}
 .showhead .time{margin-left:8px;color:var(--muted)}
 .showactions{display:flex;align-items:center;gap:8px;flex:none}
 .showactions .lnk{font-size:12.5px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 9px;white-space:nowrap}
 .showactions .lnk:hover{color:var(--text);border-color:#3A3A3A}
-.star{background:none;border:1px solid var(--line);border-radius:999px;width:30px;height:26px;color:var(--muted);font-size:15px;line-height:1;padding:0}
+.star{background:none;border:1px solid var(--line);border-radius:999px;width:34px;height:30px;color:var(--muted);font-size:16px;line-height:1;padding:0;flex:none}
 .star.on{color:var(--accent);border-color:var(--accent)}
 .show.saved{border-color:var(--accent-line)}
-.artist{display:flex;gap:10px;align-items:flex-start;margin-top:8px}
+.artist{display:flex;gap:10px;align-items:flex-start;margin-top:12px}
+.artist.lead{margin-top:0}
+.artist.lead img{width:46px;height:46px}
+.artist.lead .who{font-size:19px;font-weight:800;line-height:1.2;letter-spacing:.01em}
+.artist.lead .who a{color:var(--text)}
+.whoRow{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .artist img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#242424;flex:none}
 .artist .ainfo{flex:1;min-width:0}
 .artist .who{font-weight:650}
@@ -209,12 +226,18 @@ select,input[type=text]{width:100%;background:var(--panel-2);color:var(--text);b
 .artist .who a:hover{text-decoration:underline}
 .artist .who small{color:var(--muted);font-weight:400;margin-left:6px;font-size:12px}
 .artist .who .reach{color:var(--muted);font-weight:400;font-size:12px;margin-left:6px}
-.tracks{color:var(--muted);font-size:13px;margin-top:2px}
-.tracks a{color:var(--text);text-decoration:none}
-.tracks a:hover{text-decoration:underline}
-.tracks .sep{opacity:.5;margin:0 6px}
-.play{background:none;border:0;color:var(--muted);padding:0 5px 0 0;font-size:11px;vertical-align:1px;cursor:pointer}
-.play:hover,.play.on{color:var(--accent)}
+.tracks{display:flex;flex-wrap:wrap;gap:7px 10px;margin-top:9px}
+.trk{display:inline-flex;align-items:center;gap:5px;min-width:0;max-width:100%}
+.trk a{color:var(--faint,var(--muted));text-decoration:none;font-size:12px;padding:4px 2px}
+.trk a:hover{color:var(--text)}
+/* Play: after the act's name, the most prominent thing on the card. */
+.play{display:inline-flex;align-items:center;gap:8px;min-width:0;border:1px solid var(--accent-line);background:var(--accent-wash);color:var(--text);
+  border-radius:999px;padding:7px 13px 7px 11px;font-size:13.5px;font-weight:600;cursor:pointer;transition:.15s}
+.play i{font-style:normal;font-size:11px;color:var(--accent);flex:none}
+.play span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.play:hover{border-color:var(--accent)}
+.play.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.play.on i{color:var(--accent-ink)}
 .empty{padding:40px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
 .foot{margin-top:30px;color:var(--muted);font-size:12.5px;line-height:1.7}
 .foot a{color:var(--muted)}
@@ -297,7 +320,7 @@ body.has-dock{padding-bottom:120px}
 
     <div class="allHead" id="allGigsHead">
       <h2>All gigs</h2>
-      <span>Everything on in your city. Nothing is hidden by your taste profile.</span>
+      <span>Everything on in your city. For You never hides anything here.</span>
     </div>
 
     <div class="summary">

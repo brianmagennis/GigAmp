@@ -173,26 +173,61 @@
   const artistKey = (a) => a.spotify_id || norm(a.name);
   let playing = null;   // { key, trackId }
 
+  /* The share link. A default view is just the city: https://gigamp.app/#city=belfast.
+     Everything else is written only when it differs from the default, and venues are
+     written as whichever is shorter, the ones switched off (x=) or the ones left on
+     (i=), by venue id. The Nov 2026 link listed all 63 venue names and ran to 1,302
+     characters. Old v=Name|Name links are still read. */
+  const DEFAULT_DAYS = 30;
+  const venueNames = () => [...new Set((state.data?.events || []).map((e) => e.venue).filter(Boolean))];
+  const venueIds = () => { const m = new Map(); for (const e of state.data?.events || []) if (e.venue) m.set(e.venue, e.venue_id || norm(e.venue).replace(/\s+/g, "-")); return m; };
+  /** What a first-time visitor sees: every room except the arenas. null means "all". */
+  function defaultVenues() {
+    const all = venueNames(), small = all.filter((v) => !ARENA_RE.test(v));
+    return small.length < all.length ? small : null;
+  }
+  const sameSet = (a, b) => a.length === b.length && a.every((x) => b.includes(x));
   function readHash() {
     const h = new URLSearchParams(location.hash.replace(/^#/, ""));
     if (h.get("city")) state.city = h.get("city");
     if (h.get("days")) state.days = +h.get("days");
-    if (h.has("v")) state.venues = h.get("v") ? h.get("v").split("|") : [];
+    // Venues can only be resolved against the city's data, so keep the request for later.
+    state.venueAsk = h.get("x") ? { off: h.get("x").split(".") } : h.get("i") ? { on: h.get("i").split(".") }
+      : h.get("v") === "all" ? { all: true } : h.has("v") ? { names: h.get("v") ? h.get("v").split("|") : [] } : null;
     if (h.get("g")) state.genres = h.get("g").split("|");
     if (h.get("h")) state.headliners = h.get("h") === "1";
     if (h.get("s")) state.sources = h.get("s").split("|");
     if (h.get("r")) { const [a, b] = h.get("r").split("-").map(Number); if (a >= 0 && b <= 4 && a <= b) state.reach = [a, b]; }
   }
+  /** Turn whatever the link asked for into state.venues, once the city data is in. */
+  function applyVenueAsk() {
+    const ask = state.venueAsk, ids = venueIds(), all = venueNames();
+    state.venueAsk = null;
+    if (!ask) state.venues = defaultVenues();
+    else if (ask.all) state.venues = null;
+    else if (ask.names) state.venues = ask.names;
+    else if (ask.off) state.venues = all.filter((v) => !ask.off.includes(ids.get(v)));
+    else state.venues = all.filter((v) => ask.on.includes(ids.get(v)));
+  }
   function writeHash() {
     const h = new URLSearchParams();
-    h.set("city", state.city); h.set("days", state.days);
-    if (state.venues) h.set("v", state.venues.join("|"));
+    h.set("city", state.city);
+    if (state.days !== DEFAULT_DAYS) h.set("days", state.days);
+    const def = defaultVenues();
+    if (state.venues === null) { if (def) h.set("v", "all"); }
+    else if (!(def && sameSet(state.venues, def))) {
+      const ids = venueIds(), all = venueNames();
+      const on = all.filter((v) => state.venues.includes(v)).map((v) => ids.get(v));
+      const off = all.filter((v) => !state.venues.includes(v)).map((v) => ids.get(v));
+      if (off.length <= on.length) h.set("x", off.join(".")); else h.set("i", on.join("."));
+    }
     if (state.genres.length) h.set("g", state.genres.join("|"));
     if (state.headliners) h.set("h", "1");
     if (state.sources.length !== 2) h.set("s", state.sources.join("|"));
     if (state.reach[0] !== 0 || state.reach[1] !== 4) h.set("r", state.reach.join("-"));
-    history.replaceState(null, "", "#" + h.toString());
-    try { localStorage.setItem("gigamp:sel", "#" + h.toString()); } catch {}
+    const hash = "#" + h.toString().replace(/%7C/g, "|");
+    history.replaceState(null, "", hash);
+    try { localStorage.setItem("gigamp:sel", hash); } catch {}
   }
 
   // ---------- selection (mirrors scraper/common.py) ----------
@@ -496,8 +531,8 @@
       index: () => Math.max(0, state.index.cities.findIndex((c) => c.slug === state.city)),
       set: async (i) => {
         const c = state.index.cities[i]; if (!c || c.slug === state.city) return;
-        state.city = c.slug; state.venues = null; state.genres = [];
-        await loadCity(); buildPool(); renderAll();
+        state.city = c.slug; state.genres = [];
+        await loadCity(); state.venues = defaultVenues(); buildPool(); renderAll();
       },
     },
     {
@@ -646,25 +681,28 @@
   function showCard(e, artists, opts = {}) {
     const k = showKey(e), isSaved = saved.has(k);
     const srcLabel = e.source === "do604" ? "Details on Do604" : "Tickets & info";
+    // Where and when: the supporting line under the headliner's name.
+    const head = `<div class="showhead">
+        <div class="venue">${opts.withDate ? `<span class="vdate">${fmtDate(e.date)}</span> · ` : ""}<span class="vname">${esc(e.venue || "Venue TBA")}</span>${e.source === "do604" ? ` <span class="pill">local</span>` : ""}${e.locality && !e.venue?.includes(e.locality) ? ` · ${esc(e.locality)}` : ""}${timeOf(e.start) ? `<span class="time">${timeOf(e.start).replace(" · ", "")}</span>` : ""}</div>
+        <div class="showactions"><a class="lnk" href="${esc(e.url)}" target="_blank" rel="noopener" data-ticket="${esc(artistKey(artists[0] || {}))}">${srcLabel} ↗</a>${(e.also_listed || []).filter((x) => x.url).map((x) => `<a class="lnk" href="${esc(x.url)}" target="_blank" rel="noopener">${x.source === "do604" ? "Do604" : "Songkick"} ↗</a>`).join("")}</div>
+      </div>`;
+    const star = `<button class="star${isSaved ? " on" : ""}" data-save="${esc(k)}" title="${isSaved ? "Remove from my shows" : "Save to my shows"}" aria-pressed="${isSaved}">${isSaved ? "★" : "☆"}</button>`;
     return `<article class="show${isSaved ? " saved" : ""}" data-key="${esc(k)}">
       ${opts.why ? `<div class="why">${esc(opts.why)}</div>` : ""}
-      <div class="showhead">
-        <div class="venue">${opts.withDate ? `<span class="vdate">${fmtDate(e.date)}</span> · ` : ""}<span class="vname">${esc(e.venue || "Venue TBA")}</span>${e.source === "do604" ? ` <span class="pill">local</span>` : ""}${e.locality && !e.venue?.includes(e.locality) ? ` · ${esc(e.locality)}` : ""}${timeOf(e.start) ? `<span class="time">${timeOf(e.start).replace(" · ", "")}</span>` : ""}</div>
-        <div class="showactions">
-          <a class="lnk" href="${esc(e.url)}" target="_blank" rel="noopener" data-ticket="${esc(artistKey(artists[0] || {}))}">${srcLabel} ↗</a>${(e.also_listed || []).filter((x) => x.url).map((x) => `<a class="lnk" href="${esc(x.url)}" target="_blank" rel="noopener">${x.source === "do604" ? "Do604" : "Songkick"} ↗</a>`).join("")}
-          <button class="star${isSaved ? " on" : ""}" data-save="${esc(k)}" title="${isSaved ? "Remove from my shows" : "Save to my shows"}" aria-pressed="${isSaved}">${isSaved ? "★" : "☆"}</button>
-        </div>
-      </div>
-      ${artists.map((a) => artistRow(a, k)).join("")}
+      ${artists.map((a, i) => artistRow(a, k, i === 0 ? { head, star } : null)).join("") || head}
       ${opts.more ? `<button class="alsoOn" data-bill="${esc(k)}">+${opts.more} more on the bill</button>` : ""}
     </article>`;
   }
-  function artistRow(a, k) {
-    return `<div class="artist" data-artist-id="${esc(artistKey(a))}">
+  /* The card leads with who is playing, because the point is to hear someone new.
+     The first act's name is the headline, where and when sit under it, and Play is a
+     real button: after the name it is the most prominent thing on the card. */
+  function artistRow(a, k, lead) {
+    return `<div class="artist${lead ? " lead" : ""}" data-artist-id="${esc(artistKey(a))}">
       ${a.image ? `<img src="${esc(a.image)}" alt="" loading="lazy">` : ""}
       <div class="ainfo">
-        <div class="who"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>${a.spotify_name && norm(a.spotify_name) !== norm(a.name) ? `<small>as “${esc(a.spotify_name)}” on Spotify</small>` : ""}${a.also_billed?.length ? `<small>also billed as ${a.also_billed.map((n) => `“${esc(n)}”`).join(", ")}</small>` : ""}${a.reach?.listeners ? `<span class="reach" title="Last.fm listeners">${fmtListeners(a.reach.listeners)} listeners</span>` : `<span class="reach">not on Last.fm</span>`}${artistGenres(a).slice(0, 3).map((g) => `<small class="pill">${esc(g)}</small>`).join(" ")}</div>
-        <div class="tracks">${(a.tracks || []).map((t) => `<button class="play${playing && playing.trackId === t.id ? " on" : ""}" data-play="${t.id}" data-key="${esc(k)}" data-artist="${esc(a.name)}" data-track="${esc(t.name)}" data-pool="${esc(artistKey(a))}" title="Play in page">${playing && playing.trackId === t.id ? "◼" : "▶"}</button><a href="https://open.spotify.com/track/${t.id}" target="_blank" rel="noopener">${esc(t.name)}</a>`).join(`<span class="sep">·</span>`)}</div>
+        <div class="whoRow"><div class="who"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>${a.spotify_name && norm(a.spotify_name) !== norm(a.name) ? `<small>as “${esc(a.spotify_name)}” on Spotify</small>` : ""}${a.also_billed?.length ? `<small>also billed as ${a.also_billed.map((n) => `“${esc(n)}”`).join(", ")}</small>` : ""}${a.reach?.listeners ? `<span class="reach" title="Last.fm listeners">${fmtListeners(a.reach.listeners)} listeners</span>` : `<span class="reach">not on Last.fm</span>`}${artistGenres(a).slice(0, 3).map((g) => `<small class="pill">${esc(g)}</small>`).join(" ")}</div>${lead ? lead.star : ""}</div>
+        ${lead ? lead.head : ""}
+        <div class="tracks">${(a.tracks || []).map((t) => { const on = playing && playing.trackId === t.id; return `<span class="trk"><button class="play${on ? " on" : ""}" data-play="${t.id}" data-key="${esc(k)}" data-artist="${esc(a.name)}" data-track="${esc(t.name)}" data-pool="${esc(artistKey(a))}" title="Play here" aria-label="Play ${esc(t.name)}"><i>${on ? "◼" : "▶"}</i><span>${esc(t.name)}</span></button><a href="https://open.spotify.com/track/${t.id}" target="_blank" rel="noopener" title="Open in Spotify" aria-label="Open ${esc(t.name)} in Spotify">↗</a></span>`; }).join("")}</div>
       </div>
     </div>`;
   }
@@ -754,7 +792,8 @@
     $("#unmatched").textContent = um ? ` ${um} billed act${um === 1 ? "" : "s"} had no Spotify match and ${um === 1 ? "was" : "were"} left out.` : "";
     const pend = state.data.pending?.length || 0;
     const rf = $("#refreshed"); if (rf) rf.textContent = ` ${refreshedText()}.`;
-    $("#dataAge").textContent = `${state.data.events.length} shows over ${state.data.horizon_days} days` + (pend ? ` · ${pend} acts still being matched` : "");
+    // One count on the page, and it is the one that matches the list (the stats row).
+    $("#dataAge").textContent = pend ? `${pend} acts still being matched to their tracks` : "";
   }
   // When the listings were last actually fetched (scraped_at), in the city's own time.
   // Not generated_at: that is re-stamped on every run, including runs where the scrape
@@ -836,8 +875,7 @@
     for (const b of document.querySelectorAll("[data-play]")) {
       const on = !!playing && b.dataset.play === playing.trackId;
       b.classList.toggle("on", on);
-      if (b.classList.contains("vsPlay")) b.textContent = on ? "◼ Playing" : "▶ Play top track";
-      else b.textContent = on ? "◼" : "▶";
+      const ic = b.querySelector("i"); if (ic) ic.textContent = on ? "◼" : "▶";
     }
   }
   function showDock(artist, track) {
@@ -927,7 +965,7 @@
   }
 
   // ---------- events ----------
-  $("#city").addEventListener("change", async (e) => { state.city = e.target.value; state.venues = null; state.genres = []; await loadCity(); buildPool(); renderAll(); });
+  $("#city").addEventListener("change", async (e) => { state.city = e.target.value; state.genres = []; await loadCity(); state.venues = defaultVenues(); buildPool(); renderAll(); });
   $("#venues").addEventListener("change", () => {
     const boxes = [...$("#venues").querySelectorAll("input")];
     const on = boxes.filter((b) => b.checked).map((b) => b.dataset.v);
@@ -953,7 +991,7 @@
   $("#headliners").addEventListener("change", (e) => { state.headliners = e.target.checked; renderFilterSummary(); renderResults(); writeHash(); });
   $("#share").onclick = async () => {
     writeHash();
-    try { await navigator.clipboard.writeText(location.href); status("Link copied. Anyone opening it sees this exact selection."); }
+    try { await navigator.clipboard.writeText(location.href); status("Link copied. Anyone opening it sees this city and these filters."); }
     catch { status(`Share this link: ${location.href}`); }
   };
   // Playlist handoff without any sign-in: the track list goes to the clipboard,
@@ -1020,13 +1058,9 @@
       anonId();
 
       if (!location.hash) { try { const s = localStorage.getItem("gigamp:sel"); if (s) history.replaceState(null, "", s); } catch {} }
-      const firstVisit = !location.hash;
       readHash();
       await Promise.all([loadIndex(), loadVocab()]); await loadCity();
-      if (firstVisit && state.venues === null) {
-        const small = [...new Set(state.data.events.map((e) => e.venue))].filter((v) => v && !ARENA_RE.test(v));
-        if (small.length < new Set(state.data.events.map((e) => e.venue)).size) state.venues = small;
-      }
+      applyVenueAsk();
       buildPool();
       migrateOldProfile();                     // needs the city data to resolve old stars
       recomputeProfile();
