@@ -19,7 +19,7 @@ from datetime import date, timedelta
 
 import requests
 
-from do604 import extract_artists
+from do604 import JUNK_RE, extract_artists
 
 API = "https://www.skiddle.com/api/v1/events/search/"
 PAGE = 100
@@ -30,6 +30,35 @@ MAX_PAGES = 12
 # here; untagged ones ("Definitely Oasis") are caught later because a name guessed from a
 # title must match a Spotify artist exactly and exist on Last.fm before it is listed.
 TRIBUTE_TAG_RE = re.compile(r"\b(tribute|covers?)\b", re.I)
+
+
+# What the live API showed on 1 Dec 2026: the search response carries no artist names at
+# all (the artists and genres arrays come back empty), so every act has to be read out of a
+# promoter's free-text title. Much of a city's LIVE category is not gigs: pub residencies,
+# Christmas parties, ceilidhs, open mics.
+NOT_A_GIG_RE = re.compile(
+    r"\b(xmas|christmas|hogmanay|nye|nyd|new year|ceilidh|battle of the bands|soir[ée]e|live lounge|open mic|"
+    r"party|showcase|cabaret|bingo|brunch|lunch|raver|candlelight|boxing day|takeover|album turns|turns \d+)\b", re.I)
+# Tribute acts that do not use the word. Checked against the act's name, not the title.
+TRIBUTE_NAME_RE = re.compile(r"^(definitely|the complete|ultimate|absolute|totally|simply|the bootleg|abba )\b|\b(sessions|odyssey|experience)$", re.I)
+
+
+def clean_title(title: str, town: str = "") -> str:
+    """A promoter's listing title down to the billing: who is playing, and nothing else.
+    'Room 2 Events Presents... Lussa' -> 'Lussa'; 'Sweet Unrest Glasgow Headline' -> 'Sweet Unrest';
+    'Unholy Communion II: Uru Gana + Evil Home Stereo' -> 'Uru Gana + Evil Home Stereo'."""
+    t = re.sub(r"\s+", " ", title).strip()
+    t = re.sub(r"\s*[|@].*$", "", t)                                        # "| One Night Only in Glasgow", "@ Room 2, Glasgow"
+    t = re.sub(r"^.{2,40}?\bpres(?:ents?|\.)[.:\s]+", "", t, flags=re.I)      # "NuMuze Presents: ", "Powerhouse Pres. "
+    t = re.sub(r"^(?:music from|an evening with|a night with)\s+", "", t, flags=re.I)
+    t = re.sub(r"\s+live\s+(?:at|from|in)\b.*$", "", t, flags=re.I)           # "Nxbodies Live at Voodoo"
+    for sep in (":", " - ", " – "):                                          # "Night Name: Act + Act"
+        head, found, tail = t.partition(sep)
+        if found and re.search(r"[+,]", tail) and not re.search(r"[+,]", head):
+            t = tail.strip()
+    if town:
+        t = re.sub(rf"\s*[-–:,]?\s*{re.escape(town)}(?:\s+headline(?:\s+show)?)?\s*$", "", t, flags=re.I)
+    return t.strip(" -–:,") or title
 
 
 class SkiddleUnavailable(RuntimeError):
@@ -64,18 +93,18 @@ def parse_events(payload: dict) -> list[dict]:
             doors = ((r.get("openingtimes") or {}).get("doorsopen") or "").strip()
             start = f"{day}T{doors}" if re.fullmatch(r"\d{2}:\d{2}", doors) else day
         tags = " ".join(str((g.get("name") if isinstance(g, dict) else g) or "") for g in (r.get("genres") or []))
-        if TRIBUTE_TAG_RE.search(tags):
+        if TRIBUTE_TAG_RE.search(tags) or NOT_A_GIG_RE.search(title) or JUNK_RE.search(title):
             continue
-        # Promoters put the city on the end of a touring listing: "Definitely Oasis - Belfast".
-        town = re.escape((venue.get("town") or "").strip())
-        if town:
-            title = re.sub(rf"\s*[-–|:,@]\s*{town}\s*$", "", title, flags=re.I).strip() or title
+        billing = clean_title(title, (venue.get("town") or "").strip())
         billed = [(a.get("name") or "").strip() for a in (r.get("artists") or []) if isinstance(a, dict)]
         billed = [n for n in billed if n]
         if billed:      # tagged by the promoter against Skiddle's artist list: trustworthy names
             performers = [{"name": n, "songkick_genres": []} for n in billed[:8]]
         else:           # free-text title: same heuristics as Do604, and a strict Spotify match
-            performers = [{"name": n, "songkick_genres": [], "strict": True} for n in extract_artists(title)]
+            performers = [{"name": n, "songkick_genres": [], "strict": True}
+                          for n in extract_artists(billing) if not TRIBUTE_NAME_RE.search(n)]
+            if not performers:
+                continue
         try:
             lat, lng = float(venue.get("latitude")), float(venue.get("longitude"))
         except (TypeError, ValueError):
@@ -109,7 +138,7 @@ def scrape_skiddle(city: dict, horizon_days: int, session: requests.Session | No
     params = {
         "api_key": key, "latitude": centre["lat"], "longitude": centre["lng"],
         "radius": round(city["radius_km"] / 1.609, 1),          # the API takes miles
-        "eventcode": "LIVE", "order": "date", "description": 0, "limit": PAGE,
+        "eventcode": "LIVE", "order": "date", "description": 1, "limit": PAGE,   # description=1 adds the artists array
         "minDate": today.isoformat(), "maxDate": (today + timedelta(days=horizon_days)).isoformat(),
     }
     events, offset = [], 0

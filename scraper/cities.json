@@ -228,7 +228,7 @@
         "lng": -4.2518
       },
       "radius_km": 9,
-      "notes": "Songkick's Glasgow metro area reaches Paisley, Stirling, Falkirk and Oban; the 9 km radius keeps the city (Paisley is just outside it). Skiddle is the second source. Starter lists below: edit freely.",
+      "notes": "Songkick's Glasgow metro area reaches Paisley, Stirling, Falkirk and Oban; the 9 km radius keeps the city (Paisley is just outside it). Skiddle is the second source. Starter lists below: edit freely. The denylist is mostly Skiddle's pub residencies and function rooms (Blue Dog, The Noble, The Ferry): house bands and parties, not gigs.",
       "skiddle": {
         "enabled": true
       },
@@ -246,7 +246,18 @@
       "venue_denylist": [
         "Glee Club - Glasgow",
         "Glee Club",
-        "The Glee Club"
+        "The Glee Club",
+        "The Glee Club Glasgow",
+        "Blue Dog",
+        "Bluedog",
+        "The Blue Dog",
+        "The Noble Public House Glasgow",
+        "The Ferry",
+        "Cuvee",
+        "Radisson Red",
+        "Princess Bar",
+        "Strathspey Bar",
+        "ARTA"
       ],
       "venue_aliases": {
         "Saint Luke's": [
@@ -258,13 +269,15 @@
         "The Hug & Pint": [
           "Hug and Pint",
           "The Hug and Pint",
-          "Hug & Pint"
+          "Hug & Pint",
+          "The Hug And Pint"
         ],
         "Nice N Sleazy": [
           "Nice n' Sleazy",
           "Nice 'N' Sleazy",
           "Nice N Sleazys",
-          "Sleazy's"
+          "Sleazy's",
+          "Nice N Sleazy Bar"
         ],
         "King Tut's Wah Wah Hut": [
           "King Tut's",
@@ -321,7 +334,8 @@
         ],
         "Poetry Club, SWG3": [
           "The Poetry Club",
-          "SWG3 Poetry Club"
+          "SWG3 Poetry Club",
+          "Poetry Club"
         ],
         "OVO Hydro": [
           "The OVO Hydro",
@@ -348,7 +362,9 @@
           "Stereo Glasgow"
         ],
         "Audio": [
-          "Audio Glasgow"
+          "Audio Glasgow",
+          "The Audio Lounge",
+          "Audiolounge"
         ],
         "Glasgow Royal Concert Hall": [
           "Royal Concert Hall.",
@@ -369,6 +385,23 @@
         ],
         "The Rum Shack": [
           "Rum Shack"
+        ],
+        "Room 2": [
+          "Room2",
+          "Room 2, Glasgow"
+        ],
+        "TV Studio, SWG3": [
+          "TV Studio SWG3",
+          "TV Studio   SWG3"
+        ],
+        "Warehouse, SWG3": [
+          "SWG3 Warehouse"
+        ],
+        "O2 Academy Glasgow": [
+          "O2 Academy"
+        ],
+        "Mono": [
+          "Mono Cafe Bar"
         ]
       }
     }
