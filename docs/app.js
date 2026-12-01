@@ -183,9 +183,12 @@
   const venueIds = () => { const m = new Map(); for (const e of state.data?.events || []) if (e.venue) m.set(e.venue, e.venue_id || norm(e.venue).replace(/\s+/g, "-")); return m; };
   /** What a first-time visitor sees: every room except the arenas. null means "all". */
   function defaultVenues() {
-    const all = venueNames(), small = all.filter((v) => !ARENA_RE.test(v));
+    const all = venueNames(), small = all.filter((v) => !isBigRoom(v));
     return small.length < all.length ? small : null;
   }
+  /** Arenas, stadiums and park shows: by name, plus the city's own list from cities.json
+      (nothing in "OVO Hydro" or "Custom House Square" says how big it is). */
+  const isBigRoom = (v) => ARENA_RE.test(v) || (state.data?.big_venues || []).some((b) => norm(b) === norm(v));
   const sameSet = (a, b) => a.length === b.length && a.every((x) => b.includes(x));
   function readHash() {
     const h = new URLSearchParams(location.hash.replace(/^#/, ""));
@@ -227,8 +230,12 @@
     if (state.reach[0] !== 0 || state.reach[1] !== 4) h.set("r", state.reach.join("-"));
     const hash = "#" + h.toString().replace(/%7C/g, "|");
     history.replaceState(null, "", hash);
+    state.wroteHash = hash;
     try { localStorage.setItem("gigamp:sel", hash); } catch {}
   }
+  // A share link pasted into a tab that already has GigAmp open only changes the hash.
+  // Load it properly rather than leave the old city on screen.
+  window.addEventListener("hashchange", () => { if (location.hash && location.hash !== state.wroteHash) location.reload(); });
 
   // ---------- selection (mirrors scraper/common.py) ----------
   // Controlled genre vocabulary (docs/genres.json), mirrors scraper/common.py. Loaded at boot;
@@ -264,7 +271,12 @@
   const genreMatch = (a) => !state.genres.length ||
     artistGenres(a).some((g) => state.genres.some((w) => g.includes(w.toLowerCase())));
 
-  const srcOk = (e) => state.sources.includes(e.source || "songkick");
+  // Two kinds of source: Songkick (touring, ticketed) and the city's local one (Do604 in
+  // Vancouver, Skiddle in Belfast and Glasgow). The local bucket keeps the key "do604"
+  // so that s=do604 links from before the UK cities still mean "local".
+  const isLocal = (e) => (e.source || "songkick") !== "songkick";
+  const srcOk = (e) => state.sources.includes(isLocal(e) ? "do604" : "songkick");
+  const SOURCE_NAMES = { songkick: ["Songkick", "https://www.songkick.com"], do604: ["Do604", "https://do604.com"], skiddle: ["Skiddle", "https://www.skiddle.com"] };
   // Same Spotify artist billed twice on one show ("Sasha & John Digweed" + "John Digweed") = one act.
   function collapseSameSpotify(arts) {
     const seen = new Map(), out = [];
@@ -278,11 +290,16 @@
     }
     return out;
   }
+  /** Today's date where the gigs are, not where the visitor is: at 6pm in Vancouver it
+      is already tomorrow in Belfast, and tonight's Belfast gigs are over. */
+  function cityToday() {
+    try { return new Date().toLocaleDateString("en-CA", { timeZone: state.data?.timezone || undefined }); }
+    catch { return new Date().toLocaleDateString("en-CA"); }
+  }
   function windowBounds(days) {
-    const today = new Date(); today.setHours(0, 0, 0, 0);
-    const end = new Date(today); end.setDate(end.getDate() + (days ?? state.days));
-    const iso = (d) => d.toISOString().slice(0, 10);
-    return [iso(today), iso(end)];
+    const t0 = cityToday();
+    const end = new Date(t0 + "T12:00:00Z"); end.setUTCDate(end.getUTCDate() + (days ?? state.days));
+    return [t0, end.toISOString().slice(0, 10)];
   }
   function select() {
     const [t0, t1] = windowBounds();
@@ -680,11 +697,11 @@
       date, which All Gigs gets from its own day heading instead. */
   function showCard(e, artists, opts = {}) {
     const k = showKey(e), isSaved = saved.has(k);
-    const srcLabel = e.source === "do604" ? "Details on Do604" : "Tickets & info";
+    const srcLabel = e.source === "do604" ? "Details on Do604" : e.source === "skiddle" ? "Tickets on Skiddle" : "Tickets & info";
     // Where and when: the supporting line under the headliner's name.
     const head = `<div class="showhead">
-        <div class="venue">${opts.withDate ? `<span class="vdate">${fmtDate(e.date)}</span> · ` : ""}<span class="vname">${esc(e.venue || "Venue TBA")}</span>${e.source === "do604" ? ` <span class="pill">local</span>` : ""}${e.locality && !e.venue?.includes(e.locality) ? ` · ${esc(e.locality)}` : ""}${timeOf(e.start) ? `<span class="time">${timeOf(e.start).replace(" · ", "")}</span>` : ""}</div>
-        <div class="showactions"><a class="lnk" href="${esc(e.url)}" target="_blank" rel="noopener" data-ticket="${esc(artistKey(artists[0] || {}))}">${srcLabel} ↗</a>${(e.also_listed || []).filter((x) => x.url).map((x) => `<a class="lnk" href="${esc(x.url)}" target="_blank" rel="noopener">${x.source === "do604" ? "Do604" : "Songkick"} ↗</a>`).join("")}</div>
+        <div class="venue">${opts.withDate ? `<span class="vdate">${fmtDate(e.date)}</span> · ` : ""}<span class="vname">${esc(e.venue || "Venue TBA")}</span>${isLocal(e) ? ` <span class="pill">local</span>` : ""}${e.locality && !e.venue?.includes(e.locality) ? ` · ${esc(e.locality)}` : ""}${timeOf(e.start) ? `<span class="time">${timeOf(e.start).replace(" · ", "")}</span>` : ""}${e.price ? `<span class="time price">${esc(e.price)}</span>` : ""}</div>
+        <div class="showactions"><a class="lnk" href="${esc(e.url)}" target="_blank" rel="noopener" data-ticket="${esc(artistKey(artists[0] || {}))}">${srcLabel} ↗</a>${(e.also_listed || []).filter((x) => x.url).map((x) => `<a class="lnk" href="${esc(x.url)}" target="_blank" rel="noopener">${(SOURCE_NAMES[x.source] || SOURCE_NAMES.songkick)[0]} ↗</a>`).join("")}</div>
       </div>`;
     const star = `<button class="star${isSaved ? " on" : ""}" data-save="${esc(k)}" title="${isSaved ? "Remove from my shows" : "Save to my shows"}" aria-pressed="${isSaved}">${isSaved ? "★" : "☆"}</button>`;
     return `<article class="show${isSaved ? " saved" : ""}" data-key="${esc(k)}">
@@ -700,7 +717,7 @@
     return `<div class="artist${lead ? " lead" : ""}" data-artist-id="${esc(artistKey(a))}">
       ${a.image ? `<img src="${esc(a.image)}" alt="" loading="lazy">` : ""}
       <div class="ainfo">
-        <div class="whoRow"><div class="who"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>${a.spotify_name && norm(a.spotify_name) !== norm(a.name) ? `<small>as “${esc(a.spotify_name)}” on Spotify</small>` : ""}${a.also_billed?.length ? `<small>also billed as ${a.also_billed.map((n) => `“${esc(n)}”`).join(", ")}</small>` : ""}${a.reach?.listeners ? `<span class="reach" title="Last.fm listeners">${fmtListeners(a.reach.listeners)} listeners</span>` : `<span class="reach">not on Last.fm</span>`}${artistGenres(a).slice(0, 3).map((g) => `<small class="pill">${esc(g)}</small>`).join(" ")}</div>${lead ? lead.star : ""}</div>
+        <div class="whoRow"><div class="who">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a>` : `<span class="noLink">${esc(a.name)}</span>`}${a.pending ? `<small>tracks on the way</small>` : ""}${a.spotify_name && norm(a.spotify_name) !== norm(a.name) ? `<small>as “${esc(a.spotify_name)}” on Spotify</small>` : ""}${a.also_billed?.length ? `<small>also billed as ${a.also_billed.map((n) => `“${esc(n)}”`).join(", ")}</small>` : ""}${a.reach?.listeners ? `<span class="reach" title="Last.fm listeners">${fmtListeners(a.reach.listeners)} listeners</span>` : a.pending ? "" : `<span class="reach">not on Last.fm</span>`}${artistGenres(a).slice(0, 3).map((g) => `<small class="pill">${esc(g)}</small>`).join(" ")}</div>${lead ? lead.star : ""}</div>
         ${lead ? lead.head : ""}
         <div class="tracks">${(a.tracks || []).map((t) => { const on = playing && playing.trackId === t.id; return `<span class="trk"><button class="play${on ? " on" : ""}" data-play="${t.id}" data-key="${esc(k)}" data-artist="${esc(a.name)}" data-track="${esc(t.name)}" data-pool="${esc(artistKey(a))}" title="Play here" aria-label="Play ${esc(t.name)}"><i>${on ? "◼" : "▶"}</i><span>${esc(t.name)}</span></button><a href="https://open.spotify.com/track/${t.id}" target="_blank" rel="noopener" title="Open in Spotify" aria-label="Open ${esc(t.name)} in Spotify">↗</a></span>`; }).join("")}</div>
       </div>
@@ -788,12 +805,18 @@
     $("#savedBtn").textContent = `★ My shows${saved.size ? ` (${saved.size})` : ""}`;
     $("#savedBtn").setAttribute("aria-pressed", state.savedOnly);
     if (!r.shows.length && state.savedOnly) $("#results").innerHTML = `<div class="empty">No saved shows in this window. Tap ☆ on a show to save it.</div>`;
+    const src = $("#srcLine");
+    if (src) {
+      const used = (state.data.sources?.length ? state.data.sources : ["songkick", "do604"]).filter((k) => SOURCE_NAMES[k]).sort((a, b) => (a === "songkick" ? -1 : b === "songkick" ? 1 : 0));
+      src.innerHTML = "Listings from " + used.map((k) => `<a href="${SOURCE_NAMES[k][1]}" target="_blank" rel="noopener">${SOURCE_NAMES[k][0]}</a>`).join(" and ")
+        + `, with times as they are in ${esc((state.data.city_name || "").split(",")[0] || "the city")}`;
+    }
     const um = state.data.unmatched?.length || 0;
     $("#unmatched").textContent = um ? ` ${um} billed act${um === 1 ? "" : "s"} had no Spotify match and ${um === 1 ? "was" : "were"} left out.` : "";
     const pend = state.data.pending?.length || 0;
     const rf = $("#refreshed"); if (rf) rf.textContent = ` ${refreshedText()}.`;
     // One count on the page, and it is the one that matches the list (the stats row).
-    $("#dataAge").textContent = pend ? `${pend} acts still being matched to their tracks` : "";
+    $("#dataAge").textContent = pend ? `${pend} act${pend === 1 ? "" : "s"} still being matched to their tracks` : "";
   }
   // When the listings were last actually fetched (scraped_at), in the city's own time.
   // Not generated_at: that is re-stamped on every run, including runs where the scrape
@@ -974,7 +997,7 @@
   });
   $("#vAll").onclick = () => { state.venues = null; renderVenues(); renderFilterSummary(); renderResults(); writeHash(); };
   $("#vNone").onclick = () => { state.venues = []; renderVenues(); renderFilterSummary(); renderResults(); writeHash(); };
-  $("#vSmall").onclick = () => { state.venues = [...new Set(state.data.events.map((e) => e.venue))].filter((v) => v && !ARENA_RE.test(v)); renderVenues(); renderFilterSummary(); renderResults(); writeHash(); };
+  $("#vSmall").onclick = () => { state.venues = [...new Set(state.data.events.map((e) => e.venue))].filter((v) => v && !isBigRoom(v)); renderVenues(); renderFilterSummary(); renderResults(); writeHash(); };
   $("#genres").addEventListener("click", (e) => {
     const b = e.target.closest(".chip"); if (!b) return;
     const g = b.dataset.g; const i = state.genres.indexOf(g);
