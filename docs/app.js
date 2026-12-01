@@ -1,5 +1,6 @@
 /* GigAmp front end. Static: reads data/*.json produced by the daily GitHub Action.
-   No sign-in of any kind. For You is built from what the visitor does in this
+   Nothing needs a sign-in. An optional one (Supabase magic link, off unless configured)
+   copies stars and For You to an account. For You is built from what the visitor does in this
    browser (stars, plays, ticket links, opened bills) and from nothing they are asked.
    For You RANKS the event list; it never removes anything from All Gigs. */
 (() => {
@@ -93,17 +94,21 @@
     if (signals.some((s) => s.t === type && s.a === key && Math.abs(at - s.at) < DAY_MS
       && (type === "play" || type === "expand" || s.s === sk))) return false;
     const bill = collapseSameSpotify(e.artists || []).map(artistKey).filter((k) => k !== key).slice(0, 6);
-    signals.push({ t: type, a: key, n: a.name, s: sk, c: state.city, v: venueKey(e), vn: e.venue || "",
-      g: artistGenres(a).slice(0, 4), r: tierOf(a), b: bill, at });
+    const sig = { t: type, a: key, n: a.name, s: sk, c: state.city, v: venueKey(e), vn: e.venue || "",
+      g: artistGenres(a).slice(0, 4), r: tierOf(a), b: bill, at };
+    signals.push(sig);
     if (signals.length > FY.maxSignals) signals = signals.slice(-FY.maxSignals);
     store.set(SIGNALS_KEY, signals);
     recomputeProfile();
+    cloudSignal(sig);
     return true;
   }
   function dropSignals(match) {
+    const removed = signals.filter(match);
     signals = signals.filter((s) => !match(s));
     store.set(SIGNALS_KEY, signals);
     recomputeProfile();
+    cloudForget(removed, !signals.length);
   }
 
   /** Everything For You knows, rebuilt from the raw log every time so that changing a
@@ -945,6 +950,12 @@
     const e = state.showByKey.get(k);
     if (on && e && leadOf(e)) logSignal("star", e, leadOf(e));
     if (!on) dropSignals((s) => s.t === "star" && s.s === k);
+    cloudStar(k, on, e);
+    // Said once, and only after they have starred something: never a gate, never a popup.
+    if (on && cloud.on && !signedIn() && !store.get("gigamp:nudged", false)) {
+      store.set("gigamp:nudged", true);
+      status(`Saved in this browser. <button class="linkish" id="nudge">Sign in</button> if you want your stars on every device.`);
+    }
   }
   function delegate(root) {
     root.addEventListener("click", (e) => {
@@ -1073,12 +1084,253 @@
   const timeOf = (start) => { const m = /T(\d{2}):(\d{2})/.exec(start || ""); if (!m) return ""; const h = +m[1]; return ` · ${((h + 11) % 12) + 1}:${m[2]} ${h < 12 ? "am" : "pm"}`; };
   function status(msg, err) { const el = $("#status"); el.innerHTML = msg; el.className = "status" + (err ? " err" : ""); }
 
+
+  /* ===================================================================== */
+  /* Optional sign-in (Supabase, email magic link)                           */
+  /* ===================================================================== */
+  /* Nobody needs an account to see gigs or play tracks, and nothing on the page asks
+     for one. Signing in does exactly one thing: it copies the visitor's stars and
+     their For You signal log to their account so both follow them between devices.
+     With supabaseUrl / supabaseKey blank in config.js none of this exists: no button,
+     no requests.
+     Plain fetch against Supabase's auth and REST endpoints, no SDK: the surface is
+     five calls, and the magic link comes back in the URL hash, which this page also
+     uses for its own state, so the hand-off has to be ours anyway. */
+  const SB = { url: String(CFG.supabaseUrl || "").replace(/\/+$/, ""), key: String(CFG.supabaseKey || "") };
+  const SESSION_KEY = "gigamp:session", SIGNUP_KEY = "gigamp:signup";
+  const cloud = { on: !!(SB.url && SB.key), session: null, profile: null, sent: null, error: null, confirmDelete: false, refreshing: null };
+
+  function setSession(sess) {
+    cloud.session = sess;
+    if (sess) store.set(SESSION_KEY, sess); else { try { localStorage.removeItem(SESSION_KEY); } catch {} cloud.profile = null; }
+  }
+  async function freshToken() {
+    const sess = cloud.session;
+    if (!sess) return SB.key;
+    if (sess.expires_at - Date.now() / 1000 > 90) return sess.access_token;
+    // One refresh at a time: Supabase rotates the refresh token, so two would race.
+    cloud.refreshing = cloud.refreshing || (async () => {
+      try {
+        const r = await sbFetch("/auth/v1/token?grant_type=refresh_token", { method: "POST", anon: true, body: { refresh_token: sess.refresh_token } });
+        setSession({ ...sess, access_token: r.access_token, refresh_token: r.refresh_token,
+          expires_at: r.expires_at || Math.floor(Date.now() / 1000) + (r.expires_in || 3600) });
+      } catch (e) { if (e.status >= 400 && e.status < 500) setSession(null); throw e; }
+      finally { cloud.refreshing = null; }
+    })();
+    await cloud.refreshing;
+    return cloud.session.access_token;
+  }
+  async function sbFetch(path, { method = "GET", body, anon = false, prefer } = {}) {
+    const headers = { apikey: SB.key, "Content-Type": "application/json", Authorization: `Bearer ${anon ? SB.key : await freshToken()}` };
+    if (prefer) headers.Prefer = prefer;
+    const r = await fetch(SB.url + path, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) });
+    const text = await r.text();
+    let data = null; try { data = text ? JSON.parse(text) : null; } catch {}
+    if (!r.ok) { const err = new Error(data?.msg || data?.message || data?.error_description || `HTTP ${r.status}`); err.status = r.status; throw err; }
+    return data;
+  }
+  const q = encodeURIComponent;
+
+  /** The magic link lands back here with the session in the URL hash. Take it, then
+      clear the hash so boot restores the city and filters the visitor had. Runs first. */
+  function captureAuthCallback() {
+    if (!cloud.on) return;
+    cloud.session = store.get(SESSION_KEY, null);
+    const h = new URLSearchParams(location.hash.replace(/^#/, ""));
+    if (!h.get("access_token") && !h.get("error_description")) return;
+    if (h.get("access_token")) {
+      setSession({ access_token: h.get("access_token"), refresh_token: h.get("refresh_token"), user: null,
+        expires_at: +h.get("expires_at") || Math.floor(Date.now() / 1000) + (+h.get("expires_in") || 3600) });
+      cloud.justSignedIn = true;
+    } else cloud.error = "That sign-in link has expired or was already used. Ask for a new one.";
+    history.replaceState(null, "", location.pathname + location.search);
+  }
+  async function requestLink(email, city, optIn) {
+    // Remembered here for when the link is opened in this browser, and sent as metadata
+    // for when it is opened in another one.
+    store.set(SIGNUP_KEY, { city, optIn });
+    await sbFetch(`/auth/v1/otp?redirect_to=${q(location.origin + location.pathname)}`, { method: "POST", anon: true,
+      body: { email, create_user: true, data: { city, updates_opt_in: !!optIn } } });
+    cloud.sent = email;
+  }
+
+  const signalToRow = (s, uid) => ({ user_id: uid, type: s.t, artist_id: s.a, show_id: s.s || "", at: new Date(s.at).toISOString(),
+    artist_name: s.n || null, city: s.c || null, venue_id: s.v || null, venue_name: s.vn || null, genres: s.g || [], tier: s.r || 0, bill: s.b || [] });
+  const rowToSignal = (r) => ({ t: r.type, a: r.artist_id, n: r.artist_name || "", s: r.show_id || "", c: r.city || "", v: r.venue_id || "",
+    vn: r.venue_name || "", g: r.genres || [], r: r.tier || 0, b: r.bill || [], at: Date.parse(r.at) });
+  const sigKey = (s) => `${s.t}|${s.a}|${s.s}|${s.at}`;
+  const upsert = (table, rows, conflict) => rows.length
+    ? sbFetch(`/rest/v1/${table}?on_conflict=${conflict}`, { method: "POST", body: rows, prefer: "resolution=merge-duplicates,return=minimal" }) : null;
+
+  /** First sign-in on a device, and every load after: make the account and this browser
+      agree. Stars and signals are unioned in both directions; nothing is ever dropped. */
+  async function syncAccount() {
+    const uid = cloud.session.user.id;
+    const rows = await sbFetch(`/rest/v1/profiles?select=*&id=eq.${uid}`);
+    if (rows.length) cloud.profile = rows[0];
+    else {
+      const signup = store.get(SIGNUP_KEY, null), meta = cloud.session.user.meta || {};
+      const optIn = !!(signup ? signup.optIn : meta.updates_opt_in);
+      cloud.profile = { id: uid, email: cloud.session.user.email, city: signup?.city || meta.city || state.city,
+        updates_opt_in: optIn, opted_in_at: optIn ? new Date().toISOString() : null, anon_id: anonId() };
+      await upsert("profiles", [cloud.profile], "id");
+    }
+    try { localStorage.removeItem(SIGNUP_KEY); } catch {}
+
+    const remote = await sbFetch(`/rest/v1/saved_shows?select=show_id&user_id=eq.${uid}`);
+    const there = new Set(remote.map((r) => r.show_id));
+    await upsert("saved_shows", [...saved].filter((k) => !there.has(k)).map((k) => ({ user_id: uid, show_id: k, city: state.showByKey.has(k) ? state.city : null })), "user_id,show_id");
+    await upsert("saved_artists", [...saved].map((k) => state.showByKey.get(k)).filter(Boolean).map(leadOf).filter(Boolean)
+      .map((a) => ({ user_id: uid, artist_id: artistKey(a), name: a.name })).filter((r, i, all) => all.findIndex((x) => x.artist_id === r.artist_id) === i), "user_id,artist_id");
+    let changed = false;
+    for (const id of there) if (!saved.has(id)) { saved.add(id); changed = true; }
+    if (changed) store.set("gigamp:saved", [...saved]);
+
+    const ev = (await sbFetch(`/rest/v1/events?select=*&user_id=eq.${uid}&order=at.desc&limit=${FY.maxSignals}`)).map(rowToSignal);
+    const mine = new Set(signals.map(sigKey)), theirs = new Set(ev.map(sigKey));
+    await upsert("events", signals.filter((s) => !theirs.has(sigKey(s))).map((s) => signalToRow(s, uid)), "user_id,type,artist_id,show_id,at");
+    const fresh = ev.filter((s) => !mine.has(sigKey(s)));
+    if (fresh.length) {
+      signals = [...signals, ...fresh].sort((a, b) => a.at - b.at).slice(-FY.maxSignals);
+      store.set(SIGNALS_KEY, signals); recomputeProfile(); changed = true;
+    }
+    if (changed) { renderForYou(); renderResults(); }
+  }
+  // Live copies of what the visitor does. Never awaited: a slow or failed write must
+  // not hold up the page, and the next load's sync puts right anything that was missed.
+  const signedIn = () => cloud.on && !!cloud.session?.user;
+  const quietly = (pr) => { if (pr) pr.catch((e) => console.warn("GigAmp account sync:", e.message)); };
+  function cloudSignal(s) { if (signedIn()) quietly(upsert("events", [signalToRow(s, cloud.session.user.id)], "user_id,type,artist_id,show_id,at")); }
+  function cloudForget(removed, all) {
+    if (!signedIn() || !removed.length) return;
+    const uid = cloud.session.user.id;
+    if (all) return quietly(sbFetch(`/rest/v1/events?user_id=eq.${uid}`, { method: "DELETE" }));
+    for (const s of removed) quietly(sbFetch(`/rest/v1/events?user_id=eq.${uid}&type=eq.${s.t}&artist_id=eq.${q(s.a)}&show_id=eq.${q(s.s || "")}&at=eq.${q(new Date(s.at).toISOString())}`, { method: "DELETE" }));
+  }
+  function cloudStar(k, on, e) {
+    if (!signedIn()) return;
+    const uid = cloud.session.user.id, lead = e && leadOf(e);
+    if (!on) return quietly(sbFetch(`/rest/v1/saved_shows?user_id=eq.${uid}&show_id=eq.${q(k)}`, { method: "DELETE" }));
+    quietly(upsert("saved_shows", [{ user_id: uid, show_id: k, city: state.city }], "user_id,show_id"));
+    if (lead) quietly(upsert("saved_artists", [{ user_id: uid, artist_id: artistKey(lead), name: lead.name }], "user_id,artist_id"));
+  }
+  async function saveProfile(patch) {
+    Object.assign(cloud.profile, patch);
+    await sbFetch(`/rest/v1/profiles?id=eq.${cloud.session.user.id}`, { method: "PATCH", body: patch, prefer: "return=minimal" });
+  }
+  async function signOut() {
+    try { await sbFetch("/auth/v1/logout", { method: "POST" }); } catch {}
+    setSession(null);
+  }
+  async function deleteAccount() {
+    await sbFetch("/rest/v1/rpc/delete_my_account", { method: "POST", body: {} });
+    setSession(null);
+  }
+
+  /** After the listings are up. Signing in must never delay a gig appearing. */
+  async function startCloud() {
+    if (!cloud.on) return;
+    renderAccount();
+    if (cloud.error) status(esc(cloud.error), true);
+    if (!cloud.session) return;
+    try {
+      const u = await sbFetch("/auth/v1/user");
+      setSession({ ...cloud.session, user: { id: u.id, email: u.email, meta: u.user_metadata || {} } });
+      await syncAccount();
+      if (cloud.justSignedIn) status("You're signed in. Your stars and For You now follow you to any device you sign in on.");
+    } catch (e) {
+      if (e.status === 401 || e.status === 403) setSession(null);
+      else console.warn("GigAmp account sync:", e.message);
+    }
+    renderAccount();
+  }
+
+  /* The sign-in page: a full-height sheet over the listings. Asks for an email and a
+     home city and nothing else; the one checkbox is off until someone ticks it. */
+  const MARK_SVG = () => document.querySelector(".brand .mark")?.innerHTML || "";
+  function renderAccount() {
+    if (!cloud.on) return;
+    let slot = $("#auth");
+    if (!slot) {
+      slot = document.createElement("div"); slot.id = "auth"; slot.className = "auth";
+      slot.innerHTML = `<button class="btn ghost" id="accountBtn"></button>`;
+      document.querySelector("header").appendChild(slot);
+      const dlg = document.createElement("dialog"); dlg.id = "account"; dlg.className = "sheet";
+      dlg.setAttribute("aria-labelledby", "sheetTitle");
+      document.body.appendChild(dlg);
+      $("#accountBtn").onclick = openAccount;
+      dlg.addEventListener("click", (ev) => { if (ev.target === dlg) dlg.close(); });
+      dlg.addEventListener("close", () => { cloud.confirmDelete = false; cloud.sent = null; });
+    }
+    const user = cloud.session?.user;
+    $("#accountBtn").textContent = user ? "Account" : "Sign in";
+    $("#accountBtn").title = user ? user.email : "Optional: keeps your stars on every device";
+    const cities = state.index?.cities || [];
+    const cityOpts = (cur) => cities.map((c) => `<option value="${esc(c.slug)}"${c.slug === cur ? " selected" : ""}>${esc(c.name.split(",")[0])}</option>`).join("");
+    const privacy = `<p class="fine"><b>What is stored:</b> your email, your home city, the shows you star, and what you play, open or go for tickets to on GigAmp, which is what For You is built from. Nothing else. It is never sold or shared, and you are only emailed about GigAmp if you tick the box. Delete your account and all of it from this panel at any time.</p>`;
+    const head = `<button class="sheetClose" id="sheetClose" aria-label="Close">×</button>
+      <div class="sheetBrand"><span class="mark">${MARK_SVG()}</span><span>GigAmp</span></div>`;
+    let body;
+    if (user && cloud.profile) {
+      body = `<h2 id="sheetTitle">You're signed in</h2>
+        <p class="lede">${esc(user.email)}</p>
+        <p class="note">${saved.size} starred show${saved.size === 1 ? "" : "s"} and ${signals.length} For You signal${signals.length === 1 ? "" : "s"} are saved to your account.</p>
+        <label class="field">Home city<select id="acCity">${cityOpts(cloud.profile.city)}</select></label>
+        <label class="check"><input type="checkbox" id="acOptIn"${cloud.profile.updates_opt_in ? " checked" : ""}><span>Email me now and then about GigAmp.</span></label>
+        <div class="sheetRow"><button class="btn" id="acSignOut">Sign out</button>
+          ${cloud.confirmDelete ? "" : `<button class="btn ghost danger" id="acDelete">Delete my account</button>`}</div>
+        ${cloud.confirmDelete ? `<div class="confirm"><p>This removes your account, your stars and your For You history from our database. It cannot be undone. Stars saved in this browser stay here.</p>
+          <div class="sheetRow"><button class="btn danger" id="acDeleteYes">Yes, delete everything</button><button class="btn ghost" id="acDeleteNo">Keep my account</button></div></div>` : ""}
+        <div class="sheetMsg" id="sheetMsg" role="status"></div>${privacy}`;
+    } else if (cloud.sent) {
+      body = `<h2 id="sheetTitle">Check your inbox</h2>
+        <p class="lede">We sent a sign-in link to <b>${esc(cloud.sent)}</b>. Open it on this device and you're in. No password.</p>
+        <p class="note">Nothing there after a minute? Check spam, or <button class="linkish" id="siAgain">try a different address</button>.</p>`;
+    } else {
+      body = `<form id="signinForm" novalidate>
+        <h2 id="sheetTitle">Keep your stars on every device</h2>
+        <p class="lede">You never need an account to see gigs or play tracks. Signing in only saves your starred shows and your For You picks, so they follow you from phone to laptop.</p>
+        <label class="field">Email<input type="email" id="siEmail" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
+        <label class="field">Home city<select id="siCity">${cityOpts(state.city)}</select></label>
+        <label class="check"><input type="checkbox" id="siOptIn"><span>Email me now and then about GigAmp. Optional, and off unless you tick it.</span></label>
+        <button class="btn primary wide" type="submit" id="siSend">Email me a sign-in link</button>
+        <div class="sheetMsg" id="sheetMsg" role="status"></div>${privacy}
+      </form>`;
+    }
+    const dlg = $("#account");
+    dlg.innerHTML = `<div class="sheetIn">${head}${body}</div>`;
+    const msg = (t, err) => { const m = $("#sheetMsg"); if (m) { m.textContent = t; m.className = "sheetMsg" + (err ? " err" : ""); } };
+    $("#sheetClose").onclick = () => dlg.close();
+    const form = $("#signinForm");
+    if (form) form.onsubmit = async (ev) => {
+      ev.preventDefault();
+      const email = $("#siEmail").value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return msg("That does not look like an email address.", true);
+      $("#siSend").disabled = true; msg("Sending…");
+      try { await requestLink(email, $("#siCity").value, $("#siOptIn").checked); renderAccount(); }
+      catch (e) { $("#siSend").disabled = false; msg(e.status === 429 ? "Too many sign-in emails just now. Try again in a few minutes." : `Could not send the link: ${e.message}`, true); }
+    };
+    if ($("#siAgain")) $("#siAgain").onclick = () => { cloud.sent = null; renderAccount(); };
+    if ($("#acCity")) $("#acCity").onchange = (ev) => saveProfile({ city: ev.target.value }).then(() => msg("Saved."), (e) => msg(e.message, true));
+    if ($("#acOptIn")) $("#acOptIn").onchange = (ev) => saveProfile({ updates_opt_in: ev.target.checked, opted_in_at: ev.target.checked ? new Date().toISOString() : null })
+      .then(() => msg(ev.target.checked ? "You'll hear from us now and then." : "No emails. Sign-in links only."), (e) => msg(e.message, true));
+    if ($("#acSignOut")) $("#acSignOut").onclick = async () => { await signOut(); dlg.close(); renderAccount(); status("Signed out. Your stars are still saved in this browser."); };
+    if ($("#acDelete")) $("#acDelete").onclick = () => { cloud.confirmDelete = true; renderAccount(); };
+    if ($("#acDeleteNo")) $("#acDeleteNo").onclick = () => { cloud.confirmDelete = false; renderAccount(); };
+    if ($("#acDeleteYes")) $("#acDeleteYes").onclick = async () => {
+      try { await deleteAccount(); cloud.confirmDelete = false; dlg.close(); renderAccount(); status("Your account and everything stored with it have been deleted."); }
+      catch (e) { msg(`Could not delete the account: ${e.message}`, true); }
+    };
+  }
+  function openAccount() { renderAccount(); const d = $("#account"); if (d && !d.open) d.showModal(); }
+
   // ---------- boot ----------
   (async () => {
     try {
       // Old Spotify callback links may still carry ?code= / ?error=; drop them.
       if (/[?&](code|error)=/.test(location.search)) history.replaceState(null, "", location.pathname + location.hash);
       anonId();
+      captureAuthCallback();                   // a returning magic link, before anything reads the hash
 
       if (!location.hash) { try { const s = localStorage.getItem("gigamp:sel"); if (s) history.replaceState(null, "", s); } catch {} }
       readHash();
@@ -1089,11 +1341,13 @@
       recomputeProfile();
       store.set(ROT_KEY, (store.get(ROT_KEY, 0) + 1) % 997);   // next visit leads with a different act
       renderAll();
+      startCloud();                            // not awaited: sign-in never holds up the listings
     } catch (e) { status(esc(e.message), true); console.error("GigAmp failed to start:", e); }
   })();
   window.addEventListener("error", (ev) => { const el = $("#status"); if (el && !el.textContent) { el.textContent = "Something broke on this page: " + (ev.message || "unknown error") + ". Try a hard refresh (Cmd+Shift+R)."; el.className = "status err"; } });
 
   // Exposed for the node test harness in tests/. No behaviour depends on it.
-  window.__gigamp = { FY, state, get signals() { return signals; }, get profile() { return profile; },
+  $("#status").addEventListener("click", (ev) => { if (ev.target.id === "nudge") openAccount(); });
+  window.__gigamp = { FY, state, cloud, get signals() { return signals; }, get profile() { return profile; },
     logSignal, dropSignals, recomputeProfile, artistScore, recommendCandidates, renderForYou };
 })();

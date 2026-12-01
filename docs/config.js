@@ -1,9 +1,16 @@
 // GigAmp site configuration. Safe to commit: nothing here is a secret.
-// There is no sign-in: For You is built in the visitor's browser from what they do.
+// Nothing here needs a sign-in. For You is built in the visitor's browser from what they do.
 window.GIGAMP_CONFIG = {
   defaultCity: "vancouver",
   playlistPrefix: "GigAmp",
   tracksPerArtist: 2,
+
+  // Optional sign-in (Supabase, email magic link). Leave both blank and the site has no
+  // sign-in at all: no button, no requests. Both values are public by design: the key is
+  // the project's anon / publishable key, and row level security does the protecting.
+  // Setup steps: supabase/README.md.
+  supabaseUrl: "",
+  supabaseKey: "",
 
   // For You is built from what a visitor does, never from anything they are asked.
   // It stays hidden until there are minSignals signals. A ticket click counts most,
