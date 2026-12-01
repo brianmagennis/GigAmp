@@ -52,7 +52,7 @@ const html = await page.content();
 const src = fs.readFileSync(path.join(DOCS, "app.js"), "utf8");
 ok(!/Log in with Spotify|Connect Spotify/i.test(html), "no sign-in button in the DOM");
 ok(!/accounts\.spotify\.com/.test(src), "no accounts.spotify.com in app.js");
-ok(!/code_challenge|code_verifier|refresh_token/.test(src), "PKCE code is gone");
+ok(!/code_challenge|code_verifier|spotify\.com\/api\/token/.test(src), "Spotify PKCE code is gone");
 ok(!/gigamp:tok/.test(src), "token storage is gone");
 ok(/open\.spotify\.com\/embed\/iframe-api/.test(src), "embed player kept (it never needed auth)");
 ok(await page.locator("#copyList").isVisible(), "Copy for Spotify replaces Create playlist");
@@ -579,6 +579,159 @@ console.log("\n7g. Three cities");
   ok((await far.pg.locator("#venues input:not(:checked)").evaluateAll((els) => els.map((i) => i.dataset.v))).join() === "OVO Hydro",
     "pasting a Glasgow link into the open tab switches to Glasgow, Hydro unticked");
   await far.c.close(); await c.close();
+}
+
+console.log("\n7h. Optional sign-in");
+{
+  // Supabase is not reachable from a test, so it is played by a small in-memory stand-in
+  // that speaks the same auth and REST endpoints. Row level security is NOT exercised
+  // here; that lives in supabase/schema.sql and is checked in the Supabase dashboard.
+  const SBURL = "https://gigamp-test.supabase.co";
+  const db = { profiles: [], saved_shows: [], saved_artists: [], events: [] };
+  const PK = { profiles: ["id"], saved_shows: ["user_id", "show_id"], saved_artists: ["user_id", "artist_id"], events: ["user_id", "type", "artist_id", "show_id", "at"] };
+  const calls = [];
+  const USER = { id: "11111111-2222-4333-8444-555555555555", email: "brian@example.com", user_metadata: {} };
+  let userExists = true, tokenSerial = 0;
+  const fake = async (route) => {
+    const req = route.request(), u = new URL(req.url()), method = req.method();
+    const body = req.postData() ? JSON.parse(req.postData()) : null;
+    const authed = /^Bearer AT/.test(req.headers().authorization || "");
+    calls.push({ method, path: u.pathname, q: u.search, body, authed, apikey: req.headers().apikey });
+    const json = (status, data) => route.fulfill({ status, contentType: "application/json", body: data === undefined ? "" : JSON.stringify(data),
+      headers: { "access-control-allow-origin": "*" } });
+    if (method === "OPTIONS") return route.fulfill({ status: 204, headers: { "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "*" } });
+    if (u.pathname === "/auth/v1/otp") return json(200, {});
+    if (u.pathname === "/auth/v1/token") return json(200, { access_token: "AT-refreshed-" + ++tokenSerial, refresh_token: "RT-" + tokenSerial, expires_in: 3600 });
+    if (u.pathname === "/auth/v1/logout") return json(204);
+    if (!authed || !userExists) return json(401, { msg: "invalid JWT" });
+    if (u.pathname === "/auth/v1/user") return json(200, USER);
+    if (u.pathname === "/rest/v1/rpc/delete_my_account") { for (const t of Object.keys(db)) db[t] = []; userExists = false; return json(204); }
+    const table = u.pathname.replace("/rest/v1/", "");
+    if (!db[table]) return json(404, { message: "no such table " + table });
+    const filters = [...u.searchParams].filter(([, v]) => v.startsWith("eq.")).map(([k, v]) => [k, v.slice(3)]);
+    const hit = (r) => filters.every(([k, v]) => String(r[k]) === v);
+    if (method === "GET") return json(200, db[table].filter(hit));
+    if (method === "POST") { for (const row of [].concat(body)) { const i = db[table].findIndex((r) => PK[table].every((k) => r[k] === row[k])); if (i >= 0) db[table][i] = { ...db[table][i], ...row }; else db[table].push(row); } return json(201); }
+    if (method === "PATCH") { db[table].filter(hit).forEach((r) => Object.assign(r, body)); return json(204); }
+    if (method === "DELETE") { db[table] = db[table].filter((r) => !hit(r)); return json(204); }
+    return json(405, {});
+  };
+  const device = async () => {
+    const c = await browser.newContext({ viewport: { width: 1280, height: 1000 } });
+    await c.route("**open.spotify.com/**", (r) => r.abort());
+    await c.route("**/config.js", async (r) => {
+      const real = fs.readFileSync(path.join(DOCS, "config.js"), "utf8");
+      r.fulfill({ contentType: "text/javascript", body: real.replace('supabaseUrl: ""', `supabaseUrl: "${SBURL}"`).replace('supabaseKey: ""', 'supabaseKey: "pk_test_public"') });
+    });
+    await c.route(SBURL + "/**", fake);
+    const pg = await c.newPage();
+    pg.on("pageerror", (e) => errors.push("sign-in: " + String(e)));
+    return { c, pg };
+  };
+  const ready = (pg) => pg.waitForFunction(() => document.querySelectorAll("#results .show").length > 0 && window.__gigamp, null, { timeout: 15000 });
+  const settle = (pg) => pg.waitForTimeout(350);
+  const LINK = "#access_token=AT-first&refresh_token=RT-0&expires_in=3600&token_type=bearer&type=magiclink";
+
+  ok(await page.locator("#auth, #account, #accountBtn").count() === 0 && !requested.some((u) => /supabase/.test(u)),
+    "with Supabase not configured there is no sign-in on the page and no request to it");
+
+  const one = await device();
+  await one.pg.goto(base + "#city=belfast", { waitUntil: "domcontentloaded" }); await ready(one.pg); await settle(one.pg);
+  ok(await one.pg.locator("#results .show").count() > 0 && !(await one.pg.locator("#account").evaluate((d) => d.open)), "configured: the gigs are there and nothing asks you to sign in");
+  ok((await one.pg.locator("#accountBtn").textContent()) === "Sign in" && calls.length === 0, "a quiet Sign in button, and no request to Supabase from a signed-out visitor");
+  await one.pg.locator("#results .show .play").first().click();
+  ok((await one.pg.evaluate(() => window.__gigamp.signals.length)) === 1 && calls.length === 0, "playing a track needs no account");
+  await one.pg.locator("#results .show [data-save]").nth(0).click();
+  ok(/Saved in this browser/.test(await one.pg.locator("#status").textContent()), "the first star mentions sign-in once, in the status line", await one.pg.locator("#status").textContent());
+  await one.pg.locator("#results .show [data-save]").nth(2).click();
+  ok((await one.pg.evaluate(() => JSON.parse(localStorage.getItem("gigamp:nudged")))) === true, "it is remembered as said");
+  await one.pg.locator("#results .show [data-ticket]").nth(4).evaluate((a) => { a.addEventListener("click", (e) => e.preventDefault()); a.click(); });
+
+  await one.pg.locator("#accountBtn").click();
+  const sheet = await one.pg.evaluate(() => {
+    const d = document.querySelector("#account"), btn = d.querySelector("#siSend"), cs = getComputedStyle(btn);
+    return { open: d.open, inputs: [...d.querySelectorAll("input, select")].map((i) => i.id), cities: [...d.querySelectorAll("#siCity option")].map((o) => o.textContent),
+      city: d.querySelector("#siCity").value, optIn: d.querySelector("#siOptIn").checked, bg: cs.backgroundColor, ink: cs.color, font: getComputedStyle(d).fontFamily,
+      privacy: d.querySelector(".fine").textContent, mark: !!d.querySelector(".sheetBrand svg"), ground: getComputedStyle(d).backgroundColor };
+  });
+  ok(sheet.open && sheet.inputs.join() === "siEmail,siCity,siOptIn", "the sign-in page asks for an email and a home city, plus one optional box", sheet.inputs.join(", "));
+  ok(sheet.cities.join() === "Vancouver,Belfast,Glasgow" && sheet.city === "belfast", "home city offers the three cities and starts on the one being viewed");
+  ok(sheet.optIn === false, "the email-updates box is not ticked for them");
+  ok(sheet.bg === "rgb(255, 124, 0)" && sheet.ink === "rgb(10, 10, 10)", "orange button, black text on it", `${sheet.bg} / ${sheet.ink}`);
+  ok(/Barlow/.test(sheet.font) && sheet.mark, "Barlow and the mark");
+  ok(/What is stored/.test(sheet.privacy) && /email/.test(sheet.privacy) && /home city/.test(sheet.privacy) && /Delete your account/.test(sheet.privacy), "a plain line says what is stored and that it can be deleted");
+  await one.pg.locator("#siEmail").fill("not-an-email"); await one.pg.locator("#siSend").click();
+  ok(/does not look like an email/.test(await one.pg.locator("#sheetMsg").textContent()) && calls.length === 0, "a bad address is caught before anything is sent");
+  await one.pg.locator("#siEmail").fill("brian@example.com"); await one.pg.locator("#siSend").click();
+  await one.pg.waitForFunction(() => /Check your inbox/.test(document.querySelector("#account").textContent));
+  const otp = calls.find((c) => c.path === "/auth/v1/otp");
+  ok(otp && otp.body.email === "brian@example.com" && otp.body.data.city === "belfast" && otp.body.data.updates_opt_in === false && otp.apikey === "pk_test_public",
+    "a magic link is requested for that address, with the public key only");
+  ok(otp && decodeURIComponent(otp.q).includes("redirect_to=" + base), "and it will come back to this page", otp && decodeURIComponent(otp.q));
+
+  // The link in the email.
+  await one.pg.goto("about:blank"); await one.pg.goto(base + LINK, { waitUntil: "domcontentloaded" }); await ready(one.pg);
+  await one.pg.waitForFunction(() => document.querySelector("#accountBtn")?.textContent === "Account", null, { timeout: 15000 });
+  const after = await one.pg.evaluate(() => ({ hash: location.hash, city: window.__gigamp.state.city, status: document.querySelector("#status").textContent,
+    anon: JSON.parse(localStorage.getItem("gigamp:anon")), saved: JSON.parse(localStorage.getItem("gigamp:saved")), sigs: window.__gigamp.signals.length }));
+  ok(after.hash === "#city=belfast" && after.city === "belfast" && !/access_token/.test(after.hash), "the link signs them in and puts them back on the city they were viewing", after.hash);
+  ok(/You're signed in/.test(after.status), "and says so", after.status);
+  ok(db.profiles.length === 1 && db.profiles[0].email === "brian@example.com" && db.profiles[0].city === "belfast" && db.profiles[0].updates_opt_in === false
+    && db.profiles[0].opted_in_at === null && db.profiles[0].anon_id === after.anon, "a profile is created: email, home city, no opt-in, keyed to gigamp:anon");
+  ok(db.saved_shows.length === 2 && after.saved.every((k) => db.saved_shows.some((r) => r.show_id === k && r.user_id === USER.id)), "the two anonymous stars are merged into the account");
+  ok(db.saved_artists.length === 2 && db.saved_artists.every((r) => r.artist_id && r.name), "with their headliners as saved artists", db.saved_artists.map((r) => r.name).join(", "));
+  ok(db.events.length === after.sigs && db.events.length === 4 && ["play", "star", "ticket"].every((t) => db.events.some((r) => r.type === t))
+    && db.events.every((r) => r.user_id === USER.id && !isNaN(Date.parse(r.at)) && Array.isArray(r.genres)), "and so is the For You signal log", `${db.events.length} events`);
+  ok(calls.filter((c) => c.path.startsWith("/rest/")).every((c) => c.authed), "every data request carries the visitor's own token");
+
+  // A second device: nothing local, same account.
+  const two = await device();
+  await two.pg.goto(base + LINK.replace("AT-first", "AT-second"), { waitUntil: "domcontentloaded" }); await ready(two.pg);
+  await two.pg.waitForFunction(() => document.querySelector("#accountBtn")?.textContent === "Account" && window.__gigamp.signals.length === 4, null, { timeout: 15000 });
+  const d2 = await two.pg.evaluate(() => ({ saved: JSON.parse(localStorage.getItem("gigamp:saved")), sigs: window.__gigamp.signals.map((s) => s.t).sort().join(),
+    fy: !document.querySelector("#personalModule").hidden, city: window.__gigamp.state.city }));
+  ok(d2.saved.length === 2 && d2.saved.every((k) => db.saved_shows.some((r) => r.show_id === k)), "on a second device the stars arrive from the account");
+  ok(d2.sigs === "play,star,star,ticket" && db.events.length === 4, "and so do the signals, without duplicating any", d2.sigs);
+  await two.pg.goto(base + "#city=belfast", { waitUntil: "domcontentloaded" }); await ready(two.pg); await settle(two.pg);
+  ok(await two.pg.locator("#results .show .star.on").count() === 2, "the starred shows are lit");
+  ok(await two.pg.locator("#personalModule").isVisible() && await two.pg.locator("#forYou .rail").count() > 0, "and For You is there on a device that has never been used");
+
+  const star3 = two.pg.locator("#results .show [data-save]:not(.on)").first();
+  const k3 = await star3.getAttribute("data-save");
+  await star3.click(); await settle(two.pg);
+  ok(db.saved_shows.some((r) => r.show_id === k3) && db.events.some((r) => r.type === "star" && r.show_id === k3), "starring while signed in is written to the account straight away");
+  await two.pg.locator(`#results .show [data-save="${k3}"]`).click(); await settle(two.pg);
+  ok(!db.saved_shows.some((r) => r.show_id === k3) && !db.events.some((r) => r.type === "star" && r.show_id === k3), "and un-starring removes it there too");
+  ok(!/Sign in/.test(await two.pg.locator("#status").textContent()), "a signed-in visitor is never nudged to sign in");
+
+  // Tokens expire after an hour.
+  await two.pg.evaluate(() => { const s = JSON.parse(localStorage.getItem("gigamp:session")); s.expires_at = Math.floor(Date.now() / 1000) - 10; localStorage.setItem("gigamp:session", JSON.stringify(s)); });
+  await two.pg.reload({ waitUntil: "domcontentloaded" }); await ready(two.pg);
+  await two.pg.waitForFunction(() => document.querySelector("#accountBtn")?.textContent === "Account" && window.__gigamp.cloud.profile, null, { timeout: 15000 });
+  ok(calls.some((c) => c.path === "/auth/v1/token" && c.body.refresh_token === "RT-0") && /AT-refreshed/.test(await two.pg.evaluate(() => JSON.parse(localStorage.getItem("gigamp:session")).access_token)),
+    "an expired session is refreshed quietly on the next visit");
+
+  await two.pg.locator("#accountBtn").click();
+  ok(/brian@example\.com/.test(await two.pg.locator("#account").textContent()) && await two.pg.locator("#acSignOut").isVisible(), "the account panel shows who is signed in");
+  await two.pg.locator("#acOptIn").check(); await settle(two.pg);
+  ok(db.profiles[0].updates_opt_in === true && !isNaN(Date.parse(db.profiles[0].opted_in_at)), "ticking the box records the consent and when it was given", db.profiles[0].opted_in_at);
+  await two.pg.locator("#acCity").selectOption("glasgow"); await settle(two.pg);
+  ok(db.profiles[0].city === "glasgow", "home city can be changed");
+  await two.pg.locator("#acDelete").click();
+  ok(db.profiles.length === 1 && /cannot be undone/.test(await two.pg.locator("#account .confirm").textContent()), "Delete my account asks once more before doing anything");
+  await two.pg.locator("#acDeleteYes").click();
+  await two.pg.waitForFunction(() => document.querySelector("#accountBtn")?.textContent === "Sign in", null, { timeout: 15000 });
+  const gone = await two.pg.evaluate(() => ({ session: localStorage.getItem("gigamp:session"), saved: JSON.parse(localStorage.getItem("gigamp:saved")).length, status: document.querySelector("#status").textContent }));
+  ok(calls.some((c) => c.path === "/rest/v1/rpc/delete_my_account" && c.authed) && Object.values(db).every((t) => t.length === 0), "confirming deletes the account and every row stored with it");
+  ok(gone.session === null && gone.saved === 2 && /deleted/.test(gone.status), "they are signed out, told so, and the stars in this browser stay", gone.status);
+
+  // A link that has expired or been used.
+  const three = await device();
+  await three.pg.goto(base + "#error=access_denied&error_code=otp_expired&error_description=Email+link+is+invalid+or+has+expired", { waitUntil: "domcontentloaded" });
+  await ready(three.pg); await settle(three.pg);
+  ok(/expired or was already used/.test(await three.pg.locator("#status").textContent()) && (await three.pg.locator("#accountBtn").textContent()) === "Sign in"
+    && await three.pg.locator("#results .show").count() > 0, "a dead link says so and leaves the listings working");
+  await one.c.close(); await two.c.close(); await three.c.close();
 }
 
 console.log("\n8. Fresh visitor");

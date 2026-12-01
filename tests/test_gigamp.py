@@ -225,3 +225,16 @@ def test_unlooked_up_acts_keep_their_show():
     assert arts[0]["pending"] and arts[0]["tracks"] == [] and not arts[1].get("pending")
     assert out["unmatched"][0]["artist"] == "Looked Up No Match"           # looked up and unmatched is still left out
     assert out["sources"] == ["skiddle"] and "SSE Arena" in out["big_venues"] and out["timezone"] == "Europe/London"
+
+
+def test_supabase_schema_and_keepalive():
+    from keepalive import read_config
+    assert read_config('supabaseUrl: "https://abc.supabase.co/",\n  supabaseKey: "pk_123",') == ("https://abc.supabase.co", "pk_123")
+    assert read_config((ROOT / "docs" / "config.js").read_text()) == ("", "")      # shipped blank: sign-in is off until set up
+    sql = (ROOT / "supabase" / "schema.sql").read_text().lower()
+    for table in ("profiles", "saved_shows", "saved_artists", "events"):
+        assert f"create table if not exists public.{table}" in sql
+        assert f"alter table public.{table}" in sql and "enable row level security" in sql
+        assert f"on public.{table} for all to authenticated" in sql                # owner-only policy on every table
+    assert sql.count("on delete cascade") >= 4 and "delete_my_account" in sql
+    assert "to anon" not in sql.replace("select to anon, authenticated using (true)", "").replace("grant select on public.keepalive to anon", "").replace("grant usage on schema public to anon", "")

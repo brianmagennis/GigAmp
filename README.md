@@ -11,6 +11,7 @@ Belfast and Glasgow.
                            (Belfast, Glasgow), inside the city's radius -> docs/data/raw/<city>.json
     scraper/enrich.py      match acts on Spotify, rank songs by Last.fm -> docs/data/<city>.json
     scraper/healthcheck.py fails the run when a source has gone stale -> GitHub emails the owner
+    scraper/keepalive.py   reads one row so the free Supabase project is never paused
     docs/                  the site: static, served by GitHub Pages from /docs
     .github/workflows/refresh.yml   runs the three scripts daily and commits docs/data
 
@@ -30,13 +31,20 @@ the last error, plus how many Spotify calls each of the last 14 runs made.
 - **For You** ranks, never filters. It is built only from what a visitor does in their
   browser: opening a ticket link, starring a show, playing a track, opening a bill
   (weighted in that order, recent actions counting for more). It does not exist until
-  there are three such signals. Nothing is asked and there is no sign-in.
+  there are three such signals. Nothing is asked.
 - One card design everywhere; no act appears twice across the For You rails.
 
 Settings are in `docs/config.js`; the genre vocabulary shared by pipeline and site is
 `docs/genres.json`. `scraper/cities.json` holds each city's centre and radius, timezone,
 sources, venue aliases, `venue_denylist` (rooms never listed) and `big_venues` (rooms
 unticked by default, alongside anything named arena or stadium).
+
+## Sign-in (optional)
+
+Nobody needs an account to see gigs or play tracks. Signing in (Supabase, email magic
+link) only copies stars and the For You log to an account so they follow someone between
+devices. It is off until `supabaseUrl` and `supabaseKey` are set in `docs/config.js`.
+Tables and policies are in `supabase/schema.sql`; setup steps in `supabase/README.md`.
 
 ## Working on it
 
