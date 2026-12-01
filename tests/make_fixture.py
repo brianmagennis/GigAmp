@@ -93,35 +93,6 @@ ACTS = [
     ("Latin Quarter Collective", ["latin", "jazz"], 1, 1_700),
 ]
 
-# Well-known acts that are NOT playing locally. The taste game must be able to use
-# these; the For You rails must never show them, because they have no gig.
-SEED_ONLY = [
-    ("Radiohead", ["alternative", "experimental", "rock"], 4, 6_900_000),
-    ("Taylor Swift", ["pop", "country"], 4, 8_200_000),
-    ("Nine Inch Nails", ["industrial", "metal", "electronic"], 4, 3_300_000),
-    ("Aphex Twin", ["electronic", "ambient", "experimental"], 4, 2_500_000),
-    ("Burial", ["bass / dnb", "electronic", "ambient"], 3, 1_100_000),
-    ("Joy Division", ["post-punk"], 4, 3_800_000),
-    ("My Bloody Valentine", ["shoegaze", "noise"], 4, 1_900_000),
-    ("Nas", ["hip hop"], 4, 2_700_000),
-    ("Erykah Badu", ["r&b", "soul", "jazz"], 4, 2_000_000),
-    ("Daft Punk", ["house", "electronic", "disco"], 4, 5_400_000),
-    ("Johnny Cash", ["country", "americana", "folk"], 4, 3_100_000),
-    ("Miles Davis", ["jazz"], 4, 2_300_000),
-    ("Black Sabbath", ["metal", "rock"], 4, 3_600_000),
-    ("Bad Brains", ["hardcore", "punk", "reggae / dub"], 3, 700_000),
-    ("Cocteau Twins", ["dream pop", "shoegaze"], 3, 1_500_000),
-    ("Bicep", ["house", "techno", "electronic"], 3, 900_000),
-    ("Kraftwerk", ["electronic", "synth-pop", "experimental"], 4, 2_200_000),
-    ("Bob Marley", ["reggae / dub", "soul"], 4, 4_100_000),
-    ("Sufjan Stevens", ["folk", "indie", "singer-songwriter"], 4, 2_400_000),
-    ("Mount Kimbie", ["electronic", "post-punk", "ambient"], 3, 600_000),
-    ("Buena Vista Social Club", ["latin", "world", "jazz"], 3, 800_000),
-    ("Slint", ["post-rock", "experimental"], 2, 400_000),
-    ("Grimes", ["synth-pop", "electronic", "pop"], 4, 2_100_000),
-    ("Anderson .Paak", ["r&b", "funk", "hip hop"], 4, 2_000_000),
-    ("Bruce Springsteen", ["rock", "americana"], 4, 3_900_000),
-]
 
 VENUES = [
     ("commodore-ballroom", "Commodore Ballroom", "songkick"),
@@ -190,24 +161,10 @@ def main():
         {"slug": "victoria", "name": "Victoria, BC"},
     ]}))
 
-    # The taste-game seed pool: every reasonably known local act plus acts with no
-    # local gig at all, which is the whole point of seed-artists.json.
-    seeds = []
-    for name, genres, tier, listeners in [a for a in ACTS if a[2] >= 3] + SEED_ONLY:
-        seeds.append({
-            "name": name,
-            "spotify_id": f"sp{abs(hash(name)) % 10**20:020d}"[:22],
-            "url": f"https://open.spotify.com/artist/{abs(hash(name)) % 10**20:020d}",
-            "image": "",
-            "genres_canon": genres,
-            "reach": {"listeners": listeners, "tier": tier},
-            "tracks": [track(0, 0, name)],
-        })
-    (ROOT / "docs" / "seed-artists.json").write_text(json.dumps({
-        "generated_at": f"{today.isoformat()}T09:00:00Z", "market": "CA",
-        "count": len(seeds), "stopped_reason": None, "artists": seeds}))
-    print(f"wrote {len(events)} events, {len(ACTS)} acts, {len(seeds)} seed artists "
-          f"({len(SEED_ONLY)} with no local gig) -> {out}", file=sys.stderr)
+    stale = ROOT / "docs" / "seed-artists.json"      # the comparison game's pool, removed Dec 2026
+    if stale.exists():
+        stale.unlink()
+    print(f"wrote {len(events)} events, {len(ACTS)} acts -> {out}", file=sys.stderr)
 
 if __name__ == "__main__":
     main()
