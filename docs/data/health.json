@@ -1,0 +1,58 @@
+{
+ "cities": {
+  "vancouver": {
+   "sources": {
+    "songkick": {
+     "first_seen": "2026-12-02T12:32:24+00:00",
+     "ok": false,
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/27398-canada-vancouver?page=2",
+     "checked_at": "2026-12-02T12:32:24+00:00",
+     "last_ok": "2026-12-01T04:48:41+00:00"
+    }
+   }
+  },
+  "belfast": {
+   "sources": {
+    "songkick": {
+     "first_seen": "2026-12-02T12:32:24+00:00",
+     "ok": false,
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24523-uk-belfast?page=2",
+     "checked_at": "2026-12-02T12:32:24+00:00"
+    }
+   }
+  },
+  "glasgow": {
+   "sources": {
+    "songkick": {
+     "first_seen": "2026-12-02T12:32:24+00:00",
+     "ok": true,
+     "events": 250,
+     "error": null,
+     "checked_at": "2026-12-02T12:32:24+00:00",
+     "last_ok": "2026-12-02T12:32:24+00:00"
+    },
+    "skiddle": {
+     "first_seen": "2026-12-02T12:32:24+00:00",
+     "ok": false,
+     "events": 0,
+     "error": "SkiddleUnavailable: SKIDDLE_API_KEY is not set (add it as a GitHub Actions secret)",
+     "checked_at": "2026-12-02T12:32:24+00:00"
+    }
+   }
+  }
+ },
+ "checked_at": "2026-12-02T12:32:24+00:00",
+ "spotify": {
+  "at": "2026-12-02T12:32:36+00:00",
+  "calls": 300,
+  "lastfm_calls": 445,
+  "quota_hit": true,
+  "recent": [
+   {
+    "at": "2026-12-02T12:32:36+00:00",
+    "calls": 300,
+    "quota_hit": true
+   }
+  ]
+ }
+}
