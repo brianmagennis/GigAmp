@@ -4,10 +4,19 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": false,
-     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/27398-canada-vancouver?page=2",
-     "checked_at": "2026-12-02T12:32:24+00:00",
-     "last_ok": "2026-12-01T04:48:41+00:00"
+     "ok": true,
+     "error": null,
+     "checked_at": "2026-12-03T16:42:52+00:00",
+     "last_ok": "2026-12-03T16:42:52+00:00",
+     "events": 150
+    },
+    "do604": {
+     "first_seen": "2026-12-03T16:42:52+00:00",
+     "ok": true,
+     "events": 156,
+     "error": null,
+     "checked_at": "2026-12-03T16:42:52+00:00",
+     "last_ok": "2026-12-03T16:42:52+00:00"
     }
    }
   },
@@ -16,8 +25,8 @@
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
      "ok": false,
-     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24523-uk-belfast?page=2",
-     "checked_at": "2026-12-02T12:32:24+00:00"
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24523-uk-belfast",
+     "checked_at": "2026-12-03T16:42:52+00:00"
     }
    }
   },
@@ -25,10 +34,10 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": true,
+     "ok": false,
      "events": 250,
-     "error": null,
-     "checked_at": "2026-12-02T12:32:24+00:00",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24473-uk-glasgow",
+     "checked_at": "2026-12-03T16:42:52+00:00",
      "last_ok": "2026-12-02T12:32:24+00:00"
     },
     "skiddle": {
@@ -41,17 +50,22 @@
    }
   }
  },
- "checked_at": "2026-12-02T12:32:24+00:00",
+ "checked_at": "2026-12-03T16:42:52+00:00",
  "spotify": {
-  "at": "2026-12-02T12:32:36+00:00",
-  "calls": 300,
-  "lastfm_calls": 445,
-  "quota_hit": true,
+  "at": "2026-12-03T16:44:28+00:00",
+  "calls": 68,
+  "lastfm_calls": 279,
+  "quota_hit": false,
   "recent": [
    {
     "at": "2026-12-02T12:32:36+00:00",
     "calls": 300,
     "quota_hit": true
+   },
+   {
+    "at": "2026-12-03T16:44:28+00:00",
+    "calls": 68,
+    "quota_hit": false
    }
   ]
  }

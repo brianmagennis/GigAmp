@@ -2,83 +2,39 @@
  "city": "vancouver",
  "city_name": "Vancouver, BC",
  "source": "https://www.songkick.com/metro-areas/27398-canada-vancouver",
- "scraped_at": "2026-12-01T04:48:41+00:00",
+ "scraped_at": "2026-12-03T16:42:52+00:00",
  "horizon_days": 35,
  "pages_fetched": 3,
- "do604_events": 0,
- "merged_duplicates": 4,
+ "do604_events": 156,
+ "second_source_events": {
+  "do604": 156
+ },
+ "outside_radius": 0,
+ "sources": {
+  "songkick": {
+   "ok": true,
+   "events": 150,
+   "error": null
+  },
+  "do604": {
+   "ok": true,
+   "events": 156,
+   "error": null
+  }
+ },
+ "merged_duplicates": 28,
  "venues": {
-  "doug-mitchell-thunderbird-sports-centre": {
-   "name": "Doug Mitchell Thunderbird Sports Centre",
+  "the-pearl": {
+   "name": "The Pearl",
    "aliases": [],
-   "lat": 49.26036,
-   "lng": -123.24196
-  },
-  "rickshaw-theatre": {
-   "name": "Rickshaw Theatre",
-   "aliases": [
-    "The Rickshaw"
-   ],
-   "lat": 49.28102,
-   "lng": -123.09853
-  },
-  "bell-performing-arts-centre": {
-   "name": "Bell Performing Arts Centre",
-   "aliases": [],
-   "lat": 49.11652,
-   "lng": -122.82176
-  },
-  "rogers-arena": {
-   "name": "Rogers Arena",
-   "aliases": [],
-   "lat": 49.27766,
-   "lng": -123.10811
-  },
-  "commodore-ballroom": {
-   "name": "Commodore Ballroom",
-   "aliases": [],
-   "lat": 49.28065,
-   "lng": -123.12089
-  },
-  "fortune-sound-club": {
-   "name": "Fortune Sound Club",
-   "aliases": [
-    "Fortune Night Club"
-   ],
-   "lat": 49.28053,
-   "lng": -123.10075
-  },
-  "christ-church-cathedral": {
-   "name": "Christ Church Cathedral",
-   "aliases": [],
-   "lat": 49.28454,
-   "lng": -123.12092
-  },
-  "chan-centre-for-the-performing-arts": {
-   "name": "Chan Centre for the Performing Arts",
-   "aliases": [
-    "The Chan Centre"
-   ],
-   "lat": 49.26831,
-   "lng": -123.25789
+   "lat": 49.28071,
+   "lng": -123.12143
   },
   "hollywood-theatre": {
    "name": "Hollywood Theatre",
    "aliases": [],
    "lat": 49.26444,
    "lng": -123.17453
-  },
-  "casino-vancouver": {
-   "name": "Casino Vancouver",
-   "aliases": [],
-   "lat": 49.22768,
-   "lng": -122.83765
-  },
-  "the-pearl": {
-   "name": "The Pearl",
-   "aliases": [],
-   "lat": 49.28071,
-   "lng": -123.12143
   },
   "vancouver": {
    "name": "Vancouver",
@@ -91,6 +47,14 @@
    "aliases": [],
    "lat": 49.27942,
    "lng": -123.12994
+  },
+  "rickshaw-theatre": {
+   "name": "Rickshaw Theatre",
+   "aliases": [
+    "The Rickshaw"
+   ],
+   "lat": 49.28102,
+   "lng": -123.09853
   },
   "vogue-theatre": {
    "name": "Vogue Theatre",
@@ -125,6 +89,23 @@
    "lat": null,
    "lng": null
   },
+  "the-wise-hall": {
+   "name": "The WISE Hall",
+   "aliases": [
+    "The Wise Hall Lounge (Downstairs)",
+    "Wise Hall"
+   ],
+   "lat": 49.2773,
+   "lng": -123.06607
+  },
+  "fortune-sound-club": {
+   "name": "Fortune Sound Club",
+   "aliases": [
+    "Fortune Night Club"
+   ],
+   "lat": 49.28053,
+   "lng": -123.10075
+  },
   "the-north-country-club": {
    "name": "The North Country Club",
    "aliases": [],
@@ -133,7 +114,9 @@
   },
   "fox-cabaret": {
    "name": "Fox Cabaret",
-   "aliases": [],
+   "aliases": [
+    "The Fox Cabaret"
+   ],
    "lat": 49.26426,
    "lng": -123.10118
   },
@@ -151,7 +134,9 @@
   },
   "rio-theatre": {
    "name": "Rio Theatre",
-   "aliases": [],
+   "aliases": [
+    "The Rio Theatre"
+   ],
    "lat": 49.26233,
    "lng": -123.0706
   },
@@ -160,6 +145,12 @@
    "aliases": [],
    "lat": 49.04428,
    "lng": -122.29974
+  },
+  "doug-mitchell-thunderbird-sports-centre": {
+   "name": "Doug Mitchell Thunderbird Sports Centre",
+   "aliases": [],
+   "lat": 49.26036,
+   "lng": -123.24196
   },
   "beaumont-studios": {
    "name": "Beaumont Studios",
@@ -172,6 +163,12 @@
    "aliases": [],
    "lat": 49.28549,
    "lng": -123.04361
+  },
+  "the-painted-ship": {
+   "name": "The Painted Ship",
+   "aliases": [],
+   "lat": 49.26387,
+   "lng": -123.16969
   },
   "massey-theatre": {
    "name": "Massey Theatre",
@@ -191,23 +188,17 @@
    "lat": 49.27939,
    "lng": -123.13002
   },
-  "elgin-hall": {
-   "name": "Elgin Hall",
+  "the-stores": {
+   "name": "The Stores",
    "aliases": [],
-   "lat": 49.06687,
-   "lng": -122.82744
+   "lat": null,
+   "lng": null
   },
-  "the-wise-hall": {
-   "name": "The WISE Hall",
+  "commodore-ballroom": {
+   "name": "Commodore Ballroom",
    "aliases": [],
-   "lat": 49.2773,
-   "lng": -123.06607
-  },
-  "bimini-s-since-1975": {
-   "name": "Bimini's since 1975",
-   "aliases": [],
-   "lat": 49.26788,
-   "lng": -123.15087
+   "lat": 49.28065,
+   "lng": -123.12089
   },
   "abbotsford-pentecostal-assembly": {
    "name": "Abbotsford Pentecostal Assembly",
@@ -220,6 +211,12 @@
    "aliases": [],
    "lat": 49.2801,
    "lng": -123.12226
+  },
+  "rogers-arena": {
+   "name": "Rogers Arena",
+   "aliases": [],
+   "lat": 49.27766,
+   "lng": -123.10811
   },
   "orpheum-theatre": {
    "name": "Orpheum Theatre",
@@ -253,6 +250,12 @@
    "lat": 49.37818,
    "lng": -123.34444
   },
+  "casino-vancouver": {
+   "name": "Casino Vancouver",
+   "aliases": [],
+   "lat": 49.22768,
+   "lng": -122.83765
+  },
   "lanalou-s": {
    "name": "Lanalou's",
    "aliases": [],
@@ -267,17 +270,23 @@
    "lat": null,
    "lng": null
   },
-  "the-indian-club-house": {
-   "name": "The Indian Club House",
+  "new-amsterdam-cafe": {
+   "name": "New Amsterdam Cafe",
    "aliases": [],
-   "lat": null,
-   "lng": null
+   "lat": 49.28295,
+   "lng": -123.10992
   },
   "river-rock-casino-resort": {
    "name": "River Rock Casino Resort",
    "aliases": [],
    "lat": 49.19625,
    "lng": -123.12768
+  },
+  "smiths-irish-pub": {
+   "name": "Smiths Irish Pub",
+   "aliases": [],
+   "lat": 49.28294,
+   "lng": -123.1041
   },
   "pne-forum": {
    "name": "PNE Forum",
@@ -311,9 +320,31 @@
    "lat": 49.28379,
    "lng": -123.10402
   },
+  "bell-performing-arts-centre": {
+   "name": "Bell Performing Arts Centre",
+   "aliases": [],
+   "lat": 49.11652,
+   "lng": -122.82176
+  },
   "harbour-theatre": {
    "name": "Harbour Theatre",
    "aliases": [],
+   "lat": null,
+   "lng": null
+  },
+  "the-astoria": {
+   "name": "The Astoria",
+   "aliases": [
+    "Astoria Pub"
+   ],
+   "lat": 49.28147,
+   "lng": -123.08793
+  },
+  "chan-centre-for-the-performing-arts": {
+   "name": "Chan Centre for the Performing Arts",
+   "aliases": [
+    "The Chan Centre"
+   ],
    "lat": null,
    "lng": null
   },
@@ -322,267 +353,45 @@
    "aliases": [],
    "lat": null,
    "lng": null
+  },
+  "the-cobalt": {
+   "name": "The Cobalt",
+   "aliases": [],
+   "lat": 49.2765,
+   "lng": -123.10008
+  },
+  "biltmore-cabaret": {
+   "name": "Biltmore Cabaret",
+   "aliases": [],
+   "lat": null,
+   "lng": null
+  },
+  "frankie-s-jazz-club": {
+   "name": "Frankie's Jazz Club",
+   "aliases": [],
+   "lat": null,
+   "lng": null
+  },
+  "the-roxy": {
+   "name": "The Roxy",
+   "aliases": [],
+   "lat": null,
+   "lng": null
+  },
+  "red-gate-arts-society": {
+   "name": "Red Gate Arts Society",
+   "aliases": [],
+   "lat": null,
+   "lng": null
+  },
+  "blue-light-studio": {
+   "name": "Blue Light Studio",
+   "aliases": [],
+   "lat": null,
+   "lng": null
   }
  },
  "events": [
-  {
-   "source": "songkick",
-   "id": "43404875",
-   "name": "Tommy Fleece @ Fortune Sound Club",
-   "start": "2026-12-01T18:00:00",
-   "status": "EventScheduled",
-   "venue": "Fortune Sound Club",
-   "venue_url": "http://www.fortunesoundclub.com/",
-   "locality": "Vancouver",
-   "lat": 49.28053,
-   "lng": -123.10075,
-   "url": "https://www.songkick.com/concerts/43404875-tommy-fleece-at-fortune-sound-club",
-   "performers": [
-    {
-     "name": "Tommy Fleece",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10209878-tommy-fleece?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Fortune Sound Club",
-   "venue_id": "fortune-sound-club"
-  },
-  {
-   "source": "songkick",
-   "id": "43455525",
-   "name": "Constantinople @ Christ Church Cathedral",
-   "start": "2026-12-01T18:30:00",
-   "status": "EventScheduled",
-   "venue": "Christ Church Cathedral",
-   "venue_url": null,
-   "locality": "Vancouver",
-   "lat": 49.28454,
-   "lng": -123.12092,
-   "url": "https://www.songkick.com/concerts/43455525-constantinople-at-christ-church-cathedral",
-   "performers": [
-    {
-     "name": "Constantinople",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/427395-constantinople?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Kiya Tabassian",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/9350214-kiya-tabassian?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Ghalia Benali",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/3031481-ghalia-benali?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Christ Church Cathedral",
-   "venue_id": "christ-church-cathedral"
-  },
-  {
-   "source": "songkick",
-   "id": "43188422",
-   "name": "Olivia Rodrigo @ Rogers Arena",
-   "start": "2026-12-01T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Rogers Arena",
-   "venue_url": "http://www.rogersarena.com",
-   "locality": "Vancouver",
-   "lat": 49.27766,
-   "lng": -123.10811,
-   "url": "https://www.songkick.com/concerts/43188422-olivia-rodrigo-at-rogers-arena",
-   "performers": [
-    {
-     "name": "Olivia Rodrigo",
-     "songkick_genres": [
-      "pop"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/10112623-olivia-rodrigo?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Devon Again",
-     "songkick_genres": [
-      "pop"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/10244497-devon-again?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Rogers Arena",
-   "venue_id": "rogers-arena"
-  },
-  {
-   "source": "songkick",
-   "id": "43237255",
-   "name": "Matt Hansen @ Commodore Ballroom",
-   "start": "2026-12-01T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Commodore Ballroom",
-   "venue_url": "http://www.commodoreballroom.ca/",
-   "locality": "Vancouver",
-   "lat": 49.28065,
-   "lng": -123.12089,
-   "url": "https://www.songkick.com/concerts/43237255-matt-hansen-at-commodore-ballroom",
-   "performers": [
-    {
-     "name": "Matt Hansen",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10306736-matt-hansen?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Ashley Singh",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10265383-ashley-singh?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Commodore Ballroom",
-   "venue_id": "commodore-ballroom"
-  },
-  {
-   "source": "songkick",
-   "id": "43539951",
-   "name": "Kamasi Washington @ Chan Centre for the Performing Arts",
-   "start": "2026-12-02",
-   "status": "EventScheduled",
-   "venue": "Chan Centre for the Performing Arts",
-   "venue_url": "http://www.chancentre.com/",
-   "locality": "Vancouver",
-   "lat": 49.26831,
-   "lng": -123.25789,
-   "url": "https://www.songkick.com/concerts/43539951-kamasi-washington-at-chan-centre-for-the-performing-arts",
-   "performers": [
-    {
-     "name": "Kamasi Washington",
-     "songkick_genres": [
-      "jazz",
-      "funk_soul"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/405330-kamasi-washington?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Chan Centre for the Performing Arts",
-   "venue_id": "chan-centre-for-the-performing-arts"
-  },
-  {
-   "source": "songkick",
-   "id": "43188393",
-   "name": "Olivia Rodrigo @ Rogers Arena",
-   "start": "2026-12-02T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Rogers Arena",
-   "venue_url": "http://www.rogersarena.com",
-   "locality": "Vancouver",
-   "lat": 49.27766,
-   "lng": -123.10811,
-   "url": "https://www.songkick.com/concerts/43188393-olivia-rodrigo-at-rogers-arena",
-   "performers": [
-    {
-     "name": "Olivia Rodrigo",
-     "songkick_genres": [
-      "pop"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/10112623-olivia-rodrigo?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Devon Again",
-     "songkick_genres": [
-      "pop"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/10244497-devon-again?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Rogers Arena",
-   "venue_id": "rogers-arena"
-  },
-  {
-   "source": "songkick",
-   "id": "43310960",
-   "name": "NEW CONSTELLATIONS (US) @ Fortune Sound Club",
-   "start": "2026-12-02T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Fortune Sound Club",
-   "venue_url": "http://www.fortunesoundclub.com/",
-   "locality": "Vancouver",
-   "lat": 49.28053,
-   "lng": -123.10075,
-   "url": "https://www.songkick.com/concerts/43310960-new-constellations-us-at-fortune-sound-club",
-   "performers": [
-    {
-     "name": "NEW CONSTELLATIONS (US)",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10188132-new-constellations-us?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Vox Rea",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10189069-vox-rea?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Fortune Sound Club",
-   "venue_id": "fortune-sound-club"
-  },
-  {
-   "source": "songkick",
-   "id": "43338507",
-   "name": "The Jayhawks @ Hollywood Theatre",
-   "start": "2026-12-02T20:00:00",
-   "status": "EventScheduled",
-   "venue": "Hollywood Theatre",
-   "venue_url": null,
-   "locality": "Vancouver",
-   "lat": 49.26444,
-   "lng": -123.17453,
-   "url": "https://www.songkick.com/concerts/43338507-jayhawks-at-hollywood-theatre",
-   "performers": [
-    {
-     "name": "The Jayhawks",
-     "songkick_genres": [
-      "rock",
-      "indie_alternative",
-      "country",
-      "folk_blues"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/153726-jayhawks?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Mary Gauthier",
-     "songkick_genres": [
-      "rock",
-      "indie_alternative",
-      "country",
-      "folk_blues"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/302012-mary-gauthier?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Hollywood Theatre",
-   "venue_id": "hollywood-theatre"
-  },
-  {
-   "source": "songkick",
-   "id": "43156734",
-   "name": "Dweezil Zappa @ Casino Vancouver",
-   "start": "2026-12-02T20:00:00",
-   "status": "EventScheduled",
-   "venue": "Casino Vancouver",
-   "venue_url": null,
-   "locality": "Coquitlam",
-   "lat": 49.22768,
-   "lng": -122.83765,
-   "url": "https://www.songkick.com/concerts/43156734-dweezil-zappa-at-casino-vancouver",
-   "performers": [
-    {
-     "name": "Dweezil Zappa",
-     "songkick_genres": [
-      "electronic",
-      "rock",
-      "jazz"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/148807-dweezil-zappa?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Casino Vancouver",
-   "venue_id": "casino-vancouver"
-  },
   {
    "source": "songkick",
    "id": "43393434",
@@ -631,55 +440,6 @@
    ],
    "venue_raw": "Hollywood Theatre",
    "venue_id": "hollywood-theatre"
-  },
-  {
-   "source": "songkick",
-   "id": "43447598",
-   "name": "The Meteors @ Rickshaw Theatre",
-   "start": "2026-12-03T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Rickshaw Theatre",
-   "venue_url": "http://www.liveatrickshaw.com",
-   "locality": "Vancouver",
-   "lat": 49.28102,
-   "lng": -123.09853,
-   "url": "https://www.songkick.com/concerts/43447598-meteors-at-rickshaw-theatre",
-   "performers": [
-    {
-     "name": "The Meteors",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/262136-meteors?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Billy",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/2525866-billy?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Rickshaw Theatre",
-   "venue_id": "rickshaw-theatre"
-  },
-  {
-   "source": "songkick",
-   "id": "43371709",
-   "name": "STVW @ Fortune Sound Club",
-   "start": "2026-12-03T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Fortune Sound Club",
-   "venue_url": "http://www.fortunesoundclub.com/",
-   "locality": "Vancouver",
-   "lat": 49.28053,
-   "lng": -123.10075,
-   "url": "https://www.songkick.com/concerts/43371709-stvw-at-fortune-sound-club",
-   "performers": [
-    {
-     "name": "STVW",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10254274-stvw?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Fortune Sound Club",
-   "venue_id": "fortune-sound-club"
   },
   {
    "source": "songkick",
@@ -749,6 +509,28 @@
    ],
    "venue_raw": "Trickster's Hideout",
    "venue_id": "trickster-s-hideout"
+  },
+  {
+   "source": "songkick",
+   "id": "435496142026",
+   "name": "Vancouver Winter Blues Fest 2026 @ The WISE Hall",
+   "start": "2026-12-04",
+   "status": "EventScheduled",
+   "venue": "The WISE Hall",
+   "venue_url": "https://www.facebook.com/thewiseclub/",
+   "locality": "Vancouver",
+   "lat": 49.2773,
+   "lng": -123.06607,
+   "url": "https://www.songkick.com/festivals/3816595-vancouver-winter-blues-fest/id/43549614-vancouver-winter-blues-fest-2026",
+   "performers": [
+    {
+     "name": "Honeybear, The Band",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10331621-honeybear-the-band?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The WISE Hall",
+   "venue_id": "the-wise-hall"
   },
   {
    "source": "songkick",
@@ -917,29 +699,13 @@
     }
    ],
    "venue_raw": "Fortune Sound Club",
-   "venue_id": "fortune-sound-club"
-  },
-  {
-   "source": "songkick",
-   "id": "43479823",
-   "name": "Frost Children @ Fortune Sound Club",
-   "start": "2026-12-05T22:00:00",
-   "status": "EventScheduled",
-   "venue": "Fortune Sound Club",
-   "venue_url": "http://www.fortunesoundclub.com/",
-   "locality": "Vancouver",
-   "lat": 49.28053,
-   "lng": -123.10075,
-   "url": "https://www.songkick.com/concerts/43479823-frost-children-at-fortune-sound-club",
-   "performers": [
+   "venue_id": "fortune-sound-club",
+   "also_listed": [
     {
-     "name": "Frost Children",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10188845-frost-children?utm_medium=organic&utm_source=microformat"
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/5/why-tickets"
     }
-   ],
-   "venue_raw": "Fortune Sound Club",
-   "venue_id": "fortune-sound-club"
+   ]
   },
   {
    "source": "songkick",
@@ -988,7 +754,13 @@
     }
    ],
    "venue_raw": "Hollywood Theatre",
-   "venue_id": "hollywood-theatre"
+   "venue_id": "hollywood-theatre",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/5/john-craigie-tickets"
+    }
+   ]
   },
   {
    "source": "songkick",
@@ -1042,7 +814,55 @@
     }
    ],
    "venue_raw": "The Pearl",
-   "venue_id": "the-pearl"
+   "venue_id": "the-pearl",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/5/frost-children-with-special-guests-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-05-obsession-ii-two-years-of-desire-tickets",
+   "name": "Obsession Ii â Two Years of Desire",
+   "start": "2026-12-05T23:00-0700",
+   "status": "EventScheduled",
+   "venue": "The Pearl",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/5/obsession-ii-two-years-of-desire-tickets",
+   "performers": [
+    {
+     "name": "Obsession Ii â Two Years of Desire",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Pearl",
+   "venue_id": "the-pearl",
+   "lat": 49.28071,
+   "lng": -123.12143
+  },
+  {
+   "id": "do604-2026-12-05-father-of-peace-tickets-8akdKqL",
+   "name": "Father Of Peace",
+   "start": "2026-12-05T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Biltmore Cabaret",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/5/father-of-peace-tickets-8akdKqL",
+   "performers": [
+    {
+     "name": "Father Of Peace",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Biltmore Cabaret",
+   "venue_id": "biltmore-cabaret"
   },
   {
    "source": "songkick",
@@ -1067,6 +887,117 @@
    "venue_id": "fox-cabaret"
   },
   {
+   "id": "do604-2026-12-05-father-of-peace-tickets",
+   "name": "The Zozzled Hepcats, The Grouches, Cursed Cabaret",
+   "start": "2026-12-05T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Fox Cabaret",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/5/father-of-peace-tickets",
+   "performers": [
+    {
+     "name": "The Zozzled Hepcats",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "The Grouches",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Cursed Cabaret",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Fox Cabaret",
+   "venue_id": "fox-cabaret",
+   "lat": 49.26426,
+   "lng": -123.10118
+  },
+  {
+   "id": "do604-2026-12-05-early-show-etienne-siew-tickets",
+   "name": "Early Show: Paul Caldwell & the Human Condition",
+   "start": "2026-12-05T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/5/early-show-etienne-siew-tickets",
+   "performers": [
+    {
+     "name": "Paul Caldwell & the Human Condition",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-05-susana-williams-live-tickets",
+   "name": "Susana Williams Live",
+   "start": "2026-12-05T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/5/susana-williams-live-tickets",
+   "performers": [
+    {
+     "name": "Susana Williams",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-05-hope-slide-worrywart-the-hausplants-toma",
+   "name": "Hope Slide, worrywart, The Hausplants, tomato trader",
+   "start": "2026-12-05T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Green Auto",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/5/hope-slide-worrywart-the-hausplants-tomato-trader-tickets",
+   "performers": [
+    {
+     "name": "Hope Slide",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "worrywart",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "The Hausplants",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "tomato trader",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Green Auto",
+   "venue_id": "green-auto"
+  },
+  {
    "source": "songkick",
    "id": "43236456",
    "name": "Strawberry Guy @ Vogue Theatre",
@@ -1089,6 +1020,76 @@
    ],
    "venue_raw": "Vogue Theatre",
    "venue_id": "vogue-theatre"
+  },
+  {
+   "id": "do604-2026-12-05-cory-weeds-birthday-bash-featuring-benny",
+   "name": "CORY WEEDS BIRTHDAY BASH featuring BENNY BENACK III, DAVID BRAID, JOHN LEE & GEORGE FLUDAS",
+   "start": "2026-12-05T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/5/cory-weeds-birthday-bash-featuring-benny-benack-iii-david-braid-john-lee-george-fludas-tickets",
+   "performers": [
+    {
+     "name": "CORY WEEDS BIRTHDAY BASH",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "BENNY BENACK III",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "DAVID BRAID",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "JOHN LEE",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "GEORGE FLUDAS",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "id": "do604-2026-12-05-after-dark-daniel-manglo-trio-featuring-",
+   "name": "AFTER DARK: Daniel Manglo Trio Featuring Jimi James & Jake McIntyre-Paul",
+   "start": "2026-12-05T23:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/5/after-dark-daniel-manglo-trio-featuring-jimi-james-jake-mcintyre-paul-tickets",
+   "performers": [
+    {
+     "name": "AFTER DARK: Daniel Manglo Trio",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Jimi James",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Jake McIntyre-Paul",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
   },
   {
    "source": "songkick",
@@ -1164,10 +1165,21 @@
       "jazz"
      ],
      "songkick_url": "https://www.songkick.com/artists/469709-bad-plus?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "The Bad",
+     "songkick_genres": [],
+     "strict": true
     }
    ],
    "venue_raw": "Hollywood Theatre",
-   "venue_id": "hollywood-theatre"
+   "venue_id": "hollywood-theatre",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/6/the-bad-plus-tickets"
+    }
+   ]
   },
   {
    "source": "songkick",
@@ -1214,6 +1226,70 @@
    "venue_id": "painted-lady-records"
   },
   {
+   "id": "do604-2026-12-06-early-show-rowan-tickets",
+   "name": "Early Show: Rowan & the Sad Girls",
+   "start": "2026-12-06T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/6/early-show-rowan-tickets",
+   "performers": [
+    {
+     "name": "Rowan & the Sad Girls",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-06-sweetpea-tickets",
+   "name": "Sweetpea",
+   "start": "2026-12-06T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/6/sweetpea-tickets",
+   "performers": [
+    {
+     "name": "Sweetpea",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-06-anita-eccleston-s-winter-gala-tickets",
+   "name": "Anita Eccleston's Winter Gala",
+   "start": "2026-12-06T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/6/anita-eccleston-s-winter-gala-tickets",
+   "performers": [
+    {
+     "name": "Anita Eccleston's Winter Gala",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
    "source": "songkick",
    "id": "43419602",
    "name": "Unkle @ Hollywood Theatre",
@@ -1235,7 +1311,57 @@
     }
    ],
    "venue_raw": "Hollywood Theatre",
-   "venue_id": "hollywood-theatre"
+   "venue_id": "hollywood-theatre",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/7/unkle-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-07-early-show-colectivo-sur-tickets",
+   "name": "Early Show: Colectivo SUR",
+   "start": "2026-12-07T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/7/early-show-colectivo-sur-tickets",
+   "performers": [
+    {
+     "name": "Colectivo SUR",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-07-viper-central-tickets",
+   "name": "Viper Central",
+   "start": "2026-12-07T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/7/viper-central-tickets",
+   "performers": [
+    {
+     "name": "Viper Central",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
   },
   {
    "source": "songkick",
@@ -1298,6 +1424,50 @@
    "venue_id": "doug-mitchell-thunderbird-sports-centre"
   },
   {
+   "id": "do604-2026-12-08-early-show-say-so-tickets",
+   "name": "Early Show: Say So",
+   "start": "2026-12-08T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/8/early-show-say-so-tickets",
+   "performers": [
+    {
+     "name": "Say So",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-08-leonard-and-the-lab-rats-tickets",
+   "name": "Leonard and the Lab Rats",
+   "start": "2026-12-08T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/8/leonard-and-the-lab-rats-tickets",
+   "performers": [
+    {
+     "name": "Leonard and the Lab Rats",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
    "source": "songkick",
    "id": "43451290",
    "name": "Tiny Habits @ Vogue Theatre",
@@ -1318,6 +1488,36 @@
    ],
    "venue_raw": "Vogue Theatre",
    "venue_id": "vogue-theatre"
+  },
+  {
+   "id": "do604-2026-12-08-glass-city-pangea-fly-casual-tickets",
+   "name": "Glass City / Pangea / Fly Casual",
+   "start": "2026-12-08T20:15-0700",
+   "status": "EventScheduled",
+   "venue": "The Roxy",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/8/glass-city-pangea-fly-casual-tickets",
+   "performers": [
+    {
+     "name": "Glass City",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Pangea",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Fly Casual",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Roxy",
+   "venue_id": "the-roxy"
   },
   {
    "source": "songkick",
@@ -1364,6 +1564,75 @@
    "venue_id": "pacific-coliseum"
   },
   {
+   "id": "do604-2026-12-09-lightning-temple-wizards-christopher-her",
+   "name": "Lightning Temple Wizards / Christopher Hernandez",
+   "start": "2026-12-09T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "The Roxy",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/9/lightning-temple-wizards-christopher-hernandez-tickets",
+   "performers": [
+    {
+     "name": "Lightning Temple Wizards",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Christopher Hernandez",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Roxy",
+   "venue_id": "the-roxy"
+  },
+  {
+   "id": "do604-2026-12-09-early-show-randy-swallow-tickets",
+   "name": "Early Show: Randy Swallow",
+   "start": "2026-12-09T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/9/early-show-randy-swallow-tickets",
+   "performers": [
+    {
+     "name": "Randy Swallow",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-09-ringo-supernova-the-east-van-play-people",
+   "name": "Ringo Supernova & the East Van Play People",
+   "start": "2026-12-09T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/9/ringo-supernova-the-east-van-play-people-tickets",
+   "performers": [
+    {
+     "name": "Ringo Supernova & the East Van Play People",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
    "source": "songkick",
    "id": "43322950",
    "name": "Willi Carlisle @ The Pearl",
@@ -1388,7 +1657,13 @@
     }
    ],
    "venue_raw": "The Pearl",
-   "venue_id": "the-pearl"
+   "venue_id": "the-pearl",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/9/willi-carlisle-w-amelia-day-tickets"
+    }
+   ]
   },
   {
    "source": "songkick",
@@ -1432,7 +1707,169 @@
     }
    ],
    "venue_raw": "The Pearl",
-   "venue_id": "the-pearl"
+   "venue_id": "the-pearl",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/10/yaima-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-10-early-show-jake-soberlak-tickets",
+   "name": "Early Show: Jake Soberlak",
+   "start": "2026-12-10T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/10/early-show-jake-soberlak-tickets",
+   "performers": [
+    {
+     "name": "Jake Soberlak",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-10-groundup-feat-funkyard-tickets",
+   "name": "GroundUp feat. Funkyard",
+   "start": "2026-12-10T21:30-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/10/groundup-feat-funkyard-tickets",
+   "performers": [
+    {
+     "name": "GroundUp",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Funkyard",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-10-cascade-goodwife-lotophage-avery-sloane-",
+   "name": "Cascade, Goodwife, Lotophage, Avery Sloane",
+   "start": "2026-12-10T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Green Auto",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/10/cascade-goodwife-lotophage-avery-sloane-tickets",
+   "performers": [
+    {
+     "name": "Cascade",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Goodwife",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Lotophage",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Avery Sloane",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Green Auto",
+   "venue_id": "green-auto"
+  },
+  {
+   "id": "do604-2026-12-10-the-disintegration-collective-mushum-ida",
+   "name": "The Disintegration Collective, Mushum, Ida Diana Maidstone",
+   "start": "2026-12-10T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Green Auto",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/10/the-disintegration-collective-mushum-ida-diana-maidstone-tickets",
+   "performers": [
+    {
+     "name": "The Disintegration Collective",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Mushum",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Ida Diana Maidstone",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Green Auto",
+   "venue_id": "green-auto"
+  },
+  {
+   "source": "songkick",
+   "id": "43547594",
+   "name": "Pernell Reichert @ The Painted Ship",
+   "start": "2026-12-10T19:00:00",
+   "status": "EventScheduled",
+   "venue": "The Painted Ship",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "lat": 49.26387,
+   "lng": -123.16969,
+   "url": "https://www.songkick.com/concerts/43547594-pernell-reichert-at-painted-ship",
+   "performers": [
+    {
+     "name": "Pernell Reichert",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10060378-pernell-reichert?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Painted Ship",
+   "venue_id": "the-painted-ship"
+  },
+  {
+   "id": "do604-2026-12-10-saul-berson-quartet-tickets",
+   "name": "Saul Berson Quartet",
+   "start": "2026-12-10T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/10/saul-berson-quartet-tickets",
+   "performers": [
+    {
+     "name": "Saul Berson Quartet",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
   },
   {
    "source": "songkick",
@@ -1491,6 +1928,42 @@
     }
    ],
    "venue_raw": "Green Auto",
+   "venue_id": "green-auto",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/11/the-sylvia-platters-rainbows-end-alex-little-sleep-country-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-11-grandmother-crashout-dezereko-tickets",
+   "name": "Grandmother, Crashout, Dezereko",
+   "start": "2026-12-11T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Green Auto",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/11/grandmother-crashout-dezereko-tickets",
+   "performers": [
+    {
+     "name": "Grandmother",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Crashout",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Dezereko",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Green Auto",
    "venue_id": "green-auto"
   },
   {
@@ -1526,6 +1999,28 @@
    "venue_id": "rickshaw-theatre"
   },
   {
+   "id": "do604-2026-12-11-indie-sleaze-night-tickets",
+   "name": "Indie Sleaze Night",
+   "start": "2026-12-11T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Rickshaw Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/11/indie-sleaze-night-tickets",
+   "performers": [
+    {
+     "name": "Indie Sleaze Night",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Rickshaw Theatre",
+   "venue_id": "rickshaw-theatre",
+   "lat": 49.28102,
+   "lng": -123.09853
+  },
+  {
    "source": "songkick",
    "id": "43513976",
    "name": "Cory Henry & The Funk Apostles @ The Pearl",
@@ -1548,6 +2043,12 @@
      "songkick_genres": [],
      "songkick_url": "https://www.songkick.com/artists/3084391-cory-henry?utm_medium=organic&utm_source=microformat",
      "strict": true
+    },
+    {
+     "name": "Dawn Pemberton",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8471533-dawn-pemberton?utm_medium=organic&utm_source=microformat",
+     "strict": true
     }
    ],
    "venue_raw": "The Pearl",
@@ -1556,6 +2057,10 @@
     {
      "source": "songkick",
      "url": "https://www.songkick.com/concerts/43510271-cory-henry-at-pearl"
+    },
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/11/cory-henry-with-special-guests-tickets"
     }
    ]
   },
@@ -1584,7 +2089,126 @@
     }
    ],
    "venue_raw": "Fox Cabaret",
-   "venue_id": "fox-cabaret"
+   "venue_id": "fox-cabaret",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/11/ruby-haunt-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-11-snak-the-ripper-tickets",
+   "name": "Snak The Ripper",
+   "start": "2026-12-11T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Fortune Sound Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/11/snak-the-ripper-tickets",
+   "performers": [
+    {
+     "name": "Snak The Ripper",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Fortune Sound Club",
+   "venue_id": "fortune-sound-club",
+   "lat": 49.28053,
+   "lng": -123.10075
+  },
+  {
+   "id": "do604-2026-12-11-early-show-anushka-ft-the-retrolytes-tic",
+   "name": "Early Show: Anushka ft. The Retrolytes",
+   "start": "2026-12-11T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/11/early-show-anushka-ft-the-retrolytes-tickets",
+   "performers": [
+    {
+     "name": "Anushka",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "The Retrolytes",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-11-los-duendes-tickets",
+   "name": "Los Duendes",
+   "start": "2026-12-11T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/11/los-duendes-tickets",
+   "performers": [
+    {
+     "name": "Los Duendes",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-11-the-peak-s-artist-of-the-month-showcase-",
+   "name": "THE PEAK's Artist of the Month Showcase",
+   "start": "2026-12-11T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/11/the-peak-s-artist-of-the-month-showcase-tickets",
+   "performers": [
+    {
+     "name": "THE PEAK's Artist of the Month Showcase",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
+   "id": "do604-2026-12-11-witiko-tickets",
+   "name": "Witiko",
+   "start": "2026-12-11T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Red Gate Arts Society",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/11/witiko-tickets",
+   "performers": [
+    {
+     "name": "Witiko",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Red Gate Arts Society",
+   "venue_id": "red-gate-arts-society"
   },
   {
    "source": "songkick",
@@ -1605,10 +2229,21 @@
       "rock"
      ],
      "songkick_url": "https://www.songkick.com/artists/353397-chilliwack?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Bell Performing Arts Centre: Chilliwack",
+     "songkick_genres": [],
+     "strict": true
     }
    ],
    "venue_raw": "Massey Theatre",
-   "venue_id": "massey-theatre"
+   "venue_id": "massey-theatre",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/11/bell-performing-arts-centre-chilliwack-tickets"
+    }
+   ]
   },
   {
    "source": "songkick",
@@ -1636,6 +2271,56 @@
    ],
    "venue_raw": "Vogue Theatre",
    "venue_id": "vogue-theatre"
+  },
+  {
+   "id": "do604-2026-12-11-juno-award-winning-jocelyn-gould-tickets",
+   "name": "Juno Award Winning Jocelyn Gould",
+   "start": "2026-12-11T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/11/juno-award-winning-jocelyn-gould-tickets",
+   "performers": [
+    {
+     "name": "Juno Award Winning Jocelyn Gould",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "id": "do604-2026-12-11-after-dark-neil-gray-trio-featuring-patr",
+   "name": "AFTER DARK: Neil Gray Trio Featuring Patrick Kao & Daniel Howard",
+   "start": "2026-12-11T23:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/11/after-dark-neil-gray-trio-featuring-patrick-kao-daniel-howard-tickets",
+   "performers": [
+    {
+     "name": "AFTER DARK: Neil Gray Trio",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Patrick Kao",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Daniel Howard",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
   },
   {
    "source": "songkick",
@@ -1685,6 +2370,49 @@
   },
   {
    "source": "songkick",
+   "id": "43464199",
+   "name": "Brehdren @ The WISE Hall",
+   "start": "2026-12-12T18:00:00",
+   "status": "EventScheduled",
+   "venue": "The WISE Hall",
+   "venue_url": "https://www.facebook.com/thewiseclub/",
+   "locality": "Vancouver",
+   "lat": 49.2773,
+   "lng": -123.06607,
+   "url": "https://www.songkick.com/concerts/43464199-brehdren-at-wise-hall",
+   "performers": [
+    {
+     "name": "Brehdren",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8222433-brehdren?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Bobbi",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/1092892-bobbi?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Balkan Shmalkan",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10215709-balkan-shmalkan?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Ska-boom",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/107040-skaboom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The WISE Hall",
+   "venue_id": "the-wise-hall",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/12/bobbi-balkan-shmalkan-ska-boom-tickets"
+    }
+   ]
+  },
+  {
+   "source": "songkick",
    "id": "43365601",
    "name": "MISSIO @ The Pearl",
    "start": "2026-12-12T18:00:00",
@@ -1719,7 +2447,35 @@
     }
    ],
    "venue_raw": "The Pearl",
-   "venue_id": "the-pearl"
+   "venue_id": "the-pearl",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/12/missio-with-ryan-oakes-wrung-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-12-la-rebelion-tickets",
+   "name": "La RebeliÃn",
+   "start": "2026-12-12T22:30-0700",
+   "status": "EventScheduled",
+   "venue": "The Pearl",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/12/la-rebelion-tickets",
+   "performers": [
+    {
+     "name": "La RebeliÃn",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Pearl",
+   "venue_id": "the-pearl",
+   "lat": 49.28071,
+   "lng": -123.12143
   },
   {
    "source": "songkick",
@@ -1743,69 +2499,239 @@
      "name": "Cicada Rhythm",
      "songkick_genres": [],
      "songkick_url": "https://www.songkick.com/artists/4701213-cicada-rhythm?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Pokey Lafarge & His Band",
+     "songkick_genres": [],
+     "strict": true
     }
    ],
    "venue_raw": "Hollywood Theatre",
-   "venue_id": "hollywood-theatre"
-  },
-  {
-   "source": "songkick",
-   "id": "43464199",
-   "name": "Brehdren @ The WISE Hall",
-   "start": "2026-12-12T18:00:00",
-   "status": "EventScheduled",
-   "venue": "The WISE Hall",
-   "venue_url": "https://www.facebook.com/thewiseclub/",
-   "locality": "Vancouver",
-   "lat": 49.2773,
-   "lng": -123.06607,
-   "url": "https://www.songkick.com/concerts/43464199-brehdren-at-wise-hall",
-   "performers": [
+   "venue_id": "hollywood-theatre",
+   "also_listed": [
     {
-     "name": "Brehdren",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/8222433-brehdren?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Bobbi",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/1092892-bobbi?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Balkan Shmalkan",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10215709-balkan-shmalkan?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Ska-boom",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/107040-skaboom?utm_medium=organic&utm_source=microformat"
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/12/pokey-lafarge-his-band-tickets"
     }
-   ],
-   "venue_raw": "The WISE Hall",
-   "venue_id": "the-wise-hall"
+   ]
   },
   {
-   "source": "songkick",
-   "id": "43458361",
-   "name": "SID SHYNE @ Elgin Hall",
-   "start": "2026-12-12T18:30:00",
+   "id": "do604-2026-12-12-the-emo-nightmare-before-christmas-ticke",
+   "name": "The Emo Nightmare Before Christmas",
+   "start": "2026-12-12T22:00-0700",
    "status": "EventScheduled",
-   "venue": "Elgin Hall",
+   "venue": "Hollywood Theatre",
    "venue_url": null,
-   "locality": "Surrey",
-   "lat": 49.06687,
-   "lng": -122.82744,
-   "url": "https://www.songkick.com/concerts/43458361-sid-shyne-at-elgin-hall",
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/12/the-emo-nightmare-before-christmas-tickets",
    "performers": [
     {
-     "name": "SID SHYNE",
+     "name": "The Emo Nightmare Before Christmas",
      "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10159641-sid-shyne?utm_medium=organic&utm_source=microformat"
+     "strict": true
     }
    ],
-   "venue_raw": "Elgin Hall",
-   "venue_id": "elgin-hall"
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
+   "id": "do604-2026-12-12-early-show-jazzfrica-tickets",
+   "name": "Early Show: Jazzfrica",
+   "start": "2026-12-12T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/12/early-show-jazzfrica-tickets",
+   "performers": [
+    {
+     "name": "Jazzfrica",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-12-big-easy-funk-ensemble-tickets",
+   "name": "Big Easy Funk Ensemble",
+   "start": "2026-12-12T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/12/big-easy-funk-ensemble-tickets",
+   "performers": [
+    {
+     "name": "Big Easy Funk Ensemble",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-12-calutron-girls-battle-peng-bring-me-flow",
+   "name": "Calutron Girls, Battle Peng, Bring me Flowers, Half Way Atla Ntic, Abandoned Yesterday",
+   "start": "2026-12-12T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Green Auto",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/12/calutron-girls-battle-peng-bring-me-flowers-half-way-atla-ntic-abandoned-yesterday-tickets",
+   "performers": [
+    {
+     "name": "Calutron Girls",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Battle Peng",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Bring me Flowers",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Half Way Atla Ntic",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Abandoned Yesterday",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Green Auto",
+   "venue_id": "green-auto"
+  },
+  {
+   "id": "do604-2026-12-12-softhead-semi-baggage-claim-iris-yush-ti",
+   "name": "softhead, Semi, Baggage Claim, Dave Alexandr & Iris Yush",
+   "start": "2026-12-12T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Green Auto",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/12/softhead-semi-baggage-claim-iris-yush-tickets",
+   "performers": [
+    {
+     "name": "softhead",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Semi",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Baggage Claim",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Dave Alexandr",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Iris Yush",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Green Auto",
+   "venue_id": "green-auto"
+  },
+  {
+   "id": "do604-2026-12-12-keithmas-xvii-a-food-bank-fundrager-tick",
+   "name": "Keithmas XVII - A Food Bank Fundrager",
+   "start": "2026-12-12T20:00-0700",
+   "status": "EventScheduled",
+   "venue": "Rickshaw Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/12/keithmas-xvii-a-food-bank-fundrager-tickets",
+   "performers": [
+    {
+     "name": "Keithmas XVII - A Food Bank Fundrager",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Rickshaw Theatre",
+   "venue_id": "rickshaw-theatre",
+   "lat": 49.28102,
+   "lng": -123.09853
+  },
+  {
+   "id": "do604-2026-12-12-juno-award-winning-jocelyn-gould-tickets",
+   "name": "Juno Award Winning Jocelyn Gould",
+   "start": "2026-12-12T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/12/juno-award-winning-jocelyn-gould-tickets",
+   "performers": [
+    {
+     "name": "Juno Award Winning Jocelyn Gould",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "id": "do604-2026-12-12-after-dark-marta-kalmar-trio-featuring-b",
+   "name": "AFTER DARK: Marta Kalmar Trio featuring Bella Fedrigo & Karl DeJong",
+   "start": "2026-12-12T23:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/12/after-dark-marta-kalmar-trio-featuring-bella-fedrigo-karl-dejong-tickets",
+   "performers": [
+    {
+     "name": "AFTER DARK: Marta Kalmar Trio",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Bella Fedrigo",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Karl DeJong",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
   },
   {
    "source": "songkick",
@@ -1904,7 +2830,35 @@
     }
    ],
    "venue_raw": "Fortune Sound Club",
-   "venue_id": "fortune-sound-club"
+   "venue_id": "fortune-sound-club",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/12/propagate-pres-crush3d-tickets"
+    }
+   ]
+  },
+  {
+   "source": "songkick",
+   "id": "43551033",
+   "name": "BELLZ @ The Stores",
+   "start": "2026-12-12T21:00:00",
+   "status": "EventScheduled",
+   "venue": "The Stores",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "lat": null,
+   "lng": null,
+   "url": "https://www.songkick.com/concerts/43551033-bellz-at-stores",
+   "performers": [
+    {
+     "name": "BELLZ",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/2143172-bellz?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Stores",
+   "venue_id": "the-stores"
   },
   {
    "source": "songkick",
@@ -1949,31 +2903,9 @@
   },
   {
    "source": "songkick",
-   "id": "434880201975",
-   "name": "Carew @ Bimini's since 1975",
-   "start": "2026-12-12T22:00:00",
-   "status": "EventScheduled",
-   "venue": "Bimini's since 1975",
-   "venue_url": "https://biminis1975.ca/",
-   "locality": "Vancouver",
-   "lat": 49.26788,
-   "lng": -123.15087,
-   "url": "https://www.songkick.com/concerts/43488020-carew-at-biminis-since-1975",
-   "performers": [
-    {
-     "name": "Carew",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/9807134-carew?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Bimini's since 1975",
-   "venue_id": "bimini-s-since-1975"
-  },
-  {
-   "source": "songkick",
    "id": "43527571",
    "name": "Peach Pit @ Commodore Ballroom",
-   "start": "2026-12-13T12:00:00",
+   "start": "2026-12-13T13:00:00",
    "status": "EventScheduled",
    "venue": "Commodore Ballroom",
    "venue_url": "http://www.commodoreballroom.ca/",
@@ -2023,6 +2955,28 @@
    ]
   },
   {
+   "id": "do604-2026-12-13-outside-voices-winter-concert-2026-ticke",
+   "name": "Outside Voices: Winter Concert 2026",
+   "start": "2026-12-13T15:00-0700",
+   "status": "EventScheduled",
+   "venue": "Rio Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/13/outside-voices-winter-concert-2026-tickets",
+   "performers": [
+    {
+     "name": "Outside Voices: Winter Concert 2026",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Rio Theatre",
+   "venue_id": "rio-theatre",
+   "lat": 49.26233,
+   "lng": -123.0706
+  },
+  {
    "source": "songkick",
    "id": "43470634",
    "name": "Parlour Panther @ Rickshaw Theatre",
@@ -2055,6 +3009,50 @@
    "venue_id": "rickshaw-theatre"
   },
   {
+   "id": "do604-2026-12-13-warm-toasty-tripledecker-tickets",
+   "name": "Warm & Toasty: Tripledecker",
+   "start": "2026-12-13T18:45-0700",
+   "status": "EventScheduled",
+   "venue": "Rickshaw Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/13/warm-toasty-tripledecker-tickets",
+   "performers": [
+    {
+     "name": "Warm & Toasty: Tripledecker",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Rickshaw Theatre",
+   "venue_id": "rickshaw-theatre",
+   "lat": 49.28102,
+   "lng": -123.09853
+  },
+  {
+   "id": "do604-2026-12-13-warm-toasty-triple-decker-tickets",
+   "name": "Warm & Toasty: Triple Decker",
+   "start": "2026-12-13T18:45-0700",
+   "status": "EventScheduled",
+   "venue": "Rickshaw Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/13/warm-toasty-triple-decker-tickets",
+   "performers": [
+    {
+     "name": "Warm & Toasty: Triple Decker",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Rickshaw Theatre",
+   "venue_id": "rickshaw-theatre",
+   "lat": 49.28102,
+   "lng": -123.09853
+  },
+  {
    "source": "songkick",
    "id": "43161073",
    "name": "The Pineapple Thief @ Hollywood Theatre",
@@ -2076,7 +3074,201 @@
     }
    ],
    "venue_raw": "Hollywood Theatre",
-   "venue_id": "hollywood-theatre"
+   "venue_id": "hollywood-theatre",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/13/the-pineapple-thief-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-13-early-show-daniel-lew-tickets",
+   "name": "Early Show: Daniel Lew",
+   "start": "2026-12-13T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/13/early-show-daniel-lew-tickets",
+   "performers": [
+    {
+     "name": "Daniel Lew",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-13-ardytronics-tickets",
+   "name": "Ardytronics",
+   "start": "2026-12-13T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/13/ardytronics-tickets",
+   "performers": [
+    {
+     "name": "Ardytronics",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-13-wayfarer-with-john-haughm-tickets",
+   "name": "Wayfarer // John Haughm // Tribunal",
+   "start": "2026-12-13T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "The Astoria",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/13/wayfarer-with-john-haughm-tickets",
+   "performers": [
+    {
+     "name": "Wayfarer",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "John Haughm",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Tribunal",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Astoria",
+   "venue_id": "the-astoria",
+   "lat": 49.28147,
+   "lng": -123.08793,
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/13/wayfarer-with-john-haughm-live-in-vancouver-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-13-remi-bolduc-jazz-ensemble-a-jazzy-christ",
+   "name": "REMI BOLDUC JAZZ ENSEMBLE - A Jazzy Christmas",
+   "start": "2026-12-13T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/13/remi-bolduc-jazz-ensemble-a-jazzy-christmas-tickets",
+   "performers": [
+    {
+     "name": "REMI BOLDUC JAZZ ENSEMBLE - A Jazzy Christmas",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "id": "do604-2026-12-13-kama-sutra-murder-tickets",
+   "name": "Kama Sutra Murder",
+   "start": "2026-12-13T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Red Gate Arts Society",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/13/kama-sutra-murder-tickets",
+   "performers": [
+    {
+     "name": "Kama Sutra Murder",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Red Gate Arts Society",
+   "venue_id": "red-gate-arts-society"
+  },
+  {
+   "id": "do604-2026-12-13-kaveh-yaghmaei-tickets",
+   "name": "Kaveh Yaghmaei",
+   "start": "2026-12-13T20:00-0700",
+   "status": "EventScheduled",
+   "venue": "The Pearl",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/13/kaveh-yaghmaei-tickets",
+   "performers": [
+    {
+     "name": "Kaveh Yaghmaei",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Pearl",
+   "venue_id": "the-pearl",
+   "lat": 49.28071,
+   "lng": -123.12143
+  },
+  {
+   "id": "do604-2026-12-14-early-show-thomas-andrews-tickets",
+   "name": "Early Show: Thomas Andrews",
+   "start": "2026-12-14T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/14/early-show-thomas-andrews-tickets",
+   "performers": [
+    {
+     "name": "Thomas Andrews",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-14-the-steve-lloyd-smith-trio-tickets",
+   "name": "The Steve Lloyd Smith Trio",
+   "start": "2026-12-14T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/14/the-steve-lloyd-smith-trio-tickets",
+   "performers": [
+    {
+     "name": "The Steve Lloyd Smith Trio",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
   },
   {
    "source": "songkick",
@@ -2128,6 +3320,50 @@
    "venue_id": "rogers-arena"
   },
   {
+   "id": "do604-2026-12-15-early-show-bobo-violets-tickets",
+   "name": "Early Show: Bobo Violets",
+   "start": "2026-12-15T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/15/early-show-bobo-violets-tickets",
+   "performers": [
+    {
+     "name": "Bobo Violets",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-15-rollin-and-tumblin-tickets",
+   "name": "Rollin' and Tumblin'",
+   "start": "2026-12-15T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/15/rollin-and-tumblin-tickets",
+   "performers": [
+    {
+     "name": "Rollin' and Tumblin",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
    "source": "songkick",
    "id": "43398159",
    "name": "Jann Arden @ Orpheum Theatre",
@@ -2152,6 +3388,41 @@
    "venue_id": "orpheum-theatre"
   },
   {
+   "id": "do604-2026-12-15-twnty20-jillian-marks-tuesday-groove-orf",
+   "name": "Twnty20 / Jillian Marks / Tuesday Groove / Orfae",
+   "start": "2026-12-15T20:15-0700",
+   "status": "EventScheduled",
+   "venue": "The Roxy",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/15/twnty20-jillian-marks-tuesday-groove-orfae-tickets",
+   "performers": [
+    {
+     "name": "Twnty20",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Jillian Marks",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Tuesday Groove",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Orfae",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Roxy",
+   "venue_id": "the-roxy"
+  },
+  {
    "source": "songkick",
    "id": "43540244",
    "name": "Le Ren @ Tir-na-nog Theatre",
@@ -2172,6 +3443,77 @@
    ],
    "venue_raw": "Tir-na-nog Theatre",
    "venue_id": "tir-na-nog-theatre"
+  },
+  {
+   "id": "do604-2026-12-16-wes-anderson-double-feature-tickets",
+   "name": "The Wes Anderson Social Club",
+   "start": "2026-12-16T17:00-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/16/wes-anderson-double-feature-tickets",
+   "performers": [
+    {
+     "name": "The Wes Anderson Social Club",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
+   "id": "do604-2026-12-16-the-life-aquatic-with-steve-zissou-ticke",
+   "name": "The Life Aquatic with Steve Zissou",
+   "start": "2026-12-16T17:00-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/16/the-life-aquatic-with-steve-zissou-tickets",
+   "performers": [
+    {
+     "name": "The Life Aquatic",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Steve Zissou",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
+   "id": "do604-2026-12-16-the-royal-tenenbaums-tickets",
+   "name": "The Royal Tenenbaums",
+   "start": "2026-12-16T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/16/the-royal-tenenbaums-tickets",
+   "performers": [
+    {
+     "name": "The Royal Tenenbaums",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
   },
   {
    "source": "songkick",
@@ -2201,6 +3543,50 @@
    "venue_id": "michael-j-fox-theatre"
   },
   {
+   "id": "do604-2026-12-16-early-show-steve-atlas-tickets",
+   "name": "Early Show: Steve Atlas",
+   "start": "2026-12-16T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/16/early-show-steve-atlas-tickets",
+   "performers": [
+    {
+     "name": "Steve Atlas",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-16-the-alvin-brendan-trio-tickets",
+   "name": "The Alvin Brendan Trio",
+   "start": "2026-12-16T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/16/the-alvin-brendan-trio-tickets",
+   "performers": [
+    {
+     "name": "The Alvin Brendan Trio",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
    "source": "songkick",
    "id": "43464045",
    "name": "Mobb Deep @ The Pearl",
@@ -2219,10 +3605,36 @@
       "hip_hop"
      ],
      "songkick_url": "https://www.songkick.com/artists/251138-mobb-deep?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Havoc - Big Noyd - Dj L.E.S",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Junk",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Djs Flipout",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Rhek",
+     "songkick_genres": [],
+     "strict": true
     }
    ],
    "venue_raw": "The Pearl",
-   "venue_id": "the-pearl"
+   "venue_id": "the-pearl",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/16/mobb-deep-with-havoc-big-noyd-dj-l-e-s-junk-plus-djs-flipout-rhek-tickets"
+    }
+   ]
   },
   {
    "source": "songkick",
@@ -2296,6 +3708,99 @@
    "venue_id": "the-tir-na-nog-theatre-school"
   },
   {
+   "id": "do604-2026-12-17-dune-part-one-tickets",
+   "name": "Dune Part One",
+   "start": "2026-12-17T16:00-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/17/dune-part-one-tickets",
+   "performers": [
+    {
+     "name": "Dune Part One",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
+   "id": "do604-2026-12-17-dune-part-two-tickets",
+   "name": "Dune Part Two",
+   "start": "2026-12-17T19:30-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/17/dune-part-two-tickets",
+   "performers": [
+    {
+     "name": "Dune Part Two",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
+   "id": "do604-2026-12-17-early-show-meredith-louise-tickets",
+   "name": "Early Show: Meredith Louise",
+   "start": "2026-12-17T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/17/early-show-meredith-louise-tickets",
+   "performers": [
+    {
+     "name": "Meredith Louise",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-17-groundup-feat-harrison-ivaz-tickets",
+   "name": "GroundUp feat. Harrison Ivaz",
+   "start": "2026-12-17T21:30-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/17/groundup-feat-harrison-ivaz-tickets",
+   "performers": [
+    {
+     "name": "GroundUp",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Harrison Ivaz",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
    "source": "songkick",
    "id": "43461109",
    "name": "ZULAN @ Commodore Ballroom",
@@ -2316,6 +3821,252 @@
    ],
    "venue_raw": "Commodore Ballroom",
    "venue_id": "commodore-ballroom"
+  },
+  {
+   "id": "do604-2026-12-17-the-christmas-queens-jennifer-scott-kari",
+   "name": "The Christmas Queens: Jennifer Scott & Karin Plato",
+   "start": "2026-12-17T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/17/the-christmas-queens-jennifer-scott-karin-plato-tickets",
+   "performers": [
+    {
+     "name": "The Christmas Queens: Jennifer Scott & Karin Plato",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "source": "songkick",
+   "id": "43549604",
+   "name": "Honeybear, The Band @ Hollywood Theatre",
+   "start": "2026-12-18T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "lat": 49.26444,
+   "lng": -123.17453,
+   "url": "https://www.songkick.com/concerts/43549604-honeybear-the-band-at-hollywood-theatre",
+   "performers": [
+    {
+     "name": "Honeybear, The Band",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10331621-honeybear-the-band?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre"
+  },
+  {
+   "id": "do604-2026-12-18-working-royals-friends-holiday-revue-tic",
+   "name": "Working Royals + Friends Holiday Revue",
+   "start": "2026-12-18T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/working-royals-friends-holiday-revue-tickets",
+   "performers": [
+    {
+     "name": "Working Royals",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Friends Holiday Revue",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
+   "id": "do604-2026-12-18-early-show-yoro-noukoussi-tickets",
+   "name": "Early Show: Yoro Noukoussi",
+   "start": "2026-12-18T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/early-show-yoro-noukoussi-tickets",
+   "performers": [
+    {
+     "name": "Yoro Noukoussi",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-18-mad-riddim-tickets",
+   "name": "Mad Riddim",
+   "start": "2026-12-18T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/mad-riddim-tickets",
+   "performers": [
+    {
+     "name": "Mad Riddim",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-18-early-moods-spell-dagger-tickets-kelxVlw",
+   "name": "Early Moods // Spell // Dagger",
+   "start": "2026-12-18T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "The Astoria",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/early-moods-spell-dagger-tickets-kelxVlw",
+   "performers": [
+    {
+     "name": "Early Moods",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Spell",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Dagger",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Astoria",
+   "venue_id": "the-astoria",
+   "lat": 49.28147,
+   "lng": -123.08793,
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/18/early-moods-spell-dagger-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-18-la-haine-tickets",
+   "name": "La Haine",
+   "start": "2026-12-18T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Red Gate Arts Society",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/la-haine-tickets",
+   "performers": [
+    {
+     "name": "La Haine",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Red Gate Arts Society",
+   "venue_id": "red-gate-arts-society"
+  },
+  {
+   "id": "do604-2026-12-18-smashed-glass-ep-release-tickets",
+   "name": "Smashed Glass EP Release",
+   "start": "2026-12-18T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Green Auto",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/smashed-glass-ep-release-tickets",
+   "performers": [
+    {
+     "name": "Smashed Glass",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Green Auto",
+   "venue_id": "green-auto"
+  },
+  {
+   "id": "do604-2026-12-18-stitch-gnawing-sparrow-boughs-tickets",
+   "name": "stitch, gnawing., Sparrow, Boughs",
+   "start": "2026-12-18T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Green Auto",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/stitch-gnawing-sparrow-boughs-tickets",
+   "performers": [
+    {
+     "name": "stitch",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "gnawing.",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Sparrow",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Boughs",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Green Auto",
+   "venue_id": "green-auto"
+  },
+  {
+   "id": "do604-2026-12-18-bloodrhine-burn-pattern-tickets",
+   "name": "Bloodrhine & Burn Pattern!",
+   "start": "2026-12-18T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Blue Light Studio",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/bloodrhine-burn-pattern-tickets",
+   "performers": [
+    {
+     "name": "Bloodrhine & Burn Pattern!",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Blue Light Studio",
+   "venue_id": "blue-light-studio"
   },
   {
    "source": "songkick",
@@ -2441,6 +4192,56 @@
    "venue_id": "lanalou-s"
   },
   {
+   "id": "do604-2026-12-18-from-new-york-alexis-cole-tickets",
+   "name": "From New York: Alexis Cole",
+   "start": "2026-12-18T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/from-new-york-alexis-cole-tickets",
+   "performers": [
+    {
+     "name": "Alexis Cole",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "id": "do604-2026-12-18-after-dark-sadie-koshan-trio-featuring-k",
+   "name": "AFTER DARK: Sadie Koshan Trio featuring Klee Zubot & Erin Kim",
+   "start": "2026-12-18T23:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/after-dark-sadie-koshan-trio-featuring-klee-zubot-erin-kim-tickets",
+   "performers": [
+    {
+     "name": "AFTER DARK: Sadie Koshan Trio",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Klee Zubot",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Erin Kim",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
    "source": "songkick",
    "id": "43451302",
    "name": "Daijo @ Harbour Event Centre",
@@ -2463,6 +4264,28 @@
    "venue_id": "harbour-event-centre"
   },
   {
+   "id": "do604-2026-12-18-yalda-night-party-tickets",
+   "name": "Yalda Night Party",
+   "start": "2026-12-18T22:30-0700",
+   "status": "EventScheduled",
+   "venue": "The Pearl",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/18/yalda-night-party-tickets",
+   "performers": [
+    {
+     "name": "Yalda Night Party",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Pearl",
+   "venue_id": "the-pearl",
+   "lat": 49.28071,
+   "lng": -123.12143
+  },
+  {
    "source": "songkick",
    "id": "43471547",
    "name": "Basic @ Fox Cabaret",
@@ -2482,7 +4305,169 @@
     }
    ],
    "venue_raw": "Fox Cabaret",
-   "venue_id": "fox-cabaret"
+   "venue_id": "fox-cabaret",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/19/basic-tickets"
+    }
+   ]
+  },
+  {
+   "source": "songkick",
+   "id": "43551176",
+   "name": "Kilbourne @ New Amsterdam Cafe",
+   "start": "2026-12-19T12:00:00",
+   "status": "EventScheduled",
+   "venue": "New Amsterdam Cafe",
+   "venue_url": "https://newamsterdamcafe.com/",
+   "locality": "Vancouver",
+   "lat": 49.28295,
+   "lng": -123.10992,
+   "url": "https://www.songkick.com/concerts/43551176-kilbourne-at-new-amsterdam-cafe",
+   "performers": [
+    {
+     "name": "Kilbourne",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/160758-kilbourne?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Slept On",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10199287-slept-on?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Relentless",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/625054-relentless?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "New Amsterdam Cafe",
+   "venue_id": "new-amsterdam-cafe"
+  },
+  {
+   "id": "do604-2026-12-19-big-rig-and-friends-holiday-special-tick",
+   "name": "Big Rig and Friends Holiday Special",
+   "start": "2026-12-19T18:00-0700",
+   "status": "EventScheduled",
+   "venue": "Green Auto",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/19/big-rig-and-friends-holiday-special-tickets",
+   "performers": [
+    {
+     "name": "Big Rig and Friends Holiday Special",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Green Auto",
+   "venue_id": "green-auto"
+  },
+  {
+   "id": "do604-2026-12-19-michael-smoak-tickets",
+   "name": "Michael Smoak",
+   "start": "2026-12-19T18:30-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/19/michael-smoak-tickets",
+   "performers": [
+    {
+     "name": "Michael Smoak",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
+   "source": "songkick",
+   "id": "43477828",
+   "name": "Lynnic @ Fortune Sound Club",
+   "start": "2026-12-19T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Fortune Sound Club",
+   "venue_url": "http://www.fortunesoundclub.com/",
+   "locality": "Vancouver",
+   "lat": 49.28053,
+   "lng": -123.10075,
+   "url": "https://www.songkick.com/concerts/43477828-lynnic-at-fortune-sound-club",
+   "performers": [
+    {
+     "name": "Lynnic",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10365305-lynnic?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "ItsArius",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10393986-itsarius?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Lynnic & ItsArius",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "venue_raw": "Fortune Sound Club",
+   "venue_id": "fortune-sound-club",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/19/lynnic-itsarius-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2026-12-19-early-show-wildwood-fire-tickets",
+   "name": "Early Show: Wildwood Fire",
+   "start": "2026-12-19T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/19/early-show-wildwood-fire-tickets",
+   "performers": [
+    {
+     "name": "Wildwood Fire",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-19-hb-wild-tickets",
+   "name": "HB Wild",
+   "start": "2026-12-19T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/19/hb-wild-tickets",
+   "performers": [
+    {
+     "name": "HB Wild",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
   },
   {
    "source": "songkick",
@@ -2508,33 +4493,6 @@
    ],
    "venue_raw": "Orpheum",
    "venue_id": "orpheum-theatre"
-  },
-  {
-   "source": "songkick",
-   "id": "43477828",
-   "name": "Lynnic @ Fortune Sound Club",
-   "start": "2026-12-19T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Fortune Sound Club",
-   "venue_url": "http://www.fortunesoundclub.com/",
-   "locality": "Vancouver",
-   "lat": 49.28053,
-   "lng": -123.10075,
-   "url": "https://www.songkick.com/concerts/43477828-lynnic-at-fortune-sound-club",
-   "performers": [
-    {
-     "name": "Lynnic",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10365305-lynnic?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "ItsArius",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10393986-itsarius?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Fortune Sound Club",
-   "venue_id": "fortune-sound-club"
   },
   {
    "source": "songkick",
@@ -2582,6 +4540,56 @@
    ],
    "venue_raw": "Commodore Ballroom",
    "venue_id": "commodore-ballroom"
+  },
+  {
+   "id": "do604-2026-12-19-from-new-york-alexis-cole-tickets",
+   "name": "From New York: Alexis Cole",
+   "start": "2026-12-19T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/19/from-new-york-alexis-cole-tickets",
+   "performers": [
+    {
+     "name": "Alexis Cole",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "id": "do604-2026-12-19-after-dark-julian-ferrer-trio-featuring-",
+   "name": "AFTER DARK: Julian Ferrer Trio featuring Ardeshir Pourkeramati & David Caballero",
+   "start": "2026-12-19T23:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/19/after-dark-julian-ferrer-trio-featuring-ardeshir-pourkeramati-david-caballero-tickets",
+   "performers": [
+    {
+     "name": "AFTER DARK: Julian Ferrer Trio",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Ardeshir Pourkeramati",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "David Caballero",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
   },
   {
    "source": "songkick",
@@ -2704,6 +4712,70 @@
    "venue_id": "orpheum-theatre"
   },
   {
+   "id": "do604-2026-12-20-early-show-kolke-tickets",
+   "name": "Early Show: Virgil & Alyssa",
+   "start": "2026-12-20T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/20/early-show-kolke-tickets",
+   "performers": [
+    {
+     "name": "Virgil & Alyssa",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-20-lonesome-town-painters-tickets",
+   "name": "Lonesome Town Painters",
+   "start": "2026-12-20T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/20/lonesome-town-painters-tickets",
+   "performers": [
+    {
+     "name": "Lonesome Town Painters",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-20-wes-anderson-quintet-tickets",
+   "name": "Wes Anderson Quintet",
+   "start": "2026-12-20T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/20/wes-anderson-quintet-tickets",
+   "performers": [
+    {
+     "name": "Wes Anderson Quintet",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
    "source": "songkick",
    "id": "43403040",
    "name": "George Canyon @ Casino Vancouver",
@@ -2728,6 +4800,50 @@
    "venue_id": "casino-vancouver"
   },
   {
+   "id": "do604-2026-12-21-early-show-cal-volpe-tickets",
+   "name": "Early Show: Cal Volpe",
+   "start": "2026-12-21T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/21/early-show-cal-volpe-tickets",
+   "performers": [
+    {
+     "name": "Cal Volpe",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-21-curbside-collective-tickets",
+   "name": "Curbside Collective",
+   "start": "2026-12-21T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/21/curbside-collective-tickets",
+   "performers": [
+    {
+     "name": "Curbside Collective",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
    "source": "songkick",
    "id": "43542578",
    "name": "Xlov @ Vogue Theatre",
@@ -2748,6 +4864,202 @@
    ],
    "venue_raw": "Vogue Theatre",
    "venue_id": "vogue-theatre"
+  },
+  {
+   "id": "do604-2026-12-22-christmas-double-feature-tokyo-godfather",
+   "name": "Christmas Double Feature: Tokyo Godfathers & Batman Returns",
+   "start": "2026-12-22T15:00-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/22/christmas-double-feature-tokyo-godfathers-batman-returns-tickets",
+   "performers": [
+    {
+     "name": "Christmas Double Feature: Tokyo Godfathers & Batman Returns",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
+   "id": "do604-2026-12-22-early-show-tora-tickets",
+   "name": "Early Show: Tora",
+   "start": "2026-12-22T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/22/early-show-tora-tickets",
+   "performers": [
+    {
+     "name": "Tora",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-22-the-ruby-lane-organ-trio-tickets",
+   "name": "The Ruby Lane Organ Trio",
+   "start": "2026-12-22T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/22/the-ruby-lane-organ-trio-tickets",
+   "performers": [
+    {
+     "name": "The Ruby Lane Organ Trio",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-23-early-show-jeffrey-follis-tickets",
+   "name": "Early Show: Jeffrey Follis",
+   "start": "2026-12-23T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/23/early-show-jeffrey-follis-tickets",
+   "performers": [
+    {
+     "name": "Jeffrey Follis",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-23-leela-holt-tickets",
+   "name": "Leela Holt",
+   "start": "2026-12-23T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/23/leela-holt-tickets",
+   "performers": [
+    {
+     "name": "Leela Holt",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "source": "songkick",
+   "id": "43547597",
+   "name": "Pernell Reichert @ Smiths Irish Pub",
+   "start": "2026-12-24T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Smiths Irish Pub",
+   "venue_url": "https://www.smithsofgastown.ca/",
+   "locality": "Vancouver",
+   "lat": 49.28294,
+   "lng": -123.1041,
+   "url": "https://www.songkick.com/concerts/43547597-pernell-reichert-at-smiths-irish-pub",
+   "performers": [
+    {
+     "name": "Pernell Reichert",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10060378-pernell-reichert?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Smiths Irish Pub",
+   "venue_id": "smiths-irish-pub"
+  },
+  {
+   "id": "do604-2026-12-26-early-show-ana-bon-bon-tickets",
+   "name": "Early Show: Ana Bon-Bon",
+   "start": "2026-12-26T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/26/early-show-ana-bon-bon-tickets",
+   "performers": [
+    {
+     "name": "Ana Bon-Bon",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-26-terrance-richmond-the-love-quest-krew-ti",
+   "name": "Terrance Richmond & the Love Quest Krew",
+   "start": "2026-12-26T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/26/terrance-richmond-the-love-quest-krew-tickets",
+   "performers": [
+    {
+     "name": "Terrance Richmond & the Love Quest Krew",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-26-jennifer-hayes-quartet-tickets",
+   "name": "Jennifer Hayes Quartet",
+   "start": "2026-12-26T20:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/26/jennifer-hayes-quartet-tickets",
+   "performers": [
+    {
+     "name": "Jennifer Hayes Quartet",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
   },
   {
    "source": "songkick",
@@ -2798,6 +5110,136 @@
    "venue_id": "celebrities"
   },
   {
+   "id": "do604-2026-12-26-millennium-foxing-day-edition-tickets",
+   "name": "Millennium - Foxing Day Edition",
+   "start": "2026-12-26T22:30-0700",
+   "status": "EventScheduled",
+   "venue": "Fox Cabaret",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/26/millennium-foxing-day-edition-tickets",
+   "performers": [
+    {
+     "name": "Millennium",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Fox Cabaret",
+   "venue_id": "fox-cabaret",
+   "lat": 49.26426,
+   "lng": -123.10118
+  },
+  {
+   "id": "do604-2026-12-27-evan-arntzen-quintet-tickets",
+   "name": "Evan Arntzen Quintet",
+   "start": "2026-12-27T18:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/27/evan-arntzen-quintet-tickets",
+   "performers": [
+    {
+     "name": "Evan Arntzen Quintet",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "id": "do604-2026-12-27-early-show-ikuko-may-tickets",
+   "name": "Early Show: Ikuko May",
+   "start": "2026-12-27T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/27/early-show-ikuko-may-tickets",
+   "performers": [
+    {
+     "name": "Ikuko May",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-27-the-kayden-gorden-band-tickets",
+   "name": "The Kayden Gorden Band",
+   "start": "2026-12-27T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/27/the-kayden-gorden-band-tickets",
+   "performers": [
+    {
+     "name": "The Kayden Gorden Band",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-28-early-show-targetboyfahd-tickets",
+   "name": "Early Show: Targetboyfahd",
+   "start": "2026-12-28T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/28/early-show-targetboyfahd-tickets",
+   "performers": [
+    {
+     "name": "Targetboyfahd",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-28-hollywood-alberta-tickets",
+   "name": "Hollywood Alberta",
+   "start": "2026-12-28T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/28/hollywood-alberta-tickets",
+   "performers": [
+    {
+     "name": "Hollywood Alberta",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
    "source": "songkick",
    "id": "43519431",
    "name": "Ian Asher @ PNE Forum",
@@ -2818,6 +5260,227 @@
    ],
    "venue_raw": "PNE Forum",
    "venue_id": "pne-forum"
+  },
+  {
+   "id": "do604-2026-12-29-early-show-ben-cai-tickets",
+   "name": "Early Show: Ben Cai",
+   "start": "2026-12-29T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/29/early-show-ben-cai-tickets",
+   "performers": [
+    {
+     "name": "Ben Cai",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-29-the-bradley-mcgillivray-blues-band-ticke",
+   "name": "The Bradley McGillivray Blues Band",
+   "start": "2026-12-29T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/29/the-bradley-mcgillivray-blues-band-tickets",
+   "performers": [
+    {
+     "name": "The Bradley McGillivray Blues Band",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-30-early-show-alex-flock-solo-tickets",
+   "name": "Early Show: Alex Flock (solo)",
+   "start": "2026-12-30T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/30/early-show-alex-flock-solo-tickets",
+   "performers": [
+    {
+     "name": "Alex Flock",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "source": "songkick",
+   "id": "43552537",
+   "name": "Clay Acoustic @ The Wise Hall Lounge (Downstairs)",
+   "start": "2026-12-30T20:00:00",
+   "status": "EventScheduled",
+   "venue": "The WISE Hall",
+   "venue_url": "http://wisehall.ca/",
+   "locality": "Vancouver",
+   "lat": 49.2773,
+   "lng": -123.06607,
+   "url": "https://www.songkick.com/concerts/43552537-clay-acoustic-at-wise-hall-lounge",
+   "performers": [
+    {
+     "name": "Clay Acoustic",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10407400-clay-acoustic?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Gabe Gill",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10407316-gabe-gill?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Wise Hall Lounge (Downstairs)",
+   "venue_id": "the-wise-hall"
+  },
+  {
+   "id": "do604-2026-12-31-stardust-soiree-new-year-s-eve-at-the-fo",
+   "name": "Stardust SoirÃ©e - New Year's Eve at the Fox Cabaret",
+   "start": "2026-12-31T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Fox Cabaret",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/31/stardust-soiree-new-year-s-eve-at-the-fox-cabaret-tickets",
+   "performers": [
+    {
+     "name": "Stardust SoirÃ©e - New Year's Eve at the Fox Cabaret",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Fox Cabaret",
+   "venue_id": "fox-cabaret",
+   "lat": 49.26426,
+   "lng": -123.10118
+  },
+  {
+   "id": "do604-2026-12-31-nye-w-dawn-pemberton-narai-dawn-tickets",
+   "name": "NYE w/ Dawn Pemberton & NaRai Dawn",
+   "start": "2026-12-31T20:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/31/nye-w-dawn-pemberton-narai-dawn-tickets",
+   "performers": [
+    {
+     "name": "NYE",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Dawn Pemberton",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "NaRai Dawn",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2026-12-31-fortune-sound-nye-2027-tickets",
+   "name": "Fortune Sound Nye 2027",
+   "start": "2026-12-31T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Fortune Sound Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/31/fortune-sound-nye-2027-tickets",
+   "performers": [
+    {
+     "name": "Fortune Sound Nye 2027",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Fortune Sound Club",
+   "venue_id": "fortune-sound-club",
+   "lat": 49.28053,
+   "lng": -123.10075
+  },
+  {
+   "id": "do604-2026-12-31-new-years-eve-countdown-tickets",
+   "name": "New Years Eve Countdown",
+   "start": "2026-12-31T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "The Pearl",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/31/new-years-eve-countdown-tickets",
+   "performers": [
+    {
+     "name": "New Years Eve Countdown",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Pearl",
+   "venue_id": "the-pearl",
+   "lat": 49.28071,
+   "lng": -123.12143
+  },
+  {
+   "id": "do604-2026-12-31-ring-in-2027-at-frankie-s-jazz-club-with",
+   "name": "Ring in 2027 at Frankie's Jazz Club with BILLY DIXON & HIS SOULTRAIN EXPRESS",
+   "start": "2026-12-31T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/31/ring-in-2027-at-frankie-s-jazz-club-with-billy-dixon-his-soultrain-express-tickets",
+   "performers": [
+    {
+     "name": "Ring in 2027 at Frankie's Jazz Club",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "BILLY DIXON",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "HIS SOULTRAIN EXPRESS",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
   },
   {
    "source": "songkick",
@@ -2864,6 +5527,28 @@
    "venue_id": "sossy-s-saloon"
   },
   {
+   "id": "do604-2026-12-31-daft-disko-new-year-s-eve-tickets",
+   "name": "Daft Disko: New Year's Eve",
+   "start": "2026-12-31T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/31/daft-disko-new-year-s-eve-tickets",
+   "performers": [
+    {
+     "name": "Daft Disko: New Year's Eve",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  {
    "source": "songkick",
    "id": "43451307",
    "name": "Andrew Rayel @ Harbour Event Centre",
@@ -2887,6 +5572,50 @@
    ],
    "venue_raw": "Harbour Event Centre",
    "venue_id": "harbour-event-centre"
+  },
+  {
+   "id": "do604-2027-01-01-early-show-locura-azul-tickets",
+   "name": "Early Show: Locura Azul",
+   "start": "2027-01-01T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/1/early-show-locura-azul-tickets",
+   "performers": [
+    {
+     "name": "Locura Azul",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-01-angie-faith-good-company-tickets",
+   "name": "Angie Faith & Good Company",
+   "start": "2027-01-01T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/1/angie-faith-good-company-tickets",
+   "performers": [
+    {
+     "name": "Angie Faith & Good Company",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
   },
   {
    "source": "songkick",
@@ -2913,6 +5642,50 @@
    ],
    "venue_raw": "Commodore Ballroom",
    "venue_id": "commodore-ballroom"
+  },
+  {
+   "id": "do604-2027-01-02-early-show-combine-the-victorious-ticket",
+   "name": "Early Show: Combine the Victorious",
+   "start": "2027-01-02T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/2/early-show-combine-the-victorious-tickets",
+   "performers": [
+    {
+     "name": "Combine the Victorious",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-02-karma-sounds-tickets",
+   "name": "KÃ¤rMa Sounds",
+   "start": "2027-01-02T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/2/karma-sounds-tickets",
+   "performers": [
+    {
+     "name": "KÃ¤rMa Sounds",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
   },
   {
    "source": "songkick",
@@ -2944,7 +5717,13 @@
     }
    ],
    "venue_raw": "The Pearl",
-   "venue_id": "the-pearl"
+   "venue_id": "the-pearl",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/2/bridge-city-sinners-tickets"
+    }
+   ]
   },
   {
    "source": "songkick",
@@ -2971,6 +5750,48 @@
    ],
    "venue_raw": "Commodore Ballroom",
    "venue_id": "commodore-ballroom"
+  },
+  {
+   "id": "do604-2027-01-02-rob-montgomery-and-incognito-tickets",
+   "name": "ROB MONTGOMERY and INCOGNITO",
+   "start": "2027-01-02T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/2/rob-montgomery-and-incognito-tickets",
+   "performers": [
+    {
+     "name": "ROB MONTGOMERY and INCOGNITO",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "source": "songkick",
+   "id": "43547601",
+   "name": "Pernell Reichert @ Smiths Irish Pub",
+   "start": "2027-01-02T21:00:00",
+   "status": "EventScheduled",
+   "venue": "Smiths Irish Pub",
+   "venue_url": "https://www.smithsofgastown.ca/",
+   "locality": "Vancouver",
+   "lat": 49.28294,
+   "lng": -123.1041,
+   "url": "https://www.songkick.com/concerts/43547601-pernell-reichert-at-smiths-irish-pub",
+   "performers": [
+    {
+     "name": "Pernell Reichert",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10060378-pernell-reichert?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Smiths Irish Pub",
+   "venue_id": "smiths-irish-pub"
   },
   {
    "source": "songkick",
@@ -3001,6 +5822,180 @@
    ]
   },
   {
+   "id": "do604-2027-01-03-early-show-matthew-presidente-tickets",
+   "name": "Early Show: Matthew Presidente",
+   "start": "2027-01-03T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/3/early-show-matthew-presidente-tickets",
+   "performers": [
+    {
+     "name": "Matthew Presidente",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-03-forro-do-cana-tickets",
+   "name": "ForrÃ³ do Cana",
+   "start": "2027-01-03T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/3/forro-do-cana-tickets",
+   "performers": [
+    {
+     "name": "ForrÃ³ do Cana",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-03-jillian-lebeck-trio-tickets",
+   "name": "Jillian Lebeck Trio",
+   "start": "2027-01-03T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/3/jillian-lebeck-trio-tickets",
+   "performers": [
+    {
+     "name": "Jillian Lebeck Trio",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "id": "do604-2027-01-04-early-show-richard-pinto-tickets",
+   "name": "Early Show: Monty Biggins (solo)",
+   "start": "2027-01-04T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/4/early-show-richard-pinto-tickets",
+   "performers": [
+    {
+     "name": "Monty Biggins",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-04-chen-baker-tickets",
+   "name": "Chen Baker",
+   "start": "2027-01-04T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/4/chen-baker-tickets",
+   "performers": [
+    {
+     "name": "Chen Baker",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-05-early-show-grace-wood-tickets",
+   "name": "Early Show: Grace Wood",
+   "start": "2027-01-05T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/5/early-show-grace-wood-tickets",
+   "performers": [
+    {
+     "name": "Grace Wood",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-05-underneath-the-harlem-moon-tickets",
+   "name": "Underneath the Harlem Moon",
+   "start": "2027-01-05T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/5/underneath-the-harlem-moon-tickets",
+   "performers": [
+    {
+     "name": "Underneath the Harlem Moon",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-05-sacred-skin-w-wants-decomme-tickets",
+   "name": "Sacred Skin w. Wants & Decomme",
+   "start": "2027-01-05T20:00-0700",
+   "status": "EventScheduled",
+   "venue": "The Cobalt",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/5/sacred-skin-w-wants-decomme-tickets",
+   "performers": [
+    {
+     "name": "Sacred Skin w. Wants & Decomme",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "The Cobalt",
+   "venue_id": "the-cobalt",
+   "lat": 49.2765,
+   "lng": -123.10008
+  },
+  {
    "source": "songkick",
    "id": "43353394",
    "name": "Lord Huron @ Orpheum Theatre",
@@ -3025,9 +6020,282 @@
    ],
    "venue_raw": "Orpheum Theatre",
    "venue_id": "orpheum-theatre"
+  },
+  {
+   "source": "songkick",
+   "id": "43538218",
+   "name": "Greg Rekus @ Chilliwack",
+   "start": "2027-01-06",
+   "status": "EventScheduled",
+   "venue": "Chilliwack",
+   "venue_url": null,
+   "locality": "Chilliwack",
+   "lat": null,
+   "lng": null,
+   "url": "https://www.songkick.com/concerts/43538218-greg-rekus-at-unknown-venue",
+   "performers": [
+    {
+     "name": "Greg Rekus",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/4041491-greg-rekus?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Grotoko",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10111489-grotoko?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Chilliwack",
+   "venue_id": "chilliwack"
+  },
+  {
+   "id": "do604-2027-01-06-early-show-jacob-dryden-tickets",
+   "name": "Early Show: Jacob Dryden",
+   "start": "2027-01-06T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/6/early-show-jacob-dryden-tickets",
+   "performers": [
+    {
+     "name": "Jacob Dryden",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-06-damasco-soul-system-tickets",
+   "name": "Damasco Soul System",
+   "start": "2027-01-06T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/6/damasco-soul-system-tickets",
+   "performers": [
+    {
+     "name": "Damasco Soul System",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "source": "songkick",
+   "id": "43353395",
+   "name": "Lord Huron @ Orpheum Theatre",
+   "start": "2027-01-06T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Orpheum Theatre",
+   "venue_url": "https://vancouvercivictheatres.com/venues/orpheum/",
+   "locality": "Vancouver",
+   "lat": 49.2798,
+   "lng": -123.12042,
+   "url": "https://www.songkick.com/concerts/43353395-lord-huron-at-orpheum-theatre",
+   "performers": [
+    {
+     "name": "Lord Huron",
+     "songkick_genres": [
+      "indie_alternative",
+      "country",
+      "folk_blues"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/3447511-lord-huron?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Orpheum Theatre",
+   "venue_id": "orpheum-theatre"
+  },
+  {
+   "id": "do604-2027-01-07-jordan-jensen-tickets",
+   "name": "Jordan Jensen",
+   "start": "2027-01-07T17:00-0700",
+   "status": "EventScheduled",
+   "venue": "Biltmore Cabaret",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/7/jordan-jensen-tickets",
+   "performers": [
+    {
+     "name": "Jordan Jensen",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Biltmore Cabaret",
+   "venue_id": "biltmore-cabaret"
+  },
+  {
+   "source": "songkick",
+   "id": "43421798",
+   "name": "Ana Popovic @ Rickshaw Theatre",
+   "start": "2027-01-07T19:45:00",
+   "status": "EventScheduled",
+   "venue": "Rickshaw Theatre",
+   "venue_url": "http://www.liveatrickshaw.com",
+   "locality": "Vancouver",
+   "lat": 49.28102,
+   "lng": -123.09853,
+   "url": "https://www.songkick.com/concerts/43421798-ana-popovic-at-rickshaw-theatre",
+   "performers": [
+    {
+     "name": "Ana Popovic",
+     "songkick_genres": [
+      "folk_blues"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/535525-ana-popovic?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Rickshaw Theatre",
+   "venue_id": "rickshaw-theatre",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/7/ana-popovic-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2027-01-07-early-show-adrienne-robles-tickets",
+   "name": "Early Show: Adrienne Robles",
+   "start": "2027-01-07T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/7/early-show-adrienne-robles-tickets",
+   "performers": [
+    {
+     "name": "Adrienne Robles",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-07-groundup-feat-the-ethan-lawerence-quarte",
+   "name": "GroundUp feat. The Ethan Lawerence Quartet",
+   "start": "2027-01-07T21:30-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/7/groundup-feat-the-ethan-lawerence-quartet-tickets",
+   "performers": [
+    {
+     "name": "GroundUp",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "The Ethan Lawerence Quartet",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-07-robin-layne-the-rhythm-makers-tickets",
+   "name": "Robin Layne & The Rhythm Makers",
+   "start": "2027-01-07T21:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/7/robin-layne-the-rhythm-makers-tickets",
+   "performers": [
+    {
+     "name": "Robin Layne & The Rhythm Makers",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
   }
  ],
  "skipped": [
+  {
+   "source": "songkick",
+   "id": "43479823",
+   "name": "Frost Children @ Fortune Sound Club",
+   "start": "2026-12-05T22:00:00",
+   "status": "EventScheduled",
+   "venue": "Fortune Sound Club",
+   "venue_url": "http://www.fortunesoundclub.com/",
+   "locality": "Vancouver",
+   "lat": 49.28053,
+   "lng": -123.10075,
+   "url": "https://www.songkick.com/concerts/43479823-frost-children-at-fortune-sound-club",
+   "performers": [
+    {
+     "name": "Frost Children",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10188845-frost-children?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Afterlife Afterparty: Frost Children",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "venue_raw": "Fortune Sound Club",
+   "venue_id": "fortune-sound-club",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/5/afterlife-afterparty-frost-children-dj-tickets"
+    }
+   ],
+   "skip_reason": "club_night"
+  },
+  {
+   "id": "do604-2026-12-05-pitbull-rave-tickets",
+   "name": "Pitbull Rave",
+   "start": "2026-12-05T22:00-0700",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/5/pitbull-rave-tickets",
+   "performers": [
+    {
+     "name": "Pitbull Rave",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453,
+   "skip_reason": "club_night"
+  },
   {
    "source": "songkick",
    "id": "43542352",
@@ -3088,29 +6356,27 @@
    "skip_reason": "no_performers"
   },
   {
-   "source": "songkick",
-   "id": "43544616",
-   "name": "Asif Ali @ The Indian Club House",
-   "start": "2026-12-19T18:00:00",
+   "id": "do604-2026-12-20-the-jury-experience-the-20-million-dolla",
+   "name": "The Jury Experience â The 20 Million Dollar Heist",
+   "start": "2026-12-20T18:00-0700",
    "status": "EventScheduled",
-   "venue": "The Indian Club House",
+   "venue": "Hollywood Theatre",
    "venue_url": null,
-   "locality": "Surrey",
-   "lat": null,
-   "lng": null,
-   "url": "https://www.songkick.com/concerts/43544616-asif-ali-at-indian-club-house",
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2026/12/20/the-jury-experience-the-20-million-dollar-heist-tickets",
    "performers": [
     {
-     "name": "Asif Ali",
-     "songkick_genres": [
-      "comedy"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/3483946-asif-ali?utm_medium=organic&utm_source=microformat"
+     "name": "The Jury Experience â The 20 Million Dollar Heist",
+     "songkick_genres": [],
+     "strict": true
     }
    ],
-   "venue_raw": "The Indian Club House",
-   "venue_id": "the-indian-club-house",
-   "skip_reason": "non_music"
+   "source": "do604",
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "lat": 49.26444,
+   "lng": -123.17453,
+   "skip_reason": "tribute"
   },
   {
    "source": "songkick",
@@ -3127,6 +6393,23 @@
    "performers": [],
    "venue_raw": "River Rock Casino Resort",
    "venue_id": "river-rock-casino-resort",
+   "skip_reason": "no_performers"
+  },
+  {
+   "source": "songkick",
+   "id": "435508262026",
+   "name": "IN THIS BIH' 2026 @ Celebrities",
+   "start": "2026-12-31T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Celebrities",
+   "venue_url": "http://celebritiesnightclub.com",
+   "locality": "Vancouver",
+   "lat": 49.27942,
+   "lng": -123.12994,
+   "url": "https://www.songkick.com/festivals/3816675-in-this-bih/id/43550826-in-this-bih-2026",
+   "performers": [],
+   "venue_raw": "Celebrities",
+   "venue_id": "celebrities",
    "skip_reason": "no_performers"
   },
   {

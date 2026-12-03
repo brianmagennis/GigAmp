@@ -3,7 +3,7 @@
  "city_name": "Glasgow, Scotland",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-02T12:34:12+00:00",
+ "generated_at": "2026-12-03T16:45:08+00:00",
  "scraped_at": "2026-12-02T12:32:28+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24473-uk-glasgow",
@@ -12520,41 +12520,6 @@
    ]
   },
   {
-   "id": "43404709",
-   "name": "Lizzie & The Banshees @ Ivory Blacks",
-   "source": "songkick",
-   "date": "2026-12-27",
-   "start": "2026-12-27",
-   "venue": "Ivory Blacks",
-   "venue_id": "ivory-blacks",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43404709-lizzie-and-the-banshees-at-ivory-blacks",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.85775,
-   "lng": -4.25963,
-   "headliner": "Lizzie & The Banshees",
-   "artists": [
-    {
-     "name": "Lizzie & The Banshees",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
-     "genres": [],
-     "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     }
-    }
-   ]
-  },
-  {
    "id": "43440372",
    "name": "David  Vunk @ McChuill's",
    "source": "songkick",
@@ -12572,20 +12537,46 @@
    "artists": [
     {
      "name": "David  Vunk",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "David Vunk",
+     "spotify_id": "1GWOp8EQ7wk8PHp27u9FBJ",
+     "url": "https://open.spotify.com/artist/1GWOp8EQ7wk8PHp27u9FBJ",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178e7decb375ed933c5090d8533",
+     "tracks": [
+      {
+       "id": "7KLUfhplCksuD0FUSCMBqR",
+       "uri": "spotify:track:7KLUfhplCksuD0FUSCMBqR",
+       "name": "Urban unit",
+       "popularity": null,
+       "album": "Scheurneus EP",
+       "album_type": "single",
+       "release_date": "2025-05-02",
+       "duration_ms": 303322,
+       "explicit": false
+      },
+      {
+       "id": "5OQlReNl58xKUsyMKOVLd1",
+       "uri": "spotify:track:5OQlReNl58xKUsyMKOVLd1",
+       "name": "Need You Tonight - Alden Tyrell Remix",
+       "popularity": null,
+       "album": "Need You Tonight EP",
+       "album_type": "single",
+       "release_date": "2014-03-03",
+       "duration_ms": 417632,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -12607,24 +12598,50 @@
    "artists": [
     {
      "name": "Greg Wilson",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Greg Wilson",
+     "spotify_id": "5b8TksKkFbG2NoVG8d8YDN",
+     "url": "https://open.spotify.com/artist/5b8TksKkFbG2NoVG8d8YDN",
      "genres": [],
      "songkick_genres": [
       "electronic"
      ],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [
-      "electronic"
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/baad61751cc0af506e6ded0e21c536fb812d83f0",
+     "tracks": [
+      {
+       "id": "1TECZlCoCH5iRHniwz74cZ",
+       "uri": "spotify:track:1TECZlCoCH5iRHniwz74cZ",
+       "name": "Love and Hate in a Different Time - Greg Wilson & Ché Wilson Remix",
+       "popularity": null,
+       "album": "Angels & Queens (Deluxe)",
+       "album_type": "album",
+       "release_date": "2023-07-07",
+       "duration_ms": 240545,
+       "explicit": false
+      },
+      {
+       "id": "5KlvbeYiFsveVwPYryZDBu",
+       "uri": "spotify:track:5KlvbeYiFsveVwPYryZDBu",
+       "name": "Summer Came My Way - Luxxury Club Mix",
+       "popularity": null,
+       "album": "Summer Came My Way",
+       "album_type": "single",
+       "release_date": "2015-06-22",
+       "duration_ms": 557000,
+       "explicit": false
+      }
      ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": [
+      "electronic"
+     ]
     }
    ]
   },
@@ -12646,26 +12663,52 @@
    "artists": [
     {
      "name": "Todd Terry",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Todd Terry",
+     "spotify_id": "3dE92yGWcrboP1kC5SWyqu",
+     "url": "https://open.spotify.com/artist/3dE92yGWcrboP1kC5SWyqu",
      "genres": [],
      "songkick_genres": [
       "hip_hop",
       "electronic"
      ],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [
-      "hip hop",
-      "electronic"
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178f63b298ebe9513d6c7917fd9",
+     "tracks": [
+      {
+       "id": "12JS8jXv0pcLAke3nIyejB",
+       "uri": "spotify:track:12JS8jXv0pcLAke3nIyejB",
+       "name": "Missing - Todd Terry Club Mix",
+       "popularity": null,
+       "album": "Missing (Remixes)",
+       "album_type": "single",
+       "release_date": "1994-08-08",
+       "duration_ms": 296560,
+       "explicit": false
+      },
+      {
+       "id": "6jZmFVxwN2RbdhxuXk0e0d",
+       "uri": "spotify:track:6jZmFVxwN2RbdhxuXk0e0d",
+       "name": "Something's Going On",
+       "popularity": null,
+       "album": "The Workout Mix 2012 (Spotify)",
+       "album_type": "compilation",
+       "release_date": "2011-01-01",
+       "duration_ms": 214045,
+       "explicit": false
+      }
      ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": [
+      "hip hop",
+      "electronic"
+     ]
     }
    ]
   },
@@ -12752,24 +12795,46 @@
    "artists": [
     {
      "name": "Adrian Mills",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Adrian Mills",
+     "spotify_id": "6H9sRmDCsXzsWK7jEg1thF",
+     "url": "https://open.spotify.com/artist/6H9sRmDCsXzsWK7jEg1thF",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178eea49bd98b1a2319aa9d2a9c",
+     "tracks": [
+      {
+       "id": "0toWvB26ONxS4gjPeiXAVv",
+       "uri": "spotify:track:0toWvB26ONxS4gjPeiXAVv",
+       "name": "SOLO - Adrián Mills Remix",
+       "popularity": null,
+       "album": "SOLO (Adrián Mills Remix)",
+       "album_type": "single",
+       "release_date": "2025-12-19",
+       "duration_ms": 161367,
+       "explicit": false
+      },
+      {
+       "id": "3KO4hzcExe2SeapsmuLizY",
+       "uri": "spotify:track:3KO4hzcExe2SeapsmuLizY",
+       "name": "240 INTRO",
+       "popularity": null,
+       "album": "240 INTRO",
+       "album_type": "single",
+       "release_date": "2025-06-04",
+       "duration_ms": 340253,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
      },
-     "also_billed": [
-      "Cloudy",
-      "Cloudy (DE)"
-     ]
+     "genres_canon": []
     }
    ]
   },
@@ -12856,20 +12921,46 @@
    "artists": [
     {
      "name": "Pretty.Ugly",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "The Pretty Ugly",
+     "spotify_id": "5zFSKBQdfyXxaFK6ukbLlj",
+     "url": "https://open.spotify.com/artist/5zFSKBQdfyXxaFK6ukbLlj",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1784030b84e18d11c5be86110f5",
+     "tracks": [
+      {
+       "id": "3GRJlAPUsT7GlnmixplkSO",
+       "uri": "spotify:track:3GRJlAPUsT7GlnmixplkSO",
+       "name": "Again",
+       "popularity": null,
+       "album": "India//again",
+       "album_type": "single",
+       "release_date": "2020-04-02",
+       "duration_ms": 184198,
+       "explicit": false
+      },
+      {
+       "id": "1Tqr3L968vLaPPQKOg4qL5",
+       "uri": "spotify:track:1Tqr3L968vLaPPQKOg4qL5",
+       "name": "Elvis",
+       "popularity": null,
+       "album": "Elvis",
+       "album_type": "single",
+       "release_date": "2023-10-17",
+       "duration_ms": 350346,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -12956,20 +13047,46 @@
    "artists": [
     {
      "name": "elliot greer",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Elliot Greer",
+     "spotify_id": "6EFGjOozwPlW4PxLu8SoXD",
+     "url": "https://open.spotify.com/artist/6EFGjOozwPlW4PxLu8SoXD",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1787bd627a2f170a5fa0e615f30",
+     "tracks": [
+      {
+       "id": "3VqMWc9IMJD07F8G6jYU5e",
+       "uri": "spotify:track:3VqMWc9IMJD07F8G6jYU5e",
+       "name": "Afterlife (The Afterglow)",
+       "popularity": null,
+       "album": "Afterlife (The Afterglow)",
+       "album_type": "single",
+       "release_date": "2024-09-06",
+       "duration_ms": 212415,
+       "explicit": false
+      },
+      {
+       "id": "06RQdivUfoYMS8l1tWscGJ",
+       "uri": "spotify:track:06RQdivUfoYMS8l1tWscGJ",
+       "name": "Bleed",
+       "popularity": null,
+       "album": "Bleed",
+       "album_type": "single",
+       "release_date": "2023-01-27",
+       "duration_ms": 205812,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -12991,20 +13108,46 @@
    "artists": [
     {
      "name": "Hamish Hawk",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Hamish Hawk",
+     "spotify_id": "3t3q007skKvwNaodwZx8W8",
+     "url": "https://open.spotify.com/artist/3t3q007skKvwNaodwZx8W8",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1784bee3b286e842c48a7d7684f",
+     "tracks": [
+      {
+       "id": "1Ck7cN99Y5kwAzoEUTvmjJ",
+       "uri": "spotify:track:1Ck7cN99Y5kwAzoEUTvmjJ",
+       "name": "Ice-like Empty",
+       "popularity": null,
+       "album": "Ice-like Empty",
+       "album_type": "single",
+       "release_date": "2026-09-28",
+       "duration_ms": 205576,
+       "explicit": false
+      },
+      {
+       "id": "0nvQIICr2RRp0LnxSMh7UG",
+       "uri": "spotify:track:0nvQIICr2RRp0LnxSMh7UG",
+       "name": "The Mauritian Badminton Doubles Champion, 1973",
+       "popularity": null,
+       "album": "Heavy Elevator",
+       "album_type": "album",
+       "release_date": "2021-09-17",
+       "duration_ms": 218250,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13026,20 +13169,46 @@
    "artists": [
     {
      "name": "East End Dubs",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "East End Dubs",
+     "spotify_id": "5nw8Cj9x9XXKDuuNhl5mF7",
+     "url": "https://open.spotify.com/artist/5nw8Cj9x9XXKDuuNhl5mF7",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178b0dfd84b55225ddd20211b12",
+     "tracks": [
+      {
+       "id": "4tXS570m2e35lVjIxBjxoW",
+       "uri": "spotify:track:4tXS570m2e35lVjIxBjxoW",
+       "name": "Face Bass",
+       "popularity": null,
+       "album": "Face Bass",
+       "album_type": "single",
+       "release_date": "2026-05-01",
+       "duration_ms": 195000,
+       "explicit": false
+      },
+      {
+       "id": "3muLFpPgteeIB5djrsEjk6",
+       "uri": "spotify:track:3muLFpPgteeIB5djrsEjk6",
+       "name": "On A Wave",
+       "popularity": null,
+       "album": "On A Wave",
+       "album_type": "single",
+       "release_date": "2026-03-06",
+       "duration_ms": 199384,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13131,24 +13300,78 @@
    "artists": [
     {
      "name": "Scratchcard Wednesday",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Scratchcard Wednesday",
+     "spotify_id": "41P2DAkYzKicBgAVwJgJHl",
+     "url": "https://open.spotify.com/artist/41P2DAkYzKicBgAVwJgJHl",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1782fabe3802fa5aa0c90025097",
+     "tracks": [
+      {
+       "id": "32Itm7x1h6MLoSFerxRPbQ",
+       "uri": "spotify:track:32Itm7x1h6MLoSFerxRPbQ",
+       "name": "SINNER",
+       "popularity": null,
+       "album": "SINNER",
+       "album_type": "single",
+       "release_date": "2026-03-27",
+       "duration_ms": 147016,
+       "explicit": false
+      },
+      {
+       "id": "3qkY1fqnrRjWmPvTP4cJJY",
+       "uri": "spotify:track:3qkY1fqnrRjWmPvTP4cJJY",
+       "name": "SOBER",
+       "popularity": null,
+       "album": "SOBER",
+       "album_type": "single",
+       "release_date": "2025-03-05",
+       "duration_ms": 164621,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
      },
-     "also_billed": [
-      "archie (uk)",
-      "Cozy Joe"
-     ]
+     "genres_canon": []
+    },
+    {
+     "name": "archie (uk)",
+     "spotify_name": "archie",
+     "spotify_id": "2EqbS3LYLBLS6scWZAHCrE",
+     "url": "https://open.spotify.com/artist/2EqbS3LYLBLS6scWZAHCrE",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178d40abc3d50230b4872c2f559",
+     "tracks": [
+      {
+       "id": "6vWMxgtGz7MFacqYkXtcjI",
+       "uri": "spotify:track:6vWMxgtGz7MFacqYkXtcjI",
+       "name": "Nicotine",
+       "popularity": null,
+       "album": "Nicotine",
+       "album_type": "single",
+       "release_date": "2021-04-30",
+       "duration_ms": 234482,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13170,20 +13393,46 @@
    "artists": [
     {
      "name": "Hamish Hawk",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Hamish Hawk",
+     "spotify_id": "3t3q007skKvwNaodwZx8W8",
+     "url": "https://open.spotify.com/artist/3t3q007skKvwNaodwZx8W8",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1784bee3b286e842c48a7d7684f",
+     "tracks": [
+      {
+       "id": "1Ck7cN99Y5kwAzoEUTvmjJ",
+       "uri": "spotify:track:1Ck7cN99Y5kwAzoEUTvmjJ",
+       "name": "Ice-like Empty",
+       "popularity": null,
+       "album": "Ice-like Empty",
+       "album_type": "single",
+       "release_date": "2026-09-28",
+       "duration_ms": 205576,
+       "explicit": false
+      },
+      {
+       "id": "0nvQIICr2RRp0LnxSMh7UG",
+       "uri": "spotify:track:0nvQIICr2RRp0LnxSMh7UG",
+       "name": "The Mauritian Badminton Doubles Champion, 1973",
+       "popularity": null,
+       "album": "Heavy Elevator",
+       "album_type": "album",
+       "release_date": "2021-09-17",
+       "duration_ms": 218250,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13205,24 +13454,89 @@
    "artists": [
     {
      "name": "The Orchids",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "The Orchids",
+     "spotify_id": "6W8VbSclDd31QHMBwoC84H",
+     "url": "https://open.spotify.com/artist/6W8VbSclDd31QHMBwoC84H",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1781dec1ea363fc610108cfba81",
+     "tracks": [
+      {
+       "id": "2KckQ27esijCN1tNbhvmgN",
+       "uri": "spotify:track:2KckQ27esijCN1tNbhvmgN",
+       "name": "Christmas Is The Time To Be With Your Baby",
+       "popularity": null,
+       "album": "60s Christmas Classics",
+       "album_type": "compilation",
+       "release_date": "2024-10-11",
+       "duration_ms": 163309,
+       "explicit": false
+      },
+      {
+       "id": "36HvQBc1vg72TcixZ8nSYF",
+       "uri": "spotify:track:36HvQBc1vg72TcixZ8nSYF",
+       "name": "Peaches",
+       "popularity": null,
+       "album": "Unholy Soul",
+       "album_type": "album",
+       "release_date": "1992-01-01",
+       "duration_ms": 270160,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
      },
-     "also_billed": [
-      "Cords",
-      "Youth of America"
-     ]
+     "genres_canon": []
+    },
+    {
+     "name": "Cords",
+     "spotify_name": "The Cords",
+     "spotify_id": "0nWOfr0ZQ0uxIbpWwLO8DD",
+     "url": "https://open.spotify.com/artist/0nWOfr0ZQ0uxIbpWwLO8DD",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178de53f41c5ed606cfdb69ee62",
+     "tracks": [
+      {
+       "id": "7HD5jpbucIvzoKnZt9jO57",
+       "uri": "spotify:track:7HD5jpbucIvzoKnZt9jO57",
+       "name": "When You Said Goodbye",
+       "popularity": null,
+       "album": "The Cords",
+       "album_type": "album",
+       "release_date": "2025-09-26",
+       "duration_ms": 229687,
+       "explicit": false
+      },
+      {
+       "id": "0qMDlNXOeVEj4JkYm4leLh",
+       "uri": "spotify:track:0qMDlNXOeVEj4JkYm4leLh",
+       "name": "Fabulist",
+       "popularity": null,
+       "album": "The Cords",
+       "album_type": "album",
+       "release_date": "2025-09-26",
+       "duration_ms": 173988,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
     },
     {
      "name": "Angelface",
@@ -13255,6 +13569,49 @@
        "album_type": "album",
        "release_date": "1994-03-17",
        "duration_ms": 126853,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    },
+    {
+     "name": "Youth of America",
+     "spotify_name": "Youth of America",
+     "spotify_id": "5Xgr6fu75E7yskU2s29Yp0",
+     "url": "https://open.spotify.com/artist/5Xgr6fu75E7yskU2s29Yp0",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab67616d0000485146305ef0abdbb78af0e9217c",
+     "tracks": [
+      {
+       "id": "4vlsxoXsycGOOtoVlHQsNa",
+       "uri": "spotify:track:4vlsxoXsycGOOtoVlHQsNa",
+       "name": "Spirit of '94",
+       "popularity": null,
+       "album": "YOA RISING",
+       "album_type": "album",
+       "release_date": "2019-01-01",
+       "duration_ms": 227613,
+       "explicit": false
+      },
+      {
+       "id": "7nFtfI1zCRXwb6zQBkR21M",
+       "uri": "spotify:track:7nFtfI1zCRXwb6zQBkR21M",
+       "name": "Faith Village",
+       "popularity": null,
+       "album": "YOA RISING",
+       "album_type": "album",
+       "release_date": "2019-01-01",
+       "duration_ms": 203591,
        "explicit": false
       }
      ],
@@ -13352,20 +13709,46 @@
    "artists": [
     {
      "name": "The Bluebells",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "The Bluebells",
+     "spotify_id": "59FA7hfd0gJCIVBN0GygHg",
+     "url": "https://open.spotify.com/artist/59FA7hfd0gJCIVBN0GygHg",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178907873f2f58114537632fff5",
+     "tracks": [
+      {
+       "id": "6uAKudZaTJrR0hlFMreipp",
+       "uri": "spotify:track:6uAKudZaTJrR0hlFMreipp",
+       "name": "Young At Heart",
+       "popularity": null,
+       "album": "Sisters (Remastered Deluxe Edition)",
+       "album_type": "album",
+       "release_date": "1982",
+       "duration_ms": 203226,
+       "explicit": false
+      },
+      {
+       "id": "05TOeOXzBIjaZnwhtYl5Dx",
+       "uri": "spotify:track:05TOeOXzBIjaZnwhtYl5Dx",
+       "name": "I'M Falling",
+       "popularity": null,
+       "album": "Sisters (Remastered Deluxe Edition)",
+       "album_type": "album",
+       "release_date": "1982",
+       "duration_ms": 321973,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13387,20 +13770,46 @@
    "artists": [
     {
      "name": "Hamish Hawk",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Hamish Hawk",
+     "spotify_id": "3t3q007skKvwNaodwZx8W8",
+     "url": "https://open.spotify.com/artist/3t3q007skKvwNaodwZx8W8",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1784bee3b286e842c48a7d7684f",
+     "tracks": [
+      {
+       "id": "1Ck7cN99Y5kwAzoEUTvmjJ",
+       "uri": "spotify:track:1Ck7cN99Y5kwAzoEUTvmjJ",
+       "name": "Ice-like Empty",
+       "popularity": null,
+       "album": "Ice-like Empty",
+       "album_type": "single",
+       "release_date": "2026-09-28",
+       "duration_ms": 205576,
+       "explicit": false
+      },
+      {
+       "id": "0nvQIICr2RRp0LnxSMh7UG",
+       "uri": "spotify:track:0nvQIICr2RRp0LnxSMh7UG",
+       "name": "The Mauritian Badminton Doubles Champion, 1973",
+       "popularity": null,
+       "album": "Heavy Elevator",
+       "album_type": "album",
+       "release_date": "2021-09-17",
+       "duration_ms": 218250,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13492,20 +13901,46 @@
    "artists": [
     {
      "name": "Samuel Jamieson",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Samuel Jamieson",
+     "spotify_id": "7FBur3Ke7LQalaErImrTm7",
+     "url": "https://open.spotify.com/artist/7FBur3Ke7LQalaErImrTm7",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178f68584c416697fc0e6f19a0a",
+     "tracks": [
+      {
+       "id": "6onsCtlNIVv85N1dtHx6Cy",
+       "uri": "spotify:track:6onsCtlNIVv85N1dtHx6Cy",
+       "name": "Can You Feel It",
+       "popularity": null,
+       "album": "Can You Feel It",
+       "album_type": "single",
+       "release_date": "2026-11-15",
+       "duration_ms": 268000,
+       "explicit": false
+      },
+      {
+       "id": "59yO1W69J9J13HcZEkkzFb",
+       "uri": "spotify:track:59yO1W69J9J13HcZEkkzFb",
+       "name": "Harmonic Progression 1 - Instrumental",
+       "popularity": null,
+       "album": "Harmonic Progression 1 (Instrumental)",
+       "album_type": "single",
+       "release_date": "2023-06-17",
+       "duration_ms": 182508,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13527,24 +13962,50 @@
    "artists": [
     {
      "name": "Bad Manners",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Bad Manners",
+     "spotify_id": "0GShYlUdyLahdsvgKdselx",
+     "url": "https://open.spotify.com/artist/0GShYlUdyLahdsvgKdselx",
      "genres": [],
      "songkick_genres": [
       "reggae"
      ],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [
-      "reggae / dub"
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/97242dba6dcfb9a74c91feff66a66e0048746ff4",
+     "tracks": [
+      {
+       "id": "5myzkbUsDzFuGjSdYXl7dV",
+       "uri": "spotify:track:5myzkbUsDzFuGjSdYXl7dV",
+       "name": "Lip up Fatty",
+       "popularity": null,
+       "album": "Ska 'N' B",
+       "album_type": "album",
+       "release_date": "1980",
+       "duration_ms": 168133,
+       "explicit": false
+      },
+      {
+       "id": "1XzLKSRF9ywZdDecYNQm4I",
+       "uri": "spotify:track:1XzLKSRF9ywZdDecYNQm4I",
+       "name": "Special Brew",
+       "popularity": null,
+       "album": "Ska 'N' B",
+       "album_type": "album",
+       "release_date": "1980",
+       "duration_ms": 215760,
+       "explicit": false
+      }
      ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": [
+      "reggae / dub"
+     ]
     }
    ]
   },
@@ -13566,23 +14027,89 @@
    "artists": [
     {
      "name": "The Marches",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "The Marches",
+     "spotify_id": "33CBupe8XtMytDavmFsAYK",
+     "url": "https://open.spotify.com/artist/33CBupe8XtMytDavmFsAYK",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1782e26265a7b48c718151aa41e",
+     "tracks": [
+      {
+       "id": "3l6O1ZAUbkdcqCtoURrbH8",
+       "uri": "spotify:track:3l6O1ZAUbkdcqCtoURrbH8",
+       "name": "The Habit",
+       "popularity": null,
+       "album": "The Habit",
+       "album_type": "single",
+       "release_date": "2026-08-28",
+       "duration_ms": 237037,
+       "explicit": false
+      },
+      {
+       "id": "36vqxaQyizgDpOIWV55hOH",
+       "uri": "spotify:track:36vqxaQyizgDpOIWV55hOH",
+       "name": "Struck To The Heart",
+       "popularity": null,
+       "album": "Struck To The Heart",
+       "album_type": "single",
+       "release_date": "2026-08-07",
+       "duration_ms": 230800,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
      },
-     "also_billed": [
-      "PORCELINA"
-     ]
+     "genres_canon": []
+    },
+    {
+     "name": "PORCELINA",
+     "spotify_name": "Porcelina",
+     "spotify_id": "70EqnxODhlBChB1ysSr30V",
+     "url": "https://open.spotify.com/artist/70EqnxODhlBChB1ysSr30V",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178258b0e1b63920d4060df7f03",
+     "tracks": [
+      {
+       "id": "67NVSfG0AYB6JP8ptskzZE",
+       "uri": "spotify:track:67NVSfG0AYB6JP8ptskzZE",
+       "name": "En el Núcleo",
+       "popularity": null,
+       "album": "Vorágine Aborigen",
+       "album_type": "album",
+       "release_date": "2007-12-07",
+       "duration_ms": 225480,
+       "explicit": false
+      },
+      {
+       "id": "6343wiVQl8aDrwIr3s9iNV",
+       "uri": "spotify:track:6343wiVQl8aDrwIr3s9iNV",
+       "name": "Estás Enterrado",
+       "popularity": null,
+       "album": "Vorágine Aborigen",
+       "album_type": "album",
+       "release_date": "2007-12-07",
+       "duration_ms": 218306,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13604,23 +14131,89 @@
    "artists": [
     {
      "name": "Hazy Sundays",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Hazy Sundays",
+     "spotify_id": "5xhEAk28vRB2yEpFohw57w",
+     "url": "https://open.spotify.com/artist/5xhEAk28vRB2yEpFohw57w",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178254dcd661d563805d3dada33",
+     "tracks": [
+      {
+       "id": "2RytccTz1I8FOkrheR9yEB",
+       "uri": "spotify:track:2RytccTz1I8FOkrheR9yEB",
+       "name": "Hear The Truth",
+       "popularity": null,
+       "album": "Chaos In Harmony",
+       "album_type": "album",
+       "release_date": "2025-07-04",
+       "duration_ms": 217920,
+       "explicit": false
+      },
+      {
+       "id": "21lEiKOTghPB7URdu317tM",
+       "uri": "spotify:track:21lEiKOTghPB7URdu317tM",
+       "name": "Never Know",
+       "popularity": null,
+       "album": "Give Me Some Dopamine",
+       "album_type": "single",
+       "release_date": "2024-05-31",
+       "duration_ms": 178360,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
      },
-     "also_billed": [
-      "Ruvellas"
-     ]
+     "genres_canon": []
+    },
+    {
+     "name": "Ruvellas",
+     "spotify_name": "Ruvellas",
+     "spotify_id": "3353dBzQgdXG2Vs6etnnPn",
+     "url": "https://open.spotify.com/artist/3353dBzQgdXG2Vs6etnnPn",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178d6f91200fa8bdb0fb6bcb48f",
+     "tracks": [
+      {
+       "id": "55SRI15z3YC3mek0CFls7l",
+       "uri": "spotify:track:55SRI15z3YC3mek0CFls7l",
+       "name": "Still the Same",
+       "popularity": null,
+       "album": "Sick & Tired / Still the Same",
+       "album_type": "single",
+       "release_date": "2018-12-26",
+       "duration_ms": 274414,
+       "explicit": false
+      },
+      {
+       "id": "7fQeyJ5P0s69f0OBuRkQJ5",
+       "uri": "spotify:track:7fQeyJ5P0s69f0OBuRkQJ5",
+       "name": "Sick & Tired",
+       "popularity": null,
+       "album": "Sick & Tired / Still the Same",
+       "album_type": "single",
+       "release_date": "2018-12-26",
+       "duration_ms": 235008,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13712,23 +14305,46 @@
    "artists": [
     {
      "name": "Stuffed Animals",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Stuffed Animals",
+     "spotify_id": "6IBDvbSUa4o0tDgy1Q4C8j",
+     "url": "https://open.spotify.com/artist/6IBDvbSUa4o0tDgy1Q4C8j",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178fdbe6349a2df67125ab95b9c",
+     "tracks": [
+      {
+       "id": "2k3yn8YYTjKumYUfPsy1Nq",
+       "uri": "spotify:track:2k3yn8YYTjKumYUfPsy1Nq",
+       "name": "Pay Dirt",
+       "popularity": null,
+       "album": "Pay Dirt",
+       "album_type": "single",
+       "release_date": "2026-09-03",
+       "duration_ms": 223360,
+       "explicit": false
+      },
+      {
+       "id": "5p79BFTPAFFjcKpj4hHXz0",
+       "uri": "spotify:track:5p79BFTPAFFjcKpj4hHXz0",
+       "name": "Wide Open",
+       "popularity": null,
+       "album": "Wide Open",
+       "album_type": "single",
+       "release_date": "2026-10-09",
+       "duration_ms": 245573,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
      },
-     "also_billed": [
-      "Toastie"
-     ]
+     "genres_canon": []
     }
    ]
   },
@@ -13750,23 +14366,78 @@
    "artists": [
     {
      "name": "Buzzkill",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Buzzkill",
+     "spotify_id": "2LO4eYzG3Bopk22c6yGQOY",
+     "url": "https://open.spotify.com/artist/2LO4eYzG3Bopk22c6yGQOY",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178310dd87a9e810c611e1c3518",
+     "tracks": [
+      {
+       "id": "5OolqhDwu6SE8AnvP63gHG",
+       "uri": "spotify:track:5OolqhDwu6SE8AnvP63gHG",
+       "name": "Killing Me",
+       "popularity": null,
+       "album": "Killing Me",
+       "album_type": "single",
+       "release_date": "2024-12-05",
+       "duration_ms": 119200,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
      },
-     "also_billed": [
-      "Diva Down"
-     ]
+     "genres_canon": []
+    },
+    {
+     "name": "Diva Down",
+     "spotify_name": "Diva Down",
+     "spotify_id": "4IxuS02kAKpa4HXdXcHfsk",
+     "url": "https://open.spotify.com/artist/4IxuS02kAKpa4HXdXcHfsk",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1783a6c99f06b12c834f131941f",
+     "tracks": [
+      {
+       "id": "5LmNqd4b0g0kKOYyyj7CeI",
+       "uri": "spotify:track:5LmNqd4b0g0kKOYyyj7CeI",
+       "name": "Slackline",
+       "popularity": null,
+       "album": "Slackline",
+       "album_type": "single",
+       "release_date": "2026-08-28",
+       "duration_ms": 170029,
+       "explicit": false
+      },
+      {
+       "id": "6Q9VWtvNUnUqLrnnDhGFkO",
+       "uri": "spotify:track:6Q9VWtvNUnUqLrnnDhGFkO",
+       "name": "Peripheral Vision",
+       "popularity": null,
+       "album": "Peripheral Vision",
+       "album_type": "single",
+       "release_date": "2026-05-01",
+       "duration_ms": 177473,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13853,55 +14524,46 @@
    "artists": [
     {
      "name": "Haywire 617",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Haywire 617",
+     "spotify_id": "5lU30M9td0FUDVSTCucwnu",
+     "url": "https://open.spotify.com/artist/5lU30M9td0FUDVSTCucwnu",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178e2299e9698ea8b7b2c05b1e9",
+     "tracks": [
+      {
+       "id": "1wXuAjr27fa5gPg7KhHrVW",
+       "uri": "spotify:track:1wXuAjr27fa5gPg7KhHrVW",
+       "name": "INTERSTATE LOVE AFFAIR",
+       "popularity": null,
+       "album": "I DON'T WANNA SAY GOODBYE",
+       "album_type": "album",
+       "release_date": "2026-10-01",
+       "duration_ms": 122561,
+       "explicit": false
+      },
+      {
+       "id": "1RtGRCzPkX03Lkv9G7FjLZ",
+       "uri": "spotify:track:1RtGRCzPkX03Lkv9G7FjLZ",
+       "name": "I DON'T WANNA SAY GOODBYE",
+       "popularity": null,
+       "album": "I DON'T WANNA SAY GOODBYE",
+       "album_type": "album",
+       "release_date": "2026-10-01",
+       "duration_ms": 211707,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
-    }
-   ]
-  },
-  {
-   "id": "43480926",
-   "name": "Haywire @ The Garage",
-   "source": "songkick",
-   "date": "2027-01-05",
-   "start": "2027-01-05T19:00:00",
-   "venue": "The Garage",
-   "venue_id": "the-garage",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43480926-haywire-at-garage",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86616,
-   "lng": -4.26874,
-   "headliner": "Haywire",
-   "artists": [
-    {
-     "name": "Haywire",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
-     "genres": [],
-     "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     }
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13923,24 +14585,50 @@
    "artists": [
     {
      "name": "Bob Log III",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Bob Log III",
+     "spotify_id": "0xK5OqvQKGC1nNtl2pIbwX",
+     "url": "https://open.spotify.com/artist/0xK5OqvQKGC1nNtl2pIbwX",
      "genres": [],
      "songkick_genres": [
       "rock"
      ],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [
-      "rock"
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab67726900008f749f656daff375daf9be3d8263",
+     "tracks": [
+      {
+       "id": "6idZqzr7uz9h4ts04Tgt0h",
+       "uri": "spotify:track:6idZqzr7uz9h4ts04Tgt0h",
+       "name": "Log Bomb",
+       "popularity": null,
+       "album": "Log Bomb",
+       "album_type": "album",
+       "release_date": "2003-09-15",
+       "duration_ms": 208360,
+       "explicit": false
+      },
+      {
+       "id": "1pWhrhExptgFkmZV1ADpUD",
+       "uri": "spotify:track:1pWhrhExptgFkmZV1ADpUD",
+       "name": "Boob Scotch",
+       "popularity": null,
+       "album": "Log Bomb",
+       "album_type": "album",
+       "release_date": "2003-09-15",
+       "duration_ms": 171066,
+       "explicit": false
+      }
      ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
-     }
+     },
+     "genres_canon": [
+      "rock"
+     ]
     }
    ]
   },
@@ -14032,23 +14720,89 @@
    "artists": [
     {
      "name": "Bite The Bullet",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "Bite The Bullet",
+     "spotify_id": "3B67oN8ollTmHoeU8HRrVG",
+     "url": "https://open.spotify.com/artist/3B67oN8ollTmHoeU8HRrVG",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178bb6eb0c3be3dcf3ea2a45f42",
+     "tracks": [
+      {
+       "id": "3vy33xh7E6dHkEkLNq68gl",
+       "uri": "spotify:track:3vy33xh7E6dHkEkLNq68gl",
+       "name": "Escape - Original Mix",
+       "popularity": null,
+       "album": "Escape",
+       "album_type": "single",
+       "release_date": "2014-12-19",
+       "duration_ms": 237978,
+       "explicit": false
+      },
+      {
+       "id": "5yhYNp0Xt5BMzlkHEWSTEE",
+       "uri": "spotify:track:5yhYNp0Xt5BMzlkHEWSTEE",
+       "name": "Any Other Way",
+       "popularity": null,
+       "album": "Can Be Anything",
+       "album_type": "album",
+       "release_date": "2017-03-24",
+       "duration_ms": 203368,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
      },
-     "also_billed": [
-      "Conclave"
-     ]
+     "genres_canon": []
+    },
+    {
+     "name": "Conclave",
+     "spotify_name": "Conclave",
+     "spotify_id": "4BYrR8Rv1OuqrzYox5XxZh",
+     "url": "https://open.spotify.com/artist/4BYrR8Rv1OuqrzYox5XxZh",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17859988c4ad7531636a8cf9347",
+     "tracks": [
+      {
+       "id": "61KQfPQtQoZl4mIOy2w6a1",
+       "uri": "spotify:track:61KQfPQtQoZl4mIOy2w6a1",
+       "name": "Time and Space",
+       "popularity": null,
+       "album": "Time and Space",
+       "album_type": "single",
+       "release_date": "2026-11-19",
+       "duration_ms": 216000,
+       "explicit": false
+      },
+      {
+       "id": "3iZwC6KHPBMgTGTFDpp6pv",
+       "uri": "spotify:track:3iZwC6KHPBMgTGTFDpp6pv",
+       "name": "All That I Need - Photay Remix",
+       "popularity": null,
+       "album": "All That I Need (Photay Remix)",
+       "album_type": "single",
+       "release_date": "2021-12-01",
+       "duration_ms": 398880,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -14070,24 +14824,78 @@
    "artists": [
     {
      "name": "DISCOLA",
-     "pending": true,
-     "spotify_name": null,
-     "spotify_id": null,
-     "url": null,
+     "spotify_name": "DISCOLA",
+     "spotify_id": "2UbP09daaHx0iCiqus58sO",
+     "url": "https://open.spotify.com/artist/2UbP09daaHx0iCiqus58sO",
      "genres": [],
      "songkick_genres": [],
-     "image": null,
-     "tracks": [],
-     "genres_canon": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1784d3c3712216a910df2f319e9",
+     "tracks": [
+      {
+       "id": "63WzM4fTwOTSx1EkqpDz53",
+       "uri": "spotify:track:63WzM4fTwOTSx1EkqpDz53",
+       "name": "Paradise",
+       "popularity": null,
+       "album": "Paradise",
+       "album_type": "single",
+       "release_date": "2023-10-24",
+       "duration_ms": 134084,
+       "explicit": false
+      },
+      {
+       "id": "5DOF6vfnWZLUXsrjMtqeOM",
+       "uri": "spotify:track:5DOF6vfnWZLUXsrjMtqeOM",
+       "name": "Whiteout",
+       "popularity": null,
+       "album": "Whiteout",
+       "album_type": "single",
+       "release_date": "2026-07-25",
+       "duration_ms": 200458,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
       "listeners": 0,
       "tier": 0,
       "tags": []
      },
-     "also_billed": [
-      "Dylan Winters",
-      "pula+"
-     ]
+     "genres_canon": []
+    },
+    {
+     "name": "Dylan Winters",
+     "spotify_name": "Dylan",
+     "spotify_id": "4LOM7NzyrZvlGSYPFDsnTk",
+     "url": "https://open.spotify.com/artist/4LOM7NzyrZvlGSYPFDsnTk",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178ebc3ed275752d325a1c7cb6a",
+     "tracks": [
+      {
+       "id": "25KmVoAJzApNxuj6CDDwR5",
+       "uri": "spotify:track:25KmVoAJzApNxuj6CDDwR5",
+       "name": "to love and to lose",
+       "popularity": null,
+       "album": "to love and to lose",
+       "album_type": "single",
+       "release_date": "2026-09-09",
+       "duration_ms": 181246,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
     }
    ]
   }
@@ -14293,47 +15101,69 @@
     "Mazza_l20",
     "AAZZAD"
    ]
+  },
+  {
+   "artist": "Lizzie & The Banshees",
+   "event": "Lizzie & The Banshees @ Ivory Blacks",
+   "date": "2026-12-27",
+   "reason": "no_match",
+   "candidates": [
+    "Siouxsie and the Banshees",
+    "Lizzie And The Cannibals",
+    "Echo & the Bunnymen"
+   ]
+  },
+  {
+   "artist": "Cloudy",
+   "event": "Adrian Mills @ OVO Hydro",
+   "date": "2026-12-27",
+   "reason": "no_tracks",
+   "candidates": []
+  },
+  {
+   "artist": "Cloudy (DE)",
+   "event": "Adrian Mills @ OVO Hydro",
+   "date": "2026-12-27",
+   "reason": "no_tracks",
+   "candidates": []
+  },
+  {
+   "artist": "Cozy Joe",
+   "event": "Scratchcard Wednesday @ St Luke's",
+   "date": "2026-12-30",
+   "reason": "no_match",
+   "candidates": [
+    "Joe Cozy",
+    "Joey2cozy",
+    "cozyjoe",
+    "Cozy",
+    "Cozy Bedroom"
+   ]
+  },
+  {
+   "artist": "Toastie",
+   "event": "Stuffed Animals @ King Tut's Wah Wah Hut",
+   "date": "2027-01-03",
+   "reason": "no_tracks",
+   "candidates": []
+  },
+  {
+   "artist": "Haywire",
+   "event": "Haywire @ The Garage",
+   "date": "2027-01-05",
+   "reason": "no_tracks",
+   "candidates": []
+  },
+  {
+   "artist": "pula+",
+   "event": "DISCOLA @ The Hug & Pint",
+   "date": "2027-01-06",
+   "reason": "no_tracks",
+   "candidates": []
   }
  ],
- "pending": [
-  "Lizzie & The Banshees",
-  "David  Vunk",
-  "Greg Wilson",
-  "Todd Terry",
-  "Adrian Mills",
-  "Cloudy",
-  "Cloudy (DE)",
-  "Pretty.Ugly",
-  "elliot greer",
-  "Hamish Hawk",
-  "East End Dubs",
-  "Scratchcard Wednesday",
-  "archie (uk)",
-  "Cozy Joe",
-  "The Orchids",
-  "Cords",
-  "Youth of America",
-  "The Bluebells",
-  "Samuel Jamieson",
-  "Bad Manners",
-  "The Marches",
-  "PORCELINA",
-  "Hazy Sundays",
-  "Ruvellas",
-  "Stuffed Animals",
-  "Toastie",
-  "Buzzkill",
-  "Diva Down",
-  "Haywire 617",
-  "Haywire",
-  "Bob Log III",
-  "Bite The Bullet",
-  "Conclave",
-  "DISCOLA",
-  "Dylan Winters",
-  "pula+"
- ],
- "stopped_reason": "Hit GIGAMP_MAX_CALLS=300",
+ "pending": [],
+ "stopped_reason": null,
  "skipped": [
   {
    "name": "When Rivers Meet @ St Luke's",
