@@ -1,14 +1,23 @@
 {
- "generated_at": "2026-12-03T16:44:28+00:00",
+ "generated_at": "2026-12-04T22:04:55+00:00",
  "cities": [
   {
    "slug": "vancouver",
    "name": "Vancouver, BC",
    "timezone": "America/Vancouver",
-   "events": 104,
-   "artists": 143,
+   "events": 101,
+   "artists": 140,
    "pending": 0,
-   "generated_at": "2026-12-03T16:44:46+00:00"
+   "generated_at": "2026-12-04T22:05:14+00:00"
+  },
+  {
+   "slug": "belfast",
+   "name": "Belfast, NI",
+   "timezone": "Europe/London",
+   "events": 63,
+   "artists": 97,
+   "pending": 0,
+   "generated_at": "2026-12-04T22:06:25+00:00"
   },
   {
    "slug": "glasgow",
@@ -17,7 +26,7 @@
    "events": 176,
    "artists": 256,
    "pending": 0,
-   "generated_at": "2026-12-03T16:45:08+00:00"
+   "generated_at": "2026-12-04T22:06:25+00:00"
   }
  ]
 }

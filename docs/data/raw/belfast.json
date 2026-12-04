@@ -1,0 +1,2447 @@
+{
+ "city": "belfast",
+ "city_name": "Belfast, NI",
+ "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
+ "scraped_at": "2026-12-04T22:04:52+00:00",
+ "horizon_days": 35,
+ "pages_fetched": 2,
+ "do604_events": 0,
+ "second_source_events": {
+  "skiddle": 0
+ },
+ "outside_radius": 3,
+ "sources": {
+  "songkick": {
+   "ok": true,
+   "events": 100,
+   "error": null
+  },
+  "skiddle": {
+   "ok": false,
+   "events": 0,
+   "error": "SkiddleUnavailable: SKIDDLE_API_KEY is not set (add it as a GitHub Actions secret)"
+  }
+ },
+ "merged_duplicates": 4,
+ "venues": {
+  "limelight-1": {
+   "name": "Limelight 1",
+   "aliases": [
+    "Limelight 2",
+    "Limelight Complex",
+    "Limelight Lounge",
+    "The Limelight"
+   ],
+   "lat": 54.59351,
+   "lng": -5.92877
+  },
+  "empire-music-hall": {
+   "name": "Empire Music Hall",
+   "aliases": [],
+   "lat": 54.58827,
+   "lng": -5.93295
+  },
+  "voodoo": {
+   "name": "Voodoo",
+   "aliases": [],
+   "lat": 54.59865,
+   "lng": -5.93169
+  },
+  "oh-yeah-music-centre": {
+   "name": "Oh Yeah Music Centre",
+   "aliases": [],
+   "lat": 54.60206,
+   "lng": -5.92644
+  },
+  "the-menagerie": {
+   "name": "The Menagerie",
+   "aliases": [],
+   "lat": 54.58643,
+   "lng": -5.92502
+  },
+  "the-o2-belfast": {
+   "name": "The O2 Belfast",
+   "aliases": [],
+   "lat": 54.6041,
+   "lng": -5.91502
+  },
+  "ulster-sports-club": {
+   "name": "Ulster Sports Club",
+   "aliases": [],
+   "lat": 54.60074,
+   "lng": -5.92513
+  },
+  "telegraph-building": {
+   "name": "Telegraph Building",
+   "aliases": [],
+   "lat": 54.60309,
+   "lng": -5.93084
+  },
+  "mandela-hall": {
+   "name": "Mandela Hall",
+   "aliases": [],
+   "lat": 54.58605,
+   "lng": -5.92928
+  },
+  "the-harrison-chambers-of-distinction": {
+   "name": "The Harrison Chambers of Distinction",
+   "aliases": [],
+   "lat": 54.58015,
+   "lng": -5.93913
+  },
+  "wee-bar-qub-students-union": {
+   "name": "Wee Bar, QUB Students' Union",
+   "aliases": [],
+   "lat": 54.58493,
+   "lng": -5.93825
+  },
+  "the-beehive-belfast": {
+   "name": "The Beehive Belfast",
+   "aliases": [],
+   "lat": null,
+   "lng": null
+  },
+  "revolucion-de-cuba-belfast": {
+   "name": "Revolucion de Cuba - Belfast",
+   "aliases": [],
+   "lat": 54.59786,
+   "lng": -5.92794
+  },
+  "mcconnell-s-irish-whisky": {
+   "name": "McConnell's Irish Whisky",
+   "aliases": [],
+   "lat": null,
+   "lng": null
+  },
+  "ulster-hall": {
+   "name": "Ulster Hall",
+   "aliases": [],
+   "lat": 54.59446,
+   "lng": -5.931
+  },
+  "waterfront-hall": {
+   "name": "Waterfront Hall",
+   "aliases": [],
+   "lat": 54.59653,
+   "lng": -5.92111
+  },
+  "no-alibis-bookstore": {
+   "name": "No Alibis Bookstore",
+   "aliases": [],
+   "lat": 54.58694,
+   "lng": -5.93266
+  },
+  "beehive-bar-falls-road": {
+   "name": "Beehive Bar, Falls Road",
+   "aliases": [],
+   "lat": null,
+   "lng": null
+  },
+  "sunflower-public-house": {
+   "name": "Sunflower Public House",
+   "aliases": [],
+   "lat": 54.6031,
+   "lng": -5.93277
+  },
+  "the-a-centre": {
+   "name": "The a Centre",
+   "aliases": [],
+   "lat": 54.59628,
+   "lng": -5.933
+  },
+  "the-balmoral-hotel": {
+   "name": "The Balmoral Hotel",
+   "aliases": [],
+   "lat": 54.56271,
+   "lng": -6.00174
+  },
+  "the-duncairn": {
+   "name": "The Duncairn",
+   "aliases": [],
+   "lat": 54.61244,
+   "lng": -5.93624
+  },
+  "black-box": {
+   "name": "Black Box",
+   "aliases": [],
+   "lat": 54.60117,
+   "lng": -5.92651
+  },
+  "shorts-recreation-club": {
+   "name": "Shorts Recreation Club",
+   "aliases": [],
+   "lat": 54.60823,
+   "lng": -5.8695
+  },
+  "common-market": {
+   "name": "Common Market",
+   "aliases": [],
+   "lat": 54.60245,
+   "lng": -5.92623
+  },
+  "the-devenish-complex": {
+   "name": "The Devenish Complex",
+   "aliases": [],
+   "lat": 54.56438,
+   "lng": -5.98674
+  },
+  "the-points-live": {
+   "name": "The Points Live",
+   "aliases": [],
+   "lat": 54.59118,
+   "lng": -5.93251
+  }
+ },
+ "events": [
+  {
+   "source": "songkick",
+   "id": "43340769",
+   "name": "Okus @ Oh Yeah Music Centre",
+   "start": "2026-12-04",
+   "status": "EventScheduled",
+   "venue": "Oh Yeah Music Centre",
+   "venue_url": "http://www.ohyeahbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60206,
+   "lng": -5.92644,
+   "url": "https://www.songkick.com/concerts/43340769-okus-at-oh-yeah-music-centre",
+   "performers": [
+    {
+     "name": "Okus",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/6626709-okus?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Acid Age",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8258438-acid-age?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Nomadic Rituals",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/6020694-nomadic-rituals?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Indominus",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8943364-indominus?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre"
+  },
+  {
+   "source": "songkick",
+   "id": "43449348",
+   "name": "Beoga @ Empire Music Hall",
+   "start": "2026-12-04T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Empire Music Hall",
+   "venue_url": "https://www.thebelfastempire.com/",
+   "locality": "Belfast",
+   "lat": 54.58827,
+   "lng": -5.93295,
+   "url": "https://www.songkick.com/concerts/43449348-beoga-at-empire-music-hall",
+   "performers": [
+    {
+     "name": "Beoga",
+     "songkick_genres": [
+      "folk_blues"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/92830-beoga?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Pauline Scanlon",
+     "songkick_genres": [
+      "folk_blues"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/414542-pauline-scanlon?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Barry Kerr",
+     "songkick_genres": [
+      "folk_blues"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10310867-barry-kerr?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Empire Music Hall",
+   "venue_id": "empire-music-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43253165",
+   "name": "Ethan Regan @ Voodoo",
+   "start": "2026-12-04T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Voodoo",
+   "venue_url": "https://www.voodoobelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.59865,
+   "lng": -5.93169,
+   "url": "https://www.songkick.com/concerts/43253165-ethan-regan-at-voodoo",
+   "performers": [
+    {
+     "name": "Ethan Regan",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10399158-ethan-regan?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Voodoo",
+   "venue_id": "voodoo"
+  },
+  {
+   "source": "songkick",
+   "id": "42512440",
+   "name": "The Style Councillors @ Limelight Complex",
+   "start": "2026-12-04T19:30:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59227,
+   "lng": -5.92638,
+   "url": "https://www.songkick.com/concerts/42512440-style-councillors-at-limelight-complex",
+   "performers": [
+    {
+     "name": "The Style Councillors",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8287558-style-councillors?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight Complex",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "432869782",
+   "name": "Dusky @ Limelight 2",
+   "start": "2026-12-04T22:30:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43286978-dusky-at-limelight-2",
+   "performers": [
+    {
+     "name": "Dusky",
+     "songkick_genres": [
+      "electronic"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/5102653-dusky?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43510432",
+   "name": "Julian Anthony @ Ulster Sports Club",
+   "start": "2026-12-04T22:30:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Sports Club",
+   "venue_url": "https://www.facebook.com/ulstersports/",
+   "locality": "Belfast",
+   "lat": 54.60074,
+   "lng": -5.92513,
+   "url": "https://www.songkick.com/concerts/43510432-julian-anthony-at-ulster-sports-club",
+   "performers": [
+    {
+     "name": "Julian Anthony",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/9363154-julian-anthony?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Sports Club",
+   "venue_id": "ulster-sports-club"
+  },
+  {
+   "source": "songkick",
+   "id": "43457374",
+   "name": "Om Unit @ The Menagerie",
+   "start": "2026-12-05",
+   "status": "EventScheduled",
+   "venue": "The Menagerie",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58643,
+   "lng": -5.92502,
+   "url": "https://www.songkick.com/concerts/43457374-om-unit-at-menagerie",
+   "performers": [
+    {
+     "name": "Om Unit",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/3184366-om-unit?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Menagerie",
+   "venue_id": "the-menagerie"
+  },
+  {
+   "source": "songkick",
+   "id": "43504892",
+   "name": "Sacred Noose @ Wee Bar, QUB Students' Union",
+   "start": "2026-12-05",
+   "status": "EventScheduled",
+   "venue": "Wee Bar, QUB Students' Union",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58493,
+   "lng": -5.93825,
+   "url": "https://www.songkick.com/concerts/43504892-sacred-noose-at-wee-bar-qub-students-union",
+   "performers": [
+    {
+     "name": "Sacred Noose",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10282133-sacred-noose?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Wee Bar, QUB Students' Union",
+   "venue_id": "wee-bar-qub-students-union"
+  },
+  {
+   "source": "songkick",
+   "id": "43521505",
+   "name": "trá pháidín @ Ulster Sports Club",
+   "start": "2026-12-05",
+   "status": "EventScheduled",
+   "venue": "Ulster Sports Club",
+   "venue_url": "https://www.facebook.com/ulstersports/",
+   "locality": "Belfast",
+   "lat": 54.60074,
+   "lng": -5.92513,
+   "url": "https://www.songkick.com/concerts/43521505-tra-phaidin-at-ulster-sports-club",
+   "performers": [
+    {
+     "name": "trá pháidín",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10212032-tra-phaidin?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Sports Club",
+   "venue_id": "ulster-sports-club"
+  },
+  {
+   "source": "songkick",
+   "id": "430418312",
+   "name": "One Night In Nashville @ Limelight 2",
+   "start": "2026-12-05T18:30:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43041831-one-night-in-nashville-at-limelight-2",
+   "performers": [
+    {
+     "name": "One Night In Nashville",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10337949-one-night-in-nashville?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43308825",
+   "name": "Gareth @ Mandela Hall",
+   "start": "2026-12-05T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Mandela Hall",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58605,
+   "lng": -5.92928,
+   "url": "https://www.songkick.com/concerts/43308825-gareth-at-mandela-hall",
+   "performers": [
+    {
+     "name": "Gareth",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/571618-gareth?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Mandela Hall",
+   "venue_id": "mandela-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43536931",
+   "name": "Note to Self @ The Beehive Belfast",
+   "start": "2026-12-05T19:00:00",
+   "status": "EventScheduled",
+   "venue": "The Beehive Belfast",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": null,
+   "lng": null,
+   "url": "https://www.songkick.com/concerts/43536931-note-to-self-at-beehive-belfast",
+   "performers": [
+    {
+     "name": "Note to Self",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/257638-note-to-self?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Barriers",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/3852726-barriers?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Dahlia",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/85998-dahlia?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Haze",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/144470-haze?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Archive",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/352738-archive?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Beehive Belfast",
+   "venue_id": "the-beehive-belfast"
+  },
+  {
+   "source": "songkick",
+   "id": "43423655",
+   "name": "Alison Cotton @ The Harrison Chambers of Distinction",
+   "start": "2026-12-05T20:00:00",
+   "status": "EventScheduled",
+   "venue": "The Harrison Chambers of Distinction",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58015,
+   "lng": -5.93913,
+   "url": "https://www.songkick.com/concerts/43423655-alison-cotton-at-harrison-chambers-of-distinction",
+   "performers": [
+    {
+     "name": "Alison Cotton",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/9079484-alison-cotton?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Harrison Chambers of Distinction",
+   "venue_id": "the-harrison-chambers-of-distinction"
+  },
+  {
+   "source": "songkick",
+   "id": "43426543",
+   "name": "Interplanetary Criminal @ Telegraph Building",
+   "start": "2026-12-05T22:00:00",
+   "status": "EventScheduled",
+   "venue": "Telegraph Building",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "url": "https://www.songkick.com/concerts/43426543-interplanetary-criminal-at-telegraph-building",
+   "performers": [
+    {
+     "name": "Interplanetary Criminal",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/9856894-interplanetary-criminal?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Telegraph Building",
+   "venue_id": "telegraph-building"
+  },
+  {
+   "source": "songkick",
+   "id": "43498675",
+   "name": "The Dynamos @ Revolucion de Cuba - Belfast",
+   "start": "2026-12-06T14:00:00",
+   "status": "EventScheduled",
+   "venue": "Revolucion de Cuba - Belfast",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59786,
+   "lng": -5.92794,
+   "url": "https://www.songkick.com/concerts/43498675-dynamos-at-revolucion-de-cuba-belfast",
+   "performers": [
+    {
+     "name": "The Dynamos",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/966947-dynamos?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Revolucion de Cuba - Belfast",
+   "venue_id": "revolucion-de-cuba-belfast"
+  },
+  {
+   "source": "songkick",
+   "id": "43449378",
+   "name": "Beoga @ Empire Music Hall",
+   "start": "2026-12-06T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Empire Music Hall",
+   "venue_url": "https://www.thebelfastempire.com/",
+   "locality": "Belfast",
+   "lat": 54.58827,
+   "lng": -5.93295,
+   "url": "https://www.songkick.com/concerts/43449378-beoga-at-empire-music-hall",
+   "performers": [
+    {
+     "name": "Beoga",
+     "songkick_genres": [
+      "folk_blues"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/92830-beoga?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Duke Special",
+     "songkick_genres": [
+      "folk_blues"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/304376-duke-special?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Empire Music Hall",
+   "venue_id": "empire-music-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43428002",
+   "name": "Thistle @ Oh Yeah Music Centre",
+   "start": "2026-12-06T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Oh Yeah Music Centre",
+   "venue_url": "http://www.ohyeahbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60206,
+   "lng": -5.92644,
+   "url": "https://www.songkick.com/concerts/43428002-thistle-at-oh-yeah-music-centre",
+   "performers": [
+    {
+     "name": "Thistle",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/499651-thistle?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre"
+  },
+  {
+   "source": "songkick",
+   "id": "431541591",
+   "name": "Sevendust @ Limelight 1",
+   "start": "2026-12-08T18:30:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/concerts/43154159-sevendust-at-limelight-1",
+   "performers": [
+    {
+     "name": "Sevendust",
+     "songkick_genres": [
+      "rock",
+      "metal",
+      "electronic",
+      "hip_hop"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/280948-sevendust?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43324306",
+   "name": "Simple Things @ Ulster Sports Club",
+   "start": "2026-12-08T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Sports Club",
+   "venue_url": "https://www.facebook.com/ulstersports/",
+   "locality": "Belfast",
+   "lat": 54.60074,
+   "lng": -5.92513,
+   "url": "https://www.songkick.com/concerts/43324306-simple-things-at-ulster-sports-club",
+   "performers": [
+    {
+     "name": "Simple Things",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/724656-simple-things?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Sports Club",
+   "venue_id": "ulster-sports-club"
+  },
+  {
+   "source": "songkick",
+   "id": "43532293",
+   "name": "McGrath @ Limelight Lounge",
+   "start": "2026-12-09T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59333,
+   "lng": -5.92814,
+   "url": "https://www.songkick.com/concerts/43532293-mcgrath-at-limelight-lounge",
+   "performers": [
+    {
+     "name": "McGrath",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/1120748-mcgrath?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Heron Red",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10418939-heron-red?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight Lounge",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43538188",
+   "name": "Miranda Faul @ The Limelight",
+   "start": "2026-12-09T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": "http://limelightbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.5932,
+   "lng": -5.93074,
+   "url": "https://www.songkick.com/concerts/43538188-miranda-faul-at-limelight",
+   "performers": [
+    {
+     "name": "Miranda Faul",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10357447-miranda-faul?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Limelight",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43445689",
+   "name": "Ciaran Lavery @ McConnell's Irish Whisky",
+   "start": "2026-12-09T20:00:00",
+   "status": "EventScheduled",
+   "venue": "McConnell's Irish Whisky",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": null,
+   "lng": null,
+   "url": "https://www.songkick.com/concerts/43445689-ciaran-lavery-at-mcconnells-irish-whisky",
+   "performers": [
+    {
+     "name": "Ciaran Lavery",
+     "songkick_genres": [
+      "indie_alternative"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/4924763-ciaran-lavery?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "McConnell's Irish Whisky",
+   "venue_id": "mcconnell-s-irish-whisky"
+  },
+  {
+   "source": "songkick",
+   "id": "432954291",
+   "name": "Skerryvore @ Limelight 1",
+   "start": "2026-12-10T18:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/concerts/43295429-skerryvore-at-limelight-1",
+   "performers": [
+    {
+     "name": "Skerryvore",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/2322092-skerryvore?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Guzzlers",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/193337-guzzlers?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "The Honeyfire",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8288803-honeyfire?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "430729122",
+   "name": "The Frank And Walters @ Limelight 2",
+   "start": "2026-12-10T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43072912-frank-and-walters-at-limelight-2",
+   "performers": [
+    {
+     "name": "The Frank And Walters",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/440302-frank-and-walters?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Tom Hingley",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/220743-tom-hingley?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43200090",
+   "name": "Ash @ Ulster Hall",
+   "start": "2026-12-10T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Hall",
+   "venue_url": "https://www.ulsterhall.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59446,
+   "lng": -5.931,
+   "url": "https://www.songkick.com/concerts/43200090-ash-at-ulster-hall",
+   "performers": [
+    {
+     "name": "Ash",
+     "songkick_genres": [
+      "rock",
+      "indie_alternative"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/68976-ash?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Dead Raze",
+     "songkick_genres": [
+      "rock",
+      "indie_alternative"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10298860-dead-raze?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Hall",
+   "venue_id": "ulster-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43082530",
+   "name": "Nathan Carter @ Waterfront Hall",
+   "start": "2026-12-10T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Waterfront Hall",
+   "venue_url": "http://www.waterfront.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59653,
+   "lng": -5.92111,
+   "url": "https://www.songkick.com/concerts/43082530-nathan-carter-at-waterfront-hall",
+   "performers": [
+    {
+     "name": "Nathan Carter",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/3484056-nathan-carter?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Waterfront Hall",
+   "venue_id": "waterfront-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "430250952",
+   "name": "The Molotovs @ Limelight 2",
+   "start": "2026-12-11T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43025095-molotovs-at-limelight-2",
+   "performers": [
+    {
+     "name": "The Molotovs",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/607553-molotovs?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Marra",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/4519483-marra?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "434915551",
+   "name": "Omar @ Limelight 1",
+   "start": "2026-12-11T22:30:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/concerts/43491555-omar-at-limelight-1",
+   "performers": [
+    {
+     "name": "Omar",
+     "songkick_genres": [
+      "jazz",
+      "funk_soul"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/253367-omar?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43197638",
+   "name": "Madra Salach @ Mandela Hall",
+   "start": "2026-12-11T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Mandela Hall",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58605,
+   "lng": -5.92928,
+   "url": "https://www.songkick.com/concerts/43197638-madra-salach-at-mandela-hall",
+   "performers": [
+    {
+     "name": "Madra Salach",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10390468-madra-salach?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Little Grandad",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10391200-little-grandad?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Rua Rí",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10290138-rua-ri?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "The Wran",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10389448-wran?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Tanzana",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10392199-tanzana?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Mandela Hall",
+   "venue_id": "mandela-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43197823",
+   "name": "Jamie Duffy @ Ulster Hall",
+   "start": "2026-12-11T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Hall",
+   "venue_url": "https://www.ulsterhall.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59446,
+   "lng": -5.931,
+   "url": "https://www.songkick.com/concerts/43197823-jamie-duffy-at-ulster-hall",
+   "performers": [
+    {
+     "name": "Jamie Duffy",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10314332-jamie-duffy?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Hall",
+   "venue_id": "ulster-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43325485",
+   "name": "Dakka Skanks @ Beehive Bar, Falls Road",
+   "start": "2026-12-11T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Beehive Bar, Falls Road",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": null,
+   "lng": null,
+   "url": "https://www.songkick.com/concerts/43325485-dakka-skanks-at-beehive-bar-falls-road",
+   "performers": [
+    {
+     "name": "Dakka Skanks",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/9147979-dakka-skanks?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "The Skapones",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8772449-skapones?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "The Skalps",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10100778-skalps?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Beehive Bar, Falls Road",
+   "venue_id": "beehive-bar-falls-road"
+  },
+  {
+   "source": "songkick",
+   "id": "43532661",
+   "name": "the wicker men @ Sunflower Public House",
+   "start": "2026-12-11T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Sunflower Public House",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.6031,
+   "lng": -5.93277,
+   "url": "https://www.songkick.com/concerts/43532661-wicker-men-at-sunflower-public-house",
+   "performers": [
+    {
+     "name": "the wicker men",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/1902245-wicker-men?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Sunflower Public House",
+   "venue_id": "sunflower-public-house"
+  },
+  {
+   "source": "songkick",
+   "id": "43452517",
+   "name": "Cloudy @ Telegraph Building",
+   "start": "2026-12-11T22:00:00",
+   "status": "EventScheduled",
+   "venue": "Telegraph Building",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "url": "https://www.songkick.com/concerts/43452517-cloudy-at-telegraph-building",
+   "performers": [
+    {
+     "name": "Cloudy",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10291480-cloudy?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Telegraph Building",
+   "venue_id": "telegraph-building"
+  },
+  {
+   "source": "songkick",
+   "id": "43481061",
+   "name": "Waylander @ Voodoo",
+   "start": "2026-12-12",
+   "status": "EventScheduled",
+   "venue": "Voodoo",
+   "venue_url": "https://www.voodoobelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.59865,
+   "lng": -5.93169,
+   "url": "https://www.songkick.com/concerts/43481061-waylander-at-voodoo",
+   "performers": [
+    {
+     "name": "Waylander",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/441458-waylander?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Theigns & Thralls",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10222612-theigns-and-thralls?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Voodoo",
+   "venue_id": "voodoo"
+  },
+  {
+   "source": "songkick",
+   "id": "43470697",
+   "name": "Kolobok @ The a Centre",
+   "start": "2026-12-12",
+   "status": "EventScheduled",
+   "venue": "The a Centre",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59628,
+   "lng": -5.933,
+   "url": "https://www.songkick.com/concerts/43470697-kolobok-at-a-centre",
+   "performers": [
+    {
+     "name": "Kolobok",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10414209-kolobok?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "The New Normal",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/3772241-new-normal?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The a Centre",
+   "venue_id": "the-a-centre"
+  },
+  {
+   "source": "songkick",
+   "id": "433995881",
+   "name": "Bell X1 @ Mandela Hall",
+   "start": "2026-12-12T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Mandela Hall",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58605,
+   "lng": -5.92928,
+   "url": "https://www.songkick.com/concerts/43399588-bell-x1-at-mandela-hall",
+   "performers": [
+    {
+     "name": "Bell X1",
+     "songkick_genres": [
+      "rock",
+      "pop",
+      "indie_alternative"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/78581-bell-x1?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "John Blek",
+     "songkick_genres": [
+      "rock",
+      "pop",
+      "indie_alternative"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/3033421-john-blek?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Mandela Hall",
+   "venue_id": "mandela-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43500012",
+   "name": "Deeply Armed @ Ulster Sports Club",
+   "start": "2026-12-12T22:00:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Sports Club",
+   "venue_url": "https://www.facebook.com/ulstersports/",
+   "locality": "Belfast",
+   "lat": 54.60074,
+   "lng": -5.92513,
+   "url": "https://www.songkick.com/concerts/43500012-deeply-armed-at-ulster-sports-club",
+   "performers": [
+    {
+     "name": "Deeply Armed",
+     "songkick_genres": [
+      "electronic"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10419398-deeply-armed?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "David Holmes",
+     "songkick_genres": [
+      "electronic"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/88477-david-holmes?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Radioactive Man",
+     "songkick_genres": [
+      "electronic"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/544862-radioactive-man?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Sports Club",
+   "venue_id": "ulster-sports-club"
+  },
+  {
+   "source": "songkick",
+   "id": "43269370",
+   "name": "Razorlight @ Telegraph Building",
+   "start": "2026-12-13T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Telegraph Building",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "url": "https://www.songkick.com/concerts/43269370-razorlight-at-telegraph-building",
+   "performers": [
+    {
+     "name": "Razorlight",
+     "songkick_genres": [
+      "rock",
+      "indie_alternative"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/175131-razorlight?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "The Molotovs",
+     "songkick_genres": [
+      "rock",
+      "indie_alternative"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/607553-molotovs?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Telegraph Building",
+   "venue_id": "telegraph-building"
+  },
+  {
+   "source": "songkick",
+   "id": "43402365",
+   "name": "Just Mustard @ Mandela Hall",
+   "start": "2026-12-13T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Mandela Hall",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58605,
+   "lng": -5.92928,
+   "url": "https://www.songkick.com/concerts/43402365-just-mustard-at-mandela-hall",
+   "performers": [
+    {
+     "name": "Just Mustard",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8634539-just-mustard?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Mandela Hall",
+   "venue_id": "mandela-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "431334432",
+   "name": "Fillers @ Limelight 2",
+   "start": "2026-12-13T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43133443-fillers-at-limelight-2",
+   "performers": [
+    {
+     "name": "Fillers",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/132722-fillers?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "432883863",
+   "name": "Alabama 3 @ Oh Yeah Music Centre",
+   "start": "2026-12-13T19:30:00",
+   "status": "EventScheduled",
+   "venue": "Oh Yeah Music Centre",
+   "venue_url": "http://www.ohyeahbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60206,
+   "lng": -5.92644,
+   "url": "https://www.songkick.com/concerts/43288386-alabama-3-at-oh-yeah-music-centre",
+   "performers": [
+    {
+     "name": "Alabama 3",
+     "songkick_genres": [
+      "electronic"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/12164-alabama-3?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre"
+  },
+  {
+   "source": "songkick",
+   "id": "43319895",
+   "name": "Florence Road @ Ulster Hall",
+   "start": "2026-12-14T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Hall",
+   "venue_url": "https://www.ulsterhall.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59446,
+   "lng": -5.931,
+   "url": "https://www.songkick.com/concerts/43319895-florence-road-at-ulster-hall",
+   "performers": [
+    {
+     "name": "Florence Road",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10305208-florence-road?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Hall",
+   "venue_id": "ulster-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "4317753593",
+   "name": "Bleech 9:3 @ Oh Yeah Music Centre",
+   "start": "2026-12-15T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Oh Yeah Music Centre",
+   "venue_url": "http://www.ohyeahbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60206,
+   "lng": -5.92644,
+   "url": "https://www.songkick.com/concerts/43177535-bleech-93-at-oh-yeah-music-centre",
+   "performers": [
+    {
+     "name": "Bleech 9:3",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10392328-bleech-93?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre"
+  },
+  {
+   "source": "songkick",
+   "id": "42999765",
+   "name": "Mammoth @ Telegraph Building",
+   "start": "2026-12-16T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Telegraph Building",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "url": "https://www.songkick.com/concerts/42999765-mammoth-at-telegraph-building",
+   "performers": [
+    {
+     "name": "Mammoth",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10395273-mammoth?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Florence Black",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/7189454-florence-black?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Telegraph Building",
+   "venue_id": "telegraph-building"
+  },
+  {
+   "source": "songkick",
+   "id": "43364839",
+   "name": "World News (UK) @ Voodoo",
+   "start": "2026-12-16T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Voodoo",
+   "venue_url": "https://www.voodoobelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.59865,
+   "lng": -5.93169,
+   "url": "https://www.songkick.com/concerts/43364839-world-news-uk-at-voodoo",
+   "performers": [
+    {
+     "name": "World News (UK)",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10373663-world-news-uk?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Voodoo",
+   "venue_id": "voodoo"
+  },
+  {
+   "source": "songkick",
+   "id": "43416114",
+   "name": "David Kitt @ Empire Music Hall",
+   "start": "2026-12-16T19:30:00",
+   "status": "EventScheduled",
+   "venue": "Empire Music Hall",
+   "venue_url": "https://www.thebelfastempire.com/",
+   "locality": "Belfast",
+   "lat": 54.58827,
+   "lng": -5.93295,
+   "url": "https://www.songkick.com/concerts/43416114-david-kitt-at-empire-music-hall",
+   "performers": [
+    {
+     "name": "David Kitt",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/384939-david-kitt?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Empire Music Hall",
+   "venue_id": "empire-music-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "433583722",
+   "name": "Aslan @ Limelight 2",
+   "start": "2026-12-17T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43358372-aslan-at-limelight-2",
+   "performers": [
+    {
+     "name": "Aslan",
+     "songkick_genres": [
+      "rock"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/198124-aslan?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "The Honeyfire",
+     "songkick_genres": [
+      "rock"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/8288803-honeyfire?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43495458",
+   "name": "Natalie Layne @ The Duncairn",
+   "start": "2026-12-17T19:00:00",
+   "status": "EventScheduled",
+   "venue": "The Duncairn",
+   "venue_url": "http://theduncairn.com",
+   "locality": "Belfast",
+   "lat": 54.61244,
+   "lng": -5.93624,
+   "url": "https://www.songkick.com/concerts/43495458-natalie-layne-at-duncairn",
+   "performers": [
+    {
+     "name": "Natalie Layne",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10111247-natalie-layne?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Duncairn",
+   "venue_id": "the-duncairn"
+  },
+  {
+   "source": "songkick",
+   "id": "43411037",
+   "name": "Niall McNamee @ Ulster Sports Club",
+   "start": "2026-12-18",
+   "status": "EventScheduled",
+   "venue": "Ulster Sports Club",
+   "venue_url": "https://www.facebook.com/ulstersports/",
+   "locality": "Belfast",
+   "lat": 54.60074,
+   "lng": -5.92513,
+   "url": "https://www.songkick.com/concerts/43411037-niall-mcnamee-at-ulster-sports-club",
+   "performers": [
+    {
+     "name": "Niall McNamee",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8435168-niall-mcnamee?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Sports Club",
+   "venue_id": "ulster-sports-club"
+  },
+  {
+   "source": "songkick",
+   "id": "43260076",
+   "name": "Raised on Rock @ Empire Music Hall",
+   "start": "2026-12-18T19:30:00",
+   "status": "EventScheduled",
+   "venue": "Empire Music Hall",
+   "venue_url": "https://www.thebelfastempire.com/",
+   "locality": "Belfast",
+   "lat": 54.58827,
+   "lng": -5.93295,
+   "url": "https://www.songkick.com/concerts/43260076-raised-on-rock-at-empire-music-hall",
+   "performers": [
+    {
+     "name": "Raised on Rock",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/4481683-raised-on-rock?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Empire Music Hall",
+   "venue_id": "empire-music-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "433300811",
+   "name": "The Undertones @ Limelight 1",
+   "start": "2026-12-19T18:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/concerts/43330081-undertones-at-limelight-1",
+   "performers": [
+    {
+     "name": "The Undertones",
+     "songkick_genres": [
+      "rock",
+      "reggae",
+      "indie_alternative",
+      "funk_soul"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/298838-undertones?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "432965042",
+   "name": "Sweet Savage @ Limelight 2",
+   "start": "2026-12-19T18:30:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43296504-sweet-savage-at-limelight-2",
+   "performers": [
+    {
+     "name": "Sweet Savage",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/96306-sweet-savage?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43030860",
+   "name": "The Tumbling Paddies @ Ulster Hall",
+   "start": "2026-12-19T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Hall",
+   "venue_url": "https://www.ulsterhall.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59446,
+   "lng": -5.931,
+   "url": "https://www.songkick.com/concerts/43030860-tumbling-paddies-at-ulster-hall",
+   "performers": [
+    {
+     "name": "The Tumbling Paddies",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10197423-tumbling-paddies?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Andrew Dolan",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10389981-andrew-dolan?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Hall",
+   "venue_id": "ulster-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43193607",
+   "name": "The Stunning @ Black Box",
+   "start": "2026-12-19T19:30:00",
+   "status": "EventScheduled",
+   "venue": "Black Box",
+   "venue_url": "http://www.blackboxbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60117,
+   "lng": -5.92651,
+   "url": "https://www.songkick.com/concerts/43193607-stunning-at-black-box",
+   "performers": [
+    {
+     "name": "The Stunning",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/98647-stunning?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Black Box",
+   "venue_id": "black-box"
+  },
+  {
+   "source": "songkick",
+   "id": "433301601",
+   "name": "The Undertones @ Limelight 1",
+   "start": "2026-12-20T18:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/concerts/43330160-undertones-at-limelight-1",
+   "performers": [
+    {
+     "name": "The Undertones",
+     "songkick_genres": [
+      "rock",
+      "reggae",
+      "indie_alternative",
+      "funk_soul"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/298838-undertones?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "435020072026",
+   "name": "Hootenanny 2026 @ Empire Music Hall",
+   "start": "2026-12-20T18:00:00",
+   "status": "EventScheduled",
+   "venue": "Empire Music Hall",
+   "venue_url": "https://www.thebelfastempire.com/",
+   "locality": "Belfast",
+   "lat": 54.58827,
+   "lng": -5.93295,
+   "url": "https://www.songkick.com/festivals/1115-hootenanny/id/43502007-hootenanny-2026",
+   "performers": [
+    {
+     "name": "Joshua Burnside",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/4480073-joshua-burnside?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Lemoncello",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/9525519-lemoncello?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Rua Rí",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10290138-rua-ri?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Heron Red",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10418939-heron-red?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Empire Music Hall",
+   "venue_id": "empire-music-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43455282",
+   "name": "Luke O'Loan @ Black Box",
+   "start": "2026-12-20T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Black Box",
+   "venue_url": "http://www.blackboxbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60117,
+   "lng": -5.92651,
+   "url": "https://www.songkick.com/concerts/43455282-luke-oloan-at-black-box",
+   "performers": [
+    {
+     "name": "Luke O'Loan",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10177252-luke-oloan?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Black Box",
+   "venue_id": "black-box"
+  },
+  {
+   "source": "songkick",
+   "id": "43474028",
+   "name": "Rachel Tucker @ Waterfront Hall",
+   "start": "2026-12-21T18:30:00",
+   "status": "EventScheduled",
+   "venue": "Waterfront Hall",
+   "venue_url": "http://www.waterfront.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59653,
+   "lng": -5.92111,
+   "url": "https://www.songkick.com/concerts/43474028-rachel-tucker-at-waterfront-hall",
+   "performers": [
+    {
+     "name": "Rachel Tucker",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/5068228-rachel-tucker?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Waterfront Hall",
+   "venue_id": "waterfront-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43540049",
+   "name": "David Holmes @ Shorts Recreation Club",
+   "start": "2026-12-26",
+   "status": "EventScheduled",
+   "venue": "Shorts Recreation Club",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60823,
+   "lng": -5.8695,
+   "url": "https://www.songkick.com/concerts/43540049-david-holmes-at-shorts-recreation-club",
+   "performers": [
+    {
+     "name": "David Holmes",
+     "songkick_genres": [
+      "electronic"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/88477-david-holmes?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Timmy Stewart",
+     "songkick_genres": [
+      "electronic"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/853468-timmy-stewart?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Jordan Nocturne",
+     "songkick_genres": [
+      "electronic"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10179147-jordan-nocturne?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Shorts Recreation Club",
+   "venue_id": "shorts-recreation-club"
+  },
+  {
+   "source": "songkick",
+   "id": "434615981",
+   "name": "Dave Clarke @ Limelight 1",
+   "start": "2026-12-26T21:30:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/concerts/43461598-dave-clarke-at-limelight-1",
+   "performers": [
+    {
+     "name": "Dave Clarke",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/458335-dave-clarke?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43486627",
+   "name": "Onlynumbers @ Telegraph Building",
+   "start": "2026-12-26T22:00:00",
+   "status": "EventScheduled",
+   "venue": "Telegraph Building",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "url": "https://www.songkick.com/concerts/43486627-onlynumbers-at-telegraph-building",
+   "performers": [
+    {
+     "name": "Onlynumbers",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10348432-onlynumbers?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Telegraph Building",
+   "venue_id": "telegraph-building"
+  },
+  {
+   "source": "songkick",
+   "id": "43538750",
+   "name": "CamrinWatsin @ Common Market",
+   "start": "2026-12-26T22:00:00",
+   "status": "EventScheduled",
+   "venue": "Common Market",
+   "venue_url": "https://commonmarketbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60245,
+   "lng": -5.92623,
+   "url": "https://www.songkick.com/concerts/43538750-camrinwatsin-at-common-market",
+   "performers": [
+    {
+     "name": "CamrinWatsin",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10343139-camrinwatsin?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Common Market",
+   "venue_id": "common-market"
+  },
+  {
+   "source": "songkick",
+   "id": "43433408",
+   "name": "Kila @ Black Box",
+   "start": "2026-12-27T14:00:00",
+   "status": "EventScheduled",
+   "venue": "Black Box",
+   "venue_url": "http://www.blackboxbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60117,
+   "lng": -5.92651,
+   "url": "https://www.songkick.com/concerts/43433408-kila-at-black-box",
+   "performers": [
+    {
+     "name": "Kila",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/153005-kila?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Black Box",
+   "venue_id": "black-box",
+   "also_listed": [
+    {
+     "source": "songkick",
+     "url": "https://www.songkick.com/concerts/43433516-kila-at-black-box"
+    }
+   ]
+  },
+  {
+   "source": "songkick",
+   "id": "43533622",
+   "name": "The Dynamos @ Common Market",
+   "start": "2026-12-27T18:00:00",
+   "status": "EventScheduled",
+   "venue": "Common Market",
+   "venue_url": "https://commonmarketbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60245,
+   "lng": -5.92623,
+   "url": "https://www.songkick.com/concerts/43533622-dynamos-at-common-market",
+   "performers": [
+    {
+     "name": "The Dynamos",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/966947-dynamos?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Common Market",
+   "venue_id": "common-market"
+  },
+  {
+   "source": "songkick",
+   "id": "43191372",
+   "name": "Dan McCabe @ The Devenish Complex",
+   "start": "2026-12-27T20:00:00",
+   "status": "EventScheduled",
+   "venue": "The Devenish Complex",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.56438,
+   "lng": -5.98674,
+   "url": "https://www.songkick.com/concerts/43191372-dan-mccabe-at-devenish-complex",
+   "performers": [
+    {
+     "name": "Dan McCabe",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10367211-dan-mccabe?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Devenish Complex",
+   "venue_id": "the-devenish-complex"
+  },
+  {
+   "source": "songkick",
+   "id": "43505247",
+   "name": "Language of Flowers @ Oh Yeah Music Centre",
+   "start": "2026-12-28T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Oh Yeah Music Centre",
+   "venue_url": "http://www.ohyeahbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60206,
+   "lng": -5.92644,
+   "url": "https://www.songkick.com/concerts/43505247-language-of-flowers-at-oh-yeah-music-centre",
+   "performers": [
+    {
+     "name": "Language of Flowers",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/459761-language-of-flowers?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Bobsled Team",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10419220-bobsled-team?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Barry Peak",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10419221-barry-peak?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Near Broken Band",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10419219-near-broken-band?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre"
+  },
+  {
+   "source": "songkick",
+   "id": "43462977",
+   "name": "Raised on Rock @ Empire Music Hall",
+   "start": "2026-12-30T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Empire Music Hall",
+   "venue_url": "https://www.thebelfastempire.com/",
+   "locality": "Belfast",
+   "lat": 54.58827,
+   "lng": -5.93295,
+   "url": "https://www.songkick.com/concerts/43462977-raised-on-rock-at-empire-music-hall",
+   "performers": [
+    {
+     "name": "Raised on Rock",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/4481683-raised-on-rock?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Empire Music Hall",
+   "venue_id": "empire-music-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43525008",
+   "name": "Logan Fisher @ Ulster Sports Club",
+   "start": "2026-12-31",
+   "status": "EventScheduled",
+   "venue": "Ulster Sports Club",
+   "venue_url": "https://www.facebook.com/ulstersports/",
+   "locality": "Belfast",
+   "lat": 54.60074,
+   "lng": -5.92513,
+   "url": "https://www.songkick.com/concerts/43525008-logan-fisher-at-ulster-sports-club",
+   "performers": [
+    {
+     "name": "Logan Fisher",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10112118-logan-fisher?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Sports Club",
+   "venue_id": "ulster-sports-club"
+  },
+  {
+   "source": "songkick",
+   "id": "43556485",
+   "name": "The Subtrax @ The Points Live",
+   "start": "2026-12-31",
+   "status": "EventScheduled",
+   "venue": "The Points Live",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59118,
+   "lng": -5.93251,
+   "url": "https://www.songkick.com/concerts/43556485-subtrax-at-points-live",
+   "performers": [
+    {
+     "name": "The Subtrax",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/5965119-subtrax?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Cody Wong",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10370753-cody-wong?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Points Live",
+   "venue_id": "the-points-live"
+  },
+  {
+   "source": "songkick",
+   "id": "43510541",
+   "name": "Lp Rhythm @ Telegraph Building",
+   "start": "2026-12-31T21:30:00",
+   "status": "EventScheduled",
+   "venue": "Telegraph Building",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "url": "https://www.songkick.com/concerts/43510541-lp-rhythm-at-telegraph-building",
+   "performers": [
+    {
+     "name": "Lp Rhythm",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10390768-lp-rhythm?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Joss Dean",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10410821-joss-dean?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Telegraph Building",
+   "venue_id": "telegraph-building"
+  }
+ ],
+ "skipped": [
+  {
+   "source": "songkick",
+   "id": "43481085",
+   "name": "Deptford Northern Soul Club @ The Menagerie",
+   "start": "2026-12-04",
+   "status": "EventScheduled",
+   "venue": "The Menagerie",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58643,
+   "lng": -5.92502,
+   "url": "https://www.songkick.com/concerts/43481085-deptford-northern-soul-club-at-menagerie",
+   "performers": [
+    {
+     "name": "Deptford Northern Soul Club",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/9331494-deptford-northern-soul-club?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Menagerie",
+   "venue_id": "the-menagerie",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "432861192",
+   "name": "Heineken Green Room @ The O2 Belfast",
+   "start": "2026-12-04T15:30:00",
+   "status": "EventScheduled",
+   "venue": "The O2 Belfast",
+   "venue_url": "https://www.theo2belfast.com",
+   "locality": "Belfast",
+   "lat": 54.6041,
+   "lng": -5.91502,
+   "url": "https://www.songkick.com/concerts/43286119-heineken-green-room-at-o2-belfast",
+   "performers": [
+    {
+     "name": "Heineken Green Room",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10240628-heineken-green-room?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Heineken Lounge",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10127828-heineken-lounge?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The O2 Belfast",
+   "venue_id": "the-o2-belfast",
+   "also_listed": [
+    {
+     "source": "songkick",
+     "url": "https://www.songkick.com/concerts/43286037-heineken-green-room-at-o2-belfast"
+    }
+   ],
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "432861032",
+   "name": "Heineken Green Room @ The O2 Belfast",
+   "start": "2026-12-05T10:30:00",
+   "status": "EventScheduled",
+   "venue": "The O2 Belfast",
+   "venue_url": "https://www.theo2belfast.com",
+   "locality": "Belfast",
+   "lat": 54.6041,
+   "lng": -5.91502,
+   "url": "https://www.songkick.com/concerts/43286103-heineken-green-room-at-o2-belfast",
+   "performers": [
+    {
+     "name": "Heineken Green Room",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10240628-heineken-green-room?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Heineken Lounge",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10127828-heineken-lounge?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The O2 Belfast",
+   "venue_id": "the-o2-belfast",
+   "also_listed": [
+    {
+     "source": "songkick",
+     "url": "https://www.songkick.com/concerts/43286056-heineken-green-room-at-o2-belfast"
+    }
+   ],
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "432860742",
+   "name": "Heineken Green Room @ The O2 Belfast",
+   "start": "2026-12-06T11:00:00",
+   "status": "EventScheduled",
+   "venue": "The O2 Belfast",
+   "venue_url": "https://www.theo2belfast.com",
+   "locality": "Belfast",
+   "lat": 54.6041,
+   "lng": -5.91502,
+   "url": "https://www.songkick.com/concerts/43286074-heineken-green-room-at-o2-belfast",
+   "performers": [
+    {
+     "name": "Heineken Green Room",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10240628-heineken-green-room?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Heineken Lounge",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10127828-heineken-lounge?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The O2 Belfast",
+   "venue_id": "the-o2-belfast",
+   "also_listed": [
+    {
+     "source": "songkick",
+     "url": "https://www.songkick.com/concerts/43286116-heineken-green-room-at-o2-belfast"
+    }
+   ],
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "43442497",
+   "name": "Andy White @ No Alibis Bookstore",
+   "start": "2026-12-10",
+   "status": "EventScheduled",
+   "venue": "No Alibis Bookstore",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58694,
+   "lng": -5.93266,
+   "url": "https://www.songkick.com/concerts/43442497-andy-white-at-no-alibis-bookstore",
+   "performers": [
+    {
+     "name": "Andy White",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/149919-andy-white?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "No Alibis Bookstore",
+   "venue_id": "no-alibis-bookstore",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "431985332026",
+   "name": "Emo Fest - the Greatest Emo Tribute Night 2026 @ Limelight 1",
+   "start": "2026-12-11T18:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/festivals/3784486-emo-fest-the-greatest-emo-tribute-night/id/43198533-emo-fest--the-greatest-emo-tribute-night-2026",
+   "performers": [],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1",
+   "skip_reason": "tribute"
+  },
+  {
+   "source": "songkick",
+   "id": "429052742",
+   "name": "Bill Bailey @ The O2 Belfast",
+   "start": "2026-12-12T18:31:00",
+   "status": "EventScheduled",
+   "venue": "The O2 Belfast",
+   "venue_url": "https://www.theo2belfast.com",
+   "locality": "Belfast",
+   "lat": 54.6041,
+   "lng": -5.91502,
+   "url": "https://www.songkick.com/concerts/42905274-bill-bailey-at-o2-belfast",
+   "performers": [
+    {
+     "name": "Bill Bailey",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/562328-bill-bailey?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Heineken Green Room",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10240628-heineken-green-room?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Heineken Lounge",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10127828-heineken-lounge?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The O2 Belfast",
+   "venue_id": "the-o2-belfast",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "435104822026",
+   "name": "(ASD Friendly) The Festive Grump: A Family Christmas Gameshow 2026 @ The Balmoral Hotel",
+   "start": "2026-12-13T13:00:00",
+   "status": "EventScheduled",
+   "venue": "The Balmoral Hotel",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.56271,
+   "lng": -6.00174,
+   "url": "https://www.songkick.com/festivals/3813495-asd-friendly-the-festive-grump-a-family-christmas-gameshow/id/43510482-asd-friendly-the-festive-grump-a-family-christmas-gameshow-2026",
+   "performers": [],
+   "venue_raw": "The Balmoral Hotel",
+   "venue_id": "the-balmoral-hotel",
+   "skip_reason": "no_performers"
+  },
+  {
+   "source": "songkick",
+   "id": "43334736",
+   "name": "Garron Noone @ Telegraph Building",
+   "start": "2026-12-18T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Telegraph Building",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "url": "https://www.songkick.com/concerts/43334736-garron-noone-at-telegraph-building",
+   "performers": [
+    {
+     "name": "Garron Noone",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10325886-garron-noone?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Telegraph Building",
+   "venue_id": "telegraph-building",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "42399904",
+   "name": "Garron Noone @ Telegraph Building",
+   "start": "2026-12-19T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Telegraph Building",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "url": "https://www.songkick.com/concerts/42399904-garron-noone-at-telegraph-building",
+   "performers": [
+    {
+     "name": "Garron Noone",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10325886-garron-noone?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Telegraph Building",
+   "venue_id": "telegraph-building",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "43148365",
+   "name": "Highstool Prophets @ Ulster Hall",
+   "start": "2026-12-22T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Hall",
+   "venue_url": "https://www.ulsterhall.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59446,
+   "lng": -5.931,
+   "url": "https://www.songkick.com/concerts/43148365-highstool-prophets-at-ulster-hall",
+   "performers": [
+    {
+     "name": "Highstool Prophets",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10322333-highstool-prophets?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Hall",
+   "venue_id": "ulster-hall",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "434300722026",
+   "name": "Share a Suite - Comedians Comedy 2026 @ The O2 Belfast",
+   "start": "2026-12-27T18:30:00",
+   "status": "EventScheduled",
+   "venue": "The O2 Belfast",
+   "venue_url": "https://www.theo2belfast.com",
+   "locality": "Belfast",
+   "lat": 54.6041,
+   "lng": -5.91502,
+   "url": "https://www.songkick.com/festivals/3806612-share-a-suite-comedians-comedy/id/43430072-share-a-suite--comedians-comedy-2026",
+   "performers": [],
+   "venue_raw": "The O2 Belfast",
+   "venue_id": "the-o2-belfast",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "435081892026",
+   "name": "Heineken Lounge - Comedian's Comedy 2026 @ The O2 Belfast",
+   "start": "2026-12-27T18:30:00",
+   "status": "EventScheduled",
+   "venue": "The O2 Belfast",
+   "venue_url": "https://www.theo2belfast.com",
+   "locality": "Belfast",
+   "lat": 54.6041,
+   "lng": -5.91502,
+   "url": "https://www.songkick.com/festivals/3813280-heineken-lounge-comedians-comedy/id/43508189-heineken-lounge--comedians-comedy-2026",
+   "performers": [
+    {
+     "name": "Heineken Lounge",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10127828-heineken-lounge?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The O2 Belfast",
+   "venue_id": "the-o2-belfast",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "433451471",
+   "name": "Roll With It @ Limelight 1",
+   "start": "2026-12-27T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/concerts/43345147-roll-with-it-at-limelight-1",
+   "performers": [
+    {
+     "name": "Roll With It",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/6112399-roll-with-it?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "43547865",
+   "name": "Andrew Ryan @ The Devenish Complex",
+   "start": "2026-12-29T17:00:00",
+   "status": "EventScheduled",
+   "venue": "The Devenish Complex",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.56438,
+   "lng": -5.98674,
+   "url": "https://www.songkick.com/concerts/43547865-andrew-ryan-at-devenish-complex",
+   "performers": [
+    {
+     "name": "Andrew Ryan",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/932956-andrew-ryan?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Devenish Complex",
+   "venue_id": "the-devenish-complex",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "43438973",
+   "name": "Stephen Lynch @ Ulster Hall",
+   "start": "2027-01-05T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Hall",
+   "venue_url": "https://www.ulsterhall.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59446,
+   "lng": -5.931,
+   "url": "https://www.songkick.com/concerts/43438973-stephen-lynch-at-ulster-hall",
+   "performers": [
+    {
+     "name": "Stephen Lynch",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/338329-stephen-lynch?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Hall",
+   "venue_id": "ulster-hall",
+   "skip_reason": "non_music"
+  }
+ ]
+}
