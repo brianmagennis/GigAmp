@@ -3,17 +3,11 @@
  "city_name": "Glasgow, Scotland",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-04T22:06:25+00:00",
- "scraped_at": "2026-12-02T12:32:28+00:00",
+ "generated_at": "2026-12-05T21:58:08+00:00",
+ "scraped_at": "2026-12-05T21:57:34+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24473-uk-glasgow",
  "venues": {
-  "ovo-hydro": {
-   "name": "OVO Hydro",
-   "aliases": [],
-   "lat": 55.86108,
-   "lng": -4.28924
-  },
   "galvanizers-swg3": {
    "name": "Galvanizers, SWG3",
    "aliases": [
@@ -23,61 +17,14 @@
     "TV Studio, SWG3",
     "Warehouse, SWG3"
    ],
-   "lat": 55.86461,
-   "lng": -4.29975
+   "lat": 55.86459,
+   "lng": -4.2997
   },
-  "g2": {
-   "name": "G2",
+  "ovo-hydro": {
+   "name": "OVO Hydro",
    "aliases": [],
-   "lat": 55.86615,
-   "lng": -4.26876
-  },
-  "saint-luke-s": {
-   "name": "Saint Luke's",
-   "aliases": [
-    "St Luke's",
-    "St Luke's & The Winged Ox"
-   ],
-   "lat": 55.85459,
-   "lng": -4.23464
-  },
-  "the-hug-pint": {
-   "name": "The Hug & Pint",
-   "aliases": [],
-   "lat": 55.87223,
-   "lng": -4.2724
-  },
-  "the-glad-cafe": {
-   "name": "The Glad Cafe",
-   "aliases": [
-    "Glad Café"
-   ],
-   "lat": 55.83204,
-   "lng": -4.27825
-  },
-  "the-stand-comedy-club": {
-   "name": "The Stand Comedy Club",
-   "aliases": [],
-   "lat": 55.87259,
-   "lng": -4.27898
-  },
-  "glasgow-royal-concert-hall": {
-   "name": "Glasgow Royal Concert Hall",
-   "aliases": [],
-   "lat": 55.86436,
-   "lng": -4.2529
-  },
-  "the-old-hairdresser-s": {
-   "name": "The Old Hairdresser's",
-   "aliases": [],
-   "lat": 55.86107,
-   "lng": -4.25797
-  },
-  "barrowland-ballroom": {
-   "name": "Barrowland Ballroom",
-   "aliases": [],
-   "lat": 55.85511,
-   "lng": -4.23716
+   "lat": 55.86108,
+   "lng": -4.28924
   },
   "o2-academy-glasgow": {
    "name": "O2 Academy Glasgow",
@@ -87,14 +34,6 @@
    "lat": 55.85133,
    "lng": -4.25917
   },
-  "slay": {
-   "name": "Slay",
-   "aliases": [
-    "Slay Glasgow, Scotland"
-   ],
-   "lat": 55.85841,
-   "lng": -4.24888
-  },
   "the-art-school": {
    "name": "The Art School",
    "aliases": [
@@ -103,19 +42,72 @@
    "lat": 55.86645,
    "lng": -4.2641
   },
-  "the-garage": {
-   "name": "The Garage",
+  "142b-lounge-glasgow": {
+   "name": "142b Lounge Glasgow",
+   "aliases": [],
+   "lat": 55.86198,
+   "lng": -4.25865
+  },
+  "sec-armadillo": {
+   "name": "SEC Armadillo",
    "aliases": [
-    "Attic Bar, The Garage"
+    "SEC Centre",
+    "Sec Glasgow"
    ],
-   "lat": 55.86629,
-   "lng": -4.26884
+   "lat": 55.86108,
+   "lng": -4.28924
   },
   "the-cathouse": {
    "name": "The Cathouse",
    "aliases": [],
    "lat": 55.8588,
    "lng": -4.25701
+  },
+  "mono": {
+   "name": "Mono",
+   "aliases": [],
+   "lat": 55.85677,
+   "lng": -4.24644
+  },
+  "king-tut-s-wah-wah-hut": {
+   "name": "King Tut's Wah Wah Hut",
+   "aliases": [],
+   "lat": 55.86263,
+   "lng": -4.265
+  },
+  "glasgow-royal-concert-hall": {
+   "name": "Glasgow Royal Concert Hall",
+   "aliases": [
+    "Strathclyde Suite, Glasgow Royal Concert Hall"
+   ],
+   "lat": 55.86436,
+   "lng": -4.2529
+  },
+  "sub-club": {
+   "name": "Sub Club",
+   "aliases": [],
+   "lat": 55.8578,
+   "lng": -4.25704
+  },
+  "slay": {
+   "name": "Slay",
+   "aliases": [
+    "Slay Glasgow, Scotland"
+   ],
+   "lat": 55.85841,
+   "lng": -4.24888
+  },
+  "g2": {
+   "name": "G2",
+   "aliases": [],
+   "lat": 55.86615,
+   "lng": -4.26876
+  },
+  "the-hug-pint": {
+   "name": "The Hug & Pint",
+   "aliases": [],
+   "lat": 55.87223,
+   "lng": -4.2724
   },
   "oran-mor": {
    "name": "Òran Mór",
@@ -125,35 +117,33 @@
    "lat": 55.87737,
    "lng": -4.28914
   },
-  "glasgow-international-arena": {
-   "name": "Glasgow International Arena",
-   "aliases": [],
-   "lat": 55.84684,
-   "lng": -4.20717
+  "st-luke-s": {
+   "name": "St Luke's",
+   "aliases": [
+    "St Luke's & The Winged Ox"
+   ],
+   "lat": 55.85459,
+   "lng": -4.23464
   },
-  "the-classic-grand": {
-   "name": "The Classic Grand",
+  "barrowland-ballroom": {
+   "name": "Barrowland Ballroom",
    "aliases": [],
-   "lat": 55.85797,
-   "lng": -4.25743
+   "lat": 55.85511,
+   "lng": -4.23716
   },
-  "sec-armadillo": {
-   "name": "SEC Armadillo",
-   "aliases": [],
-   "lat": 55.86108,
-   "lng": -4.28924
+  "the-garage": {
+   "name": "The Garage",
+   "aliases": [
+    "Attic Bar, The Garage"
+   ],
+   "lat": 55.86616,
+   "lng": -4.26874
   },
-  "king-tut-s-wah-wah-hut": {
-   "name": "King Tut's Wah Wah Hut",
+  "stereo": {
+   "name": "Stereo",
    "aliases": [],
-   "lat": 55.86263,
-   "lng": -4.265
-  },
-  "sub-club": {
-   "name": "Sub Club",
-   "aliases": [],
-   "lat": 55.8578,
-   "lng": -4.25704
+   "lat": 55.86107,
+   "lng": -4.25729
   },
   "mcchuills": {
    "name": "McChuills",
@@ -162,32 +152,6 @@
    ],
    "lat": 55.85705,
    "lng": -4.24328
-  },
-  "142b-lounge-glasgow": {
-   "name": "142b Lounge Glasgow",
-   "aliases": [],
-   "lat": 55.86198,
-   "lng": -4.25865
-  },
-  "mono": {
-   "name": "Mono",
-   "aliases": [],
-   "lat": 55.85677,
-   "lng": -4.24644
-  },
-  "stereo": {
-   "name": "Stereo",
-   "aliases": [],
-   "lat": 55.86107,
-   "lng": -4.25729
-  },
-  "nice-n-sleazy": {
-   "name": "Nice N Sleazy",
-   "aliases": [
-    "Nice n' Sleazy"
-   ],
-   "lat": 55.86585,
-   "lng": -4.26896
   },
   "old-fruitmarket": {
    "name": "Old Fruitmarket",
@@ -215,6 +179,14 @@
    "lat": 55.85761,
    "lng": -4.25808
   },
+  "the-glad-cafe": {
+   "name": "The Glad Cafe",
+   "aliases": [
+    "Glad Café"
+   ],
+   "lat": 55.83204,
+   "lng": -4.27825
+  },
   "the-doublet": {
    "name": "The Doublet",
    "aliases": [],
@@ -229,6 +201,12 @@
    "lat": 55.87375,
    "lng": -4.29144
   },
+  "the-old-hairdresser-s": {
+   "name": "The Old Hairdresser's",
+   "aliases": [],
+   "lat": 55.86107,
+   "lng": -4.25797
+  },
   "room-2": {
    "name": "Room 2",
    "aliases": [],
@@ -241,11 +219,31 @@
    "lat": 55.8546,
    "lng": -4.23697
   },
+  "nice-n-sleazy": {
+   "name": "Nice N Sleazy",
+   "aliases": [
+    "Nice n' Sleazy"
+   ],
+   "lat": 55.86585,
+   "lng": -4.26896
+  },
+  "the-classic-grand": {
+   "name": "The Classic Grand",
+   "aliases": [],
+   "lat": 55.85797,
+   "lng": -4.25743
+  },
   "the-berkley-suite": {
    "name": "The Berkley Suite",
    "aliases": [],
    "lat": null,
    "lng": null
+  },
+  "the-social": {
+   "name": "The Social",
+   "aliases": [],
+   "lat": 55.86001,
+   "lng": -4.25332
   },
   "grosvenor-cafe": {
    "name": "Grosvenor Cafe",
@@ -256,14 +254,26 @@
   "the-corinthian-club-glasgow": {
    "name": "The Corinthian Club Glasgow",
    "aliases": [],
-   "lat": 55.85976,
-   "lng": -4.25095
+   "lat": 55.85981,
+   "lng": -4.24958
   },
   "king-s-theatre-glasgow": {
    "name": "King's Theatre, Glasgow",
    "aliases": [],
    "lat": 55.86499,
    "lng": -4.26866
+  },
+  "drygate-brewing-company": {
+   "name": "Drygate Brewing Company",
+   "aliases": [],
+   "lat": 55.86036,
+   "lng": -4.23324
+  },
+  "glasgow-international-arena": {
+   "name": "Glasgow International Arena",
+   "aliases": [],
+   "lat": 55.84684,
+   "lng": -4.20717
   }
  },
  "big_venues": [
@@ -281,2265 +291,6 @@
   "songkick"
  ],
  "events": [
-  {
-   "id": "43540051",
-   "name": "ladr ache @ The Old Hairdresser's",
-   "source": "songkick",
-   "date": "2026-12-02",
-   "start": "2026-12-02",
-   "venue": "The Old Hairdresser's",
-   "venue_id": "the-old-hairdresser-s",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43540051-ladr-ache-at-old-hairdressers",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86107,
-   "lng": -4.25797,
-   "headliner": "ladr ache",
-   "artists": [
-    {
-     "name": "ladr ache",
-     "spotify_name": "ladr.ache",
-     "spotify_id": "2bAUPVJQjkfvnXFUAMG7ni",
-     "url": "https://open.spotify.com/artist/2bAUPVJQjkfvnXFUAMG7ni",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": null,
-     "tracks": [
-      {
-       "id": "0lXtNzNXSxRio3v2PvnUNU",
-       "uri": "spotify:track:0lXtNzNXSxRio3v2PvnUNU",
-       "name": "A Mi Fiasco - Live in Casteau",
-       "popularity": null,
-       "album": "Elsewhere VXIII",
-       "album_type": "compilation",
-       "release_date": "2022-09-30",
-       "duration_ms": 464693,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "42867802",
-   "name": "Bloc Party @ OVO Hydro",
-   "source": "songkick",
-   "date": "2026-12-02",
-   "start": "2026-12-02T18:00:00",
-   "venue": "OVO Hydro",
-   "venue_id": "ovo-hydro",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/42867802-bloc-party-at-ovo-hydro",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86108,
-   "lng": -4.28924,
-   "headliner": "Bloc Party",
-   "artists": [
-    {
-     "name": "Bloc Party",
-     "spotify_name": "Bloc Party",
-     "spotify_id": "3MM8mtgFzaEJsqbjZBSsHJ",
-     "url": "https://open.spotify.com/artist/3MM8mtgFzaEJsqbjZBSsHJ",
-     "genres": [],
-     "songkick_genres": [
-      "indie_alternative",
-      "rock",
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178aa55c33dd7e8d3f5e24c3e3c",
-     "tracks": [
-      {
-       "id": "4juzduULFJiZVIcrC1tkxE",
-       "uri": "spotify:track:4juzduULFJiZVIcrC1tkxE",
-       "name": "Banquet",
-       "popularity": null,
-       "album": "Silent Alarm",
-       "album_type": "album",
-       "release_date": "2005-02-02",
-       "duration_ms": 201360,
-       "explicit": false
-      },
-      {
-       "id": "5OVHnu9SgsdAravy4UyGq4",
-       "uri": "spotify:track:5OVHnu9SgsdAravy4UyGq4",
-       "name": "Helicopter",
-       "popularity": null,
-       "album": "Silent Alarm",
-       "album_type": "album",
-       "release_date": "2005-02-02",
-       "duration_ms": 220173,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "indie",
-      "rock",
-      "electronic"
-     ]
-    },
-    {
-     "name": "Interpol",
-     "spotify_name": "Interpol",
-     "spotify_id": "3WaJSfKnzc65VDgmj2zU8B",
-     "url": "https://open.spotify.com/artist/3WaJSfKnzc65VDgmj2zU8B",
-     "genres": [],
-     "songkick_genres": [
-      "indie_alternative",
-      "rock",
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1780679cf4a5178225946cdccba",
-     "tracks": [
-      {
-       "id": "4absiGHMelB8eH976ytjBj",
-       "uri": "spotify:track:4absiGHMelB8eH976ytjBj",
-       "name": "Evil",
-       "popularity": null,
-       "album": "Antics",
-       "album_type": "album",
-       "release_date": "2004-09-27",
-       "duration_ms": 215826,
-       "explicit": false
-      },
-      {
-       "id": "2ZgyzFYYOz21b2AhPPkWKF",
-       "uri": "spotify:track:2ZgyzFYYOz21b2AhPPkWKF",
-       "name": "Untitled",
-       "popularity": null,
-       "album": "Turn On The Bright Lights",
-       "album_type": "album",
-       "release_date": "2002-08-20",
-       "duration_ms": 236706,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "indie",
-      "rock",
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "433101103",
-   "name": "Boy Harsher @ TV Studio, SWG3",
-   "source": "songkick",
-   "date": "2026-12-02",
-   "start": "2026-12-02T19:00:00",
-   "venue": "Galvanizers, SWG3",
-   "venue_id": "galvanizers-swg3",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43310110-boy-harsher-at-tv-studio-swg3",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86461,
-   "lng": -4.29975,
-   "headliner": "Boy Harsher",
-   "artists": [
-    {
-     "name": "Boy Harsher",
-     "spotify_name": "Boy Harsher",
-     "spotify_id": "4iom7VVRU6AHRIu1JUXpLG",
-     "url": "https://open.spotify.com/artist/4iom7VVRU6AHRIu1JUXpLG",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178c49def2ad602ccd7e2caded6",
-     "tracks": [
-      {
-       "id": "1oLrfOvf2TaMR23qu8QThR",
-       "uri": "spotify:track:1oLrfOvf2TaMR23qu8QThR",
-       "name": "Faulty",
-       "popularity": null,
-       "album": "GET MEAN",
-       "album_type": "album",
-       "release_date": "2026-09-18",
-       "duration_ms": 199253,
-       "explicit": false
-      },
-      {
-       "id": "2tpfPi4qSamU9EX5Q8FnNi",
-       "uri": "spotify:track:2tpfPi4qSamU9EX5Q8FnNi",
-       "name": "Pain",
-       "popularity": null,
-       "album": "Lesser Man EP",
-       "album_type": "single",
-       "release_date": "2014",
-       "duration_ms": 439490,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "Choir Boy",
-     "spotify_name": "Choir Boy",
-     "spotify_id": "2EvEdhJhS6JhayAsJZyAyL",
-     "url": "https://open.spotify.com/artist/2EvEdhJhS6JhayAsJZyAyL",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178e69ffb2c488738cc4d991582",
-     "tracks": [
-      {
-       "id": "2L2F4Me0qON6e316vORNAr",
-       "uri": "spotify:track:2L2F4Me0qON6e316vORNAr",
-       "name": "Two Lips",
-       "popularity": null,
-       "album": "Passive with Desire",
-       "album_type": "album",
-       "release_date": "2016-10-26",
-       "duration_ms": 210394,
-       "explicit": false
-      },
-      {
-       "id": "43dgyOxkAelFjNu9X7OxbQ",
-       "uri": "spotify:track:43dgyOxkAelFjNu9X7OxbQ",
-       "name": "Hellmouth",
-       "popularity": null,
-       "album": "Passive with Desire",
-       "album_type": "album",
-       "release_date": "2016-10-26",
-       "duration_ms": 237442,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "deBasement",
-     "spotify_name": "deBasement",
-     "spotify_id": "76Hqz0xVLDA9UwwqKR1JVl",
-     "url": "https://open.spotify.com/artist/76Hqz0xVLDA9UwwqKR1JVl",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1789ebc80d58292586bc3820c75",
-     "tracks": [
-      {
-       "id": "4BbAQd9yHbOPF4PzDQRksr",
-       "uri": "spotify:track:4BbAQd9yHbOPF4PzDQRksr",
-       "name": "FRONT LEFT SPEAKER",
-       "popularity": null,
-       "album": "FRONT LEFT SPEAKER / FTDJ (Thank God)",
-       "album_type": "single",
-       "release_date": "2024-08-28",
-       "duration_ms": 220444,
-       "explicit": false
-      },
-      {
-       "id": "10V1mRpItQP4ZNCfEiOuF7",
-       "uri": "spotify:track:10V1mRpItQP4ZNCfEiOuF7",
-       "name": "Aperol Spritz",
-       "popularity": null,
-       "album": "Aperol Spritz",
-       "album_type": "single",
-       "release_date": "2025-06-18",
-       "duration_ms": 179000,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "430640252",
-   "name": "The Veils @ G2",
-   "source": "songkick",
-   "date": "2026-12-02",
-   "start": "2026-12-02T19:00:00",
-   "venue": "G2",
-   "venue_id": "g2",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43064025-veils-at-g2",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86615,
-   "lng": -4.26876,
-   "headliner": "The Veils",
-   "artists": [
-    {
-     "name": "The Veils",
-     "spotify_name": "The Veils",
-     "spotify_id": "1MDw0zSUU0XtI9D5JgEZH5",
-     "url": "https://open.spotify.com/artist/1MDw0zSUU0XtI9D5JgEZH5",
-     "genres": [],
-     "songkick_genres": [
-      "indie_alternative"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178fde1754357fd7e6bfbe32ed9",
-     "tracks": [
-      {
-       "id": "1XH4Co6NzModcyhn9L2E5F",
-       "uri": "spotify:track:1XH4Co6NzModcyhn9L2E5F",
-       "name": "The Leavers Dance",
-       "popularity": null,
-       "album": "The Runaway Found",
-       "album_type": "album",
-       "release_date": "2004-02-16",
-       "duration_ms": 246333,
-       "explicit": false
-      },
-      {
-       "id": "1Tn31wDSYGPyFlKRLLFfq9",
-       "uri": "spotify:track:1Tn31wDSYGPyFlKRLLFfq9",
-       "name": "Lavinia",
-       "popularity": null,
-       "album": "The Runaway Found",
-       "album_type": "album",
-       "release_date": "2004-02-16",
-       "duration_ms": 331826,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "indie"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43496013",
-   "name": "Disney @ Glasgow Royal Concert Hall",
-   "source": "songkick",
-   "date": "2026-12-02",
-   "start": "2026-12-02T19:00:00",
-   "venue": "Glasgow Royal Concert Hall",
-   "venue_id": "glasgow-royal-concert-hall",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43496013-disney-at-glasgow-royal-concert-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86436,
-   "lng": -4.2529,
-   "headliner": "Disney",
-   "artists": [
-    {
-     "name": "Disney",
-     "spotify_name": "Disney",
-     "spotify_id": "3xvaSlT4xsyk6lY1ESOspO",
-     "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO",
-     "genres": [],
-     "songkick_genres": [
-      "pop",
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178a7b08a7a2b16e9475b018c5e",
-     "tracks": [
-      {
-       "id": "3vJIaiTIHxHhYafTSPNiH4",
-       "uri": "spotify:track:3vJIaiTIHxHhYafTSPNiH4",
-       "name": "Zoo",
-       "popularity": null,
-       "album": "Zootopia 2 (Original Motion Picture Soundtrack)",
-       "album_type": "album",
-       "release_date": "2025-11-21",
-       "duration_ms": 190822,
-       "explicit": false
-      },
-      {
-       "id": "5l5rUCU2QAA1sXTuNPlMHZ",
-       "uri": "spotify:track:5l5rUCU2QAA1sXTuNPlMHZ",
-       "name": "Hakuna Matata",
-       "popularity": null,
-       "album": "Lofi Minnie: Focus",
-       "album_type": "compilation",
-       "release_date": "2022-03-18",
-       "duration_ms": 168746,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": null,
-     "reach": {
-      "listeners": 518201,
-      "playcount": 13271239,
-      "tags": [
-       "soundtrack",
-       "disney",
-       "musical",
-       "soundtracks"
-      ],
-      "tier": 4,
-      "lastfm_url": "https://www.last.fm/music/Disney",
-      "mbid": null
-     },
-     "genres_canon": [
-      "classical",
-      "pop",
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43346518",
-   "name": "Restraining Order @ The Hug & Pint",
-   "source": "songkick",
-   "date": "2026-12-02",
-   "start": "2026-12-02T19:30:00",
-   "venue": "The Hug & Pint",
-   "venue_id": "the-hug-pint",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43346518-restraining-order-at-hug-and-pint",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.87223,
-   "lng": -4.2724,
-   "headliner": "Restraining Order",
-   "artists": [
-    {
-     "name": "Restraining Order",
-     "spotify_name": "Restraining Order",
-     "spotify_id": "4HXv1CWVOyIO8ZNvGOSyEy",
-     "url": "https://open.spotify.com/artist/4HXv1CWVOyIO8ZNvGOSyEy",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178addccb6eb33dab72110b6986",
-     "tracks": [
-      {
-       "id": "69PwHo261T1TppTY1vL6jZ",
-       "uri": "spotify:track:69PwHo261T1TppTY1vL6jZ",
-       "name": "Don't Really Think",
-       "popularity": null,
-       "album": "This World Is Too Much",
-       "album_type": "album",
-       "release_date": "2019-10-25",
-       "duration_ms": 90760,
-       "explicit": false
-      },
-      {
-       "id": "7FpKAe27wEXMY0kV4qo6aF",
-       "uri": "spotify:track:7FpKAe27wEXMY0kV4qo6aF",
-       "name": "Something For The Youth",
-       "popularity": null,
-       "album": "This World Is Too Much",
-       "album_type": "album",
-       "release_date": "2019-10-25",
-       "duration_ms": 107306,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43384374",
-   "name": "Dave Arcari @ Glad Café",
-   "source": "songkick",
-   "date": "2026-12-02",
-   "start": "2026-12-02T19:30:00",
-   "venue": "The Glad Cafe",
-   "venue_id": "the-glad-cafe",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43384374-dave-arcari-at-glad-cafe",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.83204,
-   "lng": -4.27825,
-   "headliner": "Dave Arcari",
-   "artists": [
-    {
-     "name": "Dave Arcari",
-     "spotify_name": "Dave Arcari",
-     "spotify_id": "7z8J1YGHyQkxSJlV0jYVzl",
-     "url": "https://open.spotify.com/artist/7z8J1YGHyQkxSJlV0jYVzl",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178bb6f44dcba9d48641c03bc62",
-     "tracks": [
-      {
-       "id": "2pHHp8KsQeRJmccBsVOppO",
-       "uri": "spotify:track:2pHHp8KsQeRJmccBsVOppO",
-       "name": "Cuttin' it Fine",
-       "popularity": null,
-       "album": "Cuttin' it Fine",
-       "album_type": "single",
-       "release_date": "2026-11-27",
-       "duration_ms": 179896,
-       "explicit": false
-      },
-      {
-       "id": "7e4ZEdDQX8v8qmbxrUXXOk",
-       "uri": "spotify:track:7e4ZEdDQX8v8qmbxrUXXOk",
-       "name": "Travelling Riverside Blues - Original Mix",
-       "popularity": null,
-       "album": "Vol 1: Something Old, Something Borrowed",
-       "album_type": "single",
-       "release_date": "2009-11-02",
-       "duration_ms": 179239,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    },
-    {
-     "name": "Andres Roots",
-     "spotify_name": "Andres Roots",
-     "spotify_id": "5a99jA9iXUl2XLxbkRmgMA",
-     "url": "https://open.spotify.com/artist/5a99jA9iXUl2XLxbkRmgMA",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178bfcf7b04d1ba9a0fc2df8e8a",
-     "tracks": [
-      {
-       "id": "4ZWfvMoo9tYY6SEhuMSs63",
-       "uri": "spotify:track:4ZWfvMoo9tYY6SEhuMSs63",
-       "name": "Django (Live)",
-       "popularity": null,
-       "album": "LIVE",
-       "album_type": "album",
-       "release_date": "2026-03-27",
-       "duration_ms": 159545,
-       "explicit": false
-      },
-      {
-       "id": "5hg7jNdP2klLLFzUyUodZ7",
-       "uri": "spotify:track:5hg7jNdP2klLLFzUyUodZ7",
-       "name": "Legacy Blues (Live)",
-       "popularity": null,
-       "album": "LIVE",
-       "album_type": "album",
-       "release_date": "2026-03-27",
-       "duration_ms": 236104,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43250196",
-   "name": "The Hara @ The Cathouse",
-   "source": "songkick",
-   "date": "2026-12-03",
-   "start": "2026-12-03T18:30:00",
-   "venue": "The Cathouse",
-   "venue_id": "the-cathouse",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43250196-hara-at-cathouse",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.8588,
-   "lng": -4.25701,
-   "headliner": "The Hara",
-   "artists": [
-    {
-     "name": "The Hara",
-     "spotify_name": "THE HARA",
-     "spotify_id": "2MizZlEPFQHeR3MndOyYoQ",
-     "url": "https://open.spotify.com/artist/2MizZlEPFQHeR3MndOyYoQ",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178dcb792a301e3f6401de43c9e",
-     "tracks": [
-      {
-       "id": "4tF9X4u2vkjXE4Hx5EQwDi",
-       "uri": "spotify:track:4tF9X4u2vkjXE4Hx5EQwDi",
-       "name": "Every Part Of Me",
-       "popularity": null,
-       "album": "Every Part Of Me",
-       "album_type": "single",
-       "release_date": "2026-11-24",
-       "duration_ms": 233250,
-       "explicit": false
-      },
-      {
-       "id": "04LD8OquYuxAsYYWsGF1qa",
-       "uri": "spotify:track:04LD8OquYuxAsYYWsGF1qa",
-       "name": "Trophy",
-       "popularity": null,
-       "album": "The Fallout",
-       "album_type": "album",
-       "release_date": "2026-01-23",
-       "duration_ms": 183808,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    },
-    {
-     "name": "High Regard",
-     "spotify_name": "High Regard",
-     "spotify_id": "2l2sTGFSguFIDBvpmHe1d9",
-     "url": "https://open.spotify.com/artist/2l2sTGFSguFIDBvpmHe1d9",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178db09f4a632cf6e25f106caca",
-     "tracks": [
-      {
-       "id": "6hLzdh78goI0cXk7B20uFx",
-       "uri": "spotify:track:6hLzdh78goI0cXk7B20uFx",
-       "name": "Dead To Me",
-       "popularity": null,
-       "album": "Dead To Me",
-       "album_type": "single",
-       "release_date": "2023-08-17",
-       "duration_ms": 152172,
-       "explicit": true
-      },
-      {
-       "id": "5lu9dDpScUtu5wHNOabBXH",
-       "uri": "spotify:track:5lu9dDpScUtu5wHNOabBXH",
-       "name": "Mirror Glass",
-       "popularity": null,
-       "album": "Mirror Glass",
-       "album_type": "single",
-       "release_date": "2024-09-05",
-       "duration_ms": 184500,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43101369",
-   "name": "The Pretty Reckless @ Barrowland Ballroom",
-   "source": "songkick",
-   "date": "2026-12-03",
-   "start": "2026-12-03T19:00:00",
-   "venue": "Barrowland Ballroom",
-   "venue_id": "barrowland-ballroom",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43101369-pretty-reckless-at-barrowland-ballroom",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.85511,
-   "lng": -4.23716,
-   "headliner": "The Pretty Reckless",
-   "artists": [
-    {
-     "name": "The Pretty Reckless",
-     "spotify_name": "The Pretty Reckless",
-     "spotify_id": "2R57sY41L9XvGPiIgHOaYq",
-     "url": "https://open.spotify.com/artist/2R57sY41L9XvGPiIgHOaYq",
-     "genres": [],
-     "songkick_genres": [
-      "pop",
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178e47281f2be70ada41b934a71",
-     "tracks": [
-      {
-       "id": "7zqv6rEbwXksyE0tk9RCO1",
-       "uri": "spotify:track:7zqv6rEbwXksyE0tk9RCO1",
-       "name": "Where Are You Christmas?",
-       "popularity": null,
-       "album": "Where Are You Christmas?",
-       "album_type": "single",
-       "release_date": "2025-10-10",
-       "duration_ms": 188545,
-       "explicit": false
-      },
-      {
-       "id": "3nc02XsLe3UGX2v6CNyjfa",
-       "uri": "spotify:track:3nc02XsLe3UGX2v6CNyjfa",
-       "name": "For I Am Death",
-       "popularity": null,
-       "album": "Dear God",
-       "album_type": "album",
-       "release_date": "2026-06-26",
-       "duration_ms": 219489,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "pop",
-      "rock"
-     ]
-    },
-    {
-     "name": "Yonaka",
-     "spotify_name": "YONAKA",
-     "spotify_id": "3Wcyta3gkOdQ4TfY0WyZpu",
-     "url": "https://open.spotify.com/artist/3Wcyta3gkOdQ4TfY0WyZpu",
-     "genres": [],
-     "songkick_genres": [
-      "pop",
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1781188851cf87da75ec0cd4305",
-     "tracks": [
-      {
-       "id": "794IGyga5qnhlzOUimLOMw",
-       "uri": "spotify:track:794IGyga5qnhlzOUimLOMw",
-       "name": "Seize the Power",
-       "popularity": null,
-       "album": "Seize the Power",
-       "album_type": "album",
-       "release_date": "2021-07-15",
-       "duration_ms": 161617,
-       "explicit": true
-      },
-      {
-       "id": "5r8tAjAxquehOkOruflfLP",
-       "uri": "spotify:track:5r8tAjAxquehOkOruflfLP",
-       "name": "PREDATOR",
-       "popularity": null,
-       "album": "PREDATOR",
-       "album_type": "single",
-       "release_date": "2024-01-02",
-       "duration_ms": 171506,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "pop",
-      "rock"
-     ]
-    },
-    {
-     "name": "The Cruel Knives",
-     "spotify_name": "The Cruel Knives",
-     "spotify_id": "3eDwAOZVOiWeFhZChTFC7B",
-     "url": "https://open.spotify.com/artist/3eDwAOZVOiWeFhZChTFC7B",
-     "genres": [],
-     "songkick_genres": [
-      "pop",
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178408445472f327cc61372f3ad",
-     "tracks": [
-      {
-       "id": "0urN1icPjOCXbzg90Ahnhv",
-       "uri": "spotify:track:0urN1icPjOCXbzg90Ahnhv",
-       "name": "Demons On Hold",
-       "popularity": null,
-       "album": "Demons On Hold",
-       "album_type": "single",
-       "release_date": "2026-10-23",
-       "duration_ms": 210262,
-       "explicit": false
-      },
-      {
-       "id": "48j4j6QLapNyvrEdVRwPcy",
-       "uri": "spotify:track:48j4j6QLapNyvrEdVRwPcy",
-       "name": "Hollow People",
-       "popularity": null,
-       "album": "Side Two",
-       "album_type": "album",
-       "release_date": "2019-08-30",
-       "duration_ms": 194600,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "pop",
-      "rock"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "429054852",
-   "name": "The Proclaimers @ O2 Academy Glasgow",
-   "source": "songkick",
-   "date": "2026-12-03",
-   "start": "2026-12-03T19:00:00",
-   "venue": "O2 Academy Glasgow",
-   "venue_id": "o2-academy-glasgow",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/42905485-proclaimers-at-o2-academy-glasgow",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.85133,
-   "lng": -4.25917,
-   "headliner": "The Proclaimers",
-   "artists": [
-    {
-     "name": "The Proclaimers",
-     "spotify_name": "The Proclaimers",
-     "spotify_id": "1A92IAcd7A6npCA33oGM5i",
-     "url": "https://open.spotify.com/artist/1A92IAcd7A6npCA33oGM5i",
-     "genres": [],
-     "songkick_genres": [
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67726900008f7442dd0ee8085ec78b75857c9c",
-     "tracks": [
-      {
-       "id": "67iAlVNDDdddxqSD2EZhFs",
-       "uri": "spotify:track:67iAlVNDDdddxqSD2EZhFs",
-       "name": "I'm Gonna Be (500 Miles)",
-       "popularity": null,
-       "album": "Sunshine on Leith",
-       "album_type": "album",
-       "release_date": "1988-01-01",
-       "duration_ms": 219466,
-       "explicit": false
-      },
-      {
-       "id": "3Vu6IeuO4sZMt8RAO4du7s",
-       "uri": "spotify:track:3Vu6IeuO4sZMt8RAO4du7s",
-       "name": "Sunshine on Leith",
-       "popularity": null,
-       "album": "Sunshine on Leith",
-       "album_type": "album",
-       "release_date": "1988-01-01",
-       "duration_ms": 316226,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "rock"
-     ]
-    },
-    {
-     "name": "Kirsten Adamson",
-     "spotify_name": "Kirsten Adamson",
-     "spotify_id": "33Oib5yIENJSyApkDDoN3L",
-     "url": "https://open.spotify.com/artist/33Oib5yIENJSyApkDDoN3L",
-     "genres": [],
-     "songkick_genres": [
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178a912a072ddaad460cfe25755",
-     "tracks": [
-      {
-       "id": "0PaJqKMfNtF6tN6ZIGwlQK",
-       "uri": "spotify:track:0PaJqKMfNtF6tN6ZIGwlQK",
-       "name": "Whenever You’re Around - Live",
-       "popularity": null,
-       "album": "Whenever You’re Around (Live)",
-       "album_type": "single",
-       "release_date": "2026-11-27",
-       "duration_ms": 169835,
-       "explicit": false
-      },
-      {
-       "id": "30z07pFxSJSsKqBWv1kTjK",
-       "uri": "spotify:track:30z07pFxSJSsKqBWv1kTjK",
-       "name": "My Life",
-       "popularity": null,
-       "album": "Dreamviewer",
-       "album_type": "album",
-       "release_date": "2025-09-26",
-       "duration_ms": 223189,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "rock"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43236302",
-   "name": "Genesis Owusu @ Saint Luke's",
-   "source": "songkick",
-   "date": "2026-12-03",
-   "start": "2026-12-03T19:00:00",
-   "venue": "Saint Luke's",
-   "venue_id": "saint-luke-s",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43236302-genesis-owusu-at-saint-lukes",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.85459,
-   "lng": -4.23464,
-   "headliner": "Genesis Owusu",
-   "artists": [
-    {
-     "name": "Genesis Owusu",
-     "spotify_name": "Genesis Owusu",
-     "spotify_id": "1HvH97rzvCH6lfnLlgyfke",
-     "url": "https://open.spotify.com/artist/1HvH97rzvCH6lfnLlgyfke",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1783776afbc0055ec4f9163a19c",
-     "tracks": [
-      {
-       "id": "42kLuGRNGRl1bHqfCf6qpA",
-       "uri": "spotify:track:42kLuGRNGRl1bHqfCf6qpA",
-       "name": "STAMPEDE",
-       "popularity": null,
-       "album": "REDSTAR WU & THE WORLDWIDE SCOURGE",
-       "album_type": "album",
-       "release_date": "2026-05-15",
-       "duration_ms": 189200,
-       "explicit": true
-      },
-      {
-       "id": "3uP7jqdt4haiuL4acLhrDY",
-       "uri": "spotify:track:3uP7jqdt4haiuL4acLhrDY",
-       "name": "HUMAN AGAIN",
-       "popularity": null,
-       "album": "HUMAN AGAIN",
-       "album_type": "single",
-       "release_date": "2026-07-07",
-       "duration_ms": 196972,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "433571793",
-   "name": "Kurupt FM @ Warehouse, SWG3",
-   "source": "songkick",
-   "date": "2026-12-03",
-   "start": "2026-12-03T19:00:00",
-   "venue": "Galvanizers, SWG3",
-   "venue_id": "galvanizers-swg3",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43357179-kurupt-fm-at-warehouse-swg3",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86466,
-   "lng": -4.2993,
-   "headliner": "Kurupt FM",
-   "artists": [
-    {
-     "name": "Kurupt FM",
-     "spotify_name": "KURUPT FM",
-     "spotify_id": "0xGKzZ3narAei6wzYhMp1Q",
-     "url": "https://open.spotify.com/artist/0xGKzZ3narAei6wzYhMp1Q",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1787d1a57b8bb4f8f5e2b3c82cc",
-     "tracks": [
-      {
-       "id": "61NiI5dYMLy7p1Cblkc6G6",
-       "uri": "spotify:track:61NiI5dYMLy7p1Cblkc6G6",
-       "name": "Heart Monitor Riddem",
-       "popularity": null,
-       "album": "Heart Monitor Riddem",
-       "album_type": "single",
-       "release_date": "2016-08-24",
-       "duration_ms": 174841,
-       "explicit": true
-      },
-      {
-       "id": "3LMIf4uddKOZfFGgkotzL3",
-       "uri": "spotify:track:3LMIf4uddKOZfFGgkotzL3",
-       "name": "Feelings",
-       "popularity": null,
-       "album": "Feelings",
-       "album_type": "single",
-       "release_date": "2026-05-29",
-       "duration_ms": 133739,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43032626",
-   "name": "Covenant @ Slay",
-   "source": "songkick",
-   "date": "2026-12-03",
-   "start": "2026-12-03T19:00:00",
-   "venue": "Slay",
-   "venue_id": "slay",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43032626-covenant-at-slay",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.85841,
-   "lng": -4.24888,
-   "headliner": "Covenant",
-   "artists": [
-    {
-     "name": "Covenant",
-     "spotify_name": "Covenant",
-     "spotify_id": "11zG3SH7tJ36wYmCJ2oWyB",
-     "url": "https://open.spotify.com/artist/11zG3SH7tJ36wYmCJ2oWyB",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1784a8c2a6f44cf590ab593bf31",
-     "tracks": [
-      {
-       "id": "70XOzn4IstIYPGpcgTFJd2",
-       "uri": "spotify:track:70XOzn4IstIYPGpcgTFJd2",
-       "name": "Call The Ships To Port",
-       "popularity": null,
-       "album": "Northern Light",
-       "album_type": "album",
-       "release_date": "2002-09-26",
-       "duration_ms": 295586,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43445053",
-   "name": "Moss @ Attic Bar, The Garage",
-   "source": "songkick",
-   "date": "2026-12-03",
-   "start": "2026-12-03T19:00:00",
-   "venue": "The Garage",
-   "venue_id": "the-garage",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43445053-moss-at-attic-bar-the-garage",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86629,
-   "lng": -4.26884,
-   "headliner": "Moss",
-   "artists": [
-    {
-     "name": "Moss",
-     "spotify_name": "MØSS.",
-     "spotify_id": "0RzrevF5pwt5vyItGNucn0",
-     "url": "https://open.spotify.com/artist/0RzrevF5pwt5vyItGNucn0",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1785ac227e56e1fbeb79461ed9d",
-     "tracks": [
-      {
-       "id": "0IkiQSKZIKaJZw66yd1Yld",
-       "uri": "spotify:track:0IkiQSKZIKaJZw66yd1Yld",
-       "name": "Lighthouse",
-       "popularity": null,
-       "album": "Lighthouse",
-       "album_type": "single",
-       "release_date": "2026-08-21",
-       "duration_ms": 233182,
-       "explicit": false
-      },
-      {
-       "id": "3Eib1AJLQYsFv1DW5R4Hig",
-       "uri": "spotify:track:3Eib1AJLQYsFv1DW5R4Hig",
-       "name": "Adulting",
-       "popularity": null,
-       "album": "Adulting",
-       "album_type": "single",
-       "release_date": "2026-05-08",
-       "duration_ms": 232983,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43269076",
-   "name": "Nicko McBrain @ Oran Mor",
-   "source": "songkick",
-   "date": "2026-12-03",
-   "start": "2026-12-03T19:00:00",
-   "venue": "Òran Mór",
-   "venue_id": "oran-mor",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43269076-nicko-mcbrain-at-oran-mor",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.87737,
-   "lng": -4.28914,
-   "headliner": "Nicko McBrain",
-   "artists": [
-    {
-     "name": "Nicko McBrain",
-     "spotify_name": "Nicko McBrain",
-     "spotify_id": "4R51AJQhVr0rEha3LB2161",
-     "url": "https://open.spotify.com/artist/4R51AJQhVr0rEha3LB2161",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/2ae2f71374218efde164d499be0a7e34ae49cc1a",
-     "tracks": [
-      {
-       "id": "1xsmgII3mAj5W0VNQKDZRX",
-       "uri": "spotify:track:1xsmgII3mAj5W0VNQKDZRX",
-       "name": "Out of My Mind",
-       "popularity": null,
-       "album": "WhoCares",
-       "album_type": "compilation",
-       "release_date": "2012-07-13",
-       "duration_ms": 318680,
-       "explicit": false
-      },
-      {
-       "id": "6I12wO38IF6iS5V4YV6URg",
-       "uri": "spotify:track:6I12wO38IF6iS5V4YV6URg",
-       "name": "R.U.N.",
-       "popularity": null,
-       "album": "Pete York Presents Super Drumming: \"The Best\"",
-       "album_type": "compilation",
-       "release_date": "1998-03-19",
-       "duration_ms": 291893,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43448525",
-   "name": "CVC @ King Tut's Wah Wah Hut",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04",
-   "venue": "King Tut's Wah Wah Hut",
-   "venue_id": "king-tut-s-wah-wah-hut",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43448525-cvc-at-king-tuts-wah-wah-hut",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86263,
-   "lng": -4.265,
-   "headliner": "CVC",
-   "artists": [
-    {
-     "name": "CVC",
-     "spotify_name": "CVC",
-     "spotify_id": "4UVp2DRjYXq2ZWQwA5QLuD",
-     "url": "https://open.spotify.com/artist/4UVp2DRjYXq2ZWQwA5QLuD",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178a4f65f5932074cc62c6f4e36",
-     "tracks": [
-      {
-       "id": "3f6ihXLUdHdJhWP1SJtAOQ",
-       "uri": "spotify:track:3f6ihXLUdHdJhWP1SJtAOQ",
-       "name": "Silver Blues",
-       "popularity": null,
-       "album": "Silver Blues",
-       "album_type": "single",
-       "release_date": "2026-10-07",
-       "duration_ms": 162123,
-       "explicit": false
-      },
-      {
-       "id": "0hBzNwcC1tQynw8fj7nPaj",
-       "uri": "spotify:track:0hBzNwcC1tQynw8fj7nPaj",
-       "name": "Bonnie & Clyde",
-       "popularity": null,
-       "album": "Bonnie & Clyde",
-       "album_type": "single",
-       "release_date": "2025-02-17",
-       "duration_ms": 217058,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43444660",
-   "name": "Danny Tenaglia @ Sub Club",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04",
-   "venue": "Sub Club",
-   "venue_id": "sub-club",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43444660-danny-tenaglia-at-sub-club",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.8578,
-   "lng": -4.25704,
-   "headliner": "Danny Tenaglia",
-   "artists": [
-    {
-     "name": "Danny Tenaglia",
-     "spotify_name": "Danny Tenaglia",
-     "spotify_id": "2tG935baRE4mH8B3saiwbm",
-     "url": "https://open.spotify.com/artist/2tG935baRE4mH8B3saiwbm",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1782c6fdf505a6acfd4a96d5862",
-     "tracks": [
-      {
-       "id": "0scnE7Y7YLjKyEfCmDXvSZ",
-       "uri": "spotify:track:0scnE7Y7YLjKyEfCmDXvSZ",
-       "name": "Music Is The Answer (Dancin' & Prancin')",
-       "popularity": null,
-       "album": "Tourism",
-       "album_type": "album",
-       "release_date": "1998-05-19",
-       "duration_ms": 548400,
-       "explicit": false
-      },
-      {
-       "id": "1WWwvzJg216xVF79mCl8cQ",
-       "uri": "spotify:track:1WWwvzJg216xVF79mCl8cQ",
-       "name": "The Rising Sun - Danny Tenaglia Remix",
-       "popularity": null,
-       "album": "The Rising Sun",
-       "album_type": "single",
-       "release_date": "1999-08-31",
-       "duration_ms": 607392,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "433749952026",
-   "name": "Symmetrik x Colours presents Strictly Bangerz Indoor Festival 2026 @ SWG3",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04",
-   "venue": "Galvanizers, SWG3",
-   "venue_id": "galvanizers-swg3",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/festivals/3801540-symmetrik-x-colours-presents-strictly-bangerz-indoor/id/43374995-symmetrik-x-colours-presents-strictly-bangerz-indoor-festival-2026",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86459,
-   "lng": -4.2997,
-   "headliner": "Giuseppe Ottaviani",
-   "artists": [
-    {
-     "name": "Giuseppe Ottaviani",
-     "spotify_name": "Giuseppe Ottaviani",
-     "spotify_id": "5B9q1NRokzWYB7nSgnlHyv",
-     "url": "https://open.spotify.com/artist/5B9q1NRokzWYB7nSgnlHyv",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178d8e2d99841202a260fcecf07",
-     "tracks": [
-      {
-       "id": "5GbMPtLwGNWVAtT0u4SXCg",
-       "uri": "spotify:track:5GbMPtLwGNWVAtT0u4SXCg",
-       "name": "Airwave - Giuseppe Ottaviani Remix",
-       "popularity": null,
-       "album": "Airwave (Giuseppe Ottaviani Remix)",
-       "album_type": "single",
-       "release_date": "2023-04-28",
-       "duration_ms": 232615,
-       "explicit": false
-      },
-      {
-       "id": "7MNmes8iD90jfImADYssgh",
-       "uri": "spotify:track:7MNmes8iD90jfImADYssgh",
-       "name": "Hold On",
-       "popularity": null,
-       "album": "Hold On",
-       "album_type": "single",
-       "release_date": "2026-08-07",
-       "duration_ms": 228827,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "Mha Iri",
-     "spotify_name": "Mha Iri",
-     "spotify_id": "5VMXbzLVkLd4Cq4rBzx4T3",
-     "url": "https://open.spotify.com/artist/5VMXbzLVkLd4Cq4rBzx4T3",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178f812f3b8b8cc35f1ff1b1d07",
-     "tracks": [
-      {
-       "id": "6J3WqTniGoj8ESsxW022sx",
-       "uri": "spotify:track:6J3WqTniGoj8ESsxW022sx",
-       "name": "The Enemy Between My Ears - MHA IRI Remix",
-       "popularity": null,
-       "album": "The Enemy Between My Ears (MHA IRI Remix)",
-       "album_type": "single",
-       "release_date": "2026-10-02",
-       "duration_ms": 165375,
-       "explicit": false
-      },
-      {
-       "id": "3t0i8QGShg9ttpcKFN3Xin",
-       "uri": "spotify:track:3t0i8QGShg9ttpcKFN3Xin",
-       "name": "Fire System",
-       "popularity": null,
-       "album": "Fire System",
-       "album_type": "single",
-       "release_date": "2026-08-28",
-       "duration_ms": 245625,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "Scot Project",
-     "spotify_name": "Scot Project",
-     "spotify_id": "39zQTkZegu3XxkHNRbQmaG",
-     "url": "https://open.spotify.com/artist/39zQTkZegu3XxkHNRbQmaG",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1780aeef65080bcc7cf1bd184e2",
-     "tracks": [
-      {
-       "id": "5B58fkdF3VxDLPnE9f7FZT",
-       "uri": "spotify:track:5B58fkdF3VxDLPnE9f7FZT",
-       "name": "U Got 2 Know - Scot Project Remix Edit",
-       "popularity": null,
-       "album": "U Got 2 Know",
-       "album_type": "single",
-       "release_date": "2026-11-06",
-       "duration_ms": 176000,
-       "explicit": false
-      },
-      {
-       "id": "007bxrwfZNSLWvkAITL3io",
-       "uri": "spotify:track:007bxrwfZNSLWvkAITL3io",
-       "name": "The Second Trip - DJ Scot Project Remix",
-       "popularity": null,
-       "album": "Works",
-       "album_type": "album",
-       "release_date": "2014-05-26",
-       "duration_ms": 609866,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "Symmetrik",
-     "spotify_name": "Symmetrik",
-     "spotify_id": "3tpgt8THdKcWUuTgmBMhwm",
-     "url": "https://open.spotify.com/artist/3tpgt8THdKcWUuTgmBMhwm",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1786979e903e20aa45d67c3be15",
-     "tracks": [
-      {
-       "id": "58VIZAfVytKR9Cxdd7f64z",
-       "uri": "spotify:track:58VIZAfVytKR9Cxdd7f64z",
-       "name": "Caroline",
-       "popularity": null,
-       "album": "Caroline",
-       "album_type": "single",
-       "release_date": "2024-07-26",
-       "duration_ms": 216000,
-       "explicit": false
-      },
-      {
-       "id": "7w2nDDYTcGwjcrQH6Q1Yyr",
-       "uri": "spotify:track:7w2nDDYTcGwjcrQH6Q1Yyr",
-       "name": "Stay With Me",
-       "popularity": null,
-       "album": "Stay With Me",
-       "album_type": "single",
-       "release_date": "2026-07-10",
-       "duration_ms": 182400,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "Matty Ralph",
-     "spotify_name": "Matty Ralph",
-     "spotify_id": "37HNoMIyEavGIJnIPCA6Kv",
-     "url": "https://open.spotify.com/artist/37HNoMIyEavGIJnIPCA6Kv",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1787c32c9f4fe33455efa2b775e",
-     "tracks": [
-      {
-       "id": "1Hwya4SBJolchteMgReeSF",
-       "uri": "spotify:track:1Hwya4SBJolchteMgReeSF",
-       "name": "Lizard",
-       "popularity": null,
-       "album": "Lizard",
-       "album_type": "single",
-       "release_date": "2026-10-16",
-       "duration_ms": 135121,
-       "explicit": false
-      },
-      {
-       "id": "5kofK7Fx3lTthO5r0Zz28U",
-       "uri": "spotify:track:5kofK7Fx3lTthO5r0Zz28U",
-       "name": "Ultimate",
-       "popularity": null,
-       "album": "Ultimate",
-       "album_type": "single",
-       "release_date": "2026-09-18",
-       "duration_ms": 174324,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "Shugz",
-     "spotify_name": "Shugz",
-     "spotify_id": "4tMlRT8e6fHXzLSbbVpvcV",
-     "url": "https://open.spotify.com/artist/4tMlRT8e6fHXzLSbbVpvcV",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17865730f9c3016195ea6b0f0e4",
-     "tracks": [
-      {
-       "id": "2eQbgNt7Y9MyczV1SJsASt",
-       "uri": "spotify:track:2eQbgNt7Y9MyczV1SJsASt",
-       "name": "Pitchin' - Shugz & Trance Wax Remix",
-       "popularity": null,
-       "album": "Pitchin' (Shugz & Trance Wax Remix)",
-       "album_type": "single",
-       "release_date": "2026-01-16",
-       "duration_ms": 154947,
-       "explicit": false
-      },
-      {
-       "id": "3BvMFJ04yiCmEnJyBh2H63",
-       "uri": "spotify:track:3BvMFJ04yiCmEnJyBh2H63",
-       "name": "Stay (Don't Go)",
-       "popularity": null,
-       "album": "Stay (Don't Go)",
-       "album_type": "single",
-       "release_date": "2024-06-21",
-       "duration_ms": 145000,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "Ammara",
-     "spotify_name": "Ammara",
-     "spotify_id": "7GqNimUoiYFht4cYL0cT0I",
-     "url": "https://open.spotify.com/artist/7GqNimUoiYFht4cYL0cT0I",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178d5094b98871d29064f85469d",
-     "tracks": [
-      {
-       "id": "1Qd0XxITbWBYj5rOxdRBR7",
-       "uri": "spotify:track:1Qd0XxITbWBYj5rOxdRBR7",
-       "name": "Heart Sign",
-       "popularity": null,
-       "album": "Heart Sign",
-       "album_type": "single",
-       "release_date": "2025-06-20",
-       "duration_ms": 132826,
-       "explicit": false
-      },
-      {
-       "id": "5FNCBisssbOECFN0Th2KHl",
-       "uri": "spotify:track:5FNCBisssbOECFN0Th2KHl",
-       "name": "Feel It",
-       "popularity": null,
-       "album": "Feel It",
-       "album_type": "single",
-       "release_date": "2026-04-17",
-       "duration_ms": 166206,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "Aslo",
-     "spotify_name": "ASLØ",
-     "spotify_id": "0mKOTnnzQ4HdmbmZNkMk3r",
-     "url": "https://open.spotify.com/artist/0mKOTnnzQ4HdmbmZNkMk3r",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178f34f27031d338fe79952e766",
-     "tracks": [
-      {
-       "id": "69OZfULKD1LLn8iZt97RzO",
-       "uri": "spotify:track:69OZfULKD1LLn8iZt97RzO",
-       "name": "Feeling of Freedom",
-       "popularity": null,
-       "album": "Feeling of Freedom",
-       "album_type": "single",
-       "release_date": "2026-05-29",
-       "duration_ms": 268767,
-       "explicit": false
-      },
-      {
-       "id": "3P40GP1lSSI56vZAPU9vo7",
-       "uri": "spotify:track:3P40GP1lSSI56vZAPU9vo7",
-       "name": "Where Have You Been (ASLØ Acid Flip)",
-       "popularity": null,
-       "album": "Where Have You Been (ASLØ Acid Flip)",
-       "album_type": "single",
-       "release_date": "2025-10-17",
-       "duration_ms": 235354,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "432361223",
-   "name": "The Clause @ Warehouse, SWG3",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04T19:00:00",
-   "venue": "Galvanizers, SWG3",
-   "venue_id": "galvanizers-swg3",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43236122-clause-at-warehouse-swg3",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86466,
-   "lng": -4.2993,
-   "headliner": "The Clause",
-   "artists": [
-    {
-     "name": "The Clause",
-     "spotify_name": "The Clause",
-     "spotify_id": "7KpYPnMoADYtIMt1XPvmzZ",
-     "url": "https://open.spotify.com/artist/7KpYPnMoADYtIMt1XPvmzZ",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178e16f138827eb5d479b4c2a70",
-     "tracks": [
-      {
-       "id": "6Q71bcXvWORzgnxvWRYSmq",
-       "uri": "spotify:track:6Q71bcXvWORzgnxvWRYSmq",
-       "name": "In My Element",
-       "popularity": null,
-       "album": "In My Element",
-       "album_type": "single",
-       "release_date": "2019-10-25",
-       "duration_ms": 217250,
-       "explicit": false
-      },
-      {
-       "id": "3H73NmCoL9VNDN34h7cgCZ",
-       "uri": "spotify:track:3H73NmCoL9VNDN34h7cgCZ",
-       "name": "Sixteen",
-       "popularity": null,
-       "album": "Sixteen",
-       "album_type": "single",
-       "release_date": "2017-08-26",
-       "duration_ms": 193000,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43161089",
-   "name": "Jessie Ware @ Glasgow International Arena",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04T18:30:00",
-   "venue": "Glasgow International Arena",
-   "venue_id": "glasgow-international-arena",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43161089-jessie-ware-at-glasgow-international-arena",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.84684,
-   "lng": -4.20717,
-   "headliner": "Jessie Ware",
-   "artists": [
-    {
-     "name": "Jessie Ware",
-     "spotify_name": "Jessie Ware",
-     "spotify_id": "5Mq7iqCWBzofK39FBqblNc",
-     "url": "https://open.spotify.com/artist/5Mq7iqCWBzofK39FBqblNc",
-     "genres": [],
-     "songkick_genres": [
-      "pop",
-      "funk_soul",
-      "r_and_b",
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1786775705191f025db7c686df2",
-     "tracks": [
-      {
-       "id": "7fex2V7RzWl9nCKyILjibB",
-       "uri": "spotify:track:7fex2V7RzWl9nCKyILjibB",
-       "name": "Say You Love Me",
-       "popularity": null,
-       "album": "Tough Love (Deluxe)",
-       "album_type": "album",
-       "release_date": "2014-08-04",
-       "duration_ms": 257483,
-       "explicit": false
-      },
-      {
-       "id": "0nt09YWqPwIdYFzwmSNHSH",
-       "uri": "spotify:track:0nt09YWqPwIdYFzwmSNHSH",
-       "name": "Wildest Moments",
-       "popularity": null,
-       "album": "Devotion - The Gold Edition",
-       "album_type": "album",
-       "release_date": "2013-01-01",
-       "duration_ms": 222167,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "pop",
-      "soul",
-      "r&b"
-     ]
-    },
-    {
-     "name": "Tsatsamis",
-     "spotify_name": "Tsatsamis",
-     "spotify_id": "3z2RaxEObO8hXkvmG5xou0",
-     "url": "https://open.spotify.com/artist/3z2RaxEObO8hXkvmG5xou0",
-     "genres": [],
-     "songkick_genres": [
-      "pop",
-      "funk_soul",
-      "r_and_b",
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17850503b04d216fbcde894ad20",
-     "tracks": [
-      {
-       "id": "7vPagNQR5CifjAK9O4LBVC",
-       "uri": "spotify:track:7vPagNQR5CifjAK9O4LBVC",
-       "name": "Masochist",
-       "popularity": null,
-       "album": "Masochist",
-       "album_type": "single",
-       "release_date": "2026-10-28",
-       "duration_ms": 206545,
-       "explicit": false
-      },
-      {
-       "id": "3uTHDpaECLEEwfbWWujq3K",
-       "uri": "spotify:track:3uTHDpaECLEEwfbWWujq3K",
-       "name": "Angelina",
-       "popularity": null,
-       "album": "Tsycophant",
-       "album_type": "album",
-       "release_date": "2026-04-24",
-       "duration_ms": 223639,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "pop",
-      "soul",
-      "r&b"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "429054862",
-   "name": "The Proclaimers @ O2 Academy Glasgow",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04T19:00:00",
-   "venue": "O2 Academy Glasgow",
-   "venue_id": "o2-academy-glasgow",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/42905486-proclaimers-at-o2-academy-glasgow",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.85133,
-   "lng": -4.25917,
-   "headliner": "The Proclaimers",
-   "artists": [
-    {
-     "name": "The Proclaimers",
-     "spotify_name": "The Proclaimers",
-     "spotify_id": "1A92IAcd7A6npCA33oGM5i",
-     "url": "https://open.spotify.com/artist/1A92IAcd7A6npCA33oGM5i",
-     "genres": [],
-     "songkick_genres": [
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67726900008f7442dd0ee8085ec78b75857c9c",
-     "tracks": [
-      {
-       "id": "67iAlVNDDdddxqSD2EZhFs",
-       "uri": "spotify:track:67iAlVNDDdddxqSD2EZhFs",
-       "name": "I'm Gonna Be (500 Miles)",
-       "popularity": null,
-       "album": "Sunshine on Leith",
-       "album_type": "album",
-       "release_date": "1988-01-01",
-       "duration_ms": 219466,
-       "explicit": false
-      },
-      {
-       "id": "3Vu6IeuO4sZMt8RAO4du7s",
-       "uri": "spotify:track:3Vu6IeuO4sZMt8RAO4du7s",
-       "name": "Sunshine on Leith",
-       "popularity": null,
-       "album": "Sunshine on Leith",
-       "album_type": "album",
-       "release_date": "1988-01-01",
-       "duration_ms": 316226,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "rock"
-     ]
-    },
-    {
-     "name": "Kirsten Adamson",
-     "spotify_name": "Kirsten Adamson",
-     "spotify_id": "33Oib5yIENJSyApkDDoN3L",
-     "url": "https://open.spotify.com/artist/33Oib5yIENJSyApkDDoN3L",
-     "genres": [],
-     "songkick_genres": [
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178a912a072ddaad460cfe25755",
-     "tracks": [
-      {
-       "id": "0PaJqKMfNtF6tN6ZIGwlQK",
-       "uri": "spotify:track:0PaJqKMfNtF6tN6ZIGwlQK",
-       "name": "Whenever You’re Around - Live",
-       "popularity": null,
-       "album": "Whenever You’re Around (Live)",
-       "album_type": "single",
-       "release_date": "2026-11-27",
-       "duration_ms": 169835,
-       "explicit": false
-      },
-      {
-       "id": "30z07pFxSJSsKqBWv1kTjK",
-       "uri": "spotify:track:30z07pFxSJSsKqBWv1kTjK",
-       "name": "My Life",
-       "popularity": null,
-       "album": "Dreamviewer",
-       "album_type": "album",
-       "release_date": "2025-09-26",
-       "duration_ms": 223189,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "rock"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43073829",
-   "name": "Jesus Jones @ The Classic Grand",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04T19:00:00",
-   "venue": "The Classic Grand",
-   "venue_id": "the-classic-grand",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43073829-jesus-jones-at-classic-grand",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.85797,
-   "lng": -4.25743,
-   "headliner": "Jesus Jones",
-   "artists": [
-    {
-     "name": "Jesus Jones",
-     "spotify_name": "Jesus Jones",
-     "spotify_id": "0roeI3yPusDWwWRzAqTopw",
-     "url": "https://open.spotify.com/artist/0roeI3yPusDWwWRzAqTopw",
-     "genres": [],
-     "songkick_genres": [
-      "indie_alternative",
-      "pop",
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178dcf13a1d7a02329293798e98",
-     "tracks": [
-      {
-       "id": "3fcGGP62sllcNEhuFJVYeC",
-       "uri": "spotify:track:3fcGGP62sllcNEhuFJVYeC",
-       "name": "Right Here Right Now",
-       "popularity": null,
-       "album": "Doubt",
-       "album_type": "compilation",
-       "release_date": "1991-01-28",
-       "duration_ms": 189866,
-       "explicit": false
-      },
-      {
-       "id": "4xdXojWN3Uo5dMH3yWMHk3",
-       "uri": "spotify:track:4xdXojWN3Uo5dMH3yWMHk3",
-       "name": "International Bright Young Thing",
-       "popularity": null,
-       "album": "Doubt",
-       "album_type": "compilation",
-       "release_date": "1991-01-28",
-       "duration_ms": 194533,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "indie",
-      "pop",
-      "rock"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43214264",
-   "name": "Pa Sheehy @ McChuill's",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04T19:00:00",
-   "venue": "McChuills",
-   "venue_id": "mcchuills",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43214264-pa-sheehy-at-mcchuills",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.85705,
-   "lng": -4.24328,
-   "headliner": "Pa Sheehy",
-   "artists": [
-    {
-     "name": "Pa Sheehy",
-     "spotify_name": "Pa Sheehy",
-     "spotify_id": "7n17tju4Xhlj1IkZR4Q2LX",
-     "url": "https://open.spotify.com/artist/7n17tju4Xhlj1IkZR4Q2LX",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1780e6c354cefad2f0dd1ee97df",
-     "tracks": [
-      {
-       "id": "5efHoPUOCPywINwkok3U13",
-       "uri": "spotify:track:5efHoPUOCPywINwkok3U13",
-       "name": "Róisín",
-       "popularity": null,
-       "album": "Róisín",
-       "album_type": "single",
-       "release_date": "2021-07-30",
-       "duration_ms": 243464,
-       "explicit": false
-      },
-      {
-       "id": "6mszagn9fsRuRmJ7xvl0P6",
-       "uri": "spotify:track:6mszagn9fsRuRmJ7xvl0P6",
-       "name": "The Top of Bín Bán",
-       "popularity": null,
-       "album": "The Top of Bín Bán",
-       "album_type": "single",
-       "release_date": "2026-01-16",
-       "duration_ms": 182000,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
   {
    "id": "43176437",
    "name": "The Rezillos @ The Art School",
@@ -4211,8 +1962,8 @@
    "source": "songkick",
    "date": "2026-12-07",
    "start": "2026-12-07",
-   "venue": "Saint Luke's",
-   "venue_id": "saint-luke-s",
+   "venue": "St Luke's",
+   "venue_id": "st-luke-s",
    "locality": "Glasgow",
    "url": "https://www.songkick.com/concerts/43433912-warning-at-st-lukes",
    "also_listed": [
@@ -5450,52 +3201,52 @@
    ]
   },
   {
-   "id": "435455075220",
-   "name": "Hill52 Radio's Xmas Fest 2026 @ Nice n' Sleazy",
+   "id": "43432035",
+   "name": "Worry Club @ Attic Bar, The Garage",
    "source": "songkick",
    "date": "2026-12-09",
    "start": "2026-12-09T19:00:00",
-   "venue": "Nice N Sleazy",
-   "venue_id": "nice-n-sleazy",
+   "venue": "The Garage",
+   "venue_id": "the-garage",
    "locality": "Glasgow",
-   "url": "https://www.songkick.com/festivals/3816237-hill52-radios-xmas-fest/id/43545507-hill52-radios-xmas-fest-2026",
+   "url": "https://www.songkick.com/concerts/43432035-worry-club-at-attic-bar-the-garage",
    "also_listed": [],
    "price": null,
-   "lat": 55.86585,
-   "lng": -4.26896,
-   "headliner": "Angelface",
+   "lat": 55.86629,
+   "lng": -4.26884,
+   "headliner": "Worry Club",
    "artists": [
     {
-     "name": "Angelface",
-     "spotify_name": "Angelface",
-     "spotify_id": "4xblRqBElfTJmUjA7vhRez",
-     "url": "https://open.spotify.com/artist/4xblRqBElfTJmUjA7vhRez",
+     "name": "Worry Club",
+     "spotify_name": "Worry Club",
+     "spotify_id": "7Fkc1Q81Zy25eZ5dmnURGl",
+     "url": "https://open.spotify.com/artist/7Fkc1Q81Zy25eZ5dmnURGl",
      "genres": [],
      "songkick_genres": [],
      "popularity": null,
      "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1781825f67b85b3d1d5348edfc5",
+     "image": "https://i.scdn.co/image/ab6761610000f1787f9eb56ed2e6aa1c70ac8796",
      "tracks": [
       {
-       "id": "41xCBa0IyG9WKlUmZuOusm",
-       "uri": "spotify:track:41xCBa0IyG9WKlUmZuOusm",
-       "name": "God Zilla",
+       "id": "2AuGCxzefvy30FEhRwuJEd",
+       "uri": "spotify:track:2AuGCxzefvy30FEhRwuJEd",
+       "name": "Anything Else",
        "popularity": null,
-       "album": "Wonder Tapes, Vol. 2",
+       "album": "I'm Freaking Out",
        "album_type": "album",
-       "release_date": "1994-03-17",
-       "duration_ms": 128884,
+       "release_date": "2026-02-20",
+       "duration_ms": 188721,
        "explicit": false
       },
       {
-       "id": "1gWN4NQ2rgFeYMnl3hySBy",
-       "uri": "spotify:track:1gWN4NQ2rgFeYMnl3hySBy",
-       "name": "Will Somebody?",
+       "id": "23HKPNDHLBZBGmSHgypr90",
+       "uri": "spotify:track:23HKPNDHLBZBGmSHgypr90",
+       "name": "Too Dumb To Die",
        "popularity": null,
-       "album": "Wonder Tapes, Vol. 2",
+       "album": "I'm Freaking Out",
        "album_type": "album",
-       "release_date": "1994-03-17",
-       "duration_ms": 126853,
+       "release_date": "2026-02-20",
+       "duration_ms": 256682,
        "explicit": false
       }
      ],
@@ -7606,8 +5357,8 @@
    "source": "songkick",
    "date": "2026-12-12",
    "start": "2026-12-12T19:00:00",
-   "venue": "Saint Luke's",
-   "venue_id": "saint-luke-s",
+   "venue": "St Luke's",
+   "venue_id": "st-luke-s",
    "locality": "Glasgow",
    "url": "https://www.songkick.com/concerts/43246959-andrew-cushin-at-st-lukes",
    "also_listed": [],
@@ -8199,6 +5950,99 @@
    ]
   },
   {
+   "id": "434947303",
+   "name": "Francis Lung @ Poetry Club, SWG3",
+   "source": "songkick",
+   "date": "2026-12-14",
+   "start": "2026-12-14T19:00:00",
+   "venue": "Galvanizers, SWG3",
+   "venue_id": "galvanizers-swg3",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43494730-francis-lung-at-poetry-club-swg3",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.86466,
+   "lng": -4.2993,
+   "headliner": "Francis Lung",
+   "artists": [
+    {
+     "name": "Francis Lung",
+     "spotify_name": "Francis Lung",
+     "spotify_id": "76WPnHJYMrJdF0HLB3lJkr",
+     "url": "https://open.spotify.com/artist/76WPnHJYMrJdF0HLB3lJkr",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": null,
+     "tracks": [
+      {
+       "id": "157cpfV1CA99CR64qEIXKX",
+       "uri": "spotify:track:157cpfV1CA99CR64qEIXKX",
+       "name": "Michael",
+       "popularity": null,
+       "album": "demoitis",
+       "album_type": "album",
+       "release_date": "2019-12-25",
+       "duration_ms": 281793,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    },
+    {
+     "name": "Caleb Nichols",
+     "spotify_name": "Caleb Nichols",
+     "spotify_id": "0T0HuEmQHT1O1tMsDJcE5H",
+     "url": "https://open.spotify.com/artist/0T0HuEmQHT1O1tMsDJcE5H",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178b805e3aba54bf10032c240e3",
+     "tracks": [
+      {
+       "id": "1frHsIFYSkTa9JEM1Ik50S",
+       "uri": "spotify:track:1frHsIFYSkTa9JEM1Ik50S",
+       "name": "Save Me",
+       "popularity": null,
+       "album": "Churches",
+       "album_type": "album",
+       "release_date": "2012-04-01",
+       "duration_ms": 146826,
+       "explicit": false
+      },
+      {
+       "id": "1cDz0IaqYIXed4xZp2888V",
+       "uri": "spotify:track:1cDz0IaqYIXed4xZp2888V",
+       "name": "Lovelife",
+       "popularity": null,
+       "album": "Churches",
+       "album_type": "album",
+       "release_date": "2012-04-01",
+       "duration_ms": 197903,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
    "id": "427684653",
    "name": "Bruce Foxton @ TV Studio, SWG3",
    "source": "songkick",
@@ -8307,99 +6151,6 @@
      "genres_canon": [
       "electronic"
      ]
-    }
-   ]
-  },
-  {
-   "id": "434947303",
-   "name": "Francis Lung @ Poetry Club, SWG3",
-   "source": "songkick",
-   "date": "2026-12-14",
-   "start": "2026-12-14T19:00:00",
-   "venue": "Galvanizers, SWG3",
-   "venue_id": "galvanizers-swg3",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43494730-francis-lung-at-poetry-club-swg3",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.86466,
-   "lng": -4.2993,
-   "headliner": "Francis Lung",
-   "artists": [
-    {
-     "name": "Francis Lung",
-     "spotify_name": "Francis Lung",
-     "spotify_id": "76WPnHJYMrJdF0HLB3lJkr",
-     "url": "https://open.spotify.com/artist/76WPnHJYMrJdF0HLB3lJkr",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": null,
-     "tracks": [
-      {
-       "id": "157cpfV1CA99CR64qEIXKX",
-       "uri": "spotify:track:157cpfV1CA99CR64qEIXKX",
-       "name": "Michael",
-       "popularity": null,
-       "album": "demoitis",
-       "album_type": "album",
-       "release_date": "2019-12-25",
-       "duration_ms": 281793,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    },
-    {
-     "name": "Caleb Nichols",
-     "spotify_name": "Caleb Nichols",
-     "spotify_id": "0T0HuEmQHT1O1tMsDJcE5H",
-     "url": "https://open.spotify.com/artist/0T0HuEmQHT1O1tMsDJcE5H",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178b805e3aba54bf10032c240e3",
-     "tracks": [
-      {
-       "id": "1frHsIFYSkTa9JEM1Ik50S",
-       "uri": "spotify:track:1frHsIFYSkTa9JEM1Ik50S",
-       "name": "Save Me",
-       "popularity": null,
-       "album": "Churches",
-       "album_type": "album",
-       "release_date": "2012-04-01",
-       "duration_ms": 146826,
-       "explicit": false
-      },
-      {
-       "id": "1cDz0IaqYIXed4xZp2888V",
-       "uri": "spotify:track:1cDz0IaqYIXed4xZp2888V",
-       "name": "Lovelife",
-       "popularity": null,
-       "album": "Churches",
-       "album_type": "album",
-       "release_date": "2012-04-01",
-       "duration_ms": 197903,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
     }
    ]
   },
@@ -8918,6 +6669,67 @@
    ]
   },
   {
+   "id": "43552441",
+   "name": "Taupe @ Glad Café",
+   "source": "songkick",
+   "date": "2026-12-15",
+   "start": "2026-12-15T19:30:00",
+   "venue": "The Glad Cafe",
+   "venue_id": "the-glad-cafe",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43552441-taupe-at-glad-cafe",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.83204,
+   "lng": -4.27825,
+   "headliner": "Taupe",
+   "artists": [
+    {
+     "name": "Taupe",
+     "spotify_name": "The Taupe",
+     "spotify_id": "6rKjr04doO1biWnwDgVaID",
+     "url": "https://open.spotify.com/artist/6rKjr04doO1biWnwDgVaID",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab67616d00004851de810c9d9cd54d51a6371c99",
+     "tracks": [
+      {
+       "id": "2D3NzgwdWERqZuMw1I7qzL",
+       "uri": "spotify:track:2D3NzgwdWERqZuMw1I7qzL",
+       "name": "FICTION",
+       "popularity": null,
+       "album": "PSYCHEDELIC CINEMA",
+       "album_type": "album",
+       "release_date": "2019-02-20",
+       "duration_ms": 188120,
+       "explicit": false
+      },
+      {
+       "id": "5uiGzxbh4ifrbOLP3vpyZn",
+       "uri": "spotify:track:5uiGzxbh4ifrbOLP3vpyZn",
+       "name": "HADO-KEN",
+       "popularity": null,
+       "album": "PSYCHEDELIC CINEMA",
+       "album_type": "album",
+       "release_date": "2019-02-20",
+       "duration_ms": 298733,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
    "id": "42902833",
    "name": "Marti Pellow @ SEC Armadillo",
    "source": "songkick",
@@ -9250,8 +7062,8 @@
    "source": "songkick",
    "date": "2026-12-16",
    "start": "2026-12-16T19:00:00",
-   "venue": "Saint Luke's",
-   "venue_id": "saint-luke-s",
+   "venue": "St Luke's",
+   "venue_id": "st-luke-s",
    "locality": "Glasgow",
    "url": "https://www.songkick.com/concerts/43332075-sam-shackleton-at-st-lukes-and-the-winged-ox",
    "also_listed": [],
@@ -10876,6 +8688,99 @@
    ]
   },
   {
+   "id": "43554941",
+   "name": "Count the Days @ The Audio Lounge",
+   "source": "songkick",
+   "date": "2026-12-20",
+   "start": "2026-12-20",
+   "venue": "Audio",
+   "venue_id": "audio",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43554941-count-the-days-at-audio-lounge",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.89001,
+   "lng": -4.2863,
+   "headliner": "Count the Days",
+   "artists": [
+    {
+     "name": "Count the Days",
+     "spotify_name": "Count The Days",
+     "spotify_id": "2Ep33Wq9jhGtnZJhRf7ilB",
+     "url": "https://open.spotify.com/artist/2Ep33Wq9jhGtnZJhRf7ilB",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1789603a6f2bb294dbe0c50fbc1",
+     "tracks": [
+      {
+       "id": "6xW6Mpnq9cyrve60zKSC8j",
+       "uri": "spotify:track:6xW6Mpnq9cyrve60zKSC8j",
+       "name": "No Rest",
+       "popularity": null,
+       "album": "No Rest",
+       "album_type": "single",
+       "release_date": "2026-07-08",
+       "duration_ms": 183000,
+       "explicit": true
+      },
+      {
+       "id": "78hk7gdjhSqUJUtv7SyuRy",
+       "uri": "spotify:track:78hk7gdjhSqUJUtv7SyuRy",
+       "name": "Above You",
+       "popularity": null,
+       "album": "Above You",
+       "album_type": "single",
+       "release_date": "2024-11-27",
+       "duration_ms": 226237,
+       "explicit": true
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    },
+    {
+     "name": "Sonicnoise",
+     "spotify_name": "SonicNoise",
+     "spotify_id": "1gXOu7Frg28Eta4ZT8kbSr",
+     "url": "https://open.spotify.com/artist/1gXOu7Frg28Eta4ZT8kbSr",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178ed4ab75e37d3aaaca040020b",
+     "tracks": [
+      {
+       "id": "2kU3oiP89fFXzulsOkj0QF",
+       "uri": "spotify:track:2kU3oiP89fFXzulsOkj0QF",
+       "name": "Whoop!",
+       "popularity": null,
+       "album": "Whoop!",
+       "album_type": "single",
+       "release_date": "2017-11-10",
+       "duration_ms": 132891,
+       "explicit": true
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
    "id": "42902867",
    "name": "Marti Pellow @ SEC Armadillo",
    "source": "songkick",
@@ -11620,8 +9525,8 @@
    "source": "songkick",
    "date": "2026-12-22",
    "start": "2026-12-22T19:00:00",
-   "venue": "Saint Luke's",
-   "venue_id": "saint-luke-s",
+   "venue": "St Luke's",
+   "venue_id": "st-luke-s",
    "locality": "Glasgow",
    "url": "https://www.songkick.com/festivals/3809524-tommy-reillys-all-star-christmas/id/43462941-tommy-reillys-all-star-christmas-2026",
    "also_listed": [],
@@ -12520,67 +10425,6 @@
    ]
   },
   {
-   "id": "43440372",
-   "name": "David  Vunk @ McChuill's",
-   "source": "songkick",
-   "date": "2026-12-27",
-   "start": "2026-12-27",
-   "venue": "McChuills",
-   "venue_id": "mcchuills",
-   "locality": "Glasgow",
-   "url": "https://www.songkick.com/concerts/43440372-david-vunk-at-mcchuills",
-   "also_listed": [],
-   "price": null,
-   "lat": 55.85705,
-   "lng": -4.24328,
-   "headliner": "David  Vunk",
-   "artists": [
-    {
-     "name": "David  Vunk",
-     "spotify_name": "David Vunk",
-     "spotify_id": "1GWOp8EQ7wk8PHp27u9FBJ",
-     "url": "https://open.spotify.com/artist/1GWOp8EQ7wk8PHp27u9FBJ",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178e7decb375ed933c5090d8533",
-     "tracks": [
-      {
-       "id": "7KLUfhplCksuD0FUSCMBqR",
-       "uri": "spotify:track:7KLUfhplCksuD0FUSCMBqR",
-       "name": "Urban unit",
-       "popularity": null,
-       "album": "Scheurneus EP",
-       "album_type": "single",
-       "release_date": "2025-05-02",
-       "duration_ms": 303322,
-       "explicit": false
-      },
-      {
-       "id": "5OQlReNl58xKUsyMKOVLd1",
-       "uri": "spotify:track:5OQlReNl58xKUsyMKOVLd1",
-       "name": "Need You Tonight - Alden Tyrell Remix",
-       "popularity": null,
-       "album": "Need You Tonight EP",
-       "album_type": "single",
-       "release_date": "2014-03-03",
-       "duration_ms": 417632,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
    "id": "43549154",
    "name": "Greg Wilson @ The Berkley Suite",
    "source": "songkick",
@@ -12642,6 +10486,67 @@
      "genres_canon": [
       "electronic"
      ]
+    }
+   ]
+  },
+  {
+   "id": "43440372",
+   "name": "David  Vunk @ McChuill's",
+   "source": "songkick",
+   "date": "2026-12-27",
+   "start": "2026-12-27",
+   "venue": "McChuills",
+   "venue_id": "mcchuills",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43440372-david-vunk-at-mcchuills",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.85705,
+   "lng": -4.24328,
+   "headliner": "David  Vunk",
+   "artists": [
+    {
+     "name": "David  Vunk",
+     "spotify_name": "David Vunk",
+     "spotify_id": "1GWOp8EQ7wk8PHp27u9FBJ",
+     "url": "https://open.spotify.com/artist/1GWOp8EQ7wk8PHp27u9FBJ",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178e7decb375ed933c5090d8533",
+     "tracks": [
+      {
+       "id": "7KLUfhplCksuD0FUSCMBqR",
+       "uri": "spotify:track:7KLUfhplCksuD0FUSCMBqR",
+       "name": "Urban unit",
+       "popularity": null,
+       "album": "Scheurneus EP",
+       "album_type": "single",
+       "release_date": "2025-05-02",
+       "duration_ms": 303322,
+       "explicit": false
+      },
+      {
+       "id": "5OQlReNl58xKUsyMKOVLd1",
+       "uri": "spotify:track:5OQlReNl58xKUsyMKOVLd1",
+       "name": "Need You Tonight - Alden Tyrell Remix",
+       "popularity": null,
+       "album": "Need You Tonight EP",
+       "album_type": "single",
+       "release_date": "2014-03-03",
+       "duration_ms": 417632,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
     }
    ]
   },
@@ -13288,8 +11193,8 @@
    "source": "songkick",
    "date": "2026-12-30",
    "start": "2026-12-30T19:00:00",
-   "venue": "Saint Luke's",
-   "venue_id": "saint-luke-s",
+   "venue": "St Luke's",
+   "venue_id": "st-luke-s",
    "locality": "Glasgow",
    "url": "https://www.songkick.com/concerts/43384890-scratchcard-wednesday-at-st-lukes",
    "also_listed": [],
@@ -13895,8 +11800,8 @@
    "url": "https://www.songkick.com/concerts/43400123-samuel-jamieson-at-corinthian-club-glasgow",
    "also_listed": [],
    "price": null,
-   "lat": 55.85976,
-   "lng": -4.25095,
+   "lat": 55.85981,
+   "lng": -4.24958,
    "headliner": "Samuel Jamieson",
    "artists": [
     {
@@ -14898,30 +12803,713 @@
      "genres_canon": []
     }
    ]
+  },
+  {
+   "id": "42902768",
+   "name": "Marti Pellow @ SEC Armadillo",
+   "source": "songkick",
+   "date": "2027-01-07",
+   "start": "2027-01-07T18:00:00",
+   "venue": "SEC Armadillo",
+   "venue_id": "sec-armadillo",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/42902768-marti-pellow-at-sec-armadillo",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.86108,
+   "lng": -4.28924,
+   "headliner": "Marti Pellow",
+   "artists": [
+    {
+     "name": "Marti Pellow",
+     "spotify_name": "Marti Pellow",
+     "spotify_id": "73C7mbrvLWUKVFY7Zc1PPN",
+     "url": "https://open.spotify.com/artist/73C7mbrvLWUKVFY7Zc1PPN",
+     "genres": [],
+     "songkick_genres": [
+      "r_and_b"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17881c401c0638ffa062970c4ff",
+     "tracks": [
+      {
+       "id": "4ivmMVxoRpVQDCn5pQc88r",
+       "uri": "spotify:track:4ivmMVxoRpVQDCn5pQc88r",
+       "name": "Love Is All Around 2024",
+       "popularity": null,
+       "album": "Love Is All Around 2024",
+       "album_type": "single",
+       "release_date": "2024-10-14",
+       "duration_ms": 267591,
+       "explicit": false
+      },
+      {
+       "id": "7EhpkukArNy2poxnrrs1cf",
+       "uri": "spotify:track:7EhpkukArNy2poxnrrs1cf",
+       "name": "Love Is All Around",
+       "popularity": null,
+       "album": "Marti Pellow Sings The Hits Of Wet Wet Wet & Smile",
+       "album_type": "album",
+       "release_date": "2002-01-01",
+       "duration_ms": 238360,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": [
+      "r&b"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43504373",
+   "name": "Cora Manchester @ King Tut's Wah Wah Hut",
+   "source": "songkick",
+   "date": "2027-01-07",
+   "start": "2027-01-07T19:30:00",
+   "venue": "King Tut's Wah Wah Hut",
+   "venue_id": "king-tut-s-wah-wah-hut",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43504373-cora-manchester-at-king-tuts-wah-wah-hut",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.86263,
+   "lng": -4.265,
+   "headliner": "Cora Manchester",
+   "artists": [
+    {
+     "name": "Cora Manchester",
+     "spotify_name": "Cora Manchester",
+     "spotify_id": "5u1zaKaNCXuXQOp3T1ALJJ",
+     "url": "https://open.spotify.com/artist/5u1zaKaNCXuXQOp3T1ALJJ",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17892a0a7370e926331ef1130e1",
+     "tracks": [
+      {
+       "id": "7xhggZiSbFwWGOpnTMofN9",
+       "uri": "spotify:track:7xhggZiSbFwWGOpnTMofN9",
+       "name": "Sirens",
+       "popularity": null,
+       "album": "Sirens",
+       "album_type": "single",
+       "release_date": "2023-10-06",
+       "duration_ms": 275708,
+       "explicit": false
+      },
+      {
+       "id": "2iMhyyekwfq5qOvmPv2dhT",
+       "uri": "spotify:track:2iMhyyekwfq5qOvmPv2dhT",
+       "name": "Autumn Blues",
+       "popularity": null,
+       "album": "Autumn Blues",
+       "album_type": "single",
+       "release_date": "2026-10-09",
+       "duration_ms": 191515,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43541196",
+   "name": "Cecelia Isoghene @ The Hug & Pint",
+   "source": "songkick",
+   "date": "2027-01-07",
+   "start": "2027-01-07T19:30:00",
+   "venue": "The Hug & Pint",
+   "venue_id": "the-hug-pint",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43541196-cecelia-isoghene-at-hug-and-pint",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.87223,
+   "lng": -4.2724,
+   "headliner": "Cecelia Isoghene",
+   "artists": [
+    {
+     "name": "Cecelia Isoghene",
+     "spotify_name": "Cecelia Isoghene",
+     "spotify_id": "6shMbPpHsfhbCOHJwm9X77",
+     "url": "https://open.spotify.com/artist/6shMbPpHsfhbCOHJwm9X77",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178b1928a11775ef977a34fb894",
+     "tracks": [
+      {
+       "id": "0QR827vlBKjRMdvrCBuLFj",
+       "uri": "spotify:track:0QR827vlBKjRMdvrCBuLFj",
+       "name": "Old Yeller",
+       "popularity": null,
+       "album": "Old Yeller",
+       "album_type": "single",
+       "release_date": "2026-10-23",
+       "duration_ms": 204984,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43392959",
+   "name": "Swansea Sound @ Glad Café",
+   "source": "songkick",
+   "date": "2027-01-08",
+   "start": "2027-01-08",
+   "venue": "The Glad Cafe",
+   "venue_id": "the-glad-cafe",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43392959-swansea-sound-at-glad-cafe",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.83204,
+   "lng": -4.27825,
+   "headliner": "Swansea Sound",
+   "artists": [
+    {
+     "name": "Swansea Sound",
+     "spotify_name": "Swansea Sound",
+     "spotify_id": "4a46xFkb4UbninRPwylTa9",
+     "url": "https://open.spotify.com/artist/4a46xFkb4UbninRPwylTa9",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178d7a82f9aff00221dbb7bae1d",
+     "tracks": [
+      {
+       "id": "33MYbLXfzNBRI0IjQmgSup",
+       "uri": "spotify:track:33MYbLXfzNBRI0IjQmgSup",
+       "name": "Wrong Way Round",
+       "popularity": null,
+       "album": "Wrong Way Round",
+       "album_type": "single",
+       "release_date": "2026-11-16",
+       "duration_ms": 177525,
+       "explicit": false
+      },
+      {
+       "id": "2xBoZpaJyqIoLatSShhyGw",
+       "uri": "spotify:track:2xBoZpaJyqIoLatSShhyGw",
+       "name": "Mean To Be Mean - Radio Version",
+       "popularity": null,
+       "album": "Mean To Be Mean (Radio Version)",
+       "album_type": "single",
+       "release_date": "2026-09-01",
+       "duration_ms": 180793,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "42902807",
+   "name": "Marti Pellow @ SEC Armadillo",
+   "source": "songkick",
+   "date": "2027-01-08",
+   "start": "2027-01-08T18:00:00",
+   "venue": "SEC Armadillo",
+   "venue_id": "sec-armadillo",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/42902807-marti-pellow-at-sec-armadillo",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.86108,
+   "lng": -4.28924,
+   "headliner": "Marti Pellow",
+   "artists": [
+    {
+     "name": "Marti Pellow",
+     "spotify_name": "Marti Pellow",
+     "spotify_id": "73C7mbrvLWUKVFY7Zc1PPN",
+     "url": "https://open.spotify.com/artist/73C7mbrvLWUKVFY7Zc1PPN",
+     "genres": [],
+     "songkick_genres": [
+      "r_and_b"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17881c401c0638ffa062970c4ff",
+     "tracks": [
+      {
+       "id": "4ivmMVxoRpVQDCn5pQc88r",
+       "uri": "spotify:track:4ivmMVxoRpVQDCn5pQc88r",
+       "name": "Love Is All Around 2024",
+       "popularity": null,
+       "album": "Love Is All Around 2024",
+       "album_type": "single",
+       "release_date": "2024-10-14",
+       "duration_ms": 267591,
+       "explicit": false
+      },
+      {
+       "id": "7EhpkukArNy2poxnrrs1cf",
+       "uri": "spotify:track:7EhpkukArNy2poxnrrs1cf",
+       "name": "Love Is All Around",
+       "popularity": null,
+       "album": "Marti Pellow Sings The Hits Of Wet Wet Wet & Smile",
+       "album_type": "album",
+       "release_date": "2002-01-01",
+       "duration_ms": 238360,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": [
+      "r&b"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43275251",
+   "name": "Black Veil Brides @ Barrowland Ballroom",
+   "source": "songkick",
+   "date": "2027-01-08",
+   "start": "2027-01-08T19:00:00",
+   "venue": "Barrowland Ballroom",
+   "venue_id": "barrowland-ballroom",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43275251-black-veil-brides-at-barrowland-ballroom",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.85511,
+   "lng": -4.23716,
+   "headliner": "Black Veil Brides",
+   "artists": [
+    {
+     "name": "Black Veil Brides",
+     "spotify_name": "Black Veil Brides",
+     "spotify_id": "6O7MpKrY91vlCd4Osi6XKs",
+     "url": "https://open.spotify.com/artist/6O7MpKrY91vlCd4Osi6XKs",
+     "genres": [],
+     "songkick_genres": [
+      "metal",
+      "rock"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178dee6174a49df1a8b2dae32bb",
+     "tracks": [
+      {
+       "id": "1RTYixE1DD3g3upEpmCJpa",
+       "uri": "spotify:track:1RTYixE1DD3g3upEpmCJpa",
+       "name": "In The End",
+       "popularity": null,
+       "album": "Wretched And Divine: The Story Of The Wild Ones",
+       "album_type": "album",
+       "release_date": "2012-01-01",
+       "duration_ms": 228280,
+       "explicit": false
+      },
+      {
+       "id": "1rgPXmgq1rOwglSwaTrq9S",
+       "uri": "spotify:track:1rgPXmgq1rOwglSwaTrq9S",
+       "name": "Fallen Angels",
+       "popularity": null,
+       "album": "Set The World On Fire",
+       "album_type": "album",
+       "release_date": "2011-01-01",
+       "duration_ms": 224573,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": [
+      "metal",
+      "rock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43504246",
+   "name": "Spin Cycle @ King Tut's Wah Wah Hut",
+   "source": "songkick",
+   "date": "2027-01-08",
+   "start": "2027-01-08T19:30:00",
+   "venue": "King Tut's Wah Wah Hut",
+   "venue_id": "king-tut-s-wah-wah-hut",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43504246-spin-cycle-at-king-tuts-wah-wah-hut",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.86263,
+   "lng": -4.265,
+   "headliner": "Spin Cycle",
+   "artists": [
+    {
+     "name": "Spin Cycle",
+     "spotify_name": "Spin Cycle",
+     "spotify_id": "2JaBvIfd5yxriOnNCCyEvr",
+     "url": "https://open.spotify.com/artist/2JaBvIfd5yxriOnNCCyEvr",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178755069d2f1550c09c71cd88d",
+     "tracks": [
+      {
+       "id": "3qBt4JWlxCtTHlxjL1ypNc",
+       "uri": "spotify:track:3qBt4JWlxCtTHlxjL1ypNc",
+       "name": "Dreams of Sand",
+       "popularity": null,
+       "album": "Dreams of Sand",
+       "album_type": "single",
+       "release_date": "2026-08-28",
+       "duration_ms": 244608,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    },
+    {
+     "name": "Harry Miles-Watson",
+     "spotify_name": "Harry Miles-Watson",
+     "spotify_id": "1LpNzV3qzrt2gEXNVZ3MwP",
+     "url": "https://open.spotify.com/artist/1LpNzV3qzrt2gEXNVZ3MwP",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178258320c36a72f2ec31cef8ac",
+     "tracks": [
+      {
+       "id": "7l3N7gdVxduIE4rON0eBVw",
+       "uri": "spotify:track:7l3N7gdVxduIE4rON0eBVw",
+       "name": "Fables",
+       "popularity": null,
+       "album": "Probation Period",
+       "album_type": "album",
+       "release_date": "2026-06-01",
+       "duration_ms": 188016,
+       "explicit": false
+      },
+      {
+       "id": "6cx27oLGAOc7iCumxxyKSL",
+       "uri": "spotify:track:6cx27oLGAOc7iCumxxyKSL",
+       "name": "The Dog",
+       "popularity": null,
+       "album": "The Dog",
+       "album_type": "single",
+       "release_date": "2025-10-31",
+       "duration_ms": 264000,
+       "explicit": true
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43537257",
+   "name": "Alex Apolline @ The Hug & Pint",
+   "source": "songkick",
+   "date": "2027-01-08",
+   "start": "2027-01-08T19:30:00",
+   "venue": "The Hug & Pint",
+   "venue_id": "the-hug-pint",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43537257-alex-apolline-at-hug-and-pint",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.87223,
+   "lng": -4.2724,
+   "headliner": "Alex Apolline",
+   "artists": [
+    {
+     "name": "Alex Apolline",
+     "spotify_name": "Alex Apolline",
+     "spotify_id": "45daMU0LyV9jLb0e8gbKvU",
+     "url": "https://open.spotify.com/artist/45daMU0LyV9jLb0e8gbKvU",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178b000602b12f93695916a2f50",
+     "tracks": [
+      {
+       "id": "0dnSCFs5Ay38QiKmzCPaF6",
+       "uri": "spotify:track:0dnSCFs5Ay38QiKmzCPaF6",
+       "name": "HIT ME WHERE IT HURTS.",
+       "popularity": null,
+       "album": "HIT ME WHERE IT HURTS.",
+       "album_type": "single",
+       "release_date": "2025-11-28",
+       "duration_ms": 217045,
+       "explicit": false
+      },
+      {
+       "id": "5Xn7X4n8chsylW9kYpYO5M",
+       "uri": "spotify:track:5Xn7X4n8chsylW9kYpYO5M",
+       "name": "RADICAL CASUAL ROMANCE",
+       "popularity": null,
+       "album": "RADICAL CASUAL ROMANCE",
+       "album_type": "single",
+       "release_date": "2026-06-26",
+       "duration_ms": 235903,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "42902817",
+   "name": "Marti Pellow @ SEC Armadillo",
+   "source": "songkick",
+   "date": "2027-01-09",
+   "start": "2027-01-09T13:30:00",
+   "venue": "SEC Armadillo",
+   "venue_id": "sec-armadillo",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/42902817-marti-pellow-at-sec-armadillo",
+   "also_listed": [
+    {
+     "source": "songkick",
+     "url": "https://www.songkick.com/concerts/42902793-marti-pellow-at-sec-armadillo"
+    }
+   ],
+   "price": null,
+   "lat": 55.86108,
+   "lng": -4.28924,
+   "headliner": "Marti Pellow",
+   "artists": [
+    {
+     "name": "Marti Pellow",
+     "spotify_name": "Marti Pellow",
+     "spotify_id": "73C7mbrvLWUKVFY7Zc1PPN",
+     "url": "https://open.spotify.com/artist/73C7mbrvLWUKVFY7Zc1PPN",
+     "genres": [],
+     "songkick_genres": [
+      "r_and_b"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17881c401c0638ffa062970c4ff",
+     "tracks": [
+      {
+       "id": "4ivmMVxoRpVQDCn5pQc88r",
+       "uri": "spotify:track:4ivmMVxoRpVQDCn5pQc88r",
+       "name": "Love Is All Around 2024",
+       "popularity": null,
+       "album": "Love Is All Around 2024",
+       "album_type": "single",
+       "release_date": "2024-10-14",
+       "duration_ms": 267591,
+       "explicit": false
+      },
+      {
+       "id": "7EhpkukArNy2poxnrrs1cf",
+       "uri": "spotify:track:7EhpkukArNy2poxnrrs1cf",
+       "name": "Love Is All Around",
+       "popularity": null,
+       "album": "Marti Pellow Sings The Hits Of Wet Wet Wet & Smile",
+       "album_type": "album",
+       "release_date": "2002-01-01",
+       "duration_ms": 238360,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": [
+      "r&b"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43537264",
+   "name": "Oscura @ The Hug & Pint",
+   "source": "songkick",
+   "date": "2027-01-09",
+   "start": "2027-01-09T13:30:00",
+   "venue": "The Hug & Pint",
+   "venue_id": "the-hug-pint",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43537264-oscura-at-hug-and-pint",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.87223,
+   "lng": -4.2724,
+   "headliner": "Archangel",
+   "artists": [
+    {
+     "name": "Archangel",
+     "spotify_name": "Archangel",
+     "spotify_id": "0kscgqHt8YBWmjKbf5XIGz",
+     "url": "https://open.spotify.com/artist/0kscgqHt8YBWmjKbf5XIGz",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1780cac9169cdb1331b953110c6",
+     "tracks": [
+      {
+       "id": "710HWXa4kYje6SQZjQNKC8",
+       "uri": "spotify:track:710HWXa4kYje6SQZjQNKC8",
+       "name": "Hesitate",
+       "popularity": null,
+       "album": "Hesitate",
+       "album_type": "single",
+       "release_date": "2025-02-28",
+       "duration_ms": 227206,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43544048",
+   "name": "Bimini @ Audio",
+   "source": "songkick",
+   "date": "2027-01-09",
+   "start": "2027-01-09T23:00:00",
+   "venue": "Audio",
+   "venue_id": "audio",
+   "locality": "Glasgow",
+   "url": "https://www.songkick.com/concerts/43544048-bimini-at-audio",
+   "also_listed": [],
+   "price": null,
+   "lat": 55.85761,
+   "lng": -4.25808,
+   "headliner": "Bimini",
+   "artists": [
+    {
+     "name": "Bimini",
+     "spotify_name": "Bimini",
+     "spotify_id": "5QSfJ3Ny5A3AAmv2gg1pCk",
+     "url": "https://open.spotify.com/artist/5QSfJ3Ny5A3AAmv2gg1pCk",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178d9fa6630a73986c830858deb",
+     "tracks": [
+      {
+       "id": "4RvaGqKiyfJW4ZtDW1h2Cd",
+       "uri": "spotify:track:4RvaGqKiyfJW4ZtDW1h2Cd",
+       "name": "Live My Life",
+       "popularity": null,
+       "album": "Live My Life",
+       "album_type": "single",
+       "release_date": "2026-11-06",
+       "duration_ms": 142451,
+       "explicit": false
+      },
+      {
+       "id": "3Mb8GFF6PbwWDUc7KCA5Tc",
+       "uri": "spotify:track:3Mb8GFF6PbwWDUc7KCA5Tc",
+       "name": "God Save This Queen",
+       "popularity": null,
+       "album": "God Save This Queen",
+       "album_type": "single",
+       "release_date": "2021-06-03",
+       "duration_ms": 194105,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
   }
  ],
  "unmatched": [
-  {
-   "artist": "Eimear Reidy",
-   "event": "ladr ache @ The Old Hairdresser's",
-   "date": "2026-12-02",
-   "reason": "no_tracks",
-   "candidates": []
-  },
-  {
-   "artist": "Sunami",
-   "event": "Sunami @ The Art School",
-   "date": "2026-12-03",
-   "reason": "no_tracks",
-   "candidates": []
-  },
-  {
-   "artist": "Bis",
-   "event": "Jesus Jones @ The Classic Grand",
-   "date": "2026-12-04",
-   "reason": "no_tracks",
-   "candidates": []
-  },
   {
    "artist": "Glitterbox",
    "event": "Glitterbox @ SWG3",
@@ -14952,20 +13540,6 @@
    "event": "The Warning @ St Luke's",
    "date": "2026-12-07",
    "reason": "not_on_lastfm",
-   "candidates": []
-  },
-  {
-   "artist": "VIØLETS",
-   "event": "Hill52 Radio's Xmas Fest 2026 @ Nice n' Sleazy",
-   "date": "2026-12-09",
-   "reason": "no_tracks",
-   "candidates": []
-  },
-  {
-   "artist": "Bogle",
-   "event": "Hill52 Radio's Xmas Fest 2026 @ Nice n' Sleazy",
-   "date": "2026-12-09",
-   "reason": "no_tracks",
    "candidates": []
   },
   {
@@ -15090,6 +13664,13 @@
    "candidates": []
   },
   {
+   "artist": "Ochre",
+   "event": "Count the Days @ The Audio Lounge",
+   "date": "2026-12-20",
+   "reason": "no_tracks",
+   "candidates": []
+  },
+  {
    "artist": "Azza",
    "event": "Azza @ Nice n' Sleazy",
    "date": "2026-12-21",
@@ -15141,6 +13722,13 @@
    ]
   },
   {
+   "artist": "Cafe Mambo Ibiza",
+   "event": "Cafe Mambo Ibiza @ The Social",
+   "date": "2026-12-31",
+   "reason": "no_tracks",
+   "candidates": []
+  },
+  {
    "artist": "Toastie",
    "event": "Stuffed Animals @ King Tut's Wah Wah Hut",
    "date": "2027-01-03",
@@ -15160,35 +13748,70 @@
    "date": "2027-01-06",
    "reason": "no_tracks",
    "candidates": []
+  },
+  {
+   "artist": "Antarctic Monkeys",
+   "event": "Antarctic Monkeys @ O2 Academy Glasgow",
+   "date": "2027-01-08",
+   "reason": "no_match",
+   "candidates": [
+    "Arctic Monkeys",
+    "The Reytons",
+    "The Kooks"
+   ]
+  },
+  {
+   "artist": "Obsessive X",
+   "event": "Spin Cycle @ King Tut's Wah Wah Hut",
+   "date": "2027-01-08",
+   "reason": "no_match",
+   "candidates": [
+    "The Obsessives",
+    "Obsessive Mindset",
+    "Obsessive Love"
+   ]
+  },
+  {
+   "artist": "Oscura",
+   "event": "Oscura @ The Hug & Pint",
+   "date": "2027-01-09",
+   "reason": "no_tracks",
+   "candidates": []
+  },
+  {
+   "artist": "Thorn",
+   "event": "Oscura @ The Hug & Pint",
+   "date": "2027-01-09",
+   "reason": "no_match",
+   "candidates": [
+    "Thornhill",
+    "thorne",
+    "Tracey Thorn"
+   ]
+  },
+  {
+   "artist": "Silvertone",
+   "event": "Silvertone @ King Tut's Wah Wah Hut",
+   "date": "2027-01-09",
+   "reason": "no_tracks",
+   "candidates": []
+  },
+  {
+   "artist": "Hazel",
+   "event": "Silvertone @ King Tut's Wah Wah Hut",
+   "date": "2027-01-09",
+   "reason": "no_match",
+   "candidates": [
+    "Hazel O'Connor",
+    "Hazel Day",
+    "Sister Hazel",
+    "Hazell Dean"
+   ]
   }
  ],
  "pending": [],
  "stopped_reason": null,
  "skipped": [
-  {
-   "name": "When Rivers Meet @ St Luke's",
-   "date": "2026-12-02",
-   "venue": "Saint Luke's",
-   "reason": "non_music"
-  },
-  {
-   "name": "Paddy Young @ The Stand Comedy Club",
-   "date": "2026-12-02",
-   "venue": "The Stand Comedy Club",
-   "reason": "non_music"
-  },
-  {
-   "name": "Jools Holland & His Rhythm & Blues Orchestra @ SEC Armadillo",
-   "date": "2026-12-04",
-   "venue": "SEC Armadillo",
-   "reason": "non_music"
-  },
-  {
-   "name": "Highstool Prophets @ Barrowland Ballroom",
-   "date": "2026-12-04",
-   "venue": "Barrowland Ballroom",
-   "reason": "non_music"
-  },
   {
    "name": "Jools Holland & His Rhythm & Blues Orchestra @ SEC Armadillo",
    "date": "2026-12-05",
@@ -15222,6 +13845,18 @@
   {
    "name": "Romesh Ranganathan .... @ King's Theatre, Glasgow",
    "date": "2027-01-06",
+   "venue": "King's Theatre, Glasgow",
+   "reason": "non_music"
+  },
+  {
+   "name": "Romesh Ranganathan .... @ King's Theatre, Glasgow",
+   "date": "2027-01-07",
+   "venue": "King's Theatre, Glasgow",
+   "reason": "non_music"
+  },
+  {
+   "name": "Romesh Ranganathan .... @ King's Theatre, Glasgow",
+   "date": "2027-01-08",
    "venue": "King's Theatre, Glasgow",
    "reason": "non_music"
   }

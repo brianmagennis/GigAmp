@@ -3,58 +3,11 @@
  "city_name": "Belfast, NI",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-04T22:06:25+00:00",
- "scraped_at": "2026-12-04T22:04:52+00:00",
+ "generated_at": "2026-12-05T21:57:45+00:00",
+ "scraped_at": "2026-12-05T21:57:31+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
  "venues": {
-  "limelight-1": {
-   "name": "Limelight 1",
-   "aliases": [
-    "Limelight 2",
-    "Limelight Complex",
-    "Limelight Lounge",
-    "The Limelight"
-   ],
-   "lat": 54.59351,
-   "lng": -5.92877
-  },
-  "empire-music-hall": {
-   "name": "Empire Music Hall",
-   "aliases": [],
-   "lat": 54.58827,
-   "lng": -5.93295
-  },
-  "voodoo": {
-   "name": "Voodoo",
-   "aliases": [],
-   "lat": 54.59865,
-   "lng": -5.93169
-  },
-  "oh-yeah-music-centre": {
-   "name": "Oh Yeah Music Centre",
-   "aliases": [],
-   "lat": 54.60206,
-   "lng": -5.92644
-  },
-  "the-menagerie": {
-   "name": "The Menagerie",
-   "aliases": [],
-   "lat": 54.58643,
-   "lng": -5.92502
-  },
-  "the-o2-belfast": {
-   "name": "The O2 Belfast",
-   "aliases": [],
-   "lat": 54.6041,
-   "lng": -5.91502
-  },
-  "ulster-sports-club": {
-   "name": "Ulster Sports Club",
-   "aliases": [],
-   "lat": 54.60074,
-   "lng": -5.92513
-  },
   "telegraph-building": {
    "name": "Telegraph Building",
    "aliases": [],
@@ -66,6 +19,28 @@
    "aliases": [],
    "lat": 54.58605,
    "lng": -5.92928
+  },
+  "the-menagerie": {
+   "name": "The Menagerie",
+   "aliases": [],
+   "lat": 54.58643,
+   "lng": -5.92502
+  },
+  "limelight-1": {
+   "name": "Limelight 1",
+   "aliases": [
+    "Limelight 2",
+    "Limelight Lounge",
+    "The Limelight"
+   ],
+   "lat": 54.59351,
+   "lng": -5.92877
+  },
+  "the-o2-belfast": {
+   "name": "The O2 Belfast",
+   "aliases": [],
+   "lat": 54.6041,
+   "lng": -5.91502
   },
   "the-harrison-chambers-of-distinction": {
    "name": "The Harrison Chambers of Distinction",
@@ -79,11 +54,29 @@
    "lat": 54.58493,
    "lng": -5.93825
   },
+  "ulster-sports-club": {
+   "name": "Ulster Sports Club",
+   "aliases": [],
+   "lat": 54.60074,
+   "lng": -5.92513
+  },
   "the-beehive-belfast": {
    "name": "The Beehive Belfast",
    "aliases": [],
    "lat": null,
    "lng": null
+  },
+  "empire-music-hall": {
+   "name": "Empire Music Hall",
+   "aliases": [],
+   "lat": 54.58827,
+   "lng": -5.93295
+  },
+  "oh-yeah-music-centre": {
+   "name": "Oh Yeah Music Centre",
+   "aliases": [],
+   "lat": 54.60206,
+   "lng": -5.92644
   },
   "revolucion-de-cuba-belfast": {
    "name": "Revolucion de Cuba - Belfast",
@@ -126,6 +119,12 @@
    "aliases": [],
    "lat": 54.6031,
    "lng": -5.93277
+  },
+  "voodoo": {
+   "name": "Voodoo",
+   "aliases": [],
+   "lat": 54.59865,
+   "lng": -5.93169
   },
   "the-a-centre": {
    "name": "The a Centre",
@@ -190,499 +189,6 @@
   "songkick"
  ],
  "events": [
-  {
-   "id": "43340769",
-   "name": "Okus @ Oh Yeah Music Centre",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04",
-   "venue": "Oh Yeah Music Centre",
-   "venue_id": "oh-yeah-music-centre",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43340769-okus-at-oh-yeah-music-centre",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60206,
-   "lng": -5.92644,
-   "headliner": "Acid Age",
-   "artists": [
-    {
-     "name": "Acid Age",
-     "spotify_name": "Acid Age",
-     "spotify_id": "20fIcvM36PxY7XTRjkNnh9",
-     "url": "https://open.spotify.com/artist/20fIcvM36PxY7XTRjkNnh9",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1789c88e51cb2f4ef2877481a0d",
-     "tracks": [
-      {
-       "id": "4oIrY9n1myswn4UHoAztFc",
-       "uri": "spotify:track:4oIrY9n1myswn4UHoAztFc",
-       "name": "State Your Business",
-       "popularity": null,
-       "album": "Perilous Compulsion",
-       "album_type": "album",
-       "release_date": "2025-03-28",
-       "duration_ms": 323444,
-       "explicit": false
-      },
-      {
-       "id": "7sqwSUCfydapLWKTvug4Q3",
-       "uri": "spotify:track:7sqwSUCfydapLWKTvug4Q3",
-       "name": "Hamster Wheel",
-       "popularity": null,
-       "album": "Perilous Compulsion",
-       "album_type": "album",
-       "release_date": "2025-03-28",
-       "duration_ms": 532400,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    },
-    {
-     "name": "Nomadic Rituals",
-     "spotify_name": "Nomadic Rituals",
-     "spotify_id": "14IJS6Oq5SaeAGvaGSNeYE",
-     "url": "https://open.spotify.com/artist/14IJS6Oq5SaeAGvaGSNeYE",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1787ba3307d3c7e81b9c9570d87",
-     "tracks": [
-      {
-       "id": "2bL7rbkD51Y9RcCNQKa0kG",
-       "uri": "spotify:track:2bL7rbkD51Y9RcCNQKa0kG",
-       "name": "Change",
-       "popularity": null,
-       "album": "Fust",
-       "album_type": "album",
-       "release_date": "2025-03-15",
-       "duration_ms": 402493,
-       "explicit": false
-      },
-      {
-       "id": "5I6TVEZ8AkB70ZP2pCOZqo",
-       "uri": "spotify:track:5I6TVEZ8AkB70ZP2pCOZqo",
-       "name": "Fault In The Process",
-       "popularity": null,
-       "album": "Fust",
-       "album_type": "album",
-       "release_date": "2025-03-15",
-       "duration_ms": 433546,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    },
-    {
-     "name": "Indominus",
-     "spotify_name": "Indominus",
-     "spotify_id": "6NS7ZBJl1vAqnQfAZC6kIw",
-     "url": "https://open.spotify.com/artist/6NS7ZBJl1vAqnQfAZC6kIw",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17830a030850558a67dc35c8de6",
-     "tracks": [
-      {
-       "id": "5KUQUAD4bks8slvAuquE8G",
-       "uri": "spotify:track:5KUQUAD4bks8slvAuquE8G",
-       "name": "WAR",
-       "popularity": null,
-       "album": "WAR",
-       "album_type": "single",
-       "release_date": "2023-12-15",
-       "duration_ms": 268846,
-       "explicit": true
-      },
-      {
-       "id": "3jOLXjTHATntoAKn0xs3tH",
-       "uri": "spotify:track:3jOLXjTHATntoAKn0xs3tH",
-       "name": "Black Lake",
-       "popularity": null,
-       "album": "Black Lake",
-       "album_type": "single",
-       "release_date": "2026-05-30",
-       "duration_ms": 237541,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43449348",
-   "name": "Beoga @ Empire Music Hall",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04T19:00:00",
-   "venue": "Empire Music Hall",
-   "venue_id": "empire-music-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43449348-beoga-at-empire-music-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.58827,
-   "lng": -5.93295,
-   "headliner": "Beoga",
-   "artists": [
-    {
-     "name": "Beoga",
-     "spotify_name": "Beoga",
-     "spotify_id": "659fOqEHzm3jL8AeWuOwXO",
-     "url": "https://open.spotify.com/artist/659fOqEHzm3jL8AeWuOwXO",
-     "genres": [],
-     "songkick_genres": [
-      "folk_blues"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1783ecb52d56385107d1932bdf4",
-     "tracks": [
-      {
-       "id": "3YBZvnl7BnlsaJgscOdLtz",
-       "uri": "spotify:track:3YBZvnl7BnlsaJgscOdLtz",
-       "name": "Up",
-       "popularity": null,
-       "album": "Breathe",
-       "album_type": "single",
-       "release_date": "2021-04-09",
-       "duration_ms": 192666,
-       "explicit": false
-      },
-      {
-       "id": "3tlhkUX8fpSVRWmvInFImm",
-       "uri": "spotify:track:3tlhkUX8fpSVRWmvInFImm",
-       "name": "Shore Road Punk",
-       "popularity": null,
-       "album": "Phases",
-       "album_type": "album",
-       "release_date": "2025-06-06",
-       "duration_ms": 240000,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "blues"
-     ]
-    },
-    {
-     "name": "Pauline Scanlon",
-     "spotify_name": "Pauline Scanlon",
-     "spotify_id": "3n6h5gK81SaBzhlqJagENl",
-     "url": "https://open.spotify.com/artist/3n6h5gK81SaBzhlqJagENl",
-     "genres": [],
-     "songkick_genres": [
-      "folk_blues"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178117de5670c052dac73b802f9",
-     "tracks": [
-      {
-       "id": "0rQZSjapqPm2ZZKWm12dws",
-       "uri": "spotify:track:0rQZSjapqPm2ZZKWm12dws",
-       "name": "And I Love You So",
-       "popularity": null,
-       "album": "Red Colour Sun",
-       "album_type": "album",
-       "release_date": "2004",
-       "duration_ms": 263440,
-       "explicit": false
-      },
-      {
-       "id": "17c7ACR3ifpn9EeUNb4MJt",
-       "uri": "spotify:track:17c7ACR3ifpn9EeUNb4MJt",
-       "name": "The Well Below The Valley-O",
-       "popularity": null,
-       "album": "The Unquiet",
-       "album_type": "album",
-       "release_date": "2022-04-08",
-       "duration_ms": 337906,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "blues"
-     ]
-    },
-    {
-     "name": "Barry Kerr",
-     "spotify_name": "Barry Kerr",
-     "spotify_id": "6pPmaPfE8nnE3AzRSRbdiD",
-     "url": "https://open.spotify.com/artist/6pPmaPfE8nnE3AzRSRbdiD",
-     "genres": [],
-     "songkick_genres": [
-      "folk_blues"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1785f9233576c76084b9721108c",
-     "tracks": [
-      {
-       "id": "7MIfjEmHWy7kgEobfHe5nf",
-       "uri": "spotify:track:7MIfjEmHWy7kgEobfHe5nf",
-       "name": "Those Were the Days",
-       "popularity": null,
-       "album": "Those Were the Days",
-       "album_type": "single",
-       "release_date": "2020-11-17",
-       "duration_ms": 205688,
-       "explicit": false
-      },
-      {
-       "id": "6MUyjNo4toBN67LqWVMtVK",
-       "uri": "spotify:track:6MUyjNo4toBN67LqWVMtVK",
-       "name": "The snows they melt the soonest",
-       "popularity": null,
-       "album": "Curlew's cry",
-       "album_type": "album",
-       "release_date": "2025-11-05",
-       "duration_ms": 243293,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "blues"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43253165",
-   "name": "Ethan Regan @ Voodoo",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04T19:00:00",
-   "venue": "Voodoo",
-   "venue_id": "voodoo",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43253165-ethan-regan-at-voodoo",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59865,
-   "lng": -5.93169,
-   "headliner": "Ethan Regan",
-   "artists": [
-    {
-     "name": "Ethan Regan",
-     "spotify_name": "Ethan Regan",
-     "spotify_id": "3UNkRVGHGCrGCE0930Bt9e",
-     "url": "https://open.spotify.com/artist/3UNkRVGHGCrGCE0930Bt9e",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17868902004309fad2209b0fc88",
-     "tracks": [
-      {
-       "id": "5kiaoZmRMIt2ntrk7smJoT",
-       "uri": "spotify:track:5kiaoZmRMIt2ntrk7smJoT",
-       "name": "peach tree",
-       "popularity": null,
-       "album": "peach tree",
-       "album_type": "single",
-       "release_date": "2024-09-25",
-       "duration_ms": 230974,
-       "explicit": false
-      },
-      {
-       "id": "676UGPoceFxnlyPXa01uNk",
-       "uri": "spotify:track:676UGPoceFxnlyPXa01uNk",
-       "name": "double cup",
-       "popularity": null,
-       "album": "double cup",
-       "album_type": "single",
-       "release_date": "2026-07-24",
-       "duration_ms": 220184,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "432869782",
-   "name": "Dusky @ Limelight 2",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04T22:30:00",
-   "venue": "Limelight 1",
-   "venue_id": "limelight-1",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43286978-dusky-at-limelight-2",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59351,
-   "lng": -5.92877,
-   "headliner": "Dusky",
-   "artists": [
-    {
-     "name": "Dusky",
-     "spotify_name": "Dusky",
-     "spotify_id": "5gqoUf9vKKv96b1c0GBKwu",
-     "url": "https://open.spotify.com/artist/5gqoUf9vKKv96b1c0GBKwu",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1781ea936c1e56ae20623443d1c",
-     "tracks": [
-      {
-       "id": "7iHIbOhn3N0AZF5Tky6DhM",
-       "uri": "spotify:track:7iHIbOhn3N0AZF5Tky6DhM",
-       "name": "Careless",
-       "popularity": null,
-       "album": "Careless",
-       "album_type": "single",
-       "release_date": "2013-09-30",
-       "duration_ms": 391685,
-       "explicit": false
-      },
-      {
-       "id": "24l89K0BMECpHu48eHLoYY",
-       "uri": "spotify:track:24l89K0BMECpHu48eHLoYY",
-       "name": "Bindweed - Limonata Mix",
-       "popularity": null,
-       "album": "Bindweed (Limonata Mix)",
-       "album_type": "single",
-       "release_date": "2026-11-27",
-       "duration_ms": 213275,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": [
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43510432",
-   "name": "Julian Anthony @ Ulster Sports Club",
-   "source": "songkick",
-   "date": "2026-12-04",
-   "start": "2026-12-04T22:30:00",
-   "venue": "Ulster Sports Club",
-   "venue_id": "ulster-sports-club",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43510432-julian-anthony-at-ulster-sports-club",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60074,
-   "lng": -5.92513,
-   "headliner": "Julian Anthony",
-   "artists": [
-    {
-     "name": "Julian Anthony",
-     "spotify_name": "Julian Anthony",
-     "spotify_id": "7roiwCBPi4rL7vulizMjHY",
-     "url": "https://open.spotify.com/artist/7roiwCBPi4rL7vulizMjHY",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1787d23d65225123760a5c9cec2",
-     "tracks": [
-      {
-       "id": "3LHIcvGNYh91A3DVyvI9g9",
-       "uri": "spotify:track:3LHIcvGNYh91A3DVyvI9g9",
-       "name": "I Want U - Julian Anthony Remix",
-       "popularity": null,
-       "album": "Prove Yourself E.P.",
-       "album_type": "single",
-       "release_date": "2021-11-05",
-       "duration_ms": 359087,
-       "explicit": false
-      },
-      {
-       "id": "5MedARQdlgaw66BQQE62ll",
-       "uri": "spotify:track:5MedARQdlgaw66BQQE62ll",
-       "name": "No Sleep",
-       "popularity": null,
-       "album": "Missing Pieces",
-       "album_type": "single",
-       "release_date": "2025-11-28",
-       "duration_ms": 424278,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "genres_canon": []
-    }
-   ]
-  },
   {
    "id": "43457374",
    "name": "Om Unit @ The Menagerie",
@@ -5206,6 +4712,67 @@
    ]
   },
   {
+   "id": "43558408",
+   "name": "Tall Paul @ Telegraph Building",
+   "source": "songkick",
+   "date": "2026-12-27",
+   "start": "2026-12-27T21:00:00",
+   "venue": "Telegraph Building",
+   "venue_id": "telegraph-building",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43558408-tall-paul-at-telegraph-building",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "headliner": "Tall Paul",
+   "artists": [
+    {
+     "name": "Tall Paul",
+     "spotify_name": "Tall Paul",
+     "spotify_id": "0RXgSe2pCSZ6DJitqJZ6nt",
+     "url": "https://open.spotify.com/artist/0RXgSe2pCSZ6DJitqJZ6nt",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178fa35941e841b0666a90b2b8e",
+     "tracks": [
+      {
+       "id": "7EmNwZVqZWmXZJwGunn5zL",
+       "uri": "spotify:track:7EmNwZVqZWmXZJwGunn5zL",
+       "name": "Rock Da House",
+       "popularity": null,
+       "album": "Rock Da House",
+       "album_type": "single",
+       "release_date": "1997-03-17",
+       "duration_ms": 449773,
+       "explicit": false
+      },
+      {
+       "id": "5EbnMbqNSJeVCL8gjH0gAd",
+       "uri": "spotify:track:5EbnMbqNSJeVCL8gjH0gAd",
+       "name": "Voodoo Ray - Original Mix",
+       "popularity": null,
+       "album": "Voodoo Ray",
+       "album_type": "single",
+       "release_date": "2020-10-01",
+       "duration_ms": 170322,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
    "id": "43505247",
    "name": "Language of Flowers @ Oh Yeah Music Centre",
    "source": "songkick",
@@ -5566,27 +5133,260 @@
      "genres_canon": []
     }
    ]
+  },
+  {
+   "id": "43558415",
+   "name": "Nomadic Rituals @ Voodoo",
+   "source": "songkick",
+   "date": "2027-01-08",
+   "start": "2027-01-08T15:00:00",
+   "venue": "Voodoo",
+   "venue_id": "voodoo",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43558415-nomadic-rituals-at-voodoo",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59865,
+   "lng": -5.93169,
+   "headliner": "Nomadic Rituals",
+   "artists": [
+    {
+     "name": "Nomadic Rituals",
+     "spotify_name": "Nomadic Rituals",
+     "spotify_id": "14IJS6Oq5SaeAGvaGSNeYE",
+     "url": "https://open.spotify.com/artist/14IJS6Oq5SaeAGvaGSNeYE",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1787ba3307d3c7e81b9c9570d87",
+     "tracks": [
+      {
+       "id": "2bL7rbkD51Y9RcCNQKa0kG",
+       "uri": "spotify:track:2bL7rbkD51Y9RcCNQKa0kG",
+       "name": "Change",
+       "popularity": null,
+       "album": "Fust",
+       "album_type": "album",
+       "release_date": "2025-03-15",
+       "duration_ms": 402493,
+       "explicit": false
+      },
+      {
+       "id": "5I6TVEZ8AkB70ZP2pCOZqo",
+       "uri": "spotify:track:5I6TVEZ8AkB70ZP2pCOZqo",
+       "name": "Fault In The Process",
+       "popularity": null,
+       "album": "Fust",
+       "album_type": "album",
+       "release_date": "2025-03-15",
+       "duration_ms": 433546,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    },
+    {
+     "name": "Slomatics",
+     "spotify_name": "Slomatics",
+     "spotify_id": "2uEQL5iDUQWZopufadIW13",
+     "url": "https://open.spotify.com/artist/2uEQL5iDUQWZopufadIW13",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1789b85c2a9e16bfd04360a485f",
+     "tracks": [
+      {
+       "id": "4XofjFBP6J6ey0He9rVRz7",
+       "uri": "spotify:track:4XofjFBP6J6ey0He9rVRz7",
+       "name": "Buried Axes on Regulus Minor",
+       "popularity": null,
+       "album": "Ascend/Descend",
+       "album_type": "single",
+       "release_date": "2022-04-22",
+       "duration_ms": 234497,
+       "explicit": false
+      },
+      {
+       "id": "1RUIFlRkltxbygWTfoABbu",
+       "uri": "spotify:track:1RUIFlRkltxbygWTfoABbu",
+       "name": "Auto-Skull",
+       "popularity": null,
+       "album": "Atomicult",
+       "album_type": "album",
+       "release_date": "2025-09-12",
+       "duration_ms": 297826,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    },
+    {
+     "name": "Elder Druid",
+     "spotify_name": "Elder Druid",
+     "spotify_id": "2zWUOtfchsr9yoj1bPANGO",
+     "url": "https://open.spotify.com/artist/2zWUOtfchsr9yoj1bPANGO",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178e1337ebd9fde84c15f4ddae0",
+     "tracks": [
+      {
+       "id": "2j2Roc1zW3YJkWyojad9ff",
+       "uri": "spotify:track:2j2Roc1zW3YJkWyojad9ff",
+       "name": "Red Priestess",
+       "popularity": null,
+       "album": "The Attic Sessions EP",
+       "album_type": "single",
+       "release_date": "2016-05-27",
+       "duration_ms": 315431,
+       "explicit": false
+      },
+      {
+       "id": "0hMw09VBo6plRS2z1cKcJ5",
+       "uri": "spotify:track:0hMw09VBo6plRS2z1cKcJ5",
+       "name": "Golgotha",
+       "popularity": null,
+       "album": "Golgotha",
+       "album_type": "album",
+       "release_date": "2020-01-17",
+       "duration_ms": 400858,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    },
+    {
+     "name": "Separation",
+     "spotify_name": "The Separation",
+     "spotify_id": "58kYL2xpjE2FBIqcayFm5v",
+     "url": "https://open.spotify.com/artist/58kYL2xpjE2FBIqcayFm5v",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17852e270740269a39a37bcbede",
+     "tracks": [
+      {
+       "id": "31QCiwSIKFbbvg0WJdPljA",
+       "uri": "spotify:track:31QCiwSIKFbbvg0WJdPljA",
+       "name": "Damnation",
+       "popularity": null,
+       "album": "Split",
+       "album_type": "album",
+       "release_date": "2008-08-01",
+       "duration_ms": 193856,
+       "explicit": false
+      },
+      {
+       "id": "1tKq9qNUh4l0wSJNiUwlRY",
+       "uri": "spotify:track:1tKq9qNUh4l0wSJNiUwlRY",
+       "name": "Lament",
+       "popularity": null,
+       "album": "No Exit",
+       "album_type": "album",
+       "release_date": "2009-07-13",
+       "duration_ms": 114964,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43283448",
+   "name": "The Adventures @ Empire Music Hall",
+   "source": "songkick",
+   "date": "2027-01-09",
+   "start": "2027-01-09T19:30:00",
+   "venue": "Empire Music Hall",
+   "venue_id": "empire-music-hall",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43283448-adventures-at-empire-music-hall",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.58827,
+   "lng": -5.93295,
+   "headliner": "The Adventures",
+   "artists": [
+    {
+     "name": "The Adventures",
+     "spotify_name": "The Adventures",
+     "spotify_id": "6ZXLmQi3SPQEh8mXNDldRC",
+     "url": "https://open.spotify.com/artist/6ZXLmQi3SPQEh8mXNDldRC",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/026575bcff312d944b2ff7aa0b5ee026d5e96d7a",
+     "tracks": [
+      {
+       "id": "19iFBK8ehrmY1vhEymBlyf",
+       "uri": "spotify:track:19iFBK8ehrmY1vhEymBlyf",
+       "name": "Broken Land",
+       "popularity": null,
+       "album": "The Sea Of Love",
+       "album_type": "album",
+       "release_date": "1988",
+       "duration_ms": 304159,
+       "explicit": false
+      },
+      {
+       "id": "7aSCwJRpyGMbNjPFMsrcC2",
+       "uri": "spotify:track:7aSCwJRpyGMbNjPFMsrcC2",
+       "name": "Drowning in the Sea of Love",
+       "popularity": null,
+       "album": "The Sea Of Love",
+       "album_type": "album",
+       "release_date": "1988",
+       "duration_ms": 275173,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "genres_canon": []
+    }
+   ]
   }
  ],
  "unmatched": [
-  {
-   "artist": "Okus",
-   "event": "Okus @ Oh Yeah Music Centre",
-   "date": "2026-12-04",
-   "reason": "no_tracks",
-   "candidates": []
-  },
-  {
-   "artist": "The Style Councillors",
-   "event": "The Style Councillors @ Limelight Complex",
-   "date": "2026-12-04",
-   "reason": "no_match",
-   "candidates": [
-    "The Style Council",
-    "The Stylistics",
-    "Styles P"
-   ]
-  },
   {
    "artist": "One Night In Nashville",
    "event": "One Night In Nashville @ Limelight 2",
@@ -5688,18 +5488,6 @@
  "pending": [],
  "stopped_reason": null,
  "skipped": [
-  {
-   "name": "Deptford Northern Soul Club @ The Menagerie",
-   "date": "2026-12-04",
-   "venue": "The Menagerie",
-   "reason": "non_music"
-  },
-  {
-   "name": "Heineken Green Room @ The O2 Belfast",
-   "date": "2026-12-04",
-   "venue": "The O2 Belfast",
-   "reason": "non_music"
-  },
   {
    "name": "Heineken Green Room @ The O2 Belfast",
    "date": "2026-12-05",
