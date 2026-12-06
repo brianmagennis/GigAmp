@@ -945,46 +945,11 @@
 },
 "tzienna": {
 "query": "Tzienna",
-"fetched_at": "2026-09-07T06:58:49+00:00",
-"reach": {
-"listeners": 2,
-"playcount": 19,
-"tags": [],
-"tier": 1,
-"lastfm_url": "https://www.last.fm/music/Tzienna"
-},
-"spotify_id": "1hLDVU6vQBLUiztvoNxNTo",
-"spotify_name": "Tzienna",
-"url": "https://open.spotify.com/artist/1hLDVU6vQBLUiztvoNxNTo",
-"genres": [],
-"popularity": null,
-"followers": null,
-"image": "https://i.scdn.co/image/ab6761610000f178b0b7a5f747dd1e9525ceae48",
-"tracks": [
-{
-"id": "5YlqH2TYDZpG8jVeCwMlQA",
-"uri": "spotify:track:5YlqH2TYDZpG8jVeCwMlQA",
-"name": "hush",
-"popularity": null,
-"album": "hush",
-"album_type": "single",
-"release_date": "2024-01-16",
-"duration_ms": 225990,
-"explicit": false
-},
-{
-"id": "30SBBoagnCVJYGt2ntrYod",
-"uri": "spotify:track:30SBBoagnCVJYGt2ntrYod",
-"name": "Brimming",
-"popularity": null,
-"album": "Brimming",
-"album_type": "single",
-"release_date": "2025-11-21",
-"duration_ms": 292398,
-"explicit": false
-}
-],
-"rank_source": "search"
+"fetched_at": "2026-12-06T22:00:40+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
 },
 "earth altar empress lumivore goblin vessel": {
 "query": "Earth Altar // Empress // Lumivore // Goblin Vessel",
@@ -15815,20 +15780,8 @@
 },
 "math club": {
 "query": "Math Club",
-"fetched_at": "2026-11-06T20:31:40+00:00",
-"reach": {
-"listeners": 964,
-"playcount": 10489,
-"tags": [
-"alternative",
-"indie rock",
-"emo",
-"post-rock"
-],
-"tier": 1,
-"lastfm_url": "https://www.last.fm/music/Math+Club",
-"mbid": null
-},
+"fetched_at": "2026-12-06T22:00:29+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "7AdXYHop5I23ypWA3wuANb",
 "spotify_name": "MATH CLUB",
@@ -15848,20 +15801,9 @@
 "release_date": "2025-06-13",
 "duration_ms": 171381,
 "explicit": false
-},
-{
-"id": "35FAUjXXg0FJ8aGJFV48CC",
-"uri": "spotify:track:35FAUjXXg0FJ8aGJFV48CC",
-"name": "Holland Park",
-"popularity": null,
-"album": "Holland Park",
-"album_type": "single",
-"release_date": "2025-10-17",
-"duration_ms": 180799,
-"explicit": false
 }
 ],
-"rank_source": "lastfm",
+"rank_source": "search",
 "mbid": null
 },
 "lazy dynamite": {
@@ -18403,7 +18345,7 @@
 },
 "dreaded soul": {
 "query": "Dreaded Soul",
-"fetched_at": "2026-09-28T20:38:26+00:00",
+"fetched_at": "2026-12-06T22:00:39+00:00",
 "spotify_id": null,
 "reach": null,
 "skip_reason": "not_on_lastfm",
@@ -46702,15 +46644,8 @@
 },
 "janky bungag": {
 "query": "Janky Bungag",
-"fetched_at": "2026-11-06T20:29:56+00:00",
-"reach": {
-"listeners": 641,
-"playcount": 4007,
-"tags": [],
-"tier": 1,
-"lastfm_url": "https://www.last.fm/music/Janky+Bungag",
-"mbid": "bb7ccdef-03ec-4396-b78e-0b80bf91d600"
-},
+"fetched_at": "2026-12-06T22:00:37+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "0k4V8HqSryWQ14gyzUJZgD",
 "spotify_name": "Janky Bungag",
@@ -46721,30 +46656,30 @@
 "image": "https://i.scdn.co/image/ab6761610000f178e3b8349e1e45070633cef742",
 "tracks": [
 {
-"id": "7IHF24G4vHlkTyh0l3wmPg",
-"uri": "spotify:track:7IHF24G4vHlkTyh0l3wmPg",
-"name": "The Rocks",
+"id": "6Mha8lkoB9sMovzbi1WPDU",
+"uri": "spotify:track:6Mha8lkoB9sMovzbi1WPDU",
+"name": "Third Wheelin’ (In a Four-Wheel Drive)",
 "popularity": null,
-"album": "The Rocks",
-"album_type": "single",
-"release_date": "2022-08-09",
-"duration_ms": 144672,
+"album": "Hangin' Out & Hangin' On",
+"album_type": "album",
+"release_date": "2026-11-06",
+"duration_ms": 172706,
 "explicit": false
 },
 {
-"id": "6T4LgqUnoMY2XwdhIrLToU",
-"uri": "spotify:track:6T4LgqUnoMY2XwdhIrLToU",
-"name": "Heartbreak Bound",
+"id": "5iiV0XDbmWk708wZ4xcYr8",
+"uri": "spotify:track:5iiV0XDbmWk708wZ4xcYr8",
+"name": "Losing Streak",
 "popularity": null,
-"album": "Janky Bungag",
+"album": "Hangin' Out & Hangin' On",
 "album_type": "album",
-"release_date": "2023-11-03",
-"duration_ms": 130845,
+"release_date": "2026-11-06",
+"duration_ms": 239453,
 "explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "bb7ccdef-03ec-4396-b78e-0b80bf91d600"
+"rank_source": "search",
+"mbid": null
 },
 "royal sundowners": {
 "query": "The Royal Sundowners",
@@ -60001,19 +59936,8 @@
 },
 "chris staples": {
 "query": "Chris Staples",
-"fetched_at": "2026-11-06T20:31:34+00:00",
-"reach": {
-"listeners": 203187,
-"playcount": 1681283,
-"tags": [
-"folk",
-"acoustic",
-"christian indie"
-],
-"tier": 3,
-"lastfm_url": "https://www.last.fm/music/Chris+Staples",
-"mbid": "6497d95c-a383-4e8a-8302-724a90264aa8"
-},
+"fetched_at": "2026-12-06T22:00:27+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "5DAYFETp2MfJgHkgbkJvoX",
 "spotify_name": "Chris Staples",
@@ -60046,25 +59970,13 @@
 "explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "6497d95c-a383-4e8a-8302-724a90264aa8"
+"rank_source": "search",
+"mbid": null
 },
 "willi carlisle": {
 "query": "Willi Carlisle",
-"fetched_at": "2026-11-06T20:31:36+00:00",
-"reach": {
-"listeners": 32027,
-"playcount": 858545,
-"tags": [
-"americana",
-"folk",
-"country",
-"lgbtq"
-],
-"tier": 2,
-"lastfm_url": "https://www.last.fm/music/Willi+Carlisle",
-"mbid": "2edad2c2-cff9-4a69-96f6-8a53616051b5"
-},
+"fetched_at": "2026-12-06T22:00:28+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "3JXh5RaaZipkV08RQK9L3L",
 "spotify_name": "Willi Carlisle",
@@ -60086,35 +59998,24 @@
 "explicit": true
 },
 {
-"id": "6BzJigGu37BKBElI9soPpJ",
-"uri": "spotify:track:6BzJigGu37BKBElI9soPpJ",
-"name": "Critterland",
+"id": "1dMg4zYPDZtCYVza1tZL0K",
+"uri": "spotify:track:1dMg4zYPDZtCYVza1tZL0K",
+"name": "She Only Loves Horses",
 "popularity": null,
-"album": "Critterland",
+"album": "The Universal Bubba",
 "album_type": "album",
-"release_date": "2024-01-26",
-"duration_ms": 249383,
-"explicit": false
+"release_date": "2026-11-06",
+"duration_ms": 255746,
+"explicit": true
 }
 ],
-"rank_source": "lastfm",
-"mbid": "2edad2c2-cff9-4a69-96f6-8a53616051b5"
+"rank_source": "search",
+"mbid": null
 },
 "amelia day": {
 "query": "Amelia Day",
-"fetched_at": "2026-11-06T20:31:37+00:00",
-"reach": {
-"listeners": 63555,
-"playcount": 589953,
-"tags": [
-"queer",
-"folk",
-"indie folk"
-],
-"tier": 3,
-"lastfm_url": "https://www.last.fm/music/Amelia+Day",
-"mbid": "4d73e43f-840c-46a6-9b48-d48c458b06d5"
-},
+"fetched_at": "2026-12-06T22:00:28+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "53DjiwdQhw5LbqB0LHDd5y",
 "spotify_name": "Amelia Day",
@@ -60136,31 +60037,24 @@
 "explicit": false
 },
 {
-"id": "0WATJT9pMzCsAjRiMhfHyd",
-"uri": "spotify:track:0WATJT9pMzCsAjRiMhfHyd",
-"name": "Therapist's Wet Dream",
+"id": "4N4YShPNvjXbROKCiMjquz",
+"uri": "spotify:track:4N4YShPNvjXbROKCiMjquz",
+"name": "Eastward of Eden - Acoustic",
 "popularity": null,
-"album": "Therapist's Wet Dream",
+"album": "Eastward of Eden (Acoustic)",
 "album_type": "single",
-"release_date": "2023-09-15",
-"duration_ms": 222380,
+"release_date": "2022-12-16",
+"duration_ms": 235275,
 "explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "4d73e43f-840c-46a6-9b48-d48c458b06d5"
+"rank_source": "search",
+"mbid": null
 },
 "bryce alakai": {
 "query": "Bryce Alakai",
-"fetched_at": "2026-11-06T20:31:37+00:00",
-"reach": {
-"listeners": 9602,
-"playcount": 34922,
-"tags": [],
-"tier": 2,
-"lastfm_url": "https://www.last.fm/music/Bryce+Alakai",
-"mbid": "00b10e44-c713-4287-9532-99198c4e79ac"
-},
+"fetched_at": "2026-12-06T22:00:29+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "6xq5N3jccoYOrN19UUbo8B",
 "spotify_name": "Bryce Alakai",
@@ -60168,50 +60062,38 @@
 "genres": [],
 "popularity": null,
 "followers": null,
-"image": "https://i.scdn.co/image/ab6761610000f1784aef81a5dba5d67cec500b6b",
+"image": "https://i.scdn.co/image/ab6761610000f178efb65cc73e9a23347b605629",
 "tracks": [
 {
-"id": "2xk7cf5wwsdbjr44exbNIy",
-"uri": "spotify:track:2xk7cf5wwsdbjr44exbNIy",
-"name": "Lose My Mind",
+"id": "7kVflQ58eE21ugGgSrJZFC",
+"uri": "spotify:track:7kVflQ58eE21ugGgSrJZFC",
+"name": "Conscience",
 "popularity": null,
-"album": "Lose My Mind",
+"album": "Conscience",
 "album_type": "single",
-"release_date": "2024-09-27",
-"duration_ms": 180451,
-"explicit": false
+"release_date": "2026-11-20",
+"duration_ms": 144099,
+"explicit": true
 },
 {
-"id": "0T8mzV92Rvi3SBfHSXBbqf",
-"uri": "spotify:track:0T8mzV92Rvi3SBfHSXBbqf",
-"name": "Falling Back",
+"id": "3HvFhvZPgQOPUOTpDi1fZU",
+"uri": "spotify:track:3HvFhvZPgQOPUOTpDi1fZU",
+"name": "Blasé (Bryce Alakai Remix)",
 "popularity": null,
-"album": "Falling Back",
+"album": "Blasé (Bryce Alakai Remix)",
 "album_type": "single",
-"release_date": "2025-11-21",
-"duration_ms": 166567,
-"explicit": false
+"release_date": "2026-07-30",
+"duration_ms": 196363,
+"explicit": true
 }
 ],
-"rank_source": "lastfm",
-"mbid": "00b10e44-c713-4287-9532-99198c4e79ac"
+"rank_source": "search",
+"mbid": null
 },
 "yaima": {
 "query": "Yaima",
-"fetched_at": "2026-11-06T20:31:38+00:00",
-"reach": {
-"listeners": 39758,
-"playcount": 641510,
-"tags": [
-"downtempo",
-"dub",
-"didjeridu",
-"chillout"
-],
-"tier": 2,
-"lastfm_url": "https://www.last.fm/music/Yaima",
-"mbid": "6c40515b-918b-48c3-829f-abbeb7a9ca85"
-},
+"fetched_at": "2026-12-06T22:00:29+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "6ds1QR84YPoQUF8FPJusMQ",
 "spotify_name": "Yaima",
@@ -60222,6 +60104,17 @@
 "image": "https://i.scdn.co/image/ab6761610000f178b39f820dcf9b1bc9cf82f897",
 "tracks": [
 {
+"id": "62Ht1VYs31hakS949IqrW7",
+"uri": "spotify:track:62Ht1VYs31hakS949IqrW7",
+"name": "Magician",
+"popularity": null,
+"album": "Magician",
+"album_type": "single",
+"release_date": "2022-04-22",
+"duration_ms": 256000,
+"explicit": false
+},
+{
 "id": "09Se0cLRPqyyfDH1vpiJyP",
 "uri": "spotify:track:09Se0cLRPqyyfDH1vpiJyP",
 "name": "Gajumaru - Acoustic",
@@ -60231,21 +60124,10 @@
 "release_date": "2020-10-10",
 "duration_ms": 323950,
 "explicit": false
-},
-{
-"id": "2RcVaZ3Oc0566TjCvjbQQl",
-"uri": "spotify:track:2RcVaZ3Oc0566TjCvjbQQl",
-"name": "The Sacred",
-"popularity": null,
-"album": "Ovo",
-"album_type": "album",
-"release_date": "2016-11-18",
-"duration_ms": 277150,
-"explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "6c40515b-918b-48c3-829f-abbeb7a9ca85"
+"rank_source": "search",
+"mbid": null
 },
 "doom loops": {
 "query": "doom loops",
@@ -60272,20 +60154,8 @@
 },
 "ruby haunt": {
 "query": "Ruby Haunt",
-"fetched_at": "2026-11-06T20:31:42+00:00",
-"reach": {
-"listeners": 418092,
-"playcount": 5584879,
-"tags": [
-"dream pop",
-"slowcore",
-"indie rock",
-"shoegaze"
-],
-"tier": 3,
-"lastfm_url": "https://www.last.fm/music/Ruby+Haunt",
-"mbid": "835affab-1fe7-4696-b496-69ffc2831d65"
-},
+"fetched_at": "2026-12-06T22:00:30+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "7LpofGzdLlzTnTLOFUhDD5",
 "spotify_name": "Ruby Haunt",
@@ -60307,36 +60177,24 @@
 "explicit": false
 },
 {
-"id": "0fChhiJLvduCBLy1gyTWBI",
-"uri": "spotify:track:0fChhiJLvduCBLy1gyTWBI",
-"name": "Blue Hour",
+"id": "6mcfZIZhkEmNkh2ezmecvb",
+"uri": "spotify:track:6mcfZIZhkEmNkh2ezmecvb",
+"name": "Desire",
 "popularity": null,
-"album": "Blue Hour",
+"album": "Hurt",
 "album_type": "album",
-"release_date": "2018-09-21",
-"duration_ms": 79134,
+"release_date": "2015-08-29",
+"duration_ms": 212724,
 "explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "835affab-1fe7-4696-b496-69ffc2831d65"
+"rank_source": "search",
+"mbid": null
 },
 "vhs ghost": {
 "query": "VHS Ghost",
-"fetched_at": "2026-11-06T20:31:43+00:00",
-"reach": {
-"listeners": 97314,
-"playcount": 653216,
-"tags": [
-"indie pop",
-"lo-fi",
-"bedroom pop",
-"lofi"
-],
-"tier": 3,
-"lastfm_url": "https://www.last.fm/music/vhs+ghost",
-"mbid": "ea2673f1-fc5a-4764-8f90-bc46faf04014"
-},
+"fetched_at": "2026-12-06T22:00:30+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "3Z2wi574z93hy4weTKGXzl",
 "spotify_name": "vhs ghost",
@@ -60344,7 +60202,7 @@
 "genres": [],
 "popularity": null,
 "followers": null,
-"image": "https://i.scdn.co/image/ab6761610000f178e77e80dd18dbdfc8d7c32303",
+"image": "https://i.scdn.co/image/ab6761610000f1787c02a62e70bb91262a27c510",
 "tracks": [
 {
 "id": "3HvgYuJX72wO515RG4aQz2",
@@ -60358,35 +60216,24 @@
 "explicit": false
 },
 {
-"id": "59o349mhYKiNA0MxSpUB8u",
-"uri": "spotify:track:59o349mhYKiNA0MxSpUB8u",
-"name": "Sick",
+"id": "4f2gOj3rXNbNT3usZSmPFh",
+"uri": "spotify:track:4f2gOj3rXNbNT3usZSmPFh",
+"name": "noise",
 "popularity": null,
-"album": "Getting Better",
-"album_type": "album",
-"release_date": "2021-05-29",
-"duration_ms": 90325,
+"album": "disappear for a while",
+"album_type": "single",
+"release_date": "2024-04-26",
+"duration_ms": 143731,
 "explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "ea2673f1-fc5a-4764-8f90-bc46faf04014"
+"rank_source": "search",
+"mbid": null
 },
 "chilliwack": {
 "query": "Chilliwack",
-"fetched_at": "2026-11-06T20:31:44+00:00",
-"reach": {
-"listeners": 46576,
-"playcount": 454561,
-"tags": [
-"classic rock",
-"rock",
-"progressive rock"
-],
-"tier": 2,
-"lastfm_url": "https://www.last.fm/music/Chilliwack",
-"mbid": "2c64e662-bca3-42f2-93d4-c826a05c2201"
-},
+"fetched_at": "2026-12-06T22:00:31+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "3TkWygOTDBZXAdFDh9HOkG",
 "spotify_name": "Chilliwack",
@@ -60397,17 +60244,6 @@
 "image": "https://i.scdn.co/image/45de88411bb3852c1667d5cac634b43d011307d4",
 "tracks": [
 {
-"id": "00MvqMP1NcFvj920whYg7Y",
-"uri": "spotify:track:00MvqMP1NcFvj920whYg7Y",
-"name": "My Girl (Gone, Gone, Gone)",
-"popularity": null,
-"album": "Wanna Be A Star",
-"album_type": "album",
-"release_date": "1981",
-"duration_ms": 254506,
-"explicit": false
-},
-{
 "id": "3BtRQblagkgYkPnasJqheL",
 "uri": "spotify:track:3BtRQblagkgYkPnasJqheL",
 "name": "Fly At Night (In The Morning We Land)",
@@ -60417,27 +60253,26 @@
 "release_date": "1976",
 "duration_ms": 293970,
 "explicit": false
+},
+{
+"id": "00MvqMP1NcFvj920whYg7Y",
+"uri": "spotify:track:00MvqMP1NcFvj920whYg7Y",
+"name": "My Girl (Gone, Gone, Gone)",
+"popularity": null,
+"album": "Wanna Be A Star",
+"album_type": "album",
+"release_date": "1981",
+"duration_ms": 254506,
+"explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "2c64e662-bca3-42f2-93d4-c826a05c2201"
+"rank_source": "search",
+"mbid": null
 },
 "yaelokre": {
 "query": "Yaelokre",
-"fetched_at": "2026-11-06T20:31:46+00:00",
-"reach": {
-"listeners": 418020,
-"playcount": 11687461,
-"tags": [
-"neofolk",
-"folk",
-"filipino",
-"my top songs"
-],
-"tier": 3,
-"lastfm_url": "https://www.last.fm/music/Yaelokre",
-"mbid": "8806f231-1c17-4f8f-9e9e-390a94b8a0f7"
-},
+"fetched_at": "2026-12-06T22:00:31+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "3rRyfgGByetsaaujkjQ7rY",
 "spotify_name": "Yaelokre",
@@ -60459,36 +60294,24 @@
 "explicit": false
 },
 {
-"id": "7K59Lt75PBN9VISevo3eYC",
-"uri": "spotify:track:7K59Lt75PBN9VISevo3eYC",
-"name": "And the Hound",
+"id": "2q5Ljhrh4h8mQUCbDrbqx1",
+"uri": "spotify:track:2q5Ljhrh4h8mQUCbDrbqx1",
+"name": "Hartebeest",
 "popularity": null,
-"album": "And the Hound",
+"album": "Hartebeest",
 "album_type": "single",
-"release_date": "2024-01-06",
-"duration_ms": 203355,
+"release_date": "2024-01-02",
+"duration_ms": 254608,
 "explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "8806f231-1c17-4f8f-9e9e-390a94b8a0f7"
+"rank_source": "search",
+"mbid": null
 },
 "ben caplan": {
 "query": "Ben Caplan",
-"fetched_at": "2026-11-06T20:31:46+00:00",
-"reach": {
-"listeners": 57148,
-"playcount": 1027847,
-"tags": [
-"folk",
-"blues",
-"klezmer",
-"beard"
-],
-"tier": 3,
-"lastfm_url": "https://www.last.fm/music/Ben+Caplan",
-"mbid": "5caafbc8-2a57-4751-9e63-2f72469c56b6"
-},
+"fetched_at": "2026-12-06T22:00:32+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "5eKwTB9ociIYxmAsVR0kXp",
 "spotify_name": "Ben Caplan",
@@ -60499,6 +60322,17 @@
 "image": "https://i.scdn.co/image/ab6761610000f17829f4b93c0ad4c71a78c72b69",
 "tracks": [
 {
+"id": "0Fo0wPlkVLv7EE1ZvzPJlY",
+"uri": "spotify:track:0Fo0wPlkVLv7EE1ZvzPJlY",
+"name": "The Flood",
+"popularity": null,
+"album": "The Flood",
+"album_type": "album",
+"release_date": "2025-05-30",
+"duration_ms": 202452,
+"explicit": false
+},
+{
 "id": "25C28On1ijnRE7LbQAtKJ3",
 "uri": "spotify:track:25C28On1ijnRE7LbQAtKJ3",
 "name": "Down to the River",
@@ -60508,38 +60342,15 @@
 "release_date": "2011-10-20",
 "duration_ms": 297021,
 "explicit": false
-},
-{
-"id": "4pWtZW1qpTvdALV8Pwl9Dr",
-"uri": "spotify:track:4pWtZW1qpTvdALV8Pwl9Dr",
-"name": "Birds With Broken Wings",
-"popularity": null,
-"album": "Birds With Broken Wings",
-"album_type": "album",
-"release_date": "2015-09-18",
-"duration_ms": 220492,
-"explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "5caafbc8-2a57-4751-9e63-2f72469c56b6"
+"rank_source": "search",
+"mbid": null
 },
 "alex wann": {
 "query": "Alex Wann",
-"fetched_at": "2026-11-06T20:31:47+00:00",
-"reach": {
-"listeners": 82494,
-"playcount": 408786,
-"tags": [
-"house",
-"electronic",
-"deep house",
-"edm"
-],
-"tier": 3,
-"lastfm_url": "https://www.last.fm/music/Alex+Wann",
-"mbid": "18f5083d-a1ef-46cf-9fb0-dbb926749dfd"
-},
+"fetched_at": "2026-12-06T22:00:32+00:00",
+"reach": null,
 "matcher": 4,
 "spotify_id": "6PTNNcLg90Kkl89JcEwKhT",
 "spotify_name": "Alex Wann",
@@ -60561,19 +60372,19 @@
 "explicit": false
 },
 {
-"id": "3WUpAOAJVMxwJgIywyDWog",
-"uri": "spotify:track:3WUpAOAJVMxwJgIywyDWog",
-"name": "Moon",
+"id": "49wEdWGkL2CcOrXEKklXtJ",
+"uri": "spotify:track:49wEdWGkL2CcOrXEKklXtJ",
+"name": "Milkshake 20 - Alex Wann Remix",
 "popularity": null,
-"album": "Moon",
+"album": "Milkshake 20 (Alex Wann Remix)",
 "album_type": "single",
-"release_date": "2025-09-19",
-"duration_ms": 202000,
+"release_date": "2023-09-12",
+"duration_ms": 176949,
 "explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "18f5083d-a1ef-46cf-9fb0-dbb926749dfd"
+"rank_source": "search",
+"mbid": null
 },
 "destroyer": {
 "query": "Destroyer",
@@ -79270,6 +79081,611 @@
 "album_type": "single",
 "release_date": "2021-06-03",
 "duration_ms": 194105,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"spaceghost": {
+"query": "Spaceghost",
+"fetched_at": "2026-12-06T22:00:32+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "3dgAQgv66aYS65ck7wXXOw",
+"spotify_name": "spaceghost",
+"url": "https://open.spotify.com/artist/3dgAQgv66aYS65ck7wXXOw",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab67616d000048519701dcd27f484c834c191459",
+"tracks": [],
+"rank_source": "search",
+"mbid": null
+},
+"c s": {
+"query": "C.a.s.a.",
+"fetched_at": "2026-12-06T22:00:34+00:00",
+"spotify_id": null,
+"reach": null,
+"matcher": 4,
+"candidates": [
+"アトラスサウンドチーム",
+"Cigarettes After Sex",
+"Crosby, Stills, Nash & Young",
+"Taylor Swift",
+"SZA",
+"Ariana Grande"
+]
+},
+"kingfisher bluez": {
+"query": "Kingfisher Bluez",
+"fetched_at": "2026-12-06T22:00:35+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "1OJSbyq5QnxGCoTZs9DVsv",
+"spotify_name": "Kingfisher",
+"url": "https://open.spotify.com/artist/1OJSbyq5QnxGCoTZs9DVsv",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178c683fdbe7abaca9f89e7a928",
+"tracks": [],
+"rank_source": "search",
+"mbid": null
+},
+"fort knox five": {
+"query": "Fort Knox Five",
+"fetched_at": "2026-12-06T22:00:36+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "5nz5ZBNSvKegsJg11XwjC5",
+"spotify_name": "Fort Knox Five",
+"url": "https://open.spotify.com/artist/5nz5ZBNSvKegsJg11XwjC5",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178f59f58e3a3b0bb50ffcc8eb4",
+"tracks": [
+{
+"id": "6whMNqK96PFzFEcXzPFMjo",
+"uri": "spotify:track:6whMNqK96PFzFEcXzPFMjo",
+"name": "Duppy Conqueror - Fort Knox Five Remix",
+"popularity": null,
+"album": "Roots, Rock, Remixed: The Complete Sessions",
+"album_type": "album",
+"release_date": "2007",
+"duration_ms": 268746,
+"explicit": false
+},
+{
+"id": "2DRseaSh4DaV064X5qj7MR",
+"uri": "spotify:track:2DRseaSh4DaV064X5qj7MR",
+"name": "Insight",
+"popularity": null,
+"album": "10 Years of Fort Knox Five",
+"album_type": "album",
+"release_date": "2013-04-30",
+"duration_ms": 238000,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"antonio larosa": {
+"query": "Antonio Larosa",
+"fetched_at": "2026-12-06T22:00:36+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "6Dq03yxvWqvZPoZR7OWbZX",
+"spotify_name": "Antonio Larosa",
+"url": "https://open.spotify.com/artist/6Dq03yxvWqvZPoZR7OWbZX",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178099d73b0530e231ff9a00971",
+"tracks": [
+{
+"id": "2G6yTLC3CYqReSD36X0rDj",
+"uri": "spotify:track:2G6yTLC3CYqReSD36X0rDj",
+"name": "Christmas, Bring My Baby Back",
+"popularity": null,
+"album": "Christmas, Bring My Baby Back",
+"album_type": "single",
+"release_date": "2025-11-12",
+"duration_ms": 178812,
+"explicit": false
+},
+{
+"id": "2lzwppTf22vzVLoDp1Udku",
+"uri": "spotify:track:2lzwppTf22vzVLoDp1Udku",
+"name": "Tried & True",
+"popularity": null,
+"album": "Tried & True",
+"album_type": "album",
+"release_date": "2026-11-06",
+"duration_ms": 231138,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"brass camel": {
+"query": "Brass Camel",
+"fetched_at": "2026-12-06T22:00:36+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "59HNn8uI1RIbWzmPUy5pFm",
+"spotify_name": "Brass Camel",
+"url": "https://open.spotify.com/artist/59HNn8uI1RIbWzmPUy5pFm",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f1786b26921e57745bce50c83433",
+"tracks": [
+{
+"id": "5OUEDItr5wosshsU3EvEsO",
+"uri": "spotify:track:5OUEDItr5wosshsU3EvEsO",
+"name": "Please Please Please - Musora Session",
+"popularity": null,
+"album": "Please Please Please (Musora Session)",
+"album_type": "single",
+"release_date": "2025-10-05",
+"duration_ms": 218602,
+"explicit": true
+},
+{
+"id": "0IWR3lIjSglDG2xAPBrJk8",
+"uri": "spotify:track:0IWR3lIjSglDG2xAPBrJk8",
+"name": "Borrowed Time",
+"popularity": null,
+"album": "Camel",
+"album_type": "album",
+"release_date": "2025-04-16",
+"duration_ms": 210773,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"ivan hartle": {
+"query": "Ivan Hartle",
+"fetched_at": "2026-12-06T22:00:37+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "3JVVGMRtCA1lsynAOn8AU6",
+"spotify_name": "Ivan Hartle",
+"url": "https://open.spotify.com/artist/3JVVGMRtCA1lsynAOn8AU6",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178a87c5383eb5c511771cae6fd",
+"tracks": [
+{
+"id": "5J3lgYeZreP006OXbzHd7M",
+"uri": "spotify:track:5J3lgYeZreP006OXbzHd7M",
+"name": "Shine",
+"popularity": null,
+"album": "A Place to Stay",
+"album_type": "album",
+"release_date": "2023-12-15",
+"duration_ms": 258946,
+"explicit": false
+},
+{
+"id": "5fXRtLzP3WlCzLv0JbRO8t",
+"uri": "spotify:track:5fXRtLzP3WlCzLv0JbRO8t",
+"name": "Remedy",
+"popularity": null,
+"album": "A Place to Stay",
+"album_type": "album",
+"release_date": "2023-12-15",
+"duration_ms": 177526,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"supersonic": {
+"query": "Supersonic",
+"fetched_at": "2026-12-06T22:00:38+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "1KAfPFJF3PNclaRF3CPgLJ",
+"spotify_name": "supersonic",
+"url": "https://open.spotify.com/artist/1KAfPFJF3PNclaRF3CPgLJ",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f17850c0014342015c4f767b4a34",
+"tracks": [],
+"rank_source": "search",
+"mbid": null
+},
+"band together 2027": {
+"query": "Band Together 2027",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"nick hempton": {
+"query": "Nick Hempton",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"rock night away it s t g i f": {
+"query": "ROCK THE NIGHT AWAY ....It's T.G.I.F.",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"deep cutzzz": {
+"query": "Deep Cutzzz",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"somewhere special": {
+"query": "Somewhere Special",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "2uzCJprANXTMHARrvOIlWq",
+"spotify_name": "Somewhere Special",
+"url": "https://open.spotify.com/artist/2uzCJprANXTMHARrvOIlWq",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178651e7c322f5e2d4fba0bd2d0",
+"tracks": [
+{
+"id": "1mvxvaEnlxIz9qa6LRxCRG",
+"uri": "spotify:track:1mvxvaEnlxIz9qa6LRxCRG",
+"name": "Secret",
+"popularity": null,
+"album": "Secret",
+"album_type": "single",
+"release_date": "2024-10-11",
+"duration_ms": 221538,
+"explicit": false
+},
+{
+"id": "5sQwj37JORDKJ0wL3e5yle",
+"uri": "spotify:track:5sQwj37JORDKJ0wL3e5yle",
+"name": "Disguise",
+"popularity": null,
+"album": "Disguise",
+"album_type": "single",
+"release_date": "2023-10-25",
+"duration_ms": 140721,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"wintermelons": {
+"query": "The Wintermelons",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"robson band": {
+"query": "The Robson Band",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"daytrip": {
+"query": "Daytrip",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"bowie ball 2027": {
+"query": "Bowie Ball 2027",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"greylab presents home from holidays": {
+"query": "Greylab Presents: Home From The Holidays!",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"bury leader": {
+"query": "Bury the Leader",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"glitch mob": {
+"query": "The Glitch Mob",
+"fetched_at": "2026-12-06T22:00:39+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "3a9qv6NLHnsVxJUtKOMHvD",
+"spotify_name": "The Glitch Mob",
+"url": "https://open.spotify.com/artist/3a9qv6NLHnsVxJUtKOMHvD",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178343432a7dedf5a7cab38fa7e",
+"tracks": [
+{
+"id": "6lkBWNf98tfthAaNovqiVq",
+"uri": "spotify:track:6lkBWNf98tfthAaNovqiVq",
+"name": "RISE",
+"popularity": null,
+"album": "RISE",
+"album_type": "single",
+"release_date": "2018-09-28",
+"duration_ms": 192881,
+"explicit": false
+},
+{
+"id": "4IiuExPFijOGZnVxGsKWcc",
+"uri": "spotify:track:4IiuExPFijOGZnVxGsKWcc",
+"name": "Seven Nation Army - The Glitch Mob Remix",
+"popularity": null,
+"album": "Seven Nation Army (The Glitch Mob Remix)",
+"album_type": "single",
+"release_date": "2021-04-23",
+"duration_ms": 257021,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"nghtmre": {
+"query": "NGHTMRE",
+"fetched_at": "2026-12-06T22:00:40+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "76M2Ekj8bG8W7X2nbx2CpF",
+"spotify_name": "NGHTMRE",
+"url": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f17807835d14a10ec141330569b6",
+"tracks": [
+{
+"id": "5MHzqBhWNta6P2jqws2CbA",
+"uri": "spotify:track:5MHzqBhWNta6P2jqws2CbA",
+"name": "No Air",
+"popularity": null,
+"album": "No Air",
+"album_type": "single",
+"release_date": "2026-08-21",
+"duration_ms": 197241,
+"explicit": false
+},
+{
+"id": "0ELmB2r0C0iusi6b0zJH7s",
+"uri": "spotify:track:0ELmB2r0C0iusi6b0zJH7s",
+"name": "Can't Stop Me Now",
+"popularity": null,
+"album": "Can't Stop Me Now",
+"album_type": "single",
+"release_date": "2026-09-25",
+"duration_ms": 182068,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"victor noriega s akuyatet": {
+"query": "Victor Noriega's âKuyatet",
+"fetched_at": "2026-12-06T22:00:40+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"daniel miles kane": {
+"query": "Daniel Miles Kane",
+"fetched_at": "2026-12-06T22:00:40+00:00",
+"spotify_id": null,
+"reach": null,
+"skip_reason": "not_on_lastfm",
+"matcher": 4
+},
+"camden rocks": {
+"query": "Camden Rocks",
+"fetched_at": "2026-12-06T22:00:40+00:00",
+"spotify_id": null,
+"reach": null,
+"matcher": 4,
+"candidates": [
+"Camden Rose",
+"Camden Reese",
+"Cameron Whitcomb"
+]
+},
+"little dog star": {
+"query": "Little Dog Star",
+"fetched_at": "2026-12-06T22:00:41+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "2DayGMoy8DCtrJpBq8p0PH",
+"spotify_name": "Little Dog Star",
+"url": "https://open.spotify.com/artist/2DayGMoy8DCtrJpBq8p0PH",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178bb81a29e5a0032018e104887",
+"tracks": [
+{
+"id": "228Ch3Z5Zz1tw9eY06Q18P",
+"uri": "spotify:track:228Ch3Z5Zz1tw9eY06Q18P",
+"name": "Dog With A Bone",
+"popularity": null,
+"album": "Dog With A Bone",
+"album_type": "single",
+"release_date": "2026-09-18",
+"duration_ms": 170055,
+"explicit": false
+},
+{
+"id": "6L4uoN4P7hJTkHWYIiT9KC",
+"uri": "spotify:track:6L4uoN4P7hJTkHWYIiT9KC",
+"name": "Radio Show",
+"popularity": null,
+"album": "Radio Show",
+"album_type": "single",
+"release_date": "2026-06-26",
+"duration_ms": 198992,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"lynds": {
+"query": "Lynds",
+"fetched_at": "2026-12-06T22:00:41+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "5TkAemSL0vrpEwQiVndECx",
+"spotify_name": "Lynds",
+"url": "https://open.spotify.com/artist/5TkAemSL0vrpEwQiVndECx",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f1789fec8f4d0afe908f1a8c706d",
+"tracks": [],
+"rank_source": "search",
+"mbid": null
+},
+"erin grace": {
+"query": "Erin Grace",
+"fetched_at": "2026-12-06T22:00:42+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "7dybyRhX5h0GGKCMIKRtUd",
+"spotify_name": "Erin Grace",
+"url": "https://open.spotify.com/artist/7dybyRhX5h0GGKCMIKRtUd",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178d5e339c24187940b5a68dd4a",
+"tracks": [
+{
+"id": "1HEzehIHJh2t2Y7gF7d5x5",
+"uri": "spotify:track:1HEzehIHJh2t2Y7gF7d5x5",
+"name": "Sun Trap",
+"popularity": null,
+"album": "Sun Trap",
+"album_type": "single",
+"release_date": "2025-02-07",
+"duration_ms": 284000,
+"explicit": false
+},
+{
+"id": "1SUVLd3bgbsNGQxFm6oFDZ",
+"uri": "spotify:track:1SUVLd3bgbsNGQxFm6oFDZ",
+"name": "From Time to Time",
+"popularity": null,
+"album": "From Time to Time",
+"album_type": "single",
+"release_date": "2026-10-09",
+"duration_ms": 214500,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"goodtrips": {
+"query": "The Goodtrips",
+"fetched_at": "2026-12-06T22:00:43+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "7i99OexANxSkBkSQY1r1P3",
+"spotify_name": "The Goodtrips",
+"url": "https://open.spotify.com/artist/7i99OexANxSkBkSQY1r1P3",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f17807c785f66e6be7072318ae29",
+"tracks": [
+{
+"id": "1NIlf44fnR83zdetl6W3Gy",
+"uri": "spotify:track:1NIlf44fnR83zdetl6W3Gy",
+"name": "Appetizer",
+"popularity": null,
+"album": "Amuse Bouche",
+"album_type": "single",
+"release_date": "2026-06-05",
+"duration_ms": 233762,
+"explicit": false
+},
+{
+"id": "5aOs1NcuM1BAsgLnezmKi0",
+"uri": "spotify:track:5aOs1NcuM1BAsgLnezmKi0",
+"name": "Bella Mala",
+"popularity": null,
+"album": "Amuse Bouche",
+"album_type": "single",
+"release_date": "2026-06-05",
+"duration_ms": 305080,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"suits": {
+"query": "The Suits",
+"fetched_at": "2026-12-06T22:00:44+00:00",
+"reach": null,
+"matcher": 4,
+"spotify_id": "42Wrg5ycwj7s3EadEZxUNV",
+"spotify_name": "The Suits",
+"url": "https://open.spotify.com/artist/42Wrg5ycwj7s3EadEZxUNV",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab67616d00004851c914b7f7dc61d378f87a543f",
+"tracks": [
+{
+"id": "5qRGGMJS8oIAy6VCkgsEAX",
+"uri": "spotify:track:5qRGGMJS8oIAy6VCkgsEAX",
+"name": "צלילי הליל",
+"popularity": null,
+"album": "האורח",
+"album_type": "album",
+"release_date": "2018-10-07",
+"duration_ms": 256600,
 "explicit": false
 }
 ],

@@ -4,19 +4,19 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": false,
-     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/27398-canada-vancouver?page=2",
-     "checked_at": "2026-12-05T21:57:30+00:00",
-     "last_ok": "2026-12-03T16:42:52+00:00",
-     "events": 150
+     "ok": true,
+     "error": null,
+     "checked_at": "2026-12-06T21:59:02+00:00",
+     "last_ok": "2026-12-06T21:59:02+00:00",
+     "events": 100
     },
     "do604": {
      "first_seen": "2026-12-03T16:42:52+00:00",
      "ok": true,
-     "events": 156,
+     "events": 153,
      "error": null,
-     "checked_at": "2026-12-03T16:42:52+00:00",
-     "last_ok": "2026-12-03T16:42:52+00:00"
+     "checked_at": "2026-12-06T21:59:02+00:00",
+     "last_ok": "2026-12-06T21:59:02+00:00"
     }
    }
   },
@@ -24,9 +24,9 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": true,
-     "error": null,
-     "checked_at": "2026-12-05T21:57:30+00:00",
+     "ok": false,
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24523-uk-belfast",
+     "checked_at": "2026-12-06T21:59:02+00:00",
      "events": 100,
      "last_ok": "2026-12-05T21:57:30+00:00"
     },
@@ -46,24 +46,24 @@
      "ok": true,
      "events": 250,
      "error": null,
-     "checked_at": "2026-12-05T21:57:30+00:00",
-     "last_ok": "2026-12-05T21:57:30+00:00"
+     "checked_at": "2026-12-06T21:59:02+00:00",
+     "last_ok": "2026-12-06T21:59:02+00:00"
     },
     "skiddle": {
      "first_seen": "2026-12-02T12:32:24+00:00",
      "ok": false,
      "events": 0,
      "error": "SkiddleUnavailable: SKIDDLE_API_KEY is not set (add it as a GitHub Actions secret)",
-     "checked_at": "2026-12-05T21:57:30+00:00"
+     "checked_at": "2026-12-06T21:59:02+00:00"
     }
    }
   }
  },
- "checked_at": "2026-12-05T21:57:30+00:00",
+ "checked_at": "2026-12-06T21:59:02+00:00",
  "spotify": {
-  "at": "2026-12-05T21:57:42+00:00",
-  "calls": 42,
-  "lastfm_calls": 48,
+  "at": "2026-12-06T22:00:27+00:00",
+  "calls": 43,
+  "lastfm_calls": 73,
   "quota_hit": false,
   "recent": [
    {
@@ -84,6 +84,11 @@
    {
     "at": "2026-12-05T21:57:42+00:00",
     "calls": 42,
+    "quota_hit": false
+   },
+   {
+    "at": "2026-12-06T22:00:27+00:00",
+    "calls": 43,
     "quota_hit": false
    }
   ]

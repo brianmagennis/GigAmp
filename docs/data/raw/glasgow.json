@@ -2,7 +2,7 @@
  "city": "glasgow",
  "city_name": "Glasgow, Scotland",
  "source": "https://www.songkick.com/metro-areas/24473-uk-glasgow",
- "scraped_at": "2026-12-05T21:57:34+00:00",
+ "scraped_at": "2026-12-06T22:00:19+00:00",
  "horizon_days": 35,
  "pages_fetched": 5,
  "do604_events": 0,
@@ -22,26 +22,8 @@
    "error": "SkiddleUnavailable: SKIDDLE_API_KEY is not set (add it as a GitHub Actions secret)"
   }
  },
- "merged_duplicates": 11,
+ "merged_duplicates": 10,
  "venues": {
-  "galvanizers-swg3": {
-   "name": "Galvanizers, SWG3",
-   "aliases": [
-    "Galvanizers Yard, SWG3",
-    "Poetry Club, SWG3",
-    "SWG3",
-    "TV Studio, SWG3",
-    "Warehouse, SWG3"
-   ],
-   "lat": 55.86459,
-   "lng": -4.2997
-  },
-  "ovo-hydro": {
-   "name": "OVO Hydro",
-   "aliases": [],
-   "lat": 55.86108,
-   "lng": -4.28924
-  },
   "o2-academy-glasgow": {
    "name": "O2 Academy Glasgow",
    "aliases": [
@@ -49,47 +31,6 @@
    ],
    "lat": 55.85133,
    "lng": -4.25917
-  },
-  "the-art-school": {
-   "name": "The Art School",
-   "aliases": [
-    "Art School, Glasgow"
-   ],
-   "lat": 55.86645,
-   "lng": -4.2641
-  },
-  "142b-lounge-glasgow": {
-   "name": "142b Lounge Glasgow",
-   "aliases": [],
-   "lat": 55.86198,
-   "lng": -4.25865
-  },
-  "sec-armadillo": {
-   "name": "SEC Armadillo",
-   "aliases": [
-    "SEC Centre",
-    "Sec Glasgow"
-   ],
-   "lat": 55.86108,
-   "lng": -4.28924
-  },
-  "the-cathouse": {
-   "name": "The Cathouse",
-   "aliases": [],
-   "lat": 55.8588,
-   "lng": -4.25701
-  },
-  "mono": {
-   "name": "Mono",
-   "aliases": [],
-   "lat": 55.85677,
-   "lng": -4.24644
-  },
-  "king-tut-s-wah-wah-hut": {
-   "name": "King Tut's Wah Wah Hut",
-   "aliases": [],
-   "lat": 55.86263,
-   "lng": -4.265
   },
   "glasgow-royal-concert-hall": {
    "name": "Glasgow Royal Concert Hall",
@@ -113,11 +54,31 @@
    "lat": 55.85841,
    "lng": -4.24888
   },
+  "king-tut-s-wah-wah-hut": {
+   "name": "King Tut's Wah Wah Hut",
+   "aliases": [],
+   "lat": 55.86263,
+   "lng": -4.265
+  },
+  "mono": {
+   "name": "Mono",
+   "aliases": [],
+   "lat": 55.85677,
+   "lng": -4.24644
+  },
   "g2": {
    "name": "G2",
    "aliases": [],
    "lat": 55.86615,
    "lng": -4.26876
+  },
+  "the-art-school": {
+   "name": "The Art School",
+   "aliases": [
+    "Art School, Glasgow"
+   ],
+   "lat": 55.86618,
+   "lng": -4.26374
   },
   "the-hug-pint": {
    "name": "The Hug & Pint",
@@ -132,6 +93,24 @@
    ],
    "lat": 55.87737,
    "lng": -4.28914
+  },
+  "ovo-hydro": {
+   "name": "OVO Hydro",
+   "aliases": [],
+   "lat": 55.86108,
+   "lng": -4.28924
+  },
+  "galvanizers-swg3": {
+   "name": "Galvanizers, SWG3",
+   "aliases": [
+    "Galvanizers Yard, SWG3",
+    "Poetry Club, SWG3",
+    "SWG3",
+    "TV Studio, SWG3",
+    "Warehouse, SWG3"
+   ],
+   "lat": 55.86461,
+   "lng": -4.29975
   },
   "st-luke-s": {
    "name": "St Luke's",
@@ -169,6 +148,12 @@
    "lat": 55.85705,
    "lng": -4.24328
   },
+  "firewater": {
+   "name": "Firewater",
+   "aliases": [],
+   "lat": 55.86548,
+   "lng": -4.26558
+  },
   "old-fruitmarket": {
    "name": "Old Fruitmarket",
    "aliases": [],
@@ -186,6 +171,15 @@
    "aliases": [],
    "lat": 55.85775,
    "lng": -4.25963
+  },
+  "sec-armadillo": {
+   "name": "SEC Armadillo",
+   "aliases": [
+    "SEC Centre",
+    "Sec Glasgow"
+   ],
+   "lat": 55.86108,
+   "lng": -4.28924
   },
   "audio": {
    "name": "Audio",
@@ -290,278 +284,21 @@
    "aliases": [],
    "lat": 55.84684,
    "lng": -4.20717
+  },
+  "pavilion-theatre": {
+   "name": "Pavilion Theatre",
+   "aliases": [],
+   "lat": 55.86507,
+   "lng": -4.25555
+  },
+  "mackintosh-church": {
+   "name": "Mackintosh Church",
+   "aliases": [],
+   "lat": 55.88028,
+   "lng": -4.27181
   }
  },
  "events": [
-  {
-   "source": "songkick",
-   "id": "43176437",
-   "name": "The Rezillos @ The Art School",
-   "start": "2026-12-05",
-   "status": "EventScheduled",
-   "venue": "The Art School",
-   "venue_url": "http://www.theartschool.co.uk/",
-   "locality": "Glasgow",
-   "lat": 55.86645,
-   "lng": -4.2641,
-   "url": "https://www.songkick.com/concerts/43176437-rezillos-at-art-school",
-   "performers": [
-    {
-     "name": "The Rezillos",
-     "songkick_genres": [
-      "rock"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/378762-rezillos?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "PVC",
-     "songkick_genres": [
-      "rock"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/8422-pvc?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Awful Eyes",
-     "songkick_genres": [
-      "rock"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/10398775-awful-eyes?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "The Art School",
-   "venue_id": "the-art-school"
-  },
-  {
-   "source": "songkick",
-   "id": "433969873",
-   "name": "Glitterbox @ SWG3",
-   "start": "2026-12-05",
-   "status": "EventScheduled",
-   "venue": "Galvanizers, SWG3",
-   "venue_url": "https://swg3.tv/events",
-   "locality": "Glasgow",
-   "lat": 55.86459,
-   "lng": -4.2997,
-   "url": "https://www.songkick.com/concerts/43396987-glitterbox-at-swg3",
-   "performers": [
-    {
-     "name": "Glitterbox",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/64463-glitterbox?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Eats Everything",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/3566041-eats-everything?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Mousse T.",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/475957-mousse-t?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Horse Meat Disco",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/2323270-horse-meat-disco?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Sophie Lloyd",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/3165096-sophie-lloyd?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "hifi sean",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/1173525-hifi-sean?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Daisybelle",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/9994569-daisybelle?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Fat Tony (DJ SET)",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/7534354-fat-tony-dj-set?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "SWG3",
-   "venue_id": "galvanizers-swg3"
-  },
-  {
-   "source": "songkick",
-   "id": "43514490142",
-   "name": "Yxng Bane @ 142b Lounge Glasgow",
-   "start": "2026-12-05",
-   "status": "EventScheduled",
-   "venue": "142b Lounge Glasgow",
-   "venue_url": null,
-   "locality": "Glasgow",
-   "lat": 55.86198,
-   "lng": -4.25865,
-   "url": "https://www.songkick.com/concerts/43514490-yxng-bane-at-142b-lounge-glasgow",
-   "performers": [
-    {
-     "name": "Yxng Bane",
-     "songkick_genres": [
-      "hip_hop"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/8730864-yxng-bane?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "142b Lounge Glasgow",
-   "venue_id": "142b-lounge-glasgow"
-  },
-  {
-   "source": "songkick",
-   "id": "43280337",
-   "name": "Blossoms @ OVO Hydro",
-   "start": "2026-12-05T18:30:00",
-   "status": "EventScheduled",
-   "venue": "OVO Hydro",
-   "venue_url": "https://www.ovohydro.com/",
-   "locality": "Glasgow",
-   "lat": 55.86108,
-   "lng": -4.28924,
-   "url": "https://www.songkick.com/concerts/43280337-blossoms-at-ovo-hydro",
-   "performers": [
-    {
-     "name": "Blossoms",
-     "songkick_genres": [
-      "rock",
-      "indie_alternative",
-      "pop",
-      "funk_soul"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/171022-blossoms?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "The Royston Club",
-     "songkick_genres": [
-      "rock",
-      "indie_alternative",
-      "pop",
-      "funk_soul"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/10021129-royston-club?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "OVO Hydro",
-   "venue_id": "ovo-hydro"
-  },
-  {
-   "source": "songkick",
-   "id": "430915522",
-   "name": "Dayseeker @ O2 Academy Glasgow",
-   "start": "2026-12-05T19:00:00",
-   "status": "EventScheduled",
-   "venue": "O2 Academy Glasgow",
-   "venue_url": "http://www.o2academyglasgow.co.uk",
-   "locality": "Glasgow",
-   "lat": 55.85133,
-   "lng": -4.25917,
-   "url": "https://www.songkick.com/concerts/43091552-dayseeker-at-o2-academy-glasgow",
-   "performers": [
-    {
-     "name": "Dayseeker",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/5537428-dayseeker?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Northlane",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/3907451-northlane?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Siamese",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/18489-siamese?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "O2 Academy Glasgow",
-   "venue_id": "o2-academy-glasgow"
-  },
-  {
-   "source": "songkick",
-   "id": "43453734",
-   "name": "Phil Campbell and the Bastard Sons @ The Cathouse",
-   "start": "2026-12-05T19:00:00",
-   "status": "EventScheduled",
-   "venue": "The Cathouse",
-   "venue_url": "http://www.cathouseglasgow.co.uk/",
-   "locality": "Glasgow",
-   "lat": 55.8588,
-   "lng": -4.25701,
-   "url": "https://www.songkick.com/concerts/43453734-phil-campbell-and-the-bastard-sons-at-cathouse",
-   "performers": [
-    {
-     "name": "Phil Campbell and the Bastard Sons",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/8868239-phil-campbell-and-the-bastard-sons?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "The Cathouse",
-   "venue_id": "the-cathouse"
-  },
-  {
-   "source": "songkick",
-   "id": "43472031",
-   "name": "Problem Patterns @ Mono",
-   "start": "2026-12-05T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Mono",
-   "venue_url": "http://www.monocafebar.com/",
-   "locality": "Glasgow",
-   "lat": 55.85677,
-   "lng": -4.24644,
-   "url": "https://www.songkick.com/concerts/43472031-problem-patterns-at-mono",
-   "performers": [
-    {
-     "name": "Problem Patterns",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/9932119-problem-patterns?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Lande Hekt",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10082157-lande-hekt?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "PINK POUND",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10151323-pink-pound?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Clean Slate",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/665099-clean-slate?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Mono",
-   "venue_id": "mono"
-  },
-  {
-   "source": "songkick",
-   "id": "435323342026",
-   "name": "King Tut's Present Drive 2026 @ King Tut's Wah Wah Hut",
-   "start": "2026-12-05T19:30:00",
-   "status": "EventScheduled",
-   "venue": "King Tut's Wah Wah Hut",
-   "venue_url": "http://www.kingtuts.co.uk/",
-   "locality": "Glasgow",
-   "lat": 55.86263,
-   "lng": -4.265,
-   "url": "https://www.songkick.com/festivals/3759667-king-tuts-present-drive/id/43532334-king-tuts-present-drive-2026",
-   "performers": [
-    {
-     "name": "VLURE",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10119136-vlure?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "King Tut's Wah Wah Hut",
-   "venue_id": "king-tut-s-wah-wah-hut"
-  },
   {
    "source": "songkick",
    "id": "43488719",
@@ -1337,6 +1074,28 @@
   },
   {
    "source": "songkick",
+   "id": "43559247",
+   "name": "Camden Rocks @ Firewater",
+   "start": "2026-12-10",
+   "status": "EventScheduled",
+   "venue": "Firewater",
+   "venue_url": null,
+   "locality": "Glasgow",
+   "lat": 55.86548,
+   "lng": -4.26558,
+   "url": "https://www.songkick.com/concerts/43559247-camden-rocks-at-firewater",
+   "performers": [
+    {
+     "name": "Camden Rocks",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/7633389-camden-rocks?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Firewater",
+   "venue_id": "firewater"
+  },
+  {
+   "source": "songkick",
    "id": "43458491",
    "name": "Tina Sandwich @ McChuill's",
    "start": "2026-12-10T17:00:00",
@@ -1430,6 +1189,11 @@
      "name": "Violet Grohl",
      "songkick_genres": [],
      "songkick_url": "https://www.songkick.com/artists/10398437-violet-grohl?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Little Dog Star",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10395399-little-dog-star?utm_medium=organic&utm_source=microformat"
     }
    ],
    "venue_raw": "King Tut's Wah Wah Hut",
@@ -1750,38 +1514,6 @@
    ],
    "venue_raw": "Ivory Blacks",
    "venue_id": "ivory-blacks"
-  },
-  {
-   "source": "songkick",
-   "id": "432693892",
-   "name": "Thrown @ O2 Academy Glasgow",
-   "start": "2026-12-12T18:30:00",
-   "status": "EventScheduled",
-   "venue": "O2 Academy Glasgow",
-   "venue_url": "http://www.o2academyglasgow.co.uk",
-   "locality": "Glasgow",
-   "lat": 55.85133,
-   "lng": -4.25917,
-   "url": "https://www.songkick.com/concerts/43269389-thrown-at-o2-academy-glasgow",
-   "performers": [
-    {
-     "name": "Thrown",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/582161-thrown?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "No Cure",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/1122494-no-cure?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "HEAVENSGATE",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10275802-heavensgate?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "O2 Academy Glasgow",
-   "venue_id": "o2-academy-glasgow"
   },
   {
    "source": "songkick",
@@ -4917,32 +4649,87 @@
    ],
    "venue_raw": "Audio",
    "venue_id": "audio"
-  }
- ],
- "skipped": [
+  },
   {
    "source": "songkick",
-   "id": "43011467",
-   "name": "Jools Holland & His Rhythm & Blues Orchestra @ SEC Armadillo",
-   "start": "2026-12-05T18:30:00",
+   "id": "42902745",
+   "name": "Marti Pellow @ SEC Armadillo",
+   "start": "2027-01-10T12:00:00",
    "status": "EventScheduled",
    "venue": "SEC Armadillo",
    "venue_url": null,
    "locality": "Glasgow",
    "lat": 55.86108,
    "lng": -4.28924,
-   "url": "https://www.songkick.com/concerts/43011467-jools-holland-and-his-rhythm-and-blues-orchestra-at-sec-armadillo",
+   "url": "https://www.songkick.com/concerts/42902745-marti-pellow-at-sec-armadillo",
    "performers": [
     {
-     "name": "Jools Holland & His Rhythm & Blues Orchestra",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/79796-jools-holland-and-his-rhythm-and-blues-orchestra?utm_medium=organic&utm_source=microformat"
+     "name": "Marti Pellow",
+     "songkick_genres": [
+      "r_and_b"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/55866-marti-pellow?utm_medium=organic&utm_source=microformat"
     }
    ],
    "venue_raw": "SEC Armadillo",
-   "venue_id": "sec-armadillo",
-   "skip_reason": "non_music"
+   "venue_id": "sec-armadillo"
   },
+  {
+   "source": "songkick",
+   "id": "43537258",
+   "name": "Lynds @ The Hug & Pint",
+   "start": "2027-01-10T19:00:00",
+   "status": "EventScheduled",
+   "venue": "The Hug & Pint",
+   "venue_url": null,
+   "locality": "Glasgow",
+   "lat": 55.87223,
+   "lng": -4.2724,
+   "url": "https://www.songkick.com/concerts/43537258-lynds-at-hug-and-pint",
+   "performers": [
+    {
+     "name": "Lynds",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/8498478-lynds?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Erin Grace",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/9260424-erin-grace?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "The Hug & Pint",
+   "venue_id": "the-hug-pint"
+  },
+  {
+   "source": "songkick",
+   "id": "43504367",
+   "name": "The Goodtrips @ King Tut's Wah Wah Hut",
+   "start": "2027-01-10T19:30:00",
+   "status": "EventScheduled",
+   "venue": "King Tut's Wah Wah Hut",
+   "venue_url": "http://www.kingtuts.co.uk/",
+   "locality": "Glasgow",
+   "lat": 55.86263,
+   "lng": -4.265,
+   "url": "https://www.songkick.com/concerts/43504367-goodtrips-at-king-tuts-wah-wah-hut",
+   "performers": [
+    {
+     "name": "The Goodtrips",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10395301-goodtrips?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "The Suits",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/738902-suits?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "King Tut's Wah Wah Hut",
+   "venue_id": "king-tut-s-wah-wah-hut"
+  }
+ ],
+ "skipped": [
   {
    "source": "songkick",
    "id": "43487332",
