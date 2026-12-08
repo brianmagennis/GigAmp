@@ -32,7 +32,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from lastfm import LastFM, tier_for  # noqa: E402
+from lastfm import LastFM, LastFMError, tier_for  # noqa: E402
 import lastfm as lastfm_mod  # noqa: E402
 from common import canonical_genres  # noqa: E402
 
@@ -354,40 +354,65 @@ def lookup_artist(sp: Spotify, name: str, market: str, cache: dict, strict: bool
     """
     key = norm(name)
     hit = cache.get(key)
+    lfm_on = bool(lfm and lfm.enabled)
+    # "Not on Last.fm" recorded without Last.fm actually having been asked (every entry
+    # written while the key was failing, 2-7 Dec 2026) is not a verdict. Look it up again.
+    if hit and hit.get("skip_reason") == "not_on_lastfm" and not hit.get("lfm_checked") and lfm_on:
+        hit = None
     if hit and hit.get("fetched_at"):
         age = datetime.now(timezone.utc) - datetime.fromisoformat(hit["fetched_at"])
         ttl = CACHE_TTL_DAYS if hit.get("spotify_id") else MISS_TTL_DAYS
         stale_miss = hit.get("matcher") != MATCHER_VERSION and (
             not hit.get("spotify_id") or norm(hit.get("spotify_name", "")) != norm(hit.get("query", name)))
         # Cached hits ranked by Spotify search get re-ranked by Last.fm listeners once, cheaply.
-        if (age < timedelta(days=ttl) and not stale_miss and hit.get("spotify_id") and lfm and lfm.enabled
+        if (age < timedelta(days=ttl) and not stale_miss and hit.get("spotify_id") and lfm_on
                 and hit.get("rank_source") == "search" and hit.get("matcher") != MATCHER_VERSION):
             rerank_cached(sp, hit, market, lfm)
             hit["matcher"] = MATCHER_VERSION
         if age < timedelta(days=ttl) and not stale_miss:
-            needs_lfm = "reach" not in hit or (hit.get("reach") and "mbid" not in hit["reach"])
-            if needs_lfm and lfm and lfm.enabled:      # backfill Last.fm (and the MusicBrainz id) for older cache entries
-                info = lfm.artist_info(hit.get("spotify_name") or name)
+            # Backfill Last.fm for entries that never had it, or had it without the MusicBrainz
+            # id, or were written while Last.fm could not be asked (no reach, not checked).
+            unasked = not hit.get("reach") and not hit.get("lfm_checked")
+            needs_lfm = "reach" not in hit or unasked or (hit.get("reach") and "mbid" not in hit["reach"])
+            if needs_lfm and lfm_on:
+                try:
+                    info = lfm.artist_info(hit.get("spotify_name") or name)
+                except LastFMError:
+                    return hit                          # still cannot ask: try again next run
+                hit["lfm_checked"] = True
                 hit["reach"] = ({"listeners": info["listeners"], "playcount": info["playcount"], "tags": info["tags"],
                                  "tier": tier_for(info["listeners"]), "lastfm_url": info["url"], "mbid": info.get("mbid")}
                                 if info else (hit.get("reach") or None))
                 if info and info.get("mbid"):
                     hit["mbid"] = info["mbid"]
+                # Songs for these were picked by search order because Last.fm was not answering.
+                if info and unasked and hit.get("spotify_id") and hit.get("rank_source") == "search":
+                    rerank_cached(sp, hit, market, lfm)
             return hit
 
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     # Free step first: Last.fm audience size + tags. Also the quota gate for heuristic
-    # (Do604-derived) names: if nobody has ever scrobbled it, don't spend a Spotify call.
-    reach = None
-    if lfm and lfm.enabled:
-        info = lfm.artist_info(name)
+    # (Do604- and Skiddle-derived) names: if nobody has ever scrobbled it, don't spend a
+    # Spotify call. The gate only closes on a real answer, never on a Last.fm failure.
+    reach, lfm_checked = None, False
+    if lfm_on:
+        try:
+            info = lfm.artist_info(name)
+            lfm_checked = True
+        except LastFMError:
+            info = None
         if info:
             reach = {"listeners": info["listeners"], "playcount": info["playcount"], "tags": info["tags"],
                      "tier": tier_for(info["listeners"]), "lastfm_url": info["url"], "mbid": info.get("mbid")}
+        elif strict and not lfm_checked:
+            # A name guessed from a listing title cannot be vetted while Last.fm is down.
+            # Leave it out of the cache entirely so the next run asks again.
+            cache.pop(key, None)
+            return {"query": name, "spotify_id": None, "unvetted": True}
         elif strict:
             cache[key] = {"query": name, "fetched_at": now, "spotify_id": None, "reach": None,
-                          "skip_reason": "not_on_lastfm", "matcher": MATCHER_VERSION}
+                          "skip_reason": "not_on_lastfm", "matcher": MATCHER_VERSION, "lfm_checked": True}
             return cache[key]
 
     # Search ladder: scoped combined search on the name; then a plain artist search
@@ -412,7 +437,7 @@ def lookup_artist(sp: Spotify, name: str, market: str, cache: dict, strict: bool
         if strict and i >= 1:
             break                              # heuristic names: two tries is plenty
     if not a:
-        cache[key] = {"query": name, "fetched_at": now, "spotify_id": None, "reach": reach,
+        cache[key] = {"query": name, "fetched_at": now, "spotify_id": None, "reach": reach, "lfm_checked": lfm_checked,
                       "matcher": MATCHER_VERSION, "candidates": list(dict.fromkeys(seen_cands))[:6]}
         return cache[key]
 
@@ -420,11 +445,14 @@ def lookup_artist(sp: Spotify, name: str, market: str, cache: dict, strict: bool
 
     if lfm and lfm.enabled and norm(a["name"]) != norm(name):
         # Billed as "Boy George And Culture Club", matched to Culture Club: measure the real act.
-        info = lfm.artist_info(a["name"])
+        try:
+            info = lfm.artist_info(a["name"])
+        except LastFMError:
+            info, lfm_checked = None, False
         if info and info["listeners"] > ((reach or {}).get("listeners") or 0):
             reach = {"listeners": info["listeners"], "playcount": info["playcount"], "tags": info["tags"],
                      "tier": tier_for(info["listeners"]), "lastfm_url": info["url"]}
-    entry = {"query": name, "fetched_at": now, "reach": reach, "matcher": MATCHER_VERSION}
+    entry = {"query": name, "fetched_at": now, "reach": reach, "matcher": MATCHER_VERSION, "lfm_checked": lfm_checked}
     entry.update(artist_entry(a, tracks, rank_source))
     entry["mbid"] = (reach or {}).get("mbid")
     cache[key] = entry
@@ -455,7 +483,11 @@ def build_city(city: dict, raw: dict, cache: dict, pending: list[str], stopped_r
                     "mbid": a.get("mbid") or (a.get("reach") or {}).get("mbid"),
                     "reach": a.get("reach") or {"listeners": 0, "tier": 0, "tags": []},
                 })
+                if not a.get("reach") and not a.get("lfm_checked"):
+                    artists[-1]["reach_unknown"] = True     # Last.fm has not been asked yet: say nothing, not "not on Last.fm"
                 artists[-1]["genres_canon"] = canonical_genres(artists[-1])
+            elif a is None and p.get("strict"):
+                continue        # a name guessed from a listing title is not shown until it has been vetted
             elif a is None:
                 # Not looked up yet: the per-run Spotify cap or the daily quota stopped us first.
                 # Keep the act on the bill without tracks so the show is still listed; the next
@@ -599,6 +631,11 @@ def main():
     health = json.loads(health_path.read_text()) if health_path.exists() else {}
     runs = (health.get("spotify") or {}).get("recent", [])
     runs = (runs + [{"at": index["generated_at"], "calls": sp.calls, "quota_hit": quota_hit}])[-14:]
+    health["lastfm"] = {"at": index["generated_at"], "ok": lfm.errors == 0, "calls": lfm.calls, "failed": lfm.errors,
+                        "error": lfm.last_error if lfm.errors else None, "enabled": lfm.enabled}
+    if lfm.errors:
+        print(f"::warning::Last.fm failed on {lfm.errors} lookups ({lfm.last_error}). Acts looked up in this run have no "
+              f"audience size yet and will be filled in when Last.fm answers again.")
     health["spotify"] = {"at": index["generated_at"], "calls": sp.calls, "lastfm_calls": lfm.calls,
                          "quota_hit": quota_hit, "recent": runs}
     health_path.write_text(json.dumps(health, indent=1))

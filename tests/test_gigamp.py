@@ -242,3 +242,112 @@ def test_supabase_schema_and_keepalive():
         assert f"on public.{table} for all to authenticated" in sql                # owner-only policy on every table
     assert sql.count("on delete cascade") >= 4 and "delete_my_account" in sql
     assert "to anon" not in sql.replace("select to anon, authenticated using (true)", "").replace("grant select on public.keepalive to anon", "").replace("grant usage on schema public to anon", "")
+
+
+class _Resp:
+    def __init__(self, payload, status=200):
+        self._p, self.status_code = payload, status
+
+    def json(self):
+        return self._p
+
+
+class _Session:
+    def __init__(self, answers):
+        self.answers, self.n = answers, 0
+
+    def get(self, url, params=None, **kw):
+        self.n += 1
+        a = self.answers(params)
+        return a if isinstance(a, _Resp) else _Resp(a)
+
+
+def test_lastfm_error_is_not_unknown(monkeypatch):
+    """6 Dec 2026: a failing key made every act read as 'not on Last.fm'."""
+    import pytest
+    import lastfm
+    monkeypatch.setattr(lastfm.time, "sleep", lambda s: None)
+    ok = {"artist": {"name": "Culture Club", "url": "u", "mbid": "m", "stats": {"listeners": "1500000", "playcount": "9"}, "tags": {"tag": [{"name": "Pop"}]}}}
+    lf = lastfm.LastFM("k"); lf.s = _Session(lambda p: ok)
+    assert lf.artist_info("Culture Club")["listeners"] == 1500000
+    lf.s = _Session(lambda p: {"error": 6, "message": "The artist you supplied could not be found"})
+    assert lf.artist_info("Zzzz Nobody") is None and lf.errors == 0           # a real answer, not a failure
+
+    bad = lastfm.LastFM("k"); bad.s = _Session(lambda p: _Resp({"error": 10, "message": "Invalid API key"}, 403))
+    with pytest.raises(lastfm.LastFMError, match="error 10"):
+        bad.artist_info("Culture Club")
+    with pytest.raises(lastfm.LastFMError):
+        bad.artist_info("Anyone")
+    assert bad.s.n == 1 and bad.errors == 1 and "Invalid API key" in bad.dead   # a refused key is asked once per run, not per act
+    assert bad.top_tracks("Culture Club") == []
+
+    flaky = lastfm.LastFM("k"); seq = iter([{"error": 29, "message": "Rate Limit Exceeded"}, ok])
+    flaky.s = _Session(lambda p: next(seq))
+    assert flaky.artist_info("Culture Club")["listeners"] == 1500000 and flaky.errors == 0   # a rate limit is retried
+    down = lastfm.LastFM("k"); down.s = _Session(lambda p: _Resp({}, 503))
+    with pytest.raises(lastfm.LastFMError, match="HTTP 503"):
+        down.artist_info("Culture Club")
+    assert down.dead is None                                                   # an outage may pass: keep asking
+
+
+def test_lookups_survive_lastfm_being_down_and_repair_after(monkeypatch):
+    import enrich
+    from lastfm import LastFMError
+
+    class SP:
+        calls = 0
+        top_tracks_available = False
+        def get(self, path, **params):
+            self.calls += 1
+            return {"artists": {"items": [{"id": "sp1", "name": "Culture Club", "genres": ["pop"], "external_urls": {"spotify": "u"}, "images": []}]},
+                    "tracks": {"items": [{"id": f"t{i}", "uri": f"spotify:track:t{i}", "name": n, "artists": [{"id": "sp1", "name": "Culture Club"}],
+                                          "album": {"name": "A", "album_type": "album", "release_date": "1983"}, "duration_ms": 1, "explicit": False}
+                                         for i, n in enumerate(["Karma Chameleon", "Do You Really Want to Hurt Me", "Time"])]}}
+
+    class LF:
+        enabled = True
+        def __init__(self, up): self.up = up
+        def artist_info(self, name):
+            if not self.up: raise LastFMError("Last.fm error 10: Invalid API key")
+            return {"name": name, "listeners": 1500000, "playcount": 9, "tags": ["pop"], "url": "u", "mbid": "m"} if "Culture" in name else None
+        def top_tracks(self, name, mbid=None, limit=10):
+            return [{"name": "Time", "listeners": 9, "playcount": 9}, {"name": "Karma Chameleon", "listeners": 8, "playcount": 8}] if self.up else []
+
+    cache, sp = {}, SP()
+    # Last.fm down: a billed act is still matched, flagged as unasked; a guessed name is not cached at all.
+    e = enrich.lookup_artist(sp, "Culture Club", "GB", cache, False, LF(False))
+    assert e["spotify_id"] == "sp1" and e["reach"] is None and e["lfm_checked"] is False and e["rank_source"] == "search"
+    g = enrich.lookup_artist(sp, "Some Guessed Name", "GB", cache, True, LF(False))
+    assert g.get("unvetted") and enrich.norm("Some Guessed Name") not in cache
+    city = {"slug": "x", "name": "X, Y", "market": "GB", "timezone": "Europe/London"}
+    raw = {"scraped_at": "2026-12-07T00:00:00+00:00", "horizon_days": 35, "source": "s", "events": [
+        {"id": "1", "name": "n", "start": "2026-12-20T19:30", "venue": "V", "venue_id": "v", "locality": "X", "url": "u",
+         "performers": [{"name": "Culture Club"}, {"name": "Some Guessed Name", "strict": True}]}]}
+    out = enrich.build_city(city, raw, cache, [], None)
+    arts = out["events"][0]["artists"]
+    assert [a["name"] for a in arts] == ["Culture Club"] and arts[0]["reach_unknown"]      # no false "not on Last.fm", no unvetted name
+
+    # Last.fm back: the same cached entry gets its audience and its songs re-picked, with no new artist search.
+    r = enrich.lookup_artist(sp, "Culture Club", "GB", cache, False, LF(True))
+    assert r["reach"]["listeners"] == 1500000 and r["reach"]["tier"] == 4 and r["lfm_checked"]
+    assert sorted(t["name"] for t in r["tracks"]) == ["Karma Chameleon", "Time"] and r["rank_source"] == "lastfm"   # was Karma + Do You Really
+    assert "reach_unknown" not in enrich.build_city(city, raw, cache, [], None)["events"][0]["artists"][0]
+    # An entry written as 'not on Last.fm' while it was down (as on 3 Dec) is asked again; a vetted one is final.
+    k = enrich.norm("Culture Club Jr")
+    cache[k] = {"query": "Culture Club Jr", "fetched_at": "2026-12-03T16:44:32+00:00", "spotify_id": None, "reach": None, "skip_reason": "not_on_lastfm", "matcher": enrich.MATCHER_VERSION}
+    assert enrich.lookup_artist(sp, "Culture Club Jr", "GB", cache, True, LF(True)).get("spotify_id") == "sp1" or cache[k].get("lfm_checked")
+    k2 = enrich.norm("Nobody At All")
+    n = sp.calls
+    first = enrich.lookup_artist(sp, "Nobody At All", "GB", cache, True, LF(True))
+    assert first["skip_reason"] == "not_on_lastfm" and first["lfm_checked"] and sp.calls == n
+    assert enrich.lookup_artist(sp, "Nobody At All", "GB", cache, True, LF(True)) is cache[k2]
+
+
+def test_healthcheck_reports_lastfm():
+    from datetime import datetime, timezone
+    from healthcheck import problems
+    now = datetime(2026, 12, 7, tzinfo=timezone.utc)
+    h = {"cities": {}, "lastfm": {"enabled": True, "ok": False, "failed": 73, "error": "Last.fm error 10: Invalid API key"}}
+    assert any("lastfm: 73 lookups failed" in p and "Invalid API key" in p for p in problems(h, {"cities": []}, now))
+    h["lastfm"] = {"enabled": True, "ok": True, "failed": 0, "error": None}
+    assert problems(h, {"cities": []}, now) == []

@@ -52,6 +52,12 @@ def problems(health: dict, config: dict, now: datetime) -> list[str]:
                            f"Last error: {rec.get('error') or 'none recorded'}")
             elif rec.get("ok") and not rec.get("events"):
                 out.append(f"{city['slug']}/{name}: fetched but returned zero events")
+    lf = health.get("lastfm") or {}
+    if lf and lf.get("enabled") and not lf.get("ok"):
+        out.append(f"lastfm: {lf.get('failed')} lookups failed. {lf.get('error')}. Without Last.fm there is no audience "
+                   f"size, songs are picked by search order, and small-room acts cannot be vetted. Check the LASTFM_API_KEY secret.")
+    elif lf and not lf.get("enabled"):
+        out.append("lastfm: LASTFM_API_KEY is not set")
     return out
 
 
