@@ -3,7 +3,7 @@
  "city_name": "Vancouver, BC",
  "market": "CA",
  "timezone": "America/Vancouver",
- "generated_at": "2026-12-09T01:45:06+00:00",
+ "generated_at": "2026-12-10T05:57:07+00:00",
  "scraped_at": "2026-12-06T21:59:02+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/27398-canada-vancouver",
@@ -2144,6 +2144,17 @@
      "image": "https://i.scdn.co/image/ab6761610000f1789831431abd5c375ef7fbb1ee",
      "tracks": [
       {
+       "id": "1OcV53oesLQw3VTW9I3uD3",
+       "uri": "spotify:track:1OcV53oesLQw3VTW9I3uD3",
+       "name": "Waterfalls (feat. Sam Harper & Bobby Harvey)",
+       "popularity": null,
+       "album": "Waterfalls (feat. Sam Harper & Bobby Harvey)",
+       "album_type": "single",
+       "release_date": "2025-08-08",
+       "duration_ms": 120578,
+       "explicit": false
+      },
+      {
        "id": "4zN21mbAuaD0WqtmaTZZeP",
        "uri": "spotify:track:4zN21mbAuaD0WqtmaTZZeP",
        "name": "Ferrari",
@@ -2153,37 +2164,18 @@
        "release_date": "2022-04-01",
        "duration_ms": 186661,
        "explicit": false
-      },
-      {
-       "id": "3DLWVhaowApIGw1JnJj6GS",
-       "uri": "spotify:track:3DLWVhaowApIGw1JnJj6GS",
-       "name": "Lose Control",
-       "popularity": null,
-       "album": "Lose Control",
-       "album_type": "single",
-       "release_date": "2023-05-12",
-       "duration_ms": 173437,
-       "explicit": false
       }
      ],
-     "rank_source": "lastfm",
-     "mbid": "51cbf154-4b7f-4ec5-86a7-d269ae7d101a",
+     "rank_source": "search",
+     "mbid": null,
      "reach": {
-      "listeners": 657998,
-      "playcount": 8333821,
-      "tags": [
-       "electronic",
-       "house",
-       "c",
-       "e"
-      ],
-      "tier": 4,
-      "lastfm_url": "https://www.last.fm/music/James+Hype",
-      "mbid": "51cbf154-4b7f-4ec5-86a7-d269ae7d101a"
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
      },
+     "reach_unknown": true,
      "genres_canon": [
-      "electronic",
-      "house"
+      "electronic"
      ]
     }
    ]
