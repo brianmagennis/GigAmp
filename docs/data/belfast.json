@@ -3,49 +3,30 @@
  "city_name": "Belfast, NI",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-10T06:17:16+00:00",
- "scraped_at": "2026-12-10T05:07:09+00:00",
+ "generated_at": "2026-12-11T08:25:34+00:00",
+ "scraped_at": "2026-12-11T07:13:14+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
  "venues": {
-  "mcconnell-s-irish-whisky": {
-   "name": "McConnell's Irish Whisky",
+  "mandela-hall": {
+   "name": "Mandela Hall",
    "aliases": [],
-   "lat": null,
-   "lng": null
+   "lat": 54.58605,
+   "lng": -5.92928
   },
   "limelight-1": {
    "name": "Limelight 1",
    "aliases": [
-    "Limelight 2",
-    "The Limelight"
+    "Limelight 2"
    ],
-   "lat": 54.5932,
-   "lng": -5.93074
+   "lat": 54.59351,
+   "lng": -5.92877
   },
   "ulster-hall": {
    "name": "Ulster Hall",
    "aliases": [],
    "lat": 54.59446,
    "lng": -5.931
-  },
-  "waterfront-hall": {
-   "name": "Waterfront Hall",
-   "aliases": [],
-   "lat": 54.59653,
-   "lng": -5.92111
-  },
-  "no-alibis-bookstore": {
-   "name": "No Alibis Bookstore",
-   "aliases": [],
-   "lat": 54.58694,
-   "lng": -5.93266
-  },
-  "mandela-hall": {
-   "name": "Mandela Hall",
-   "aliases": [],
-   "lat": 54.58605,
-   "lng": -5.92928
   },
   "beehive-bar-falls-road": {
    "name": "Beehive Bar, Falls Road",
@@ -121,6 +102,12 @@
    "lat": 54.60117,
    "lng": -5.92651
   },
+  "waterfront-hall": {
+   "name": "Waterfront Hall",
+   "aliases": [],
+   "lat": 54.59653,
+   "lng": -5.92111
+  },
   "shorts-recreation-club": {
    "name": "Shorts Recreation Club",
    "aliases": [],
@@ -180,381 +167,6 @@
   "songkick"
  ],
  "events": [
-  {
-   "id": "432954291",
-   "name": "Skerryvore @ Limelight 1",
-   "source": "songkick",
-   "date": "2026-12-10",
-   "start": "2026-12-10T18:30:00",
-   "venue": "Limelight 1",
-   "venue_id": "limelight-1",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43295429-skerryvore-at-limelight-1",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59292,
-   "lng": -5.92898,
-   "headliner": "Skerryvore",
-   "artists": [
-    {
-     "name": "Skerryvore",
-     "spotify_name": "Skerryvore",
-     "spotify_id": "0rvuzsIPX7eql9Iq8e8AUA",
-     "url": "https://open.spotify.com/artist/0rvuzsIPX7eql9Iq8e8AUA",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178f078809fbd078e234e12b12a",
-     "tracks": [
-      {
-       "id": "4677uIumVPOwbxchq7pg1V",
-       "uri": "spotify:track:4677uIumVPOwbxchq7pg1V",
-       "name": "Take My Hand",
-       "popularity": null,
-       "album": "Evo",
-       "album_type": "album",
-       "release_date": "2018-06-11",
-       "duration_ms": 324000,
-       "explicit": false
-      },
-      {
-       "id": "4nfyPifft2qj90s3kx8frj",
-       "uri": "spotify:track:4nfyPifft2qj90s3kx8frj",
-       "name": "Beautiful Mistakes",
-       "popularity": null,
-       "album": "Beautiful Mistakes",
-       "album_type": "album",
-       "release_date": "2026-11-06",
-       "duration_ms": 241106,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Guzzlers",
-     "spotify_name": "Guzzlers",
-     "spotify_id": "3xwgY6mEQ7vbq8ItHF21MA",
-     "url": "https://open.spotify.com/artist/3xwgY6mEQ7vbq8ItHF21MA",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178c47135d2fbf65e8f5afac61a",
-     "tracks": [
-      {
-       "id": "2UHJbEpxscRlkmjb63bV5u",
-       "uri": "spotify:track:2UHJbEpxscRlkmjb63bV5u",
-       "name": "Hoof",
-       "popularity": null,
-       "album": "Hoof",
-       "album_type": "single",
-       "release_date": "2025-06-27",
-       "duration_ms": 337000,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "The Honeyfire",
-     "spotify_name": "The Honeyfire",
-     "spotify_id": "4y8HF9fu4BtNUx8bFZ6sg0",
-     "url": "https://open.spotify.com/artist/4y8HF9fu4BtNUx8bFZ6sg0",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d0000485149f529306e04d88904b92433",
-     "tracks": [
-      {
-       "id": "1uzl65vDTpgOdqeeyPRpDg",
-       "uri": "spotify:track:1uzl65vDTpgOdqeeyPRpDg",
-       "name": "What Is Left",
-       "popularity": null,
-       "album": "Come Undone / What Is Left",
-       "album_type": "single",
-       "release_date": "2015-09-04",
-       "duration_ms": 224067,
-       "explicit": false
-      },
-      {
-       "id": "5wDSVCJPPWlv9tlRl2iJEz",
-       "uri": "spotify:track:5wDSVCJPPWlv9tlRl2iJEz",
-       "name": "Dreams",
-       "popularity": null,
-       "album": "The Honeyfire",
-       "album_type": "album",
-       "release_date": "2014-12-11",
-       "duration_ms": 299921,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "430729122",
-   "name": "The Frank And Walters @ Limelight 2",
-   "source": "songkick",
-   "date": "2026-12-10",
-   "start": "2026-12-10T19:00:00",
-   "venue": "Limelight 1",
-   "venue_id": "limelight-1",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43072912-frank-and-walters-at-limelight-2",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59351,
-   "lng": -5.92877,
-   "headliner": "The Frank And Walters",
-   "artists": [
-    {
-     "name": "The Frank And Walters",
-     "spotify_name": "The Frank And Walters",
-     "spotify_id": "0ZurKOkOcHpO44alHZJpyC",
-     "url": "https://open.spotify.com/artist/0ZurKOkOcHpO44alHZJpyC",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17858d69401b564fb20f1eb66ce",
-     "tracks": [
-      {
-       "id": "7earjU94l6BvBHeu7NOH7M",
-       "uri": "spotify:track:7earjU94l6BvBHeu7NOH7M",
-       "name": "After All",
-       "popularity": null,
-       "album": "Trains, Boats and Planes",
-       "album_type": "album",
-       "release_date": "1993-04-05",
-       "duration_ms": 189560,
-       "explicit": false
-      },
-      {
-       "id": "5ZGIgS1jzwc1x38GJ0yZlC",
-       "uri": "spotify:track:5ZGIgS1jzwc1x38GJ0yZlC",
-       "name": "Stages",
-       "popularity": null,
-       "album": "Songs for the Walking Wounded",
-       "album_type": "album",
-       "release_date": "2016-10-31",
-       "duration_ms": 244066,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Tom Hingley",
-     "spotify_name": "Tom Hingley",
-     "spotify_id": "1V0aC23AF7SRRaMA0xjJgN",
-     "url": "https://open.spotify.com/artist/1V0aC23AF7SRRaMA0xjJgN",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178e26fc8867dbdb50d6cd513a0",
-     "tracks": [
-      {
-       "id": "5fzY6NdKhlEcBXA0jZqX3P",
-       "uri": "spotify:track:5fzY6NdKhlEcBXA0jZqX3P",
-       "name": "Shark Fishing",
-       "popularity": null,
-       "album": "Shark Fishing",
-       "album_type": "single",
-       "release_date": "2013-03-20",
-       "duration_ms": 241466,
-       "explicit": false
-      },
-      {
-       "id": "5g5oo2L6uiv3xPYByJ1h8C",
-       "uri": "spotify:track:5g5oo2L6uiv3xPYByJ1h8C",
-       "name": "Leaving It All Behind",
-       "popularity": null,
-       "album": "Sand",
-       "album_type": "album",
-       "release_date": "2013-12-03",
-       "duration_ms": 337786,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43200090",
-   "name": "Ash @ Ulster Hall",
-   "source": "songkick",
-   "date": "2026-12-10",
-   "start": "2026-12-10T19:00:00",
-   "venue": "Ulster Hall",
-   "venue_id": "ulster-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43200090-ash-at-ulster-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59446,
-   "lng": -5.931,
-   "headliner": "Dead Raze",
-   "artists": [
-    {
-     "name": "Dead Raze",
-     "spotify_name": "Dead Raze",
-     "spotify_id": "7t5fkEarJi4tGlY6ivRUtg",
-     "url": "https://open.spotify.com/artist/7t5fkEarJi4tGlY6ivRUtg",
-     "genres": [],
-     "songkick_genres": [
-      "rock",
-      "indie_alternative"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1781561731ccd128f8caaa62193",
-     "tracks": [
-      {
-       "id": "3syCuSuKNZlHMbylzVSimj",
-       "uri": "spotify:track:3syCuSuKNZlHMbylzVSimj",
-       "name": "Rattlesnake",
-       "popularity": null,
-       "album": "Rattlesnake",
-       "album_type": "single",
-       "release_date": "2026-07-07",
-       "duration_ms": 200926,
-       "explicit": false
-      },
-      {
-       "id": "5cLvzCX1bCsIHmKGD0kqWO",
-       "uri": "spotify:track:5cLvzCX1bCsIHmKGD0kqWO",
-       "name": "Feeling",
-       "popularity": null,
-       "album": "Feeling",
-       "album_type": "single",
-       "release_date": "2026-02-13",
-       "duration_ms": 178835,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "rock",
-      "indie"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43082530",
-   "name": "Nathan Carter @ Waterfront Hall",
-   "source": "songkick",
-   "date": "2026-12-10",
-   "start": "2026-12-10T19:00:00",
-   "venue": "Waterfront Hall",
-   "venue_id": "waterfront-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43082530-nathan-carter-at-waterfront-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59653,
-   "lng": -5.92111,
-   "headliner": "Nathan Carter",
-   "artists": [
-    {
-     "name": "Nathan Carter",
-     "spotify_name": "Nathan Carter",
-     "spotify_id": "4aFR0fLa70IWrzOkBLmgQo",
-     "url": "https://open.spotify.com/artist/4aFR0fLa70IWrzOkBLmgQo",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1780f159c0f1458838564c2906c",
-     "tracks": [
-      {
-       "id": "1C5ADI11tGLADk6j3BA9fR",
-       "uri": "spotify:track:1C5ADI11tGLADk6j3BA9fR",
-       "name": "Wagon Wheel",
-       "popularity": null,
-       "album": "Wagon Wheel",
-       "album_type": "album",
-       "release_date": "2012-01-01",
-       "duration_ms": 253480,
-       "explicit": false
-      },
-      {
-       "id": "0Kdin6nbV9EuMPklohlxjD",
-       "uri": "spotify:track:0Kdin6nbV9EuMPklohlxjD",
-       "name": "Banks Of The Roses",
-       "popularity": null,
-       "album": "Stayin' Up All Night",
-       "album_type": "album",
-       "release_date": "2016-04-29",
-       "duration_ms": 173853,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
   {
    "id": "430250952",
    "name": "The Molotovs @ Limelight 2",
@@ -4650,20 +4262,6 @@
  ],
  "unmatched": [
   {
-   "artist": "Ash",
-   "event": "Ash @ Ulster Hall",
-   "date": "2026-12-10",
-   "reason": "no_tracks",
-   "candidates": []
-  },
-  {
-   "artist": "KEG",
-   "event": "KEG Belfast",
-   "date": "2026-12-10",
-   "reason": "no_tracks",
-   "candidates": []
-  },
-  {
    "artist": "Marra",
    "event": "The Molotovs @ Limelight 2",
    "date": "2026-12-11",
@@ -4746,12 +4344,6 @@
  "pending": [],
  "stopped_reason": null,
  "skipped": [
-  {
-   "name": "Andy White @ No Alibis Bookstore",
-   "date": "2026-12-10",
-   "venue": "No Alibis Bookstore",
-   "reason": "non_music"
-  },
   {
    "name": "Emo Fest - the Greatest Emo Tribute Night 2026 @ Limelight 1",
    "date": "2026-12-11",

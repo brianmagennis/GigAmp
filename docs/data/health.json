@@ -4,19 +4,19 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": false,
-     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/27398-canada-vancouver?page=2",
-     "checked_at": "2026-12-10T05:07:07+00:00",
-     "last_ok": "2026-12-06T21:59:02+00:00",
-     "events": 100
+     "ok": true,
+     "error": null,
+     "checked_at": "2026-12-11T07:11:57+00:00",
+     "last_ok": "2026-12-11T07:11:57+00:00",
+     "events": 150
     },
     "do604": {
      "first_seen": "2026-12-03T16:42:52+00:00",
      "ok": true,
-     "events": 153,
+     "events": 139,
      "error": null,
-     "checked_at": "2026-12-06T21:59:02+00:00",
-     "last_ok": "2026-12-06T21:59:02+00:00"
+     "checked_at": "2026-12-11T07:11:57+00:00",
+     "last_ok": "2026-12-11T07:11:57+00:00"
     }
    }
   },
@@ -26,17 +26,17 @@
      "first_seen": "2026-12-02T12:32:24+00:00",
      "ok": true,
      "error": null,
-     "checked_at": "2026-12-10T05:07:07+00:00",
+     "checked_at": "2026-12-11T07:11:57+00:00",
      "events": 100,
-     "last_ok": "2026-12-10T05:07:07+00:00"
+     "last_ok": "2026-12-11T07:11:57+00:00"
     },
     "skiddle": {
      "first_seen": "2026-12-04T22:04:49+00:00",
      "ok": true,
-     "events": 8,
+     "events": 6,
      "error": null,
-     "checked_at": "2026-12-10T05:07:07+00:00",
-     "last_ok": "2026-12-10T05:07:07+00:00"
+     "checked_at": "2026-12-11T07:11:57+00:00",
+     "last_ok": "2026-12-11T07:11:57+00:00"
     }
    }
   },
@@ -44,27 +44,28 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": false,
-     "events": 250,
-     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24473-uk-glasgow",
-     "checked_at": "2026-12-10T05:07:07+00:00",
-     "last_ok": "2026-12-06T21:59:02+00:00"
+     "ok": true,
+     "events": 200,
+     "error": null,
+     "checked_at": "2026-12-11T07:11:57+00:00",
+     "last_ok": "2026-12-11T07:11:57+00:00"
     },
     "skiddle": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": false,
-     "events": 0,
-     "error": "SkiddleUnavailable: SKIDDLE_API_KEY is not set (add it as a GitHub Actions secret)",
-     "checked_at": "2026-12-06T21:59:02+00:00"
+     "ok": true,
+     "events": 53,
+     "error": null,
+     "checked_at": "2026-12-11T07:11:57+00:00",
+     "last_ok": "2026-12-11T07:11:57+00:00"
     }
    }
   }
  },
- "checked_at": "2026-12-10T05:07:07+00:00",
+ "checked_at": "2026-12-11T07:11:57+00:00",
  "spotify": {
-  "at": "2026-12-10T05:07:12+00:00",
-  "calls": 12,
-  "lastfm_calls": 1677,
+  "at": "2026-12-11T07:13:24+00:00",
+  "calls": 106,
+  "lastfm_calls": 1905,
   "quota_hit": false,
   "recent": [
    {
@@ -106,14 +107,19 @@
     "at": "2026-12-10T05:07:12+00:00",
     "calls": 12,
     "quota_hit": false
+   },
+   {
+    "at": "2026-12-11T07:13:24+00:00",
+    "calls": 106,
+    "quota_hit": false
    }
   ]
  },
  "lastfm": {
-  "at": "2026-12-10T05:07:12+00:00",
+  "at": "2026-12-11T07:13:24+00:00",
   "ok": false,
-  "calls": 1677,
-  "failed": 559,
+  "calls": 1905,
+  "failed": 635,
   "error": "Last.fm error 33: Pro Required - The owner of this API key must have an active Pro subscription to call this method",
   "enabled": true
  }

@@ -2,14 +2,14 @@
  "city": "belfast",
  "city_name": "Belfast, NI",
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
- "scraped_at": "2026-12-10T05:07:09+00:00",
+ "scraped_at": "2026-12-11T07:13:14+00:00",
  "horizon_days": 35,
  "pages_fetched": 2,
  "do604_events": 0,
  "second_source_events": {
-  "skiddle": 8
+  "skiddle": 6
  },
- "outside_radius": 3,
+ "outside_radius": 2,
  "sources": {
   "songkick": {
    "ok": true,
@@ -18,50 +18,31 @@
   },
   "skiddle": {
    "ok": true,
-   "events": 8,
+   "events": 6,
    "error": null
   }
  },
  "merged_duplicates": 3,
  "venues": {
-  "mcconnell-s-irish-whisky": {
-   "name": "McConnell's Irish Whisky",
+  "mandela-hall": {
+   "name": "Mandela Hall",
    "aliases": [],
-   "lat": null,
-   "lng": null
+   "lat": 54.58605,
+   "lng": -5.92928
   },
   "limelight-1": {
    "name": "Limelight 1",
    "aliases": [
-    "Limelight 2",
-    "The Limelight"
+    "Limelight 2"
    ],
-   "lat": 54.5932,
-   "lng": -5.93074
+   "lat": 54.59351,
+   "lng": -5.92877
   },
   "ulster-hall": {
    "name": "Ulster Hall",
    "aliases": [],
    "lat": 54.59446,
    "lng": -5.931
-  },
-  "waterfront-hall": {
-   "name": "Waterfront Hall",
-   "aliases": [],
-   "lat": 54.59653,
-   "lng": -5.92111
-  },
-  "no-alibis-bookstore": {
-   "name": "No Alibis Bookstore",
-   "aliases": [],
-   "lat": 54.58694,
-   "lng": -5.93266
-  },
-  "mandela-hall": {
-   "name": "Mandela Hall",
-   "aliases": [],
-   "lat": 54.58605,
-   "lng": -5.92928
   },
   "beehive-bar-falls-road": {
    "name": "Beehive Bar, Falls Road",
@@ -137,6 +118,12 @@
    "lat": 54.60117,
    "lng": -5.92651
   },
+  "waterfront-hall": {
+   "name": "Waterfront Hall",
+   "aliases": [],
+   "lat": 54.59653,
+   "lng": -5.92111
+  },
   "shorts-recreation-club": {
    "name": "Shorts Recreation Club",
    "aliases": [],
@@ -183,165 +170,6 @@
   }
  },
  "events": [
-  {
-   "source": "songkick",
-   "id": "432954291",
-   "name": "Skerryvore @ Limelight 1",
-   "start": "2026-12-10T18:30:00",
-   "status": "EventScheduled",
-   "venue": "Limelight 1",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.59292,
-   "lng": -5.92898,
-   "url": "https://www.songkick.com/concerts/43295429-skerryvore-at-limelight-1",
-   "performers": [
-    {
-     "name": "Skerryvore",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/2322092-skerryvore?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Guzzlers",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/193337-guzzlers?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "The Honeyfire",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/8288803-honeyfire?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Limelight 1",
-   "venue_id": "limelight-1"
-  },
-  {
-   "source": "songkick",
-   "id": "430729122",
-   "name": "The Frank And Walters @ Limelight 2",
-   "start": "2026-12-10T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Limelight 1",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.59351,
-   "lng": -5.92877,
-   "url": "https://www.songkick.com/concerts/43072912-frank-and-walters-at-limelight-2",
-   "performers": [
-    {
-     "name": "The Frank And Walters",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/440302-frank-and-walters?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Tom Hingley",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/220743-tom-hingley?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Limelight 2",
-   "venue_id": "limelight-1"
-  },
-  {
-   "source": "songkick",
-   "id": "43200090",
-   "name": "Ash @ Ulster Hall",
-   "start": "2026-12-10T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Ulster Hall",
-   "venue_url": "https://www.ulsterhall.co.uk/",
-   "locality": "Belfast",
-   "lat": 54.59446,
-   "lng": -5.931,
-   "url": "https://www.songkick.com/concerts/43200090-ash-at-ulster-hall",
-   "performers": [
-    {
-     "name": "Ash",
-     "songkick_genres": [
-      "rock",
-      "indie_alternative"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/68976-ash?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Dead Raze",
-     "songkick_genres": [
-      "rock",
-      "indie_alternative"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/10298860-dead-raze?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Ulster Hall",
-   "venue_id": "ulster-hall"
-  },
-  {
-   "source": "songkick",
-   "id": "43082530",
-   "name": "Nathan Carter @ Waterfront Hall",
-   "start": "2026-12-10T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Waterfront Hall",
-   "venue_url": "http://www.waterfront.co.uk/",
-   "locality": "Belfast",
-   "lat": 54.59653,
-   "lng": -5.92111,
-   "url": "https://www.songkick.com/concerts/43082530-nathan-carter-at-waterfront-hall",
-   "performers": [
-    {
-     "name": "Nathan Carter",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/3484056-nathan-carter?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Waterfront Hall",
-   "venue_id": "waterfront-hall"
-  },
-  {
-   "source": "skiddle",
-   "id": "skiddle-43217674",
-   "name": "Nxbodies Live at Voodoo",
-   "start": "2026-12-10T19:30:00+00:00",
-   "status": "EventScheduled",
-   "venue": "Voodoo",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.5987873,
-   "lng": -5.9317424,
-   "url": "https://www.skiddle.com/whats-on/Belfast/Voodoo-Belfast/Nxbodies-Live-at-Voodoo/43217674/",
-   "price": null,
-   "performers": [
-    {
-     "name": "Nxbodies",
-     "songkick_genres": [],
-     "strict": true
-    }
-   ],
-   "venue_raw": "Voodoo Belfast",
-   "venue_id": "voodoo"
-  },
-  {
-   "source": "skiddle",
-   "id": "skiddle-42577386",
-   "name": "KEG Belfast",
-   "start": "2026-12-10T20:00:00+00:00",
-   "status": "EventScheduled",
-   "venue": "Ulster Sports Club",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.6003701,
-   "lng": -5.925764,
-   "url": "https://www.skiddle.com/whats-on/Belfast/Ulster-Sports-Club/KEG-Belfast/42577386/",
-   "price": null,
-   "performers": [
-    {
-     "name": "KEG",
-     "songkick_genres": []
-    }
-   ],
-   "venue_raw": "Ulster Sports Club",
-   "venue_id": "ulster-sports-club"
-  },
   {
    "source": "songkick",
    "id": "430250952",
@@ -1759,31 +1587,6 @@
   }
  ],
  "skipped": [
-  {
-   "source": "songkick",
-   "id": "43442497",
-   "name": "Andy White @ No Alibis Bookstore",
-   "start": "2026-12-10",
-   "status": "EventScheduled",
-   "venue": "No Alibis Bookstore",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.58694,
-   "lng": -5.93266,
-   "url": "https://www.songkick.com/concerts/43442497-andy-white-at-no-alibis-bookstore",
-   "performers": [
-    {
-     "name": "Andy White",
-     "songkick_genres": [
-      "comedy"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/149919-andy-white?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "No Alibis Bookstore",
-   "venue_id": "no-alibis-bookstore",
-   "skip_reason": "non_music"
-  },
   {
    "source": "songkick",
    "id": "431985332026",
