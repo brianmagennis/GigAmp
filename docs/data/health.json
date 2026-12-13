@@ -6,17 +6,17 @@
      "first_seen": "2026-12-02T12:32:24+00:00",
      "ok": true,
      "error": null,
-     "checked_at": "2026-12-12T07:08:19+00:00",
-     "last_ok": "2026-12-12T07:08:19+00:00",
+     "checked_at": "2026-12-13T05:40:11+00:00",
+     "last_ok": "2026-12-13T05:40:11+00:00",
      "events": 150
     },
     "do604": {
      "first_seen": "2026-12-03T16:42:52+00:00",
      "ok": true,
-     "events": 133,
+     "events": 135,
      "error": null,
-     "checked_at": "2026-12-12T07:08:19+00:00",
-     "last_ok": "2026-12-12T07:08:19+00:00"
+     "checked_at": "2026-12-13T05:40:11+00:00",
+     "last_ok": "2026-12-13T05:40:11+00:00"
     }
    }
   },
@@ -24,19 +24,19 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": false,
-     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24523-uk-belfast?page=2",
-     "checked_at": "2026-12-12T07:08:19+00:00",
+     "ok": true,
+     "error": null,
+     "checked_at": "2026-12-13T05:40:11+00:00",
      "events": 100,
-     "last_ok": "2026-12-11T07:11:57+00:00"
+     "last_ok": "2026-12-13T05:40:11+00:00"
     },
     "skiddle": {
      "first_seen": "2026-12-04T22:04:49+00:00",
      "ok": true,
-     "events": 6,
+     "events": 4,
      "error": null,
-     "checked_at": "2026-12-11T07:11:57+00:00",
-     "last_ok": "2026-12-11T07:11:57+00:00"
+     "checked_at": "2026-12-13T05:40:11+00:00",
+     "last_ok": "2026-12-13T05:40:11+00:00"
     }
    }
   },
@@ -46,8 +46,8 @@
      "first_seen": "2026-12-02T12:32:24+00:00",
      "ok": false,
      "events": 200,
-     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24473-uk-glasgow",
-     "checked_at": "2026-12-12T07:08:19+00:00",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24473-uk-glasgow?page=2",
+     "checked_at": "2026-12-13T05:40:11+00:00",
      "last_ok": "2026-12-11T07:11:57+00:00"
     },
     "skiddle": {
@@ -61,11 +61,11 @@
    }
   }
  },
- "checked_at": "2026-12-12T07:08:19+00:00",
+ "checked_at": "2026-12-13T05:40:11+00:00",
  "spotify": {
-  "at": "2026-12-11T07:13:24+00:00",
-  "calls": 106,
-  "lastfm_calls": 1905,
+  "at": "2026-12-13T05:41:31+00:00",
+  "calls": 14,
+  "lastfm_calls": 1587,
   "quota_hit": false,
   "recent": [
    {
@@ -112,14 +112,19 @@
     "at": "2026-12-11T07:13:24+00:00",
     "calls": 106,
     "quota_hit": false
+   },
+   {
+    "at": "2026-12-13T05:41:31+00:00",
+    "calls": 14,
+    "quota_hit": false
    }
   ]
  },
  "lastfm": {
-  "at": "2026-12-11T07:13:24+00:00",
+  "at": "2026-12-13T05:41:31+00:00",
   "ok": false,
-  "calls": 1905,
-  "failed": 635,
+  "calls": 1587,
+  "failed": 529,
   "error": "Last.fm error 33: Pro Required - The owner of this API key must have an active Pro subscription to call this method",
   "enabled": true
  }

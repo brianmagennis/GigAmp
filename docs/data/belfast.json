@@ -3,16 +3,28 @@
  "city_name": "Belfast, NI",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-11T08:25:34+00:00",
- "scraped_at": "2026-12-11T07:13:14+00:00",
+ "generated_at": "2026-12-13T06:40:40+00:00",
+ "scraped_at": "2026-12-13T05:41:25+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
  "venues": {
+  "telegraph-building": {
+   "name": "Telegraph Building",
+   "aliases": [],
+   "lat": 54.60309,
+   "lng": -5.93084
+  },
   "mandela-hall": {
    "name": "Mandela Hall",
    "aliases": [],
    "lat": 54.58605,
    "lng": -5.92928
+  },
+  "oh-yeah-music-centre": {
+   "name": "Oh Yeah Music Centre",
+   "aliases": [],
+   "lat": 54.60206,
+   "lng": -5.92644
   },
   "limelight-1": {
    "name": "Limelight 1",
@@ -22,79 +34,35 @@
    "lat": 54.59351,
    "lng": -5.92877
   },
-  "ulster-hall": {
-   "name": "Ulster Hall",
-   "aliases": [],
-   "lat": 54.59446,
-   "lng": -5.931
-  },
-  "beehive-bar-falls-road": {
-   "name": "Beehive Bar, Falls Road",
-   "aliases": [],
-   "lat": null,
-   "lng": null
-  },
-  "telegraph-building": {
-   "name": "Telegraph Building",
-   "aliases": [],
-   "lat": 54.60309,
-   "lng": -5.93084
-  },
-  "sunflower-public-house": {
-   "name": "Sunflower Public House",
-   "aliases": [],
-   "lat": 54.6031,
-   "lng": -5.93277
-  },
-  "ulster-sports-club": {
-   "name": "Ulster Sports Club",
-   "aliases": [],
-   "lat": 54.60074,
-   "lng": -5.92513
-  },
-  "the-o2-belfast": {
-   "name": "The O2 Belfast",
-   "aliases": [],
-   "lat": 54.6041,
-   "lng": -5.91502
-  },
-  "voodoo": {
-   "name": "Voodoo",
-   "aliases": [
-    "Voodoo Belfast"
-   ],
-   "lat": 54.59865,
-   "lng": -5.93169
-  },
-  "the-a-centre": {
-   "name": "The a Centre",
-   "aliases": [],
-   "lat": 54.59628,
-   "lng": -5.933
-  },
-  "the-beehive-belfast": {
-   "name": "The Beehive Belfast",
-   "aliases": [],
-   "lat": null,
-   "lng": null
-  },
-  "oh-yeah-music-centre": {
-   "name": "Oh Yeah Music Centre",
-   "aliases": [],
-   "lat": 54.60206,
-   "lng": -5.92644
-  },
   "the-balmoral-hotel": {
    "name": "The Balmoral Hotel",
    "aliases": [],
    "lat": 54.56271,
    "lng": -6.00174
   },
+  "ulster-hall": {
+   "name": "Ulster Hall",
+   "aliases": [],
+   "lat": 54.59446,
+   "lng": -5.931
+  },
   "empire-music-hall": {
    "name": "Empire Music Hall",
    "aliases": [],
    "lat": 54.58827,
    "lng": -5.93295
+  },
+  "voodoo": {
+   "name": "Voodoo",
+   "aliases": [],
+   "lat": 54.59865,
+   "lng": -5.93169
+  },
+  "ulster-sports-club": {
+   "name": "Ulster Sports Club",
+   "aliases": [],
+   "lat": 54.60074,
+   "lng": -5.92513
   },
   "black-box": {
    "name": "Black Box",
@@ -126,6 +94,12 @@
    "lat": 54.56438,
    "lng": -5.98674
   },
+  "the-o2-belfast": {
+   "name": "The O2 Belfast",
+   "aliases": [],
+   "lat": 54.6041,
+   "lng": -5.91502
+  },
   "thompsons-garage": {
    "name": "Thompsons Garage",
    "aliases": [],
@@ -137,6 +111,12 @@
    "aliases": [],
    "lat": 54.59118,
    "lng": -5.93251
+  },
+  "titanic-distillers-pumphouse": {
+   "name": "Titanic Distillers Pumphouse",
+   "aliases": [],
+   "lat": 54.61462,
+   "lng": -5.90435
   },
   "the-barge-mv-confiance": {
    "name": "The Barge MV Confiance",
@@ -151,6 +131,18 @@
    ],
    "lat": 54.60171,
    "lng": -5.93078
+  },
+  "the-harrison-chambers-of-distinction": {
+   "name": "The Harrison Chambers of Distinction",
+   "aliases": [],
+   "lat": 54.58015,
+   "lng": -5.93913
+  },
+  "crescent-arts-centre": {
+   "name": "Crescent Arts Centre",
+   "aliases": [],
+   "lat": 54.58626,
+   "lng": -5.93595
   }
  },
  "big_venues": [
@@ -167,1300 +159,6 @@
   "songkick"
  ],
  "events": [
-  {
-   "id": "430250952",
-   "name": "The Molotovs @ Limelight 2",
-   "source": "songkick",
-   "date": "2026-12-11",
-   "start": "2026-12-11T19:00:00",
-   "venue": "Limelight 1",
-   "venue_id": "limelight-1",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43025095-molotovs-at-limelight-2",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59351,
-   "lng": -5.92877,
-   "headliner": "The Molotovs",
-   "artists": [
-    {
-     "name": "The Molotovs",
-     "spotify_name": "The Molotovs",
-     "spotify_id": "3DL0niCT8vzd0DQ0AXaLly",
-     "url": "https://open.spotify.com/artist/3DL0niCT8vzd0DQ0AXaLly",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178179117903e3aa8524df2568c",
-     "tracks": [
-      {
-       "id": "3bQUynpG6c1EZXOxv3Op7H",
-       "uri": "spotify:track:3bQUynpG6c1EZXOxv3Op7H",
-       "name": "Urbia",
-       "popularity": null,
-       "album": "Urbia",
-       "album_type": "single",
-       "release_date": "2026-09-04",
-       "duration_ms": 175910,
-       "explicit": false
-      },
-      {
-       "id": "1gYtXgmtg1cIUYhd96J0rf",
-       "uri": "spotify:track:1gYtXgmtg1cIUYhd96J0rf",
-       "name": "More More More",
-       "popularity": null,
-       "album": "Wasted On Youth",
-       "album_type": "album",
-       "release_date": "2026-01-30",
-       "duration_ms": 125720,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "434915551",
-   "name": "Omar+ (UK) @ Limelight 1",
-   "source": "songkick",
-   "date": "2026-12-11",
-   "start": "2026-12-11T22:30:00",
-   "venue": "Limelight 1",
-   "venue_id": "limelight-1",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43491555-omar-uk-at-limelight-1",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59292,
-   "lng": -5.92898,
-   "headliner": "Omar+ (UK)",
-   "artists": [
-    {
-     "name": "Omar+ (UK)",
-     "spotify_name": "Omar+",
-     "spotify_id": "06HO1b1nd4kQzRakdZBTSc",
-     "url": "https://open.spotify.com/artist/06HO1b1nd4kQzRakdZBTSc",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1785275b110394aadca8a62c5dc",
-     "tracks": [
-      {
-       "id": "2PKGJK3Kldd4DHJNzSFWJD",
-       "uri": "spotify:track:2PKGJK3Kldd4DHJNzSFWJD",
-       "name": "Can't Slow Down",
-       "popularity": null,
-       "album": "Can't Slow Down",
-       "album_type": "single",
-       "release_date": "2026-07-24",
-       "duration_ms": 177240,
-       "explicit": true
-      },
-      {
-       "id": "5iH81hIpxAYJKrominvxST",
-       "uri": "spotify:track:5iH81hIpxAYJKrominvxST",
-       "name": "Make Believe",
-       "popularity": null,
-       "album": "Make Believe",
-       "album_type": "single",
-       "release_date": "2025-08-15",
-       "duration_ms": 185000,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43197638",
-   "name": "Madra Salach @ Mandela Hall",
-   "source": "songkick",
-   "date": "2026-12-11",
-   "start": "2026-12-11T19:00:00",
-   "venue": "Mandela Hall",
-   "venue_id": "mandela-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43197638-madra-salach-at-mandela-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.58605,
-   "lng": -5.92928,
-   "headliner": "Madra Salach",
-   "artists": [
-    {
-     "name": "Madra Salach",
-     "spotify_name": "Madra Salach",
-     "spotify_id": "4ndHOxgaVPMt9xqdNzldgp",
-     "url": "https://open.spotify.com/artist/4ndHOxgaVPMt9xqdNzldgp",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1786199c379a8da910ad06a7c9f",
-     "tracks": [
-      {
-       "id": "5hTTecgllzDt918G76baiq",
-       "uri": "spotify:track:5hTTecgllzDt918G76baiq",
-       "name": "Searrach",
-       "popularity": null,
-       "album": "Searrach",
-       "album_type": "single",
-       "release_date": "2026-11-20",
-       "duration_ms": 299785,
-       "explicit": true
-      },
-      {
-       "id": "5PRdIyuXDEGziNc2Raz63P",
-       "uri": "spotify:track:5PRdIyuXDEGziNc2Raz63P",
-       "name": "Ribbon Factory",
-       "popularity": null,
-       "album": "Ribbon Factory",
-       "album_type": "single",
-       "release_date": "2026-10-02",
-       "duration_ms": 254459,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Little Grandad",
-     "spotify_name": "Little Grandad",
-     "spotify_id": "1Mgr4JJnFwPk3FHbu09wAl",
-     "url": "https://open.spotify.com/artist/1Mgr4JJnFwPk3FHbu09wAl",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17881bef56a8ad8e39d2ce9745f",
-     "tracks": [
-      {
-       "id": "0Tbhqtaw0yt6X2AklMqwmQ",
-       "uri": "spotify:track:0Tbhqtaw0yt6X2AklMqwmQ",
-       "name": "A Minute On The Lips",
-       "popularity": null,
-       "album": "A Minute On The Lips",
-       "album_type": "single",
-       "release_date": "2026-10-27",
-       "duration_ms": 199653,
-       "explicit": false
-      },
-      {
-       "id": "1KxJm5O2UqytGxbtG5NtzK",
-       "uri": "spotify:track:1KxJm5O2UqytGxbtG5NtzK",
-       "name": "Tiny Feet",
-       "popularity": null,
-       "album": "Tiny Feet",
-       "album_type": "single",
-       "release_date": "2026-09-01",
-       "duration_ms": 232600,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Rua Rí",
-     "spotify_name": "Rua Rí",
-     "spotify_id": "2QDqviufSdQFiUgF6HsvfM",
-     "url": "https://open.spotify.com/artist/2QDqviufSdQFiUgF6HsvfM",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17849775c9002fe3466938a7aa1",
-     "tracks": [
-      {
-       "id": "6GijZmd3tnT8BlRbZI6n5d",
-       "uri": "spotify:track:6GijZmd3tnT8BlRbZI6n5d",
-       "name": "Johnny Workman",
-       "popularity": null,
-       "album": "Tell Your Mother I Saved Your Life",
-       "album_type": "album",
-       "release_date": "2026-05-01",
-       "duration_ms": 216026,
-       "explicit": false
-      },
-      {
-       "id": "4aBF89koTy6qYwZbZQuYZQ",
-       "uri": "spotify:track:4aBF89koTy6qYwZbZQuYZQ",
-       "name": "Rolled and Boned and All Things Bitter",
-       "popularity": null,
-       "album": "Shepherd's Delight",
-       "album_type": "single",
-       "release_date": "2021-08-20",
-       "duration_ms": 202250,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "The Wran",
-     "spotify_name": "The Wran",
-     "spotify_id": "6stdJL6ezZNKRmqBRGLkp8",
-     "url": "https://open.spotify.com/artist/6stdJL6ezZNKRmqBRGLkp8",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178404f3a3c70baeea0d5d63edb",
-     "tracks": [
-      {
-       "id": "7pCa8oncSXDSVTlWquzTpu",
-       "uri": "spotify:track:7pCa8oncSXDSVTlWquzTpu",
-       "name": "Sullivan's John",
-       "popularity": null,
-       "album": "The Stone Man",
-       "album_type": "album",
-       "release_date": "2026-10-09",
-       "duration_ms": 307413,
-       "explicit": false
-      },
-      {
-       "id": "6X7CDDCHriV4zJlCFP4HYC",
-       "uri": "spotify:track:6X7CDDCHriV4zJlCFP4HYC",
-       "name": "The Limerick Rake",
-       "popularity": null,
-       "album": "The Stone Man",
-       "album_type": "album",
-       "release_date": "2026-10-09",
-       "duration_ms": 236842,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Tanzana",
-     "spotify_name": "Tanzana",
-     "spotify_id": "2mwOkIqXhMvuo4NIOf2vqQ",
-     "url": "https://open.spotify.com/artist/2mwOkIqXhMvuo4NIOf2vqQ",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1780f7214868cae79e81c5024b1",
-     "tracks": [
-      {
-       "id": "5sKUeYGEoLOGZfbrc0yzO4",
-       "uri": "spotify:track:5sKUeYGEoLOGZfbrc0yzO4",
-       "name": "Covet",
-       "popularity": null,
-       "album": "Covet",
-       "album_type": "single",
-       "release_date": "2025-11-11",
-       "duration_ms": 195029,
-       "explicit": false
-      },
-      {
-       "id": "1q2nv1YoGUXdK9hFVGoRYf",
-       "uri": "spotify:track:1q2nv1YoGUXdK9hFVGoRYf",
-       "name": "This Love",
-       "popularity": null,
-       "album": "Etched In",
-       "album_type": "single",
-       "release_date": "2026-10-09",
-       "duration_ms": 218294,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43197823",
-   "name": "Jamie Duffy @ Ulster Hall",
-   "source": "songkick",
-   "date": "2026-12-11",
-   "start": "2026-12-11T19:00:00",
-   "venue": "Ulster Hall",
-   "venue_id": "ulster-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43197823-jamie-duffy-at-ulster-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59446,
-   "lng": -5.931,
-   "headliner": "Jamie Duffy",
-   "artists": [
-    {
-     "name": "Jamie Duffy",
-     "spotify_name": "Jamie Duffy",
-     "spotify_id": "2yvguoW65iZdUhca8yIfIo",
-     "url": "https://open.spotify.com/artist/2yvguoW65iZdUhca8yIfIo",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178b70c2e77e9cd6127207ca5bf",
-     "tracks": [
-      {
-       "id": "4AW1eX7SEqNsEwu34QjfMU",
-       "uri": "spotify:track:4AW1eX7SEqNsEwu34QjfMU",
-       "name": "Rising - Acoustic Version",
-       "popularity": null,
-       "album": "Rising (Acoustic Version)",
-       "album_type": "single",
-       "release_date": "2026-07-03",
-       "duration_ms": 182160,
-       "explicit": false
-      },
-      {
-       "id": "2d3nhobsfg3DrP2TiOgzHK",
-       "uri": "spotify:track:2d3nhobsfg3DrP2TiOgzHK",
-       "name": "Solas",
-       "popularity": null,
-       "album": "Jamie Duffy",
-       "album_type": "album",
-       "release_date": "2025-10-10",
-       "duration_ms": 192593,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43325485",
-   "name": "Dakka Skanks @ Beehive Bar, Falls Road",
-   "source": "songkick",
-   "date": "2026-12-11",
-   "start": "2026-12-11T19:00:00",
-   "venue": "Beehive Bar, Falls Road",
-   "venue_id": "beehive-bar-falls-road",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43325485-dakka-skanks-at-beehive-bar-falls-road",
-   "also_listed": [],
-   "price": null,
-   "lat": null,
-   "lng": null,
-   "headliner": "Dakka Skanks",
-   "artists": [
-    {
-     "name": "Dakka Skanks",
-     "spotify_name": "Dakka Skanks",
-     "spotify_id": "44D2XpJosO68ADX6aAKorc",
-     "url": "https://open.spotify.com/artist/44D2XpJosO68ADX6aAKorc",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17896b08bd7554880ff1a5d1d0e",
-     "tracks": [
-      {
-       "id": "5oXHGBw6tC6LNol4bBYnEe",
-       "uri": "spotify:track:5oXHGBw6tC6LNol4bBYnEe",
-       "name": "DAKKA DAKKA DAKKA",
-       "popularity": null,
-       "album": "DAKKA DAKKA DAKKA",
-       "album_type": "single",
-       "release_date": "2026-11-20",
-       "duration_ms": 178573,
-       "explicit": true
-      },
-      {
-       "id": "4opsulFrb98VYB2Al0VZgn",
-       "uri": "spotify:track:4opsulFrb98VYB2Al0VZgn",
-       "name": "Dakka Dakka!",
-       "popularity": null,
-       "album": "Road to Brighton Pier",
-       "album_type": "album",
-       "release_date": "2018-09-08",
-       "duration_ms": 120907,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "The Skapones",
-     "spotify_name": "The Skapones",
-     "spotify_id": "0iR2xCDZbVN3NqRMYFUR0N",
-     "url": "https://open.spotify.com/artist/0iR2xCDZbVN3NqRMYFUR0N",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d000048513594dfdb7ac7c6cfe1771923",
-     "tracks": [
-      {
-       "id": "4ULHfXfaZM2a6cRQSvV0zA",
-       "uri": "spotify:track:4ULHfXfaZM2a6cRQSvV0zA",
-       "name": "From Cradle to Grave",
-       "popularity": null,
-       "album": "Cradle to Grave",
-       "album_type": "album",
-       "release_date": "2018-09-24",
-       "duration_ms": 167524,
-       "explicit": false
-      },
-      {
-       "id": "60G2agMzlj4wwkULCokh3t",
-       "uri": "spotify:track:60G2agMzlj4wwkULCokh3t",
-       "name": "When It's Gone It's Gone",
-       "popularity": null,
-       "album": "When It's Gone It's Gone",
-       "album_type": "single",
-       "release_date": "2019-09-20",
-       "duration_ms": 166683,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "The Skalps",
-     "spotify_name": "The Skalps",
-     "spotify_id": "6v9d632r2EMOyuSDkD0LNk",
-     "url": "https://open.spotify.com/artist/6v9d632r2EMOyuSDkD0LNk",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d000048510f7605260bf31523f98dadb4",
-     "tracks": [
-      {
-       "id": "28qqIKcFgrfdNT6HimFYON",
-       "uri": "spotify:track:28qqIKcFgrfdNT6HimFYON",
-       "name": "Ride",
-       "popularity": null,
-       "album": "Dreamscapes and Landscapes",
-       "album_type": "album",
-       "release_date": "2024-07-29",
-       "duration_ms": 217480,
-       "explicit": false
-      },
-      {
-       "id": "6fO1QyAObMvT6ePQLJzset",
-       "uri": "spotify:track:6fO1QyAObMvT6ePQLJzset",
-       "name": "Within My World",
-       "popularity": null,
-       "album": "Dreamscapes and Landscapes",
-       "album_type": "album",
-       "release_date": "2024-07-29",
-       "duration_ms": 276480,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43532661",
-   "name": "the wicker men @ Sunflower Public House",
-   "source": "songkick",
-   "date": "2026-12-11",
-   "start": "2026-12-11T20:00:00",
-   "venue": "Sunflower Public House",
-   "venue_id": "sunflower-public-house",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43532661-wicker-men-at-sunflower-public-house",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.6031,
-   "lng": -5.93277,
-   "headliner": "the wicker men",
-   "artists": [
-    {
-     "name": "the wicker men",
-     "spotify_name": "The Wicker Men",
-     "spotify_id": "5n2FEXYXusUM0fOA7rB4xM",
-     "url": "https://open.spotify.com/artist/5n2FEXYXusUM0fOA7rB4xM",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d0000485104b0482c59ab37f5594ea2b7",
-     "tracks": [
-      {
-       "id": "0KS0JueoP0YaGesLHs2Owt",
-       "uri": "spotify:track:0KS0JueoP0YaGesLHs2Owt",
-       "name": "The Wicker Man",
-       "popularity": null,
-       "album": "Earth Cry",
-       "album_type": "album",
-       "release_date": "2007-01-01",
-       "duration_ms": 92040,
-       "explicit": false
-      },
-      {
-       "id": "40e8rQg1vSSCUOHVzbbyFY",
-       "uri": "spotify:track:40e8rQg1vSSCUOHVzbbyFY",
-       "name": "Earth Cry",
-       "popularity": null,
-       "album": "Earth Cry",
-       "album_type": "album",
-       "release_date": "2007-01-01",
-       "duration_ms": 376280,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43481061",
-   "name": "Waylander @ Voodoo",
-   "source": "songkick",
-   "date": "2026-12-12",
-   "start": "2026-12-12",
-   "venue": "Voodoo",
-   "venue_id": "voodoo",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43481061-waylander-at-voodoo",
-   "also_listed": [
-    {
-     "source": "skiddle",
-     "url": "https://www.skiddle.com/whats-on/Belfast/Voodoo-Belfast/Waylander-Mac-Tre---Son-Of-The-Land-album-launch-show/43117803/"
-    }
-   ],
-   "price": null,
-   "lat": 54.59865,
-   "lng": -5.93169,
-   "headliner": "Waylander",
-   "artists": [
-    {
-     "name": "Waylander",
-     "spotify_name": "Waylander",
-     "spotify_id": "0qUJsXZZylr2nesCy4XWll",
-     "url": "https://open.spotify.com/artist/0qUJsXZZylr2nesCy4XWll",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d00004851b1fd758cfc05eff814be9c56",
-     "tracks": [
-      {
-       "id": "4j5SIqsBC3RZAaJQNVpb7y",
-       "uri": "spotify:track:4j5SIqsBC3RZAaJQNVpb7y",
-       "name": "Macha",
-       "popularity": null,
-       "album": "Mac Tíre - Son of the Land",
-       "album_type": "album",
-       "release_date": "2026-11-06",
-       "duration_ms": 328750,
-       "explicit": false
-      },
-      {
-       "id": "4IytDcZkuDTklPed7kUN5v",
-       "uri": "spotify:track:4IytDcZkuDTklPed7kUN5v",
-       "name": "Mallachtaí",
-       "popularity": null,
-       "album": "Mallachtaí",
-       "album_type": "single",
-       "release_date": "2026-10-21",
-       "duration_ms": 292333,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Theigns & Thralls",
-     "spotify_name": "Theigns & Thralls",
-     "spotify_id": "4cIzuca5HEQE6cnCQ8vdVS",
-     "url": "https://open.spotify.com/artist/4cIzuca5HEQE6cnCQ8vdVS",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1784dcd4ba1c3e7f2b3a51bd4fd",
-     "tracks": [
-      {
-       "id": "5ZWBYZ4CVThO9GrTS5J8EO",
-       "uri": "spotify:track:5ZWBYZ4CVThO9GrTS5J8EO",
-       "name": "The Harrowing",
-       "popularity": null,
-       "album": "The Keep & The Spire",
-       "album_type": "album",
-       "release_date": "2024-09-20",
-       "duration_ms": 232500,
-       "explicit": false
-      },
-      {
-       "id": "0pVpIhVIeXW8BnBK12g58o",
-       "uri": "spotify:track:0pVpIhVIeXW8BnBK12g58o",
-       "name": "Theigns & Thralls",
-       "popularity": null,
-       "album": "Theigns & Thralls",
-       "album_type": "album",
-       "release_date": "2022-04-08",
-       "duration_ms": 170847,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43470697",
-   "name": "Kolobok @ The a Centre",
-   "source": "songkick",
-   "date": "2026-12-12",
-   "start": "2026-12-12",
-   "venue": "The a Centre",
-   "venue_id": "the-a-centre",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43470697-kolobok-at-a-centre",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59628,
-   "lng": -5.933,
-   "headliner": "Kolobok",
-   "artists": [
-    {
-     "name": "Kolobok",
-     "spotify_name": "KOLOBOK",
-     "spotify_id": "6lVZQs1iQUw4IlItKvxrE1",
-     "url": "https://open.spotify.com/artist/6lVZQs1iQUw4IlItKvxrE1",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178efb0753de4a7afb79fb82526",
-     "tracks": [
-      {
-       "id": "2nRCnu3nVYy5PHfW9Kj0Sh",
-       "uri": "spotify:track:2nRCnu3nVYy5PHfW9Kj0Sh",
-       "name": "Sweet Smoke",
-       "popularity": null,
-       "album": "Anti Superhero",
-       "album_type": "album",
-       "release_date": "2022-06-02",
-       "duration_ms": 128110,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "The New Normal",
-     "spotify_name": "The New Normal",
-     "spotify_id": "253CkPrztRkm93a6UcStPM",
-     "url": "https://open.spotify.com/artist/253CkPrztRkm93a6UcStPM",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178b4959dfa179318919497110c",
-     "tracks": [
-      {
-       "id": "2YgFvVF7lRUcM0hl9bqMNn",
-       "uri": "spotify:track:2YgFvVF7lRUcM0hl9bqMNn",
-       "name": "Not Yours",
-       "popularity": null,
-       "album": "Not Yours",
-       "album_type": "single",
-       "release_date": "2023-10-13",
-       "duration_ms": 177720,
-       "explicit": true
-      },
-      {
-       "id": "1KUX2B8dKdF42MgHBM38S3",
-       "uri": "spotify:track:1KUX2B8dKdF42MgHBM38S3",
-       "name": "Sick",
-       "popularity": null,
-       "album": "Not Yours",
-       "album_type": "single",
-       "release_date": "2023-10-13",
-       "duration_ms": 173610,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "433995881",
-   "name": "Bell X1 @ Mandela Hall",
-   "source": "songkick",
-   "date": "2026-12-12",
-   "start": "2026-12-12T19:00:00",
-   "venue": "Mandela Hall",
-   "venue_id": "mandela-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43399588-bell-x1-at-mandela-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.58605,
-   "lng": -5.92928,
-   "headliner": "Bell X1",
-   "artists": [
-    {
-     "name": "Bell X1",
-     "spotify_name": "Bell X1",
-     "spotify_id": "2fGa9song5Gee8UEGf6W7I",
-     "url": "https://open.spotify.com/artist/2fGa9song5Gee8UEGf6W7I",
-     "genres": [],
-     "songkick_genres": [
-      "rock",
-      "pop",
-      "indie_alternative"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1787d95238d323565c2b1e54432",
-     "tracks": [
-      {
-       "id": "0KIE9obqWRY4AxMJ23qtjC",
-       "uri": "spotify:track:0KIE9obqWRY4AxMJ23qtjC",
-       "name": "Atlas",
-       "popularity": null,
-       "album": "Good Bones",
-       "album_type": "album",
-       "release_date": "2026-11-13",
-       "duration_ms": 278882,
-       "explicit": false
-      },
-      {
-       "id": "5r1y7XYDcTtDLJHzFgODOu",
-       "uri": "spotify:track:5r1y7XYDcTtDLJHzFgODOu",
-       "name": "The Great Defector",
-       "popularity": null,
-       "album": "Blue Lights on the Runway",
-       "album_type": "album",
-       "release_date": "2009-03-03",
-       "duration_ms": 280400,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "rock",
-      "pop",
-      "indie"
-     ]
-    },
-    {
-     "name": "John Blek",
-     "spotify_name": "John Blek",
-     "spotify_id": "5CxmG18g0Za8n3kxtRShFj",
-     "url": "https://open.spotify.com/artist/5CxmG18g0Za8n3kxtRShFj",
-     "genres": [],
-     "songkick_genres": [
-      "rock",
-      "pop",
-      "indie_alternative"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178767d8f4d9bd415e0f183cd45",
-     "tracks": [
-      {
-       "id": "7uEm49uTv3d4W7X6x3Gxp2",
-       "uri": "spotify:track:7uEm49uTv3d4W7X6x3Gxp2",
-       "name": "Burning For You",
-       "popularity": null,
-       "album": "Burning For You",
-       "album_type": "single",
-       "release_date": "2026-09-11",
-       "duration_ms": 185093,
-       "explicit": false
-      },
-      {
-       "id": "1x248J37dVz1J3qkZMb9Up",
-       "uri": "spotify:track:1x248J37dVz1J3qkZMb9Up",
-       "name": "Cormorant",
-       "popularity": null,
-       "album": "On Ether & Air",
-       "album_type": "album",
-       "release_date": "2021-09-10",
-       "duration_ms": 205755,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "rock",
-      "pop",
-      "indie"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43561651",
-   "name": "Note to Self @ The Beehive Belfast",
-   "source": "songkick",
-   "date": "2026-12-12",
-   "start": "2026-12-12T19:00:00",
-   "venue": "The Beehive Belfast",
-   "venue_id": "the-beehive-belfast",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43561651-note-to-self-at-beehive-belfast",
-   "also_listed": [],
-   "price": null,
-   "lat": null,
-   "lng": null,
-   "headliner": "Note to Self",
-   "artists": [
-    {
-     "name": "Note to Self",
-     "spotify_name": "Note To Self",
-     "spotify_id": "6ALatPuX2p149qo55H3ML9",
-     "url": "https://open.spotify.com/artist/6ALatPuX2p149qo55H3ML9",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1789027136e72f3f2c2935c6d5d",
-     "tracks": [
-      {
-       "id": "7EQVHwvraHBQyJ4MsDybcc",
-       "uri": "spotify:track:7EQVHwvraHBQyJ4MsDybcc",
-       "name": "Poster",
-       "popularity": null,
-       "album": "Poster",
-       "album_type": "single",
-       "release_date": "2025-12-01",
-       "duration_ms": 259856,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Glorach",
-     "spotify_name": "glórach",
-     "spotify_id": "5D2pCJCSj0E9GkmzE3hNYB",
-     "url": "https://open.spotify.com/artist/5D2pCJCSj0E9GkmzE3hNYB",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d00004851a6c23224bcaf8525f3b03afb",
-     "tracks": [
-      {
-       "id": "41qgwyF2L9caeiMVCc2bK1",
-       "uri": "spotify:track:41qgwyF2L9caeiMVCc2bK1",
-       "name": "Roach Infested",
-       "popularity": null,
-       "album": "Bong Rip",
-       "album_type": "album",
-       "release_date": "2024-10-31",
-       "duration_ms": 397552,
-       "explicit": false
-      },
-      {
-       "id": "0q62ybpavOYyEsNapKU36P",
-       "uri": "spotify:track:0q62ybpavOYyEsNapKU36P",
-       "name": "Bong Rip",
-       "popularity": null,
-       "album": "Bong Rip",
-       "album_type": "album",
-       "release_date": "2024-10-31",
-       "duration_ms": 570156,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Electric Voodoo",
-     "spotify_name": "Electric Voodoo",
-     "spotify_id": "4qNSrX75bMYStG5X38QtRB",
-     "url": "https://open.spotify.com/artist/4qNSrX75bMYStG5X38QtRB",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d000048516f0f54418939382079851efc",
-     "tracks": [
-      {
-       "id": "23jfs92WPWgaH2hTqQxWUH",
-       "uri": "spotify:track:23jfs92WPWgaH2hTqQxWUH",
-       "name": "The Voodoo Theme",
-       "popularity": null,
-       "album": "In The World Of Trance / The Voodoo Theme",
-       "album_type": "single",
-       "release_date": "1993-09-29",
-       "duration_ms": 491462,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Currach",
-     "spotify_name": "Currach",
-     "spotify_id": "3BEoFWIzcMtSVvNQwaA31P",
-     "url": "https://open.spotify.com/artist/3BEoFWIzcMtSVvNQwaA31P",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d00004851c4de52cfc5cf4bcb5bb0ab1d",
-     "tracks": [
-      {
-       "id": "1OMRq6t5wGiC7G2P24jbGU",
-       "uri": "spotify:track:1OMRq6t5wGiC7G2P24jbGU",
-       "name": "Bob and Suze (Where Does Love Go?)",
-       "popularity": null,
-       "album": "Bob and Suze (Where Does Love Go?)",
-       "album_type": "single",
-       "release_date": "2025-06-18",
-       "duration_ms": 189919,
-       "explicit": false
-      },
-      {
-       "id": "5BaS7sH8GWpbq2E36Q4fNn",
-       "uri": "spotify:track:5BaS7sH8GWpbq2E36Q4fNn",
-       "name": "Lindisfarne (Mitchell Mountain Mix)",
-       "popularity": null,
-       "album": "Lindisfarne (Mitchell Mountain Mix)",
-       "album_type": "single",
-       "release_date": "2026-02-25",
-       "duration_ms": 209959,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Archive",
-     "spotify_name": "Archive",
-     "spotify_id": "1Q776wzj2mrtXrNu3iH6nk",
-     "url": "https://open.spotify.com/artist/1Q776wzj2mrtXrNu3iH6nk",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178b1452e25406138c0b72ac9d1",
-     "tracks": [
-      {
-       "id": "68hIkZXqCrkdsugmX6zs6W",
-       "uri": "spotify:track:68hIkZXqCrkdsugmX6zs6W",
-       "name": "Again",
-       "popularity": null,
-       "album": "You All Look The Same To Me",
-       "album_type": "album",
-       "release_date": "2002-01-01",
-       "duration_ms": 979666,
-       "explicit": false
-      },
-      {
-       "id": "3MMz5bvZTP1N9vY9buNbn3",
-       "uri": "spotify:track:3MMz5bvZTP1N9vY9buNbn3",
-       "name": "Look At Us",
-       "popularity": null,
-       "album": "Glass Minds",
-       "album_type": "album",
-       "release_date": "2026-02-27",
-       "duration_ms": 337240,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43500012",
-   "name": "Deeply Armed @ Ulster Sports Club",
-   "source": "songkick",
-   "date": "2026-12-12",
-   "start": "2026-12-12T22:00:00",
-   "venue": "Ulster Sports Club",
-   "venue_id": "ulster-sports-club",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43500012-deeply-armed-at-ulster-sports-club",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60074,
-   "lng": -5.92513,
-   "headliner": "David Holmes",
-   "artists": [
-    {
-     "name": "David Holmes",
-     "spotify_name": "David Holmes",
-     "spotify_id": "10kGEgP8MxhlfeA2tMinsL",
-     "url": "https://open.spotify.com/artist/10kGEgP8MxhlfeA2tMinsL",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1786679f843baa1f6f8cf92571a",
-     "tracks": [
-      {
-       "id": "0wei0i4CERLx1BAczgoMsX",
-       "uri": "spotify:track:0wei0i4CERLx1BAczgoMsX",
-       "name": "I Heard Wonders",
-       "popularity": null,
-       "album": "The Holy Pictures",
-       "album_type": "album",
-       "release_date": "2008-01-01",
-       "duration_ms": 334493,
-       "explicit": false
-      },
-      {
-       "id": "7g7Pauld8mf8CNpdzad7FW",
-       "uri": "spotify:track:7g7Pauld8mf8CNpdzad7FW",
-       "name": "Rodney Yates",
-       "popularity": null,
-       "album": "Let's Get Killed",
-       "album_type": "album",
-       "release_date": "1997-01-01",
-       "duration_ms": 384226,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "electronic"
-     ]
-    },
-    {
-     "name": "Radioactive Man",
-     "spotify_name": "Radioactive Man",
-     "spotify_id": "3phNexX9ywXXZYuOxZRthf",
-     "url": "https://open.spotify.com/artist/3phNexX9ywXXZYuOxZRthf",
-     "genres": [],
-     "songkick_genres": [
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d00004851c4efb10726a902af113746f9",
-     "tracks": [
-      {
-       "id": "0GDegIwxEpCueC9jykFltz",
-       "uri": "spotify:track:0GDegIwxEpCueC9jykFltz",
-       "name": "Goodnight Morton",
-       "popularity": null,
-       "album": "Radioactive Man",
-       "album_type": "album",
-       "release_date": "2001-09-17",
-       "duration_ms": 230760,
-       "explicit": false
-      },
-      {
-       "id": "4aKUkztkXq4EaLLyFeoNsj",
-       "uri": "spotify:track:4aKUkztkXq4EaLLyFeoNsj",
-       "name": "Hole In The Fire",
-       "popularity": null,
-       "album": "Hole In The Fire EP",
-       "album_type": "single",
-       "release_date": "2026-10-30",
-       "duration_ms": 382000,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "electronic"
-     ]
-    }
-   ]
-  },
   {
    "id": "43269370",
    "name": "Razorlight @ Telegraph Building",
@@ -3942,6 +2640,112 @@
    ]
   },
   {
+   "id": "43571076",
+   "name": "Timmy Stewart @ Titanic Distillers Pumphouse",
+   "source": "songkick",
+   "date": "2026-12-31",
+   "start": "2026-12-31",
+   "venue": "Titanic Distillers Pumphouse",
+   "venue_id": "titanic-distillers-pumphouse",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43571076-timmy-stewart-at-titanic-distillers-pumphouse",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.61462,
+   "lng": -5.90435,
+   "headliner": "Timmy Stewart",
+   "artists": [
+    {
+     "name": "Timmy Stewart",
+     "spotify_name": "Timmy Stewart",
+     "spotify_id": "7cfiylSsTa2fohO0lCmcg3",
+     "url": "https://open.spotify.com/artist/7cfiylSsTa2fohO0lCmcg3",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab67616d000048511d8b1a4e98e2b2284f9061a5",
+     "tracks": [
+      {
+       "id": "6jKhqwvEyrwt0XsJoqnjif",
+       "uri": "spotify:track:6jKhqwvEyrwt0XsJoqnjif",
+       "name": "Dun Dun Heyabi - Shit Robot Remix",
+       "popularity": null,
+       "album": "Dun Dun Heyabi (Shit Robot Remix)",
+       "album_type": "single",
+       "release_date": "2026-11-19",
+       "duration_ms": 384985,
+       "explicit": false
+      },
+      {
+       "id": "6U7PxG5hwkUGIvaksxpvDl",
+       "uri": "spotify:track:6U7PxG5hwkUGIvaksxpvDl",
+       "name": "Hope Is The Last Thing To Die - Timmy Stewart's 11th Hour Mix",
+       "popularity": null,
+       "album": "Hope Is The Last Thing To Die Remixes",
+       "album_type": "single",
+       "release_date": "2021-10-21",
+       "duration_ms": 380093,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    },
+    {
+     "name": "Jordan Nocturne",
+     "spotify_name": "Jordan Nocturne",
+     "spotify_id": "2yXuTkmZAi1D8vXJrRA72W",
+     "url": "https://open.spotify.com/artist/2yXuTkmZAi1D8vXJrRA72W",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17883b6f563e2945004e93d52a3",
+     "tracks": [
+      {
+       "id": "6AFAgbaL6keY0bf3vMky5B",
+       "uri": "spotify:track:6AFAgbaL6keY0bf3vMky5B",
+       "name": "XTC (Take Me Away)",
+       "popularity": null,
+       "album": "XTC (Take Me Away)",
+       "album_type": "single",
+       "release_date": "2026-09-11",
+       "duration_ms": 176640,
+       "explicit": false
+      },
+      {
+       "id": "6jKhqwvEyrwt0XsJoqnjif",
+       "uri": "spotify:track:6jKhqwvEyrwt0XsJoqnjif",
+       "name": "Dun Dun Heyabi - Shit Robot Remix",
+       "popularity": null,
+       "album": "Dun Dun Heyabi (Shit Robot Remix)",
+       "album_type": "single",
+       "release_date": "2026-11-19",
+       "duration_ms": 384985,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
    "id": "43510541",
    "name": "Lp Rhythm @ Telegraph Building",
    "source": "songkick",
@@ -4262,38 +3066,6 @@
  ],
  "unmatched": [
   {
-   "artist": "Marra",
-   "event": "The Molotovs @ Limelight 2",
-   "date": "2026-12-11",
-   "reason": "no_tracks",
-   "candidates": []
-  },
-  {
-   "artist": "Cloudy",
-   "event": "Cloudy @ Telegraph Building",
-   "date": "2026-12-11",
-   "reason": "no_tracks",
-   "candidates": []
-  },
-  {
-   "artist": "Dahlia",
-   "event": "Note to Self @ The Beehive Belfast",
-   "date": "2026-12-12",
-   "reason": "no_tracks",
-   "candidates": []
-  },
-  {
-   "artist": "Deeply Armed",
-   "event": "Deeply Armed @ Ulster Sports Club",
-   "date": "2026-12-12",
-   "reason": "no_match",
-   "candidates": [
-    "Radioactive Man",
-    "Deep Sea Cosmonauts",
-    "Deeps"
-   ]
-  },
-  {
    "artist": "Fillers",
    "event": "Fillers @ Limelight 2",
    "date": "2026-12-13",
@@ -4344,18 +3116,6 @@
  "pending": [],
  "stopped_reason": null,
  "skipped": [
-  {
-   "name": "Emo Fest - the Greatest Emo Tribute Night 2026 @ Limelight 1",
-   "date": "2026-12-11",
-   "venue": "Limelight 1",
-   "reason": "tribute"
-  },
-  {
-   "name": "Bill Bailey @ The O2 Belfast",
-   "date": "2026-12-12",
-   "venue": "The O2 Belfast",
-   "reason": "non_music"
-  },
   {
    "name": "(ASD Friendly) The Festive Grump: A Family Christmas Gameshow 2026 @ The Balmoral Hotel",
    "date": "2026-12-13",
@@ -4414,6 +3174,18 @@
    "name": "Andy White @ Black Box",
    "date": "2027-01-10",
    "venue": "Black Box",
+   "reason": "non_music"
+  },
+  {
+   "name": "Jarlath Regan @ Waterfront Hall",
+   "date": "2027-01-16",
+   "venue": "Waterfront Hall",
+   "reason": "non_music"
+  },
+  {
+   "name": "Josh Pugh @ Limelight 1",
+   "date": "2027-01-17",
+   "venue": "Limelight 1",
    "reason": "non_music"
   }
  ]
