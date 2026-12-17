@@ -3,7 +3,7 @@
  "city_name": "Glasgow, Scotland",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-16T09:04:09+00:00",
+ "generated_at": "2026-12-17T00:08:09+00:00",
  "scraped_at": "2026-12-16T07:04:08+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24473-uk-glasgow",
@@ -1690,6 +1690,39 @@
      },
      "reach_unknown": true,
      "genres_canon": []
+    },
+    {
+     "name": "Titanaboa",
+     "spotify_name": "Titanaboa",
+     "spotify_id": "3fQFLnWVaA5xgznaCHZZHy",
+     "url": "https://open.spotify.com/artist/3fQFLnWVaA5xgznaCHZZHy",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178575895b3c59810cd30ad6252",
+     "tracks": [
+      {
+       "id": "0qQxrL1uqSFIuk5s6CjF8T",
+       "uri": "spotify:track:0qQxrL1uqSFIuk5s6CjF8T",
+       "name": "Eat Your Weight in Gold",
+       "popularity": null,
+       "album": "Eat Your Weight in Gold",
+       "album_type": "single",
+       "release_date": "2026-12-10",
+       "duration_ms": 225043,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
     }
    ]
   },
@@ -3127,8 +3160,41 @@
    "price": null,
    "lat": 55.86585,
    "lng": -4.26896,
-   "headliner": "STITCH",
+   "headliner": "Azza",
    "artists": [
+    {
+     "name": "Azza",
+     "spotify_name": "AZZA.",
+     "spotify_id": "68JSk9HxGWTXU8Ltg9F0Gl",
+     "url": "https://open.spotify.com/artist/68JSk9HxGWTXU8Ltg9F0Gl",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178c85193bed4cb6ff1f02c3108",
+     "tracks": [
+      {
+       "id": "7o0nlYsic1UOErSJxoVtNM",
+       "uri": "spotify:track:7o0nlYsic1UOErSJxoVtNM",
+       "name": "Voy Lejos",
+       "popularity": null,
+       "album": "Voy Lejos",
+       "album_type": "single",
+       "release_date": "2026-12-04",
+       "duration_ms": 390502,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    },
     {
      "name": "STITCH",
      "spotify_name": "STITCH",
@@ -12861,19 +12927,8 @@
    "reason": "no_match",
    "candidates": [
     "Sanctuarium",
-    "Sanctum Pyre",
-    "Adeptus Sanctum"
-   ]
-  },
-  {
-   "artist": "Titanaboa",
-   "event": "One Nine Eight @ The Audio Lounge",
-   "date": "2026-12-18",
-   "reason": "no_match",
-   "candidates": [
-    "TitanoBoa",
-    "Titan Beats",
-    "Timbaland"
+    "The XCERTS",
+    "Sanctum Pyre"
    ]
   },
   {
@@ -12900,19 +12955,6 @@
    "date": "2026-12-20",
    "reason": "no_tracks",
    "candidates": []
-  },
-  {
-   "artist": "Azza",
-   "event": "Azza @ Nice n' Sleazy",
-   "date": "2026-12-21",
-   "reason": "no_match",
-   "candidates": [
-    "Grima x Azza",
-    "azza249",
-    "Azzamchik",
-    "Mazza_l20",
-    "AAZZAD"
-   ]
   },
   {
    "artist": "The snowman (SCO)",

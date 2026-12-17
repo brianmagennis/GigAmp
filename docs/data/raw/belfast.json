@@ -2,12 +2,12 @@
  "city": "belfast",
  "city_name": "Belfast, NI",
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
- "scraped_at": "2026-12-13T05:41:25+00:00",
+ "scraped_at": "2026-12-16T22:16:11+00:00",
  "horizon_days": 35,
  "pages_fetched": 2,
  "do604_events": 0,
  "second_source_events": {
-  "skiddle": 4
+  "skiddle": 3
  },
  "outside_radius": 3,
  "sources": {
@@ -18,7 +18,7 @@
   },
   "skiddle": {
    "ok": true,
-   "events": 4,
+   "events": 3,
    "error": null
   }
  },
@@ -29,38 +29,6 @@
    "aliases": [],
    "lat": 54.60309,
    "lng": -5.93084
-  },
-  "mandela-hall": {
-   "name": "Mandela Hall",
-   "aliases": [],
-   "lat": 54.58605,
-   "lng": -5.92928
-  },
-  "oh-yeah-music-centre": {
-   "name": "Oh Yeah Music Centre",
-   "aliases": [],
-   "lat": 54.60206,
-   "lng": -5.92644
-  },
-  "limelight-1": {
-   "name": "Limelight 1",
-   "aliases": [
-    "Limelight 2"
-   ],
-   "lat": 54.59351,
-   "lng": -5.92877
-  },
-  "the-balmoral-hotel": {
-   "name": "The Balmoral Hotel",
-   "aliases": [],
-   "lat": 54.56271,
-   "lng": -6.00174
-  },
-  "ulster-hall": {
-   "name": "Ulster Hall",
-   "aliases": [],
-   "lat": 54.59446,
-   "lng": -5.931
   },
   "empire-music-hall": {
    "name": "Empire Music Hall",
@@ -74,6 +42,14 @@
    "lat": 54.59865,
    "lng": -5.93169
   },
+  "limelight-1": {
+   "name": "Limelight 1",
+   "aliases": [
+    "Limelight 2"
+   ],
+   "lat": 54.59351,
+   "lng": -5.92877
+  },
   "ulster-sports-club": {
    "name": "Ulster Sports Club",
    "aliases": [],
@@ -85,6 +61,12 @@
    "aliases": [],
    "lat": 54.60117,
    "lng": -5.92651
+  },
+  "ulster-hall": {
+   "name": "Ulster Hall",
+   "aliases": [],
+   "lat": 54.59446,
+   "lng": -5.931
   },
   "waterfront-hall": {
    "name": "Waterfront Hall",
@@ -116,6 +98,12 @@
    "lat": 54.6041,
    "lng": -5.91502
   },
+  "oh-yeah-music-centre": {
+   "name": "Oh Yeah Music Centre",
+   "aliases": [],
+   "lat": 54.60206,
+   "lng": -5.92644
+  },
   "thompsons-garage": {
    "name": "Thompsons Garage",
    "aliases": [],
@@ -134,6 +122,12 @@
    "lat": 54.61462,
    "lng": -5.90435
   },
+  "mandela-hall": {
+   "name": "Mandela Hall",
+   "aliases": [],
+   "lat": 54.58605,
+   "lng": -5.92928
+  },
   "the-barge-mv-confiance": {
    "name": "The Barge MV Confiance",
    "aliases": [],
@@ -147,6 +141,12 @@
    ],
    "lat": 54.60171,
    "lng": -5.93078
+  },
+  "sunflower-public-house": {
+   "name": "Sunflower Public House",
+   "aliases": [],
+   "lat": 54.6031,
+   "lng": -5.93277
   },
   "the-harrison-chambers-of-distinction": {
    "name": "The Harrison Chambers of Distinction",
@@ -162,151 +162,6 @@
   }
  },
  "events": [
-  {
-   "source": "songkick",
-   "id": "43269370",
-   "name": "Razorlight @ Telegraph Building",
-   "start": "2026-12-13T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Telegraph Building",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.60309,
-   "lng": -5.93084,
-   "url": "https://www.songkick.com/concerts/43269370-razorlight-at-telegraph-building",
-   "performers": [
-    {
-     "name": "Razorlight",
-     "songkick_genres": [
-      "rock",
-      "indie_alternative"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/175131-razorlight?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "The Molotovs",
-     "songkick_genres": [
-      "rock",
-      "indie_alternative"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/607553-molotovs?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Telegraph Building",
-   "venue_id": "telegraph-building"
-  },
-  {
-   "source": "songkick",
-   "id": "43402365",
-   "name": "Just Mustard @ Mandela Hall",
-   "start": "2026-12-13T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Mandela Hall",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.58605,
-   "lng": -5.92928,
-   "url": "https://www.songkick.com/concerts/43402365-just-mustard-at-mandela-hall",
-   "performers": [
-    {
-     "name": "Just Mustard",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/8634539-just-mustard?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Mandela Hall",
-   "venue_id": "mandela-hall"
-  },
-  {
-   "source": "songkick",
-   "id": "431334432",
-   "name": "Fillers @ Limelight 2",
-   "start": "2026-12-13T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Limelight 1",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.59351,
-   "lng": -5.92877,
-   "url": "https://www.songkick.com/concerts/43133443-fillers-at-limelight-2",
-   "performers": [
-    {
-     "name": "Fillers",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/132722-fillers?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Limelight 2",
-   "venue_id": "limelight-1"
-  },
-  {
-   "source": "songkick",
-   "id": "432883863",
-   "name": "Alabama 3 @ Oh Yeah Music Centre",
-   "start": "2026-12-13T19:30:00",
-   "status": "EventScheduled",
-   "venue": "Oh Yeah Music Centre",
-   "venue_url": "http://www.ohyeahbelfast.com/",
-   "locality": "Belfast",
-   "lat": 54.60206,
-   "lng": -5.92644,
-   "url": "https://www.songkick.com/concerts/43288386-alabama-3-at-oh-yeah-music-centre",
-   "performers": [
-    {
-     "name": "Alabama 3",
-     "songkick_genres": [
-      "electronic"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/12164-alabama-3?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Oh Yeah Music Centre",
-   "venue_id": "oh-yeah-music-centre"
-  },
-  {
-   "source": "songkick",
-   "id": "43319895",
-   "name": "Florence Road @ Ulster Hall",
-   "start": "2026-12-14T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Ulster Hall",
-   "venue_url": "https://www.ulsterhall.co.uk/",
-   "locality": "Belfast",
-   "lat": 54.59446,
-   "lng": -5.931,
-   "url": "https://www.songkick.com/concerts/43319895-florence-road-at-ulster-hall",
-   "performers": [
-    {
-     "name": "Florence Road",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10305208-florence-road?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Ulster Hall",
-   "venue_id": "ulster-hall"
-  },
-  {
-   "source": "songkick",
-   "id": "4317753593",
-   "name": "Bleech 9:3 @ Oh Yeah Music Centre",
-   "start": "2026-12-15T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Oh Yeah Music Centre",
-   "venue_url": "http://www.ohyeahbelfast.com/",
-   "locality": "Belfast",
-   "lat": 54.60206,
-   "lng": -5.92644,
-   "url": "https://www.songkick.com/concerts/43177535-bleech-93-at-oh-yeah-music-centre",
-   "performers": [
-    {
-     "name": "Bleech 9:3",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10392328-bleech-93?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Oh Yeah Music Centre",
-   "venue_id": "oh-yeah-music-centre"
-  },
   {
    "source": "songkick",
    "id": "42999765",
@@ -590,6 +445,11 @@
      "name": "Andrew Dolan",
      "songkick_genres": [],
      "songkick_url": "https://www.songkick.com/artists/10389981-andrew-dolan?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Jordan O'Keefe",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/6035459-jordan-okeefe?utm_medium=organic&utm_source=microformat"
     }
    ],
    "venue_raw": "Ulster Hall",
@@ -616,29 +476,6 @@
    ],
    "venue_raw": "Black Box",
    "venue_id": "black-box"
-  },
-  {
-   "source": "skiddle",
-   "id": "skiddle-43250870",
-   "name": "Cóisir Mhór Nollag na nGael",
-   "start": "2026-12-19T19:30:00+00:00",
-   "status": "EventScheduled",
-   "venue": "Oh Yeah Music Centre",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.6026041,
-   "lng": -5.9272875,
-   "url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/Cisir-Mhr-Nollag-na-nGael/43250870/",
-   "price": null,
-   "performers": [
-    {
-     "name": "Cóisir Mhór Nollag na nGael",
-     "songkick_genres": [],
-     "strict": true
-    }
-   ],
-   "venue_raw": "Oh Yeah Music Centre",
-   "venue_id": "oh-yeah-music-centre"
   },
   {
    "source": "songkick",
@@ -1211,26 +1048,132 @@
    ],
    "venue_raw": "Empire Music Hall",
    "venue_id": "empire-music-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43560161",
+   "name": "Amble @ Waterfront Hall",
+   "start": "2027-01-18",
+   "status": "EventScheduled",
+   "venue": "Waterfront Hall",
+   "venue_url": "http://www.waterfront.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59653,
+   "lng": -5.92111,
+   "url": "https://www.songkick.com/concerts/43560161-amble-at-waterfront-hall",
+   "performers": [
+    {
+     "name": "Amble",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/7411059-amble?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Waterfront Hall",
+   "venue_id": "waterfront-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43449269",
+   "name": "First Aid Kit @ Waterfront Hall",
+   "start": "2027-01-19T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Waterfront Hall",
+   "venue_url": "http://www.waterfront.co.uk/",
+   "locality": "Belfast",
+   "lat": 54.59653,
+   "lng": -5.92111,
+   "url": "https://www.songkick.com/concerts/43449269-first-aid-kit-at-waterfront-hall",
+   "performers": [
+    {
+     "name": "First Aid Kit",
+     "songkick_genres": [
+      "country",
+      "indie_alternative",
+      "folk_blues"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/534393-first-aid-kit?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Waterfront Hall",
+   "venue_id": "waterfront-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "433868291",
+   "name": "Holly Humberstone @ Limelight 1",
+   "start": "2027-01-19T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/concerts/43386829-holly-humberstone-at-limelight-1",
+   "performers": [
+    {
+     "name": "Holly Humberstone",
+     "songkick_genres": [
+      "pop"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/9554599-holly-humberstone?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "43319950",
+   "name": "unpeople @ Voodoo",
+   "start": "2027-01-19T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Voodoo",
+   "venue_url": "https://www.voodoobelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.59865,
+   "lng": -5.93169,
+   "url": "https://www.songkick.com/concerts/43319950-unpeople-at-voodoo",
+   "performers": [
+    {
+     "name": "unpeople",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10384740-unpeople?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Bicurious",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/9413779-bicurious?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Voodoo",
+   "venue_id": "voodoo"
+  },
+  {
+   "source": "songkick",
+   "id": "43243837",
+   "name": "Brian Kennedy @ Mandela Hall",
+   "start": "2027-01-20T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Mandela Hall",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.58605,
+   "lng": -5.92928,
+   "url": "https://www.songkick.com/concerts/43243837-brian-kennedy-at-mandela-hall",
+   "performers": [
+    {
+     "name": "Brian Kennedy",
+     "songkick_genres": [
+      "rock"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/176878-brian-kennedy?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Mandela Hall",
+   "venue_id": "mandela-hall"
   }
  ],
  "skipped": [
-  {
-   "source": "songkick",
-   "id": "435104822026",
-   "name": "(ASD Friendly) The Festive Grump: A Family Christmas Gameshow 2026 @ The Balmoral Hotel",
-   "start": "2026-12-13T13:00:00",
-   "status": "EventScheduled",
-   "venue": "The Balmoral Hotel",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.56271,
-   "lng": -6.00174,
-   "url": "https://www.songkick.com/festivals/3813495-asd-friendly-the-festive-grump-a-family-christmas-gameshow/id/43510482-asd-friendly-the-festive-grump-a-family-christmas-gameshow-2026",
-   "performers": [],
-   "venue_raw": "The Balmoral Hotel",
-   "venue_id": "the-balmoral-hotel",
-   "skip_reason": "no_performers"
-  },
   {
    "source": "songkick",
    "id": "43334736",

@@ -3,25 +3,11 @@
  "city_name": "Vancouver, BC",
  "market": "CA",
  "timezone": "America/Vancouver",
- "generated_at": "2026-12-16T07:51:14+00:00",
- "scraped_at": "2026-12-16T07:04:00+00:00",
+ "generated_at": "2026-12-16T23:06:54+00:00",
+ "scraped_at": "2026-12-16T22:14:57+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/27398-canada-vancouver",
  "venues": {
-  "rogers-arena": {
-   "name": "Rogers Arena",
-   "aliases": [],
-   "lat": 49.27766,
-   "lng": -123.10811
-  },
-  "orpheum-theatre": {
-   "name": "Orpheum Theatre",
-   "aliases": [
-    "Orpheum"
-   ],
-   "lat": 49.2798,
-   "lng": -123.12042
-  },
   "the-pearl": {
    "name": "The Pearl",
    "aliases": [],
@@ -45,6 +31,12 @@
    "aliases": [],
    "lat": 49.27983,
    "lng": -123.11319
+  },
+  "rogers-arena": {
+   "name": "Rogers Arena",
+   "aliases": [],
+   "lat": 49.27766,
+   "lng": -123.10811
   },
   "the-tir-na-nog-theatre-school": {
    "name": "The Tir-na-nog Theatre School",
@@ -86,7 +78,9 @@
   },
   "lanalou-s": {
    "name": "Lanalou's",
-   "aliases": [],
+   "aliases": [
+    "LanaLou's"
+   ],
    "lat": 49.28303,
    "lng": -123.09631
   },
@@ -112,6 +106,14 @@
    "lat": 49.28549,
    "lng": -123.04361
   },
+  "orpheum": {
+   "name": "Orpheum",
+   "aliases": [
+    "Orpheum Theatre"
+   ],
+   "lat": 49.28038,
+   "lng": -123.1126
+  },
   "celebrities": {
    "name": "Celebrities",
    "aliases": [],
@@ -128,15 +130,17 @@
   },
   "fox-cabaret": {
    "name": "Fox Cabaret",
-   "aliases": [],
+   "aliases": [
+    "The Fox Cabaret"
+   ],
    "lat": 49.26426,
    "lng": -123.10118
   },
-  "new-amsterdam-cafe": {
-   "name": "New Amsterdam Cafe",
+  "andonis-vancouver": {
+   "name": "Andonis Vancouver",
    "aliases": [],
-   "lat": 49.28295,
-   "lng": -123.10992
+   "lat": null,
+   "lng": null
   },
   "mount-pleasant-vintage-provisions": {
    "name": "Mount Pleasant Vintage & Provisions",
@@ -162,6 +166,12 @@
    "lat": 49.28294,
    "lng": -123.1041
   },
+  "mansion-night-club": {
+   "name": "Mansion Night Club",
+   "aliases": [],
+   "lat": 49.28677,
+   "lng": -123.12426
+  },
   "rio-theatre": {
    "name": "Rio Theatre",
    "aliases": [],
@@ -177,7 +187,8 @@
   "the-wise-hall": {
    "name": "The WISE Hall",
    "aliases": [
-    "The Wise Hall Lounge (Downstairs)"
+    "The Wise Hall Lounge (Downstairs)",
+    "Wise Hall"
    ],
    "lat": 49.2773,
    "lng": -123.06607
@@ -240,7 +251,9 @@
   },
   "the-astoria": {
    "name": "The Astoria",
-   "aliases": [],
+   "aliases": [
+    "Astoria Pub"
+   ],
    "lat": 49.28147,
    "lng": -123.08793
   },
@@ -263,12 +276,6 @@
    "aliases": [],
    "lat": 49.2765,
    "lng": -123.10008
-  },
-  "the-roxy": {
-   "name": "The Roxy",
-   "aliases": [],
-   "lat": null,
-   "lng": null
   },
   "frankie-s-jazz-club": {
    "name": "Frankie's Jazz Club",
@@ -294,11 +301,17 @@
    "lat": null,
    "lng": null
   },
+  "the-roxy": {
+   "name": "The Roxy",
+   "aliases": [],
+   "lat": null,
+   "lng": null
+  },
   "biltmore-cabaret": {
    "name": "Biltmore Cabaret",
    "aliases": [],
-   "lat": 49.26041,
-   "lng": -123.09668
+   "lat": null,
+   "lng": null
   },
   "lana-lou-s-rock-roll-eatery": {
    "name": "Lana Lou's Rock & Roll Eatery",
@@ -1397,202 +1410,6 @@
    ]
   },
   {
-   "id": "43551176",
-   "name": "Kilbourne @ New Amsterdam Cafe",
-   "source": "songkick",
-   "date": "2026-12-19",
-   "start": "2026-12-19T12:00:00",
-   "venue": "New Amsterdam Cafe",
-   "venue_id": "new-amsterdam-cafe",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43551176-kilbourne-at-new-amsterdam-cafe",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.28295,
-   "lng": -123.10992,
-   "headliner": "Kilbourne",
-   "artists": [
-    {
-     "name": "Kilbourne",
-     "spotify_name": "KILBOURNE",
-     "spotify_id": "5o4KPAWdA7kclMgpgtRMVh",
-     "url": "https://open.spotify.com/artist/5o4KPAWdA7kclMgpgtRMVh",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178adf71e54bcb946bd1b6a0dd1",
-     "tracks": [
-      {
-       "id": "35hzTZWoRCBE5etAOI3d4k",
-       "uri": "spotify:track:35hzTZWoRCBE5etAOI3d4k",
-       "name": "Luna - KILBOURNE Remix",
-       "popularity": null,
-       "album": "Luna (KILBOURNE Remix)",
-       "album_type": "single",
-       "release_date": "2022-03-11",
-       "duration_ms": 224571,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Slept On",
-     "spotify_name": "Slept On",
-     "spotify_id": "0keb4d2cKcIHZbzS3wvmm2",
-     "url": "https://open.spotify.com/artist/0keb4d2cKcIHZbzS3wvmm2",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1785656cb39f3bb0baa5fe9897c",
-     "tracks": [
-      {
-       "id": "7Eu5fRzS2thue3D2JZVj52",
-       "uri": "spotify:track:7Eu5fRzS2thue3D2JZVj52",
-       "name": "The National Razor",
-       "popularity": null,
-       "album": "The Higher the Rise, the Sharper the Knives",
-       "album_type": "single",
-       "release_date": "2026-09-25",
-       "duration_ms": 222994,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Relentless",
-     "spotify_name": "The Relentless",
-     "spotify_id": "7zMX8eYQIBl7dpVXNt0ooU",
-     "url": "https://open.spotify.com/artist/7zMX8eYQIBl7dpVXNt0ooU",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178095829d9eb90cfc48f48ea3a",
-     "tracks": [
-      {
-       "id": "6LfbSGI3TrFtlGVTp43npf",
-       "uri": "spotify:track:6LfbSGI3TrFtlGVTp43npf",
-       "name": "Me Against The Devil - From \"American Satan\"",
-       "popularity": null,
-       "album": "American Satan (Original Motion Picture Soundtrack)",
-       "album_type": "album",
-       "release_date": "2017-10-20",
-       "duration_ms": 217004,
-       "explicit": false
-      },
-      {
-       "id": "1giQzRC6oHZvTY0qfLyUEy",
-       "uri": "spotify:track:1giQzRC6oHZvTY0qfLyUEy",
-       "name": "Let Him Burn - From \"American Satan\"",
-       "popularity": null,
-       "album": "American Satan (Original Motion Picture Soundtrack)",
-       "album_type": "album",
-       "release_date": "2017-10-20",
-       "duration_ms": 221399,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43495998",
-   "name": "Disney @ Orpheum",
-   "source": "songkick",
-   "date": "2026-12-19",
-   "start": "2026-12-19T19:00:00",
-   "venue": "Orpheum Theatre",
-   "venue_id": "orpheum-theatre",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43495998-disney-at-orpheum",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.28038,
-   "lng": -123.1126,
-   "headliner": "Disney",
-   "artists": [
-    {
-     "name": "Disney",
-     "spotify_name": "Disney",
-     "spotify_id": "3xvaSlT4xsyk6lY1ESOspO",
-     "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO",
-     "genres": [],
-     "songkick_genres": [
-      "pop",
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17822b3ecab62e376db39013a41",
-     "tracks": [
-      {
-       "id": "0qcr5FMsEO85NAQjrlDRKo",
-       "uri": "spotify:track:0qcr5FMsEO85NAQjrlDRKo",
-       "name": "Let It Go - From \"Frozen\"/Soundtrack Version",
-       "popularity": null,
-       "album": "Frozen (Original Motion Picture Soundtrack / Deluxe Edition)",
-       "album_type": "compilation",
-       "release_date": "2013-01-01",
-       "duration_ms": 223840,
-       "explicit": false
-      },
-      {
-       "id": "1N3dZ7TTWO6VcD4Y3hHYLZ",
-       "uri": "spotify:track:1N3dZ7TTWO6VcD4Y3hHYLZ",
-       "name": "Try Everything",
-       "popularity": null,
-       "album": "Zootopia (Original Motion Picture Soundtrack)",
-       "album_type": "album",
-       "release_date": "2016-02-12",
-       "duration_ms": 196853,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "pop",
-      "electronic"
-     ]
-    }
-   ]
-  },
-  {
    "id": "43477828",
    "name": "Lynnic @ Fortune Sound Club",
    "source": "songkick",
@@ -1602,7 +1419,12 @@
    "venue_id": "fortune-sound-club",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43477828-lynnic-at-fortune-sound-club",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2026/12/19/lynnic-itsarius-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28053,
    "lng": -123.10075,
@@ -1695,6 +1517,74 @@
      },
      "reach_unknown": true,
      "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43495998",
+   "name": "Disney @ Orpheum",
+   "source": "songkick",
+   "date": "2026-12-19",
+   "start": "2026-12-19T19:00:00",
+   "venue": "Orpheum",
+   "venue_id": "orpheum",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43495998-disney-at-orpheum",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.28038,
+   "lng": -123.1126,
+   "headliner": "Disney",
+   "artists": [
+    {
+     "name": "Disney",
+     "spotify_name": "Disney",
+     "spotify_id": "3xvaSlT4xsyk6lY1ESOspO",
+     "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO",
+     "genres": [],
+     "songkick_genres": [
+      "pop",
+      "electronic"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17822b3ecab62e376db39013a41",
+     "tracks": [
+      {
+       "id": "0qcr5FMsEO85NAQjrlDRKo",
+       "uri": "spotify:track:0qcr5FMsEO85NAQjrlDRKo",
+       "name": "Let It Go - From \"Frozen\"/Soundtrack Version",
+       "popularity": null,
+       "album": "Frozen (Original Motion Picture Soundtrack / Deluxe Edition)",
+       "album_type": "compilation",
+       "release_date": "2013-01-01",
+       "duration_ms": 223840,
+       "explicit": false
+      },
+      {
+       "id": "1N3dZ7TTWO6VcD4Y3hHYLZ",
+       "uri": "spotify:track:1N3dZ7TTWO6VcD4Y3hHYLZ",
+       "name": "Try Everything",
+       "popularity": null,
+       "album": "Zootopia (Original Motion Picture Soundtrack)",
+       "album_type": "album",
+       "release_date": "2016-02-12",
+       "duration_ms": 196853,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "pop",
+      "electronic"
+     ]
     }
    ]
   },
@@ -1953,6 +1843,68 @@
    ]
   },
   {
+   "id": "43573858",
+   "name": "JIGGY @ Andonis Vancouver",
+   "source": "songkick",
+   "date": "2026-12-19",
+   "start": "2026-12-19T22:00:00",
+   "venue": "Andonis Vancouver",
+   "venue_id": "andonis-vancouver",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43573858-jiggy-at-andonis-vancouver",
+   "also_listed": [],
+   "price": null,
+   "lat": null,
+   "lng": null,
+   "headliner": "Osita David",
+   "artists": [
+    {
+     "name": "Osita David",
+     "spotify_name": "Osita David",
+     "spotify_id": "3d5DZ5YLW77RNM62AFObl5",
+     "url": "https://open.spotify.com/artist/3d5DZ5YLW77RNM62AFObl5",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178d021fab0f6b05281a205adb0",
+     "tracks": [
+      {
+       "id": "48eqPTG2XVIhuna7HnYJPP",
+       "uri": "spotify:track:48eqPTG2XVIhuna7HnYJPP",
+       "name": "rosegrave xi",
+       "popularity": null,
+       "album": "rosegrave xi",
+       "album_type": "single",
+       "release_date": "2026-01-30",
+       "duration_ms": 134250,
+       "explicit": true
+      },
+      {
+       "id": "74Ue9lQmHijFEP4dOcmmJL",
+       "uri": "spotify:track:74Ue9lQmHijFEP4dOcmmJL",
+       "name": "BERSERK",
+       "popularity": null,
+       "album": "Osita",
+       "album_type": "album",
+       "release_date": "2026-03-13",
+       "duration_ms": 89750,
+       "explicit": true
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
    "id": "43515466",
    "name": "Sick Individuals @ Harbour Event & Convention Centre",
    "source": "songkick",
@@ -2148,8 +2100,8 @@
    "source": "songkick",
    "date": "2026-12-20",
    "start": "2026-12-20T14:00:00",
-   "venue": "Orpheum Theatre",
-   "venue_id": "orpheum-theatre",
+   "venue": "Orpheum",
+   "venue_id": "orpheum",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43495999-disney-at-orpheum",
    "also_listed": [],
@@ -2394,6 +2346,68 @@
        "album_type": "album",
        "release_date": "2019-09-27",
        "duration_ms": 217496,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43578741",
+   "name": "DJ Borhan @ Mansion Night Club",
+   "source": "songkick",
+   "date": "2026-12-25",
+   "start": "2026-12-25T21:00:00",
+   "venue": "Mansion Night Club",
+   "venue_id": "mansion-night-club",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43578741-dj-borhan-at-mansion-night-club",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.28677,
+   "lng": -123.12426,
+   "headliner": "DJ Borhan",
+   "artists": [
+    {
+     "name": "DJ Borhan",
+     "spotify_name": "DJ Borhan",
+     "spotify_id": "7H3MxzuOpWD0ETVy1ewlNb",
+     "url": "https://open.spotify.com/artist/7H3MxzuOpWD0ETVy1ewlNb",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1786b1e965c8979ce813a0d88e2",
+     "tracks": [
+      {
+       "id": "4MjXEmaciBk1iDYcZFBvJr",
+       "uri": "spotify:track:4MjXEmaciBk1iDYcZFBvJr",
+       "name": "Pink Cigar",
+       "popularity": null,
+       "album": "Pink Cigar",
+       "album_type": "single",
+       "release_date": "2026-11-17",
+       "duration_ms": 291957,
+       "explicit": false
+      },
+      {
+       "id": "56D5dbyIkkUXASTDDTFE41",
+       "uri": "spotify:track:56D5dbyIkkUXASTDDTFE41",
+       "name": "Pull Up",
+       "popularity": null,
+       "album": "Pull Up",
+       "album_type": "single",
+       "release_date": "2026-06-08",
+       "duration_ms": 142080,
        "explicit": false
       }
      ],
@@ -3469,7 +3483,12 @@
    "venue_id": "the-pearl",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43412783-bridge-city-sinners-at-pearl",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/2/bridge-city-sinners-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28071,
    "lng": -123.12143,
@@ -3829,8 +3848,8 @@
    "source": "songkick",
    "date": "2027-01-05",
    "start": "2027-01-05T20:00:00",
-   "venue": "Orpheum Theatre",
-   "venue_id": "orpheum-theatre",
+   "venue": "Orpheum",
+   "venue_id": "orpheum",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43353394-lord-huron-at-orpheum-theatre",
    "also_listed": [],
@@ -4012,8 +4031,8 @@
    "source": "songkick",
    "date": "2027-01-06",
    "start": "2027-01-06T20:00:00",
-   "venue": "Orpheum Theatre",
-   "venue_id": "orpheum-theatre",
+   "venue": "Orpheum",
+   "venue_id": "orpheum",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43353395-lord-huron-at-orpheum-theatre",
    "also_listed": [],
@@ -4093,7 +4112,12 @@
    "venue_id": "rickshaw-theatre",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43421798-ana-popovic-at-rickshaw-theatre",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/7/ana-popovic-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28102,
    "lng": -123.09853,
@@ -4553,7 +4577,12 @@
    "venue_id": "guilt-company",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43499781-ivan-hartle-at-guilt-and-co",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/8/early-show-ivan-hartle-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28379,
    "lng": -123.10402,
@@ -4787,7 +4816,12 @@
    "venue_id": "fortune-sound-club",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43529557-somewhere-special-at-fortune-sound-club",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/9/somewhere-special-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28053,
    "lng": -123.10075,
@@ -5255,7 +5289,12 @@
    "venue_id": "rickshaw-theatre",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43453870-wolves-in-the-throne-room-at-rickshaw-theatre",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/12/wolves-in-the-throne-room-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28102,
    "lng": -123.09853,
@@ -5425,7 +5464,12 @@
    "venue_id": "fortune-sound-club",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43547692-chxrry-at-fortune-sound-club",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/13/chxrry-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28053,
    "lng": -123.10075,
@@ -5487,7 +5531,12 @@
    "venue_id": "rickshaw-theatre",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43501278-piss-can-at-rickshaw",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/14/piss-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28102,
    "lng": -123.09853,
@@ -5593,7 +5642,12 @@
    "venue_id": "the-astoria",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43512677-thief-artist-at-astoria",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/14/thief-and-snakes-of-russia-with-the-nausea-and-damnnation-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28147,
    "lng": -123.08793,
@@ -5871,7 +5925,12 @@
    "venue_id": "the-pearl",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43536294-tanika-charles-at-pearl",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/15/tanika-charles-with-special-guests-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28071,
    "lng": -123.12143,
@@ -6019,6 +6078,81 @@
    ]
   },
   {
+   "id": "43465161",
+   "name": "Purity Ring @ Fortune Night Club",
+   "source": "songkick",
+   "date": "2027-01-15",
+   "start": "2027-01-15T22:00:00",
+   "venue": "Fortune Sound Club",
+   "venue_id": "fortune-sound-club",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43465161-purity-ring-at-fortune-night-club",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/15/purity-ring-dj-set-tickets"
+    }
+   ],
+   "price": null,
+   "lat": 49.28052,
+   "lng": -123.10073,
+   "headliner": "Purity Ring",
+   "artists": [
+    {
+     "name": "Purity Ring",
+     "spotify_name": "Purity Ring",
+     "spotify_id": "1TtJ8j22Roc24e2Jx3OcU4",
+     "url": "https://open.spotify.com/artist/1TtJ8j22Roc24e2Jx3OcU4",
+     "genres": [],
+     "songkick_genres": [
+      "indie_alternative",
+      "pop",
+      "electronic"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1784ded5068d6a5b543d192570d",
+     "tracks": [
+      {
+       "id": "3DTWibwlDVe1QCzdpm7pFt",
+       "uri": "spotify:track:3DTWibwlDVe1QCzdpm7pFt",
+       "name": "Fineshrine",
+       "popularity": null,
+       "album": "Shrines",
+       "album_type": "album",
+       "release_date": "2015-06-30",
+       "duration_ms": 209773,
+       "explicit": false
+      },
+      {
+       "id": "3w01vsaWiXOaKZ5bqV7gXx",
+       "uri": "spotify:track:3w01vsaWiXOaKZ5bqV7gXx",
+       "name": "heartsigh",
+       "popularity": null,
+       "album": "another eternity",
+       "album_type": "album",
+       "release_date": "2015-03-03",
+       "duration_ms": 199142,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "indie",
+      "pop",
+      "electronic"
+     ]
+    }
+   ]
+  },
+  {
    "id": "434144753",
    "name": "3 Inches of Blood @ Commodore Ballroom",
    "source": "songkick",
@@ -6128,76 +6262,6 @@
      "reach_unknown": true,
      "genres_canon": [
       "metal"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43465161",
-   "name": "Purity Ring @ Fortune Night Club",
-   "source": "songkick",
-   "date": "2027-01-15",
-   "start": "2027-01-15T22:00:00",
-   "venue": "Fortune Sound Club",
-   "venue_id": "fortune-sound-club",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43465161-purity-ring-at-fortune-night-club",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.28052,
-   "lng": -123.10073,
-   "headliner": "Purity Ring",
-   "artists": [
-    {
-     "name": "Purity Ring",
-     "spotify_name": "Purity Ring",
-     "spotify_id": "1TtJ8j22Roc24e2Jx3OcU4",
-     "url": "https://open.spotify.com/artist/1TtJ8j22Roc24e2Jx3OcU4",
-     "genres": [],
-     "songkick_genres": [
-      "indie_alternative",
-      "pop",
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1784ded5068d6a5b543d192570d",
-     "tracks": [
-      {
-       "id": "3DTWibwlDVe1QCzdpm7pFt",
-       "uri": "spotify:track:3DTWibwlDVe1QCzdpm7pFt",
-       "name": "Fineshrine",
-       "popularity": null,
-       "album": "Shrines",
-       "album_type": "album",
-       "release_date": "2015-06-30",
-       "duration_ms": 209773,
-       "explicit": false
-      },
-      {
-       "id": "3w01vsaWiXOaKZ5bqV7gXx",
-       "uri": "spotify:track:3w01vsaWiXOaKZ5bqV7gXx",
-       "name": "heartsigh",
-       "popularity": null,
-       "album": "another eternity",
-       "album_type": "album",
-       "release_date": "2015-03-03",
-       "duration_ms": 199142,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "indie",
-      "pop",
-      "electronic"
      ]
     }
    ]
@@ -6640,7 +6704,12 @@
    "venue_id": "the-wise-hall",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43532132-black-flag-at-wise-hall",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/17/black-flag-live-in-vancouver-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.2773,
    "lng": -123.06607,
@@ -6710,7 +6779,12 @@
    "venue_id": "fortune-sound-club",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43477800-worakls-at-fortune-sound-club",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/17/worakls-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28053,
    "lng": -123.10075,
@@ -6937,7 +7011,12 @@
    "venue_id": "the-pearl",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43522688-bill-callahan-at-pearl",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/18/bill-callahan-with-special-guests-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28071,
    "lng": -123.12143,
@@ -7008,7 +7087,12 @@
    "venue_id": "the-pearl",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43491569-bill-callahan-at-pearl",
-   "also_listed": [],
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/19/bill-callahan-with-special-guests-tickets"
+    }
+   ],
    "price": null,
    "lat": 49.28071,
    "lng": -123.12143,
@@ -7291,6 +7375,13 @@
    "candidates": []
   },
   {
+   "artist": "JIGGY",
+   "event": "JIGGY @ Andonis Vancouver",
+   "date": "2026-12-19",
+   "reason": "no_tracks",
+   "candidates": []
+  },
+  {
    "artist": "DJ E-vo",
    "event": "DJ E-vo @ Mount Pleasant Vintage & Provisions",
    "date": "2026-12-20",
@@ -7387,21 +7478,27 @@
    "reason": "no_performers"
   },
   {
+   "name": "The Jury Experience â The 20 Million Dollar Heist",
+   "date": "2026-12-20",
+   "venue": "Hollywood Theatre",
+   "reason": "tribute"
+  },
+  {
    "name": "TVB Power Of Live 2026 @ River Rock Casino Resort",
    "date": "2026-12-20",
    "venue": "River Rock Casino Resort",
    "reason": "no_performers"
   },
   {
-   "name": "IN THIS BIH' 2026 @ Celebrities",
-   "date": "2026-12-31",
-   "venue": "Celebrities",
-   "reason": "no_performers"
-  },
-  {
    "name": "SJS NYE 2026 @ Commodore Ballroom",
    "date": "2026-12-31",
    "venue": "Commodore Ballroom",
+   "reason": "no_performers"
+  },
+  {
+   "name": "IN THIS BIH' 2026 @ Celebrities",
+   "date": "2026-12-31",
+   "venue": "Celebrities",
    "reason": "no_performers"
   }
  ]
