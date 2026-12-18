@@ -3,35 +3,11 @@
  "city_name": "Vancouver, BC",
  "market": "CA",
  "timezone": "America/Vancouver",
- "generated_at": "2026-12-16T23:06:54+00:00",
- "scraped_at": "2026-12-16T22:14:57+00:00",
+ "generated_at": "2026-12-18T19:55:16+00:00",
+ "scraped_at": "2026-12-17T19:09:30+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/27398-canada-vancouver",
  "venues": {
-  "the-pearl": {
-   "name": "The Pearl",
-   "aliases": [],
-   "lat": 49.28071,
-   "lng": -123.12143
-  },
-  "tir-na-nog-theatre": {
-   "name": "Tir-na-nog Theatre",
-   "aliases": [],
-   "lat": 49.3835,
-   "lng": -123.19824
-  },
-  "michael-j-fox-theatre": {
-   "name": "Michael J. Fox Theatre",
-   "aliases": [],
-   "lat": 49.21625,
-   "lng": -122.98464
-  },
-  "the-ventura-room": {
-   "name": "The Ventura Room",
-   "aliases": [],
-   "lat": 49.27983,
-   "lng": -123.11319
-  },
   "rogers-arena": {
    "name": "Rogers Arena",
    "aliases": [],
@@ -68,14 +44,6 @@
    "lat": 49.26444,
    "lng": -123.17453
   },
-  "harbour-event-centre": {
-   "name": "Harbour Event Centre",
-   "aliases": [
-    "Harbour Event & Convention Centre"
-   ],
-   "lat": 49.27524,
-   "lng": -123.10983
-  },
   "lanalou-s": {
    "name": "Lanalou's",
    "aliases": [
@@ -91,6 +59,20 @@
    ],
    "lat": null,
    "lng": null
+  },
+  "harbour-event-centre": {
+   "name": "Harbour Event Centre",
+   "aliases": [
+    "Harbour Event & Convention Centre"
+   ],
+   "lat": 49.27524,
+   "lng": -123.10983
+  },
+  "new-dctrl": {
+   "name": "NEW DCTRL",
+   "aliases": [],
+   "lat": 49.28298,
+   "lng": -123.11064
   },
   "rickshaw-theatre": {
    "name": "Rickshaw Theatre",
@@ -160,6 +142,12 @@
    "lat": 49.27981,
    "lng": -123.12164
   },
+  "major-leagues-2-taphouse": {
+   "name": "Major Leagues 2 Taphouse",
+   "aliases": [],
+   "lat": 49.13535,
+   "lng": -121.95756
+  },
   "smiths-irish-pub": {
    "name": "Smiths Irish Pub",
    "aliases": [],
@@ -219,6 +207,12 @@
    "lat": 49.28379,
    "lng": -123.10402
   },
+  "the-pearl": {
+   "name": "The Pearl",
+   "aliases": [],
+   "lat": 49.28071,
+   "lng": -123.12143
+  },
   "abbey-arts-centre": {
    "name": "Abbey Arts Centre",
    "aliases": [],
@@ -277,6 +271,18 @@
    "lat": 49.2765,
    "lng": -123.10008
   },
+  "corky-s-irish-pub": {
+   "name": "Corky's Irish Pub",
+   "aliases": [],
+   "lat": 49.16486,
+   "lng": -121.95781
+  },
+  "green-auto": {
+   "name": "Green Auto",
+   "aliases": [],
+   "lat": null,
+   "lng": null
+  },
   "frankie-s-jazz-club": {
    "name": "Frankie's Jazz Club",
    "aliases": [],
@@ -285,18 +291,6 @@
   },
   "red-gate-arts-society": {
    "name": "Red Gate Arts Society",
-   "aliases": [],
-   "lat": null,
-   "lng": null
-  },
-  "green-auto": {
-   "name": "Green Auto",
-   "aliases": [],
-   "lat": null,
-   "lng": null
-  },
-  "blue-light-studio": {
-   "name": "Blue Light Studio",
    "aliases": [],
    "lat": null,
    "lng": null
@@ -326,282 +320,6 @@
   "songkick"
  ],
  "events": [
-  {
-   "id": "43540244",
-   "name": "Le Ren @ Tir-na-nog Theatre",
-   "source": "songkick",
-   "date": "2026-12-16",
-   "start": "2026-12-16",
-   "venue": "Tir-na-nog Theatre",
-   "venue_id": "tir-na-nog-theatre",
-   "locality": "Bowen Island",
-   "url": "https://www.songkick.com/concerts/43540244-le-ren-at-tirnanog-theatre",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.3835,
-   "lng": -123.19824,
-   "headliner": "Le Ren",
-   "artists": [
-    {
-     "name": "Le Ren",
-     "spotify_name": "Le Ren",
-     "spotify_id": "338ANSuWEHPphBye1qDGvF",
-     "url": "https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178e94678ed2c1a8de4876732cb",
-     "tracks": [
-      {
-       "id": "43DKVQnMysID1lXOaHqG9n",
-       "uri": "spotify:track:43DKVQnMysID1lXOaHqG9n",
-       "name": "Free Wheeling",
-       "popularity": null,
-       "album": "Free Wheeling",
-       "album_type": "single",
-       "release_date": "2026-05-20",
-       "duration_ms": 229592,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43493653",
-   "name": "Wilfred Lau @ Michael J. Fox Theatre",
-   "source": "songkick",
-   "date": "2026-12-16",
-   "start": "2026-12-16T18:30:00",
-   "venue": "Michael J. Fox Theatre",
-   "venue_id": "michael-j-fox-theatre",
-   "locality": "Burnaby",
-   "url": "https://www.songkick.com/concerts/43493653-wilfred-lau-at-michael-j-fox-theatre",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.21625,
-   "lng": -122.98464,
-   "headliner": "Wilfred Lau",
-   "artists": [
-    {
-     "name": "Wilfred Lau",
-     "spotify_name": "Wilfred Lau",
-     "spotify_id": "6Vfc2kpU520XHaSRDRdNCG",
-     "url": "https://open.spotify.com/artist/6Vfc2kpU520XHaSRDRdNCG",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1782e991e2b7b473b7f04ec5ae0",
-     "tracks": [
-      {
-       "id": "3H9gYJcdtqeUiM8WX8YrZz",
-       "uri": "spotify:track:3H9gYJcdtqeUiM8WX8YrZz",
-       "name": "思覺失調",
-       "popularity": null,
-       "album": "Stat UP",
-       "album_type": "album",
-       "release_date": "2004-01-01",
-       "duration_ms": 205933,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Terence Siufay",
-     "spotify_name": "Terence Siufay",
-     "spotify_id": "3AemIC066y8n3TetXWkVoE",
-     "url": "https://open.spotify.com/artist/3AemIC066y8n3TetXWkVoE",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d00004851a1f815351b0e966c2e9a70a6",
-     "tracks": [
-      {
-       "id": "53lFtfrl5Of2Hkr5eiNscQ",
-       "uri": "spotify:track:53lFtfrl5Of2Hkr5eiNscQ",
-       "name": "時光機",
-       "popularity": null,
-       "album": "The First Album Of Siu Fay",
-       "album_type": "album",
-       "release_date": "2007-01-01",
-       "duration_ms": 208004,
-       "explicit": false
-      },
-      {
-       "id": "3SFgidWdBgZNLcjy8ymzH0",
-       "uri": "spotify:track:3SFgidWdBgZNLcjy8ymzH0",
-       "name": "青春頌 (小肥 Modern Classic 2010-2020)",
-       "popularity": null,
-       "album": "青春頌 (小肥 Modern Classic 2010-2020)",
-       "album_type": "single",
-       "release_date": "2021-05-03",
-       "duration_ms": 247805,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43538224",
-   "name": "Sara Carbone @ The Ventura Room",
-   "source": "songkick",
-   "date": "2026-12-16",
-   "start": "2026-12-16T19:00:00",
-   "venue": "The Ventura Room",
-   "venue_id": "the-ventura-room",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43538224-sara-carbone-at-ventura-room",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.27983,
-   "lng": -123.11319,
-   "headliner": "Sara Carbone",
-   "artists": [
-    {
-     "name": "Sara Carbone",
-     "spotify_name": "Sara Carbone",
-     "spotify_id": "18tqrLauv0F50DnbrrZJHP",
-     "url": "https://open.spotify.com/artist/18tqrLauv0F50DnbrrZJHP",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178c99d7c5f9a185b60791c9494",
-     "tracks": [
-      {
-       "id": "0s6TlxU0nzEGeG1APhDJX5",
-       "uri": "spotify:track:0s6TlxU0nzEGeG1APhDJX5",
-       "name": "The Fisherman's Wife",
-       "popularity": null,
-       "album": "The Fisherman's Wife",
-       "album_type": "single",
-       "release_date": "2026-03-04",
-       "duration_ms": 220659,
-       "explicit": false
-      },
-      {
-       "id": "2GSb3ygaY1q7mN70k7GB9B",
-       "uri": "spotify:track:2GSb3ygaY1q7mN70k7GB9B",
-       "name": "There's Something Between Us",
-       "popularity": null,
-       "album": "There's Something Between Us",
-       "album_type": "single",
-       "release_date": "2026-01-21",
-       "duration_ms": 250013,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": null,
-     "reach": {
-      "listeners": 413,
-      "playcount": 2156,
-      "tags": [],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Sara+Carbone",
-      "mbid": null
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43464045",
-   "name": "Mobb Deep @ The Pearl",
-   "source": "songkick",
-   "date": "2026-12-16",
-   "start": "2026-12-16T20:00:00",
-   "venue": "The Pearl",
-   "venue_id": "the-pearl",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43464045-mobb-deep-at-pearl",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.28071,
-   "lng": -123.12143,
-   "headliner": "Mobb Deep",
-   "artists": [
-    {
-     "name": "Mobb Deep",
-     "spotify_name": "Mobb Deep",
-     "spotify_id": "6O2zJ0tId7g07yzHtX0yap",
-     "url": "https://open.spotify.com/artist/6O2zJ0tId7g07yzHtX0yap",
-     "genres": [],
-     "songkick_genres": [
-      "hip_hop"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178f85a8db4c66d84f796d2afe5",
-     "tracks": [
-      {
-       "id": "33ZXjLCpiINn8eQIDYEPTD",
-       "uri": "spotify:track:33ZXjLCpiINn8eQIDYEPTD",
-       "name": "Shook Ones, Pt. II",
-       "popularity": null,
-       "album": "The Infamous",
-       "album_type": "album",
-       "release_date": "1995-04-25",
-       "duration_ms": 325506,
-       "explicit": true
-      },
-      {
-       "id": "7N1Vjtzr1lmmCW9iasQ8YO",
-       "uri": "spotify:track:7N1Vjtzr1lmmCW9iasQ8YO",
-       "name": "Survival of the Fittest",
-       "popularity": null,
-       "album": "The Infamous",
-       "album_type": "album",
-       "release_date": "1995-04-25",
-       "duration_ms": 224533,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "hip hop"
-     ]
-    }
-   ]
-  },
   {
    "id": "42990201",
    "name": "Rush @ Rogers Arena",
@@ -725,119 +443,6 @@
    ]
   },
   {
-   "id": "43549604",
-   "name": "Honeybear, The Band @ Hollywood Theatre",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T19:00:00",
-   "venue": "Hollywood Theatre",
-   "venue_id": "hollywood-theatre",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43549604-honeybear-the-band-at-hollywood-theatre",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.26444,
-   "lng": -123.17453,
-   "headliner": "Honeybear, The Band",
-   "artists": [
-    {
-     "name": "Honeybear, The Band",
-     "spotify_name": "Honeybear, the Band",
-     "spotify_id": "1t3BkCQTMTGykNPpmj7drk",
-     "url": "https://open.spotify.com/artist/1t3BkCQTMTGykNPpmj7drk",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178ba8480db0b040eeeecb1f29a",
-     "tracks": [
-      {
-       "id": "6f7VPoNSoBD3E9QXXwNodm",
-       "uri": "spotify:track:6f7VPoNSoBD3E9QXXwNodm",
-       "name": "The Cure",
-       "popularity": null,
-       "album": "The Cure",
-       "album_type": "album",
-       "release_date": "2026-09-04",
-       "duration_ms": 195693,
-       "explicit": false
-      },
-      {
-       "id": "2h10JaHD3vOl6FzfjS3N8a",
-       "uri": "spotify:track:2h10JaHD3vOl6FzfjS3N8a",
-       "name": "Work In Progress",
-       "popularity": null,
-       "album": "I Was Wrong",
-       "album_type": "album",
-       "release_date": "2025-06-20",
-       "duration_ms": 172493,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "do604-2026-12-18-stitch-gnawing-sparrow-boughs-tickets",
-   "name": "stitch, gnawing., Sparrow, Boughs",
-   "source": "do604",
-   "date": "2026-12-18",
-   "start": "2026-12-18T19:00-0700",
-   "venue": "Green Auto",
-   "venue_id": "green-auto",
-   "locality": "Vancouver",
-   "url": "https://do604.com/events/2026/12/18/stitch-gnawing-sparrow-boughs-tickets",
-   "also_listed": [],
-   "price": null,
-   "lat": null,
-   "lng": null,
-   "headliner": "stitch",
-   "artists": [
-    {
-     "name": "stitch",
-     "spotify_name": "STITCH",
-     "spotify_id": "7sWLlDFkqEHkyEHDpALTBT",
-     "url": "https://open.spotify.com/artist/7sWLlDFkqEHkyEHDpALTBT",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1785dcf2b1e4bd49f324ebead28",
-     "tracks": [
-      {
-       "id": "65J7fo49g59msV27o0acpc",
-       "uri": "spotify:track:65J7fo49g59msV27o0acpc",
-       "name": "T6",
-       "popularity": null,
-       "album": "T6",
-       "album_type": "single",
-       "release_date": "2026-07-08",
-       "duration_ms": 115570,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
    "id": "4346950556",
    "name": "Fish56Octagon @ Village Studios",
    "source": "songkick",
@@ -946,6 +551,68 @@
        "album_type": "single",
        "release_date": "2024-10-01",
        "duration_ms": 294193,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43549604",
+   "name": "Honeybear, The Band @ Hollywood Theatre",
+   "source": "songkick",
+   "date": "2026-12-18",
+   "start": "2026-12-18T19:00:00",
+   "venue": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43549604-honeybear-the-band-at-hollywood-theatre",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.26444,
+   "lng": -123.17453,
+   "headliner": "Honeybear, The Band",
+   "artists": [
+    {
+     "name": "Honeybear, The Band",
+     "spotify_name": "Honeybear, the Band",
+     "spotify_id": "1t3BkCQTMTGykNPpmj7drk",
+     "url": "https://open.spotify.com/artist/1t3BkCQTMTGykNPpmj7drk",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178ba8480db0b040eeeecb1f29a",
+     "tracks": [
+      {
+       "id": "6f7VPoNSoBD3E9QXXwNodm",
+       "uri": "spotify:track:6f7VPoNSoBD3E9QXXwNodm",
+       "name": "The Cure",
+       "popularity": null,
+       "album": "The Cure",
+       "album_type": "album",
+       "release_date": "2026-09-04",
+       "duration_ms": 195693,
+       "explicit": false
+      },
+      {
+       "id": "2h10JaHD3vOl6FzfjS3N8a",
+       "uri": "spotify:track:2h10JaHD3vOl6FzfjS3N8a",
+       "name": "Work In Progress",
+       "popularity": null,
+       "album": "I Was Wrong",
+       "album_type": "album",
+       "release_date": "2025-06-20",
+       "duration_ms": 172493,
        "explicit": false
       }
      ],
@@ -1271,68 +938,6 @@
        "release_date": "2005-01-01",
        "duration_ms": 320750,
        "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43451302",
-   "name": "Daijo @ Harbour Event Centre",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T22:00:00",
-   "venue": "Harbour Event Centre",
-   "venue_id": "harbour-event-centre",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43451302-daijo-at-harbour-event-centre",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.27524,
-   "lng": -123.10983,
-   "headliner": "Daijo",
-   "artists": [
-    {
-     "name": "Daijo",
-     "spotify_name": "Daijo",
-     "spotify_id": "4esLZ8cHaY0jchCxXDVVSQ",
-     "url": "https://open.spotify.com/artist/4esLZ8cHaY0jchCxXDVVSQ",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178d1bb1e6cdd0833e2d3a3eacc",
-     "tracks": [
-      {
-       "id": "7gbjztKER3wk3yf1dSmSHv",
-       "uri": "spotify:track:7gbjztKER3wk3yf1dSmSHv",
-       "name": "GOODBYE",
-       "popularity": null,
-       "album": "GOODBYE",
-       "album_type": "single",
-       "release_date": "2025-12-12",
-       "duration_ms": 208125,
-       "explicit": false
-      },
-      {
-       "id": "1T1vC3MiuhjmeGmiZzIQBn",
-       "uri": "spotify:track:1T1vC3MiuhjmeGmiZzIQBn",
-       "name": "On Fire",
-       "popularity": null,
-       "album": "On Fire",
-       "album_type": "single",
-       "release_date": "2026-10-09",
-       "duration_ms": 194000,
-       "explicit": false
       }
      ],
      "rank_source": "search",
@@ -2295,6 +1900,78 @@
      },
      "genres_canon": [
       "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "435806512",
+   "name": "Retrofit (Canada) @ Major Leagues 2 Taphouse",
+   "source": "songkick",
+   "date": "2026-12-23",
+   "start": "2026-12-23T19:00:00",
+   "venue": "Major Leagues 2 Taphouse",
+   "venue_id": "major-leagues-2-taphouse",
+   "locality": "Chilliwack",
+   "url": "https://www.songkick.com/concerts/43580651-retrofit-canada-at-major-leagues-2-taphouse",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.13535,
+   "lng": -121.95756,
+   "headliner": "Retrofit (Canada)",
+   "artists": [
+    {
+     "name": "Retrofit (Canada)",
+     "spotify_name": "Retrofit",
+     "spotify_id": "3R6QvevHAwQ0sgqnHLpGi1",
+     "url": "https://open.spotify.com/artist/3R6QvevHAwQ0sgqnHLpGi1",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17806b3c206c8e5a6fb7e492552",
+     "tracks": [
+      {
+       "id": "4ghT6FtBgoVmfR1qEC0Mz4",
+       "uri": "spotify:track:4ghT6FtBgoVmfR1qEC0Mz4",
+       "name": "Behind the Curtain",
+       "popularity": null,
+       "album": "Behind the Curtain",
+       "album_type": "single",
+       "release_date": "2025-06-13",
+       "duration_ms": 324561,
+       "explicit": false
+      },
+      {
+       "id": "2Vaf96XjFPS6XUZg1ZlnIE",
+       "uri": "spotify:track:2Vaf96XjFPS6XUZg1ZlnIE",
+       "name": "Moss - Live: Up on the Roof",
+       "popularity": null,
+       "album": "Live: Up on the Roof",
+       "album_type": "album",
+       "release_date": "2026-07-11",
+       "duration_ms": 320500,
+       "explicit": false
+      }
+     ],
+     "rank_source": "lastfm+search",
+     "mbid": null,
+     "reach": {
+      "listeners": 361,
+      "playcount": 996,
+      "tags": [
+       "berlin",
+       "trance",
+       "electro",
+       "london"
+      ],
+      "tier": 1,
+      "lastfm_url": "https://www.last.fm/music/RetroFit",
+      "mbid": null
+     },
+     "genres_canon": [
+      "trance",
+      "techno"
      ]
     }
    ]
@@ -7357,9 +7034,216 @@
      ]
     }
    ]
+  },
+  {
+   "id": "433937092027",
+   "name": "Glacial Mutilation Metal Festival 2027 @ The Cobalt",
+   "source": "songkick",
+   "date": "2027-01-21",
+   "start": "2027-01-21",
+   "venue": "The Cobalt",
+   "venue_id": "the-cobalt",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/festivals/3693510-glacial-mutilation-metal/id/43393709-glacial-mutilation-metal-festival-2027",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.2765,
+   "lng": -123.10008,
+   "headliner": "Black Pestilence",
+   "artists": [
+    {
+     "name": "Black Pestilence",
+     "spotify_name": "Black Pestilence",
+     "spotify_id": "1p0tK4ckGfA6YOEUIAaOcO",
+     "url": "https://open.spotify.com/artist/1p0tK4ckGfA6YOEUIAaOcO",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17874425252adfc7fdeb873a291",
+     "tracks": [
+      {
+       "id": "2OoOtrFVzIfNSTgQ9cxmmZ",
+       "uri": "spotify:track:2OoOtrFVzIfNSTgQ9cxmmZ",
+       "name": "Barrel of a Gun",
+       "popularity": null,
+       "album": "Barrel of a Gun",
+       "album_type": "single",
+       "release_date": "2023-09-15",
+       "duration_ms": 175000,
+       "explicit": false
+      },
+      {
+       "id": "1sf8SxFydFauS4KVy2OcVL",
+       "uri": "spotify:track:1sf8SxFydFauS4KVy2OcVL",
+       "name": "The Devil's Connection",
+       "popularity": null,
+       "album": "Chaotic Wisdom",
+       "album_type": "album",
+       "release_date": "2023-09-08",
+       "duration_ms": 209307,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43541962",
+   "name": "Still depths @ Rickshaw Theatre",
+   "source": "songkick",
+   "date": "2027-01-21",
+   "start": "2027-01-21T18:00:00",
+   "venue": "Rickshaw Theatre",
+   "venue_id": "rickshaw-theatre",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43541962-still-depths-at-rickshaw-theatre",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.28102,
+   "lng": -123.09853,
+   "headliner": "Still depths",
+   "artists": [
+    {
+     "name": "Still depths",
+     "spotify_name": "Still Depths",
+     "spotify_id": "2jsbHDaUXANpce57NTavyG",
+     "url": "https://open.spotify.com/artist/2jsbHDaUXANpce57NTavyG",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178da77a37c84e49691ae027e3e",
+     "tracks": [
+      {
+       "id": "1QgYFW7VgYP21OfuKZFhHO",
+       "uri": "spotify:track:1QgYFW7VgYP21OfuKZFhHO",
+       "name": "AI Girls",
+       "popularity": null,
+       "album": "Alike and Unlike",
+       "album_type": "single",
+       "release_date": "2026-11-13",
+       "duration_ms": 161092,
+       "explicit": false
+      },
+      {
+       "id": "7wWPJufmzHaXezN85o68lQ",
+       "uri": "spotify:track:7wWPJufmzHaXezN85o68lQ",
+       "name": "Ceiling",
+       "popularity": null,
+       "album": "Alike and Unlike",
+       "album_type": "single",
+       "release_date": "2026-11-13",
+       "duration_ms": 357250,
+       "explicit": true
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43320791",
+   "name": "City of the Sun @ Fox Cabaret",
+   "source": "songkick",
+   "date": "2027-01-21",
+   "start": "2027-01-21T19:00:00",
+   "venue": "Fox Cabaret",
+   "venue_id": "fox-cabaret",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43320791-city-of-the-sun-at-fox-cabaret",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/21/city-of-the-sun-tickets"
+    }
+   ],
+   "price": null,
+   "lat": 49.26426,
+   "lng": -123.10118,
+   "headliner": "City of the Sun",
+   "artists": [
+    {
+     "name": "City of the Sun",
+     "spotify_name": "City of the Sun",
+     "spotify_id": "4DkYxtaASIKQnk4Gj0TB7k",
+     "url": "https://open.spotify.com/artist/4DkYxtaASIKQnk4Gj0TB7k",
+     "genres": [],
+     "songkick_genres": [
+      "indie_alternative"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178bb987338cb822856d1af99f3",
+     "tracks": [
+      {
+       "id": "1dRUC1k4GyDJ5tNHW656hV",
+       "uri": "spotify:track:1dRUC1k4GyDJ5tNHW656hV",
+       "name": "Sica",
+       "popularity": null,
+       "album": "Segunda Alma",
+       "album_type": "album",
+       "release_date": "2022-11-18",
+       "duration_ms": 296907,
+       "explicit": false
+      },
+      {
+       "id": "2RIvOPABrlBEb8tsCLaCKj",
+       "uri": "spotify:track:2RIvOPABrlBEb8tsCLaCKj",
+       "name": "Ciudad del Sol",
+       "popularity": null,
+       "album": "Under the Moon",
+       "album_type": "album",
+       "release_date": "2026-04-24",
+       "duration_ms": 349000,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "indie"
+     ]
+    }
+   ]
   }
  ],
  "unmatched": [
+  {
+   "artist": "User",
+   "event": "User @ NEW DCTRL",
+   "date": "2026-12-18",
+   "reason": "no_match",
+   "candidates": [
+    "USERx",
+    "User116",
+    "user2323",
+    "USHER"
+   ]
+  },
   {
    "artist": "Basic",
    "event": "Basic @ Fox Cabaret",
@@ -7401,9 +7285,9 @@
    "date": "2026-12-30",
    "reason": "no_match",
    "candidates": [
-    "Clay Walker",
+    "Clayton Scott",
     "Clayton Nile Young",
-    "Clayton Scott"
+    "Clay Walker"
    ]
   },
   {
