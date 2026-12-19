@@ -3,77 +3,11 @@
  "city_name": "Vancouver, BC",
  "market": "CA",
  "timezone": "America/Vancouver",
- "generated_at": "2026-12-18T19:55:16+00:00",
- "scraped_at": "2026-12-17T19:09:30+00:00",
+ "generated_at": "2026-12-19T19:36:33+00:00",
+ "scraped_at": "2026-12-19T18:38:23+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/27398-canada-vancouver",
  "venues": {
-  "rogers-arena": {
-   "name": "Rogers Arena",
-   "aliases": [],
-   "lat": 49.27766,
-   "lng": -123.10811
-  },
-  "the-tir-na-nog-theatre-school": {
-   "name": "The Tir-na-nog Theatre School",
-   "aliases": [],
-   "lat": 49.37818,
-   "lng": -123.34444
-  },
-  "casino-vancouver": {
-   "name": "Casino Vancouver",
-   "aliases": [],
-   "lat": 49.22768,
-   "lng": -122.83765
-  },
-  "commodore-ballroom": {
-   "name": "Commodore Ballroom",
-   "aliases": [],
-   "lat": 49.28065,
-   "lng": -123.12089
-  },
-  "village-studios": {
-   "name": "Village Studios",
-   "aliases": [],
-   "lat": 49.27939,
-   "lng": -123.13002
-  },
-  "hollywood-theatre": {
-   "name": "Hollywood Theatre",
-   "aliases": [],
-   "lat": 49.26444,
-   "lng": -123.17453
-  },
-  "lanalou-s": {
-   "name": "Lanalou's",
-   "aliases": [
-    "LanaLou's"
-   ],
-   "lat": 49.28303,
-   "lng": -123.09631
-  },
-  "the-waldorf": {
-   "name": "The Waldorf",
-   "aliases": [
-    "At the Waldorf"
-   ],
-   "lat": null,
-   "lng": null
-  },
-  "harbour-event-centre": {
-   "name": "Harbour Event Centre",
-   "aliases": [
-    "Harbour Event & Convention Centre"
-   ],
-   "lat": 49.27524,
-   "lng": -123.10983
-  },
-  "new-dctrl": {
-   "name": "NEW DCTRL",
-   "aliases": [],
-   "lat": 49.28298,
-   "lng": -123.11064
-  },
   "rickshaw-theatre": {
    "name": "Rickshaw Theatre",
    "aliases": [
@@ -81,6 +15,14 @@
    ],
    "lat": 49.28102,
    "lng": -123.09853
+  },
+  "casino-vancouver": {
+   "name": "Casino Vancouver",
+   "aliases": [
+    "Great Canadian Casino Vancouver"
+   ],
+   "lat": 49.22768,
+   "lng": -122.83765
   },
   "pacific-coliseum": {
    "name": "Pacific Coliseum",
@@ -102,6 +44,14 @@
    "lat": 49.27942,
    "lng": -123.12994
   },
+  "harbour-event-centre": {
+   "name": "Harbour Event Centre",
+   "aliases": [
+    "Harbour Event & Convention Centre"
+   ],
+   "lat": 49.2749,
+   "lng": -123.10887
+  },
   "fortune-sound-club": {
    "name": "Fortune Sound Club",
    "aliases": [
@@ -110,6 +60,12 @@
    "lat": 49.28053,
    "lng": -123.10075
   },
+  "commodore-ballroom": {
+   "name": "Commodore Ballroom",
+   "aliases": [],
+   "lat": 49.28065,
+   "lng": -123.12089
+  },
   "fox-cabaret": {
    "name": "Fox Cabaret",
    "aliases": [
@@ -117,6 +73,12 @@
    ],
    "lat": 49.26426,
    "lng": -123.10118
+  },
+  "village-studios": {
+   "name": "Village Studios",
+   "aliases": [],
+   "lat": 49.27939,
+   "lng": -123.13002
   },
   "andonis-vancouver": {
    "name": "Andonis Vancouver",
@@ -130,9 +92,17 @@
    "lat": null,
    "lng": null
   },
-  "river-rock-casino-resort": {
-   "name": "River Rock Casino Resort",
+  "red-gate-arts-society": {
+   "name": "Red Gate Arts Society",
    "aliases": [],
+   "lat": 49.26769,
+   "lng": -123.10125
+  },
+  "river-rock-casino": {
+   "name": "River Rock Casino",
+   "aliases": [
+    "River Rock Casino Resort"
+   ],
    "lat": 49.19625,
    "lng": -123.12768
   },
@@ -243,6 +213,14 @@
    "lat": null,
    "lng": null
   },
+  "lanalou-s": {
+   "name": "Lanalou's",
+   "aliases": [
+    "LanaLou's"
+   ],
+   "lat": 49.28303,
+   "lng": -123.09631
+  },
   "the-astoria": {
    "name": "The Astoria",
    "aliases": [
@@ -271,26 +249,68 @@
    "lat": 49.2765,
    "lng": -123.10008
   },
+  "rogers-arena": {
+   "name": "Rogers Arena",
+   "aliases": [],
+   "lat": 49.27766,
+   "lng": -123.10811
+  },
   "corky-s-irish-pub": {
    "name": "Corky's Irish Pub",
    "aliases": [],
    "lat": 49.16486,
    "lng": -121.95781
   },
-  "green-auto": {
-   "name": "Green Auto",
+  "hollywood-theatre": {
+   "name": "Hollywood Theatre",
+   "aliases": [],
+   "lat": 49.26444,
+   "lng": -123.17453
+  },
+  "1573-east-pender-street": {
+   "name": "1573 East Pender Street",
    "aliases": [],
    "lat": null,
    "lng": null
+  },
+  "bullys-studio": {
+   "name": "Bullys Studio",
+   "aliases": [],
+   "lat": 49.20477,
+   "lng": -122.90954
+  },
+  "kw-studios": {
+   "name": "KW Studios",
+   "aliases": [],
+   "lat": 49.28234,
+   "lng": -123.10733
+  },
+  "biltmore-cabaret": {
+   "name": "Biltmore Cabaret",
+   "aliases": [],
+   "lat": 49.26041,
+   "lng": -123.09668
+  },
+  "act-arts-centre-and-theatre": {
+   "name": "ACT Arts Centre and Theatre",
+   "aliases": [],
+   "lat": 49.21915,
+   "lng": -122.59917
+  },
+  "bowen-island-pub": {
+   "name": "Bowen Island Pub",
+   "aliases": [],
+   "lat": 49.37923,
+   "lng": -123.33767
+  },
+  "rogue-folk-club": {
+   "name": "Rogue Folk Club",
+   "aliases": [],
+   "lat": 49.26332,
+   "lng": -123.17622
   },
   "frankie-s-jazz-club": {
    "name": "Frankie's Jazz Club",
-   "aliases": [],
-   "lat": null,
-   "lng": null
-  },
-  "red-gate-arts-society": {
-   "name": "Red Gate Arts Society",
    "aliases": [],
    "lat": null,
    "lng": null
@@ -301,8 +321,8 @@
    "lat": null,
    "lng": null
   },
-  "biltmore-cabaret": {
-   "name": "Biltmore Cabaret",
+  "green-auto": {
+   "name": "Green Auto",
    "aliases": [],
    "lat": null,
    "lng": null
@@ -321,685 +341,56 @@
  ],
  "events": [
   {
-   "id": "42990201",
-   "name": "Rush @ Rogers Arena",
+   "id": "43495998",
+   "name": "Disney @ Orpheum",
    "source": "songkick",
-   "date": "2026-12-17",
-   "start": "2026-12-17",
-   "venue": "Rogers Arena",
-   "venue_id": "rogers-arena",
+   "date": "2026-12-19",
+   "start": "2026-12-19T19:00:00",
+   "venue": "Orpheum",
+   "venue_id": "orpheum",
    "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/42990201-rush-at-rogers-arena",
+   "url": "https://www.songkick.com/concerts/43495998-disney-at-orpheum",
    "also_listed": [],
    "price": null,
-   "lat": 49.27766,
-   "lng": -123.10811,
-   "headliner": "Rush",
+   "lat": 49.28038,
+   "lng": -123.1126,
+   "headliner": "Disney",
    "artists": [
     {
-     "name": "Rush",
-     "spotify_name": "Rush",
-     "spotify_id": "2Hkut4rAAyrQxRdof7FVJq",
-     "url": "https://open.spotify.com/artist/2Hkut4rAAyrQxRdof7FVJq",
+     "name": "Disney",
+     "spotify_name": "Disney",
+     "spotify_id": "3xvaSlT4xsyk6lY1ESOspO",
+     "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO",
      "genres": [],
      "songkick_genres": [
-      "metal",
-      "rock",
-      "folk_blues",
-      "indie_alternative"
+      "pop",
+      "electronic"
      ],
      "popularity": null,
      "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178896c4b043fb3063178afd716",
+     "image": "https://i.scdn.co/image/ab6761610000f17822b3ecab62e376db39013a41",
      "tracks": [
       {
-       "id": "1MkoCFGbhPQIDI5lRdAheQ",
-       "uri": "spotify:track:1MkoCFGbhPQIDI5lRdAheQ",
-       "name": "Tom Sawyer",
+       "id": "0qcr5FMsEO85NAQjrlDRKo",
+       "uri": "spotify:track:0qcr5FMsEO85NAQjrlDRKo",
+       "name": "Let It Go - From \"Frozen\"/Soundtrack Version",
        "popularity": null,
-       "album": "Moving Pictures (2011 Remaster)",
-       "album_type": "album",
-       "release_date": "1981-02-12",
-       "duration_ms": 276973,
-       "explicit": false
-      },
-      {
-       "id": "0rt4JtP7UgKdiUor9Ppir4",
-       "uri": "spotify:track:0rt4JtP7UgKdiUor9Ppir4",
-       "name": "Limelight",
-       "popularity": null,
-       "album": "Moving Pictures (2011 Remaster)",
-       "album_type": "album",
-       "release_date": "1981-02-12",
-       "duration_ms": 259826,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "metal",
-      "rock",
-      "blues"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43512623",
-   "name": "Le Ren @ The Tir-na-nog Theatre School",
-   "source": "songkick",
-   "date": "2026-12-17",
-   "start": "2026-12-17",
-   "venue": "The Tir-na-nog Theatre School",
-   "venue_id": "the-tir-na-nog-theatre-school",
-   "locality": "Bowen Island",
-   "url": "https://www.songkick.com/concerts/43512623-le-ren-at-tirnanog-theatre-school",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.37818,
-   "lng": -123.34444,
-   "headliner": "Le Ren",
-   "artists": [
-    {
-     "name": "Le Ren",
-     "spotify_name": "Le Ren",
-     "spotify_id": "338ANSuWEHPphBye1qDGvF",
-     "url": "https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178e94678ed2c1a8de4876732cb",
-     "tracks": [
-      {
-       "id": "43DKVQnMysID1lXOaHqG9n",
-       "uri": "spotify:track:43DKVQnMysID1lXOaHqG9n",
-       "name": "Free Wheeling",
-       "popularity": null,
-       "album": "Free Wheeling",
-       "album_type": "single",
-       "release_date": "2026-05-20",
-       "duration_ms": 229592,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "4346950556",
-   "name": "Fish56Octagon @ Village Studios",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T19:00:00",
-   "venue": "Village Studios",
-   "venue_id": "village-studios",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43469505-fish56octagon-at-village-studios",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.27939,
-   "lng": -123.13002,
-   "headliner": "Fish56Octagon",
-   "artists": [
-    {
-     "name": "Fish56Octagon",
-     "spotify_name": "Fish56Octagon",
-     "spotify_id": "46Ro78dkP2X0XUKmiovwL3",
-     "url": "https://open.spotify.com/artist/46Ro78dkP2X0XUKmiovwL3",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17890301d9f27be8509cc1cdecd",
-     "tracks": [
-      {
-       "id": "6F56nCrZE09Ul2QkO0Ok1X",
-       "uri": "spotify:track:6F56nCrZE09Ul2QkO0Ok1X",
-       "name": "Silver Bath (ASOT 1306) - Fish56Octagon Remix",
-       "popularity": null,
-       "album": "ASOT 1306 - A State of Trance Episode 1306 (Incl. A State of Trance 25 Years - 2012 Highlights)",
-       "album_type": "album",
-       "release_date": "2026-12-03",
-       "duration_ms": 247370,
-       "explicit": false
-      },
-      {
-       "id": "6FQVXdoPJZwQ3dpYaz26OO",
-       "uri": "spotify:track:6FQVXdoPJZwQ3dpYaz26OO",
-       "name": "Big Brother Theme 2026 - Fish56Octagon Remix",
-       "popularity": null,
-       "album": "Big Brother Theme 2026 / Eyes on You",
-       "album_type": "single",
-       "release_date": "2026-11-11",
-       "duration_ms": 163504,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43563796",
-   "name": "ANGEL CANNON @ Village Studios",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T23:00:00",
-   "venue": "Village Studios",
-   "venue_id": "village-studios",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43563796-angel-cannon-at-village-studios",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.27939,
-   "lng": -123.13002,
-   "headliner": "ANGEL CANNON",
-   "artists": [
-    {
-     "name": "ANGEL CANNON",
-     "spotify_name": "ANGEL CANNON",
-     "spotify_id": "4Ybj0IqmuPWSp023XnJpCD",
-     "url": "https://open.spotify.com/artist/4Ybj0IqmuPWSp023XnJpCD",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1782ab9bd04da3801649c9de530",
-     "tracks": [
-      {
-       "id": "78YA8KseC8xB2OMZ45BTT7",
-       "uri": "spotify:track:78YA8KseC8xB2OMZ45BTT7",
-       "name": "Who Let the Dogs Out",
-       "popularity": null,
-       "album": "Who Let the Dogs Out",
-       "album_type": "single",
-       "release_date": "2025-08-08",
-       "duration_ms": 266322,
-       "explicit": false
-      },
-      {
-       "id": "6gmb2IyhfDIOMXnvCIJvFi",
-       "uri": "spotify:track:6gmb2IyhfDIOMXnvCIJvFi",
-       "name": "Tactical Nuke",
-       "popularity": null,
-       "album": "Living Hell",
-       "album_type": "single",
-       "release_date": "2024-10-01",
-       "duration_ms": 294193,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43549604",
-   "name": "Honeybear, The Band @ Hollywood Theatre",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T19:00:00",
-   "venue": "Hollywood Theatre",
-   "venue_id": "hollywood-theatre",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43549604-honeybear-the-band-at-hollywood-theatre",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.26444,
-   "lng": -123.17453,
-   "headliner": "Honeybear, The Band",
-   "artists": [
-    {
-     "name": "Honeybear, The Band",
-     "spotify_name": "Honeybear, the Band",
-     "spotify_id": "1t3BkCQTMTGykNPpmj7drk",
-     "url": "https://open.spotify.com/artist/1t3BkCQTMTGykNPpmj7drk",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178ba8480db0b040eeeecb1f29a",
-     "tracks": [
-      {
-       "id": "6f7VPoNSoBD3E9QXXwNodm",
-       "uri": "spotify:track:6f7VPoNSoBD3E9QXXwNodm",
-       "name": "The Cure",
-       "popularity": null,
-       "album": "The Cure",
-       "album_type": "album",
-       "release_date": "2026-09-04",
-       "duration_ms": 195693,
-       "explicit": false
-      },
-      {
-       "id": "2h10JaHD3vOl6FzfjS3N8a",
-       "uri": "spotify:track:2h10JaHD3vOl6FzfjS3N8a",
-       "name": "Work In Progress",
-       "popularity": null,
-       "album": "I Was Wrong",
-       "album_type": "album",
-       "release_date": "2025-06-20",
-       "duration_ms": 172493,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43535122",
-   "name": "Kit Kat @ At the Waldorf",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T19:00:00",
-   "venue": "The Waldorf",
-   "venue_id": "the-waldorf",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43535122-kit-kat-at-at-the-waldorf",
-   "also_listed": [],
-   "price": null,
-   "lat": null,
-   "lng": null,
-   "headliner": "Kit Kat",
-   "artists": [
-    {
-     "name": "Kit Kat",
-     "spotify_name": "The Kit Kat Girls",
-     "spotify_id": "1NZijH0dKidiPKsriYK7v6",
-     "url": "https://open.spotify.com/artist/1NZijH0dKidiPKsriYK7v6",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": null,
-     "tracks": [
-      {
-       "id": "5ZjrKxIQB52eNJPc0Jkh1h",
-       "uri": "spotify:track:5ZjrKxIQB52eNJPc0Jkh1h",
-       "name": "Mein Herr",
-       "popularity": null,
-       "album": "The Music of Fosse/Verdon: Episode 3",
-       "album_type": "single",
-       "release_date": "2019-04-23",
-       "duration_ms": 197852,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": "9ba1ef66-b242-4cb7-b093-77d4e074d869",
-     "reach": {
-      "listeners": 333,
-      "playcount": 878,
-      "tags": [],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Kit+Kat",
-      "mbid": "9ba1ef66-b242-4cb7-b093-77d4e074d869"
-     },
-     "genres_canon": []
-    },
-    {
-     "name": "luvlee",
-     "spotify_name": "Luvlee",
-     "spotify_id": "1ni1HXhCsqDdfPLnemc4Zr",
-     "url": "https://open.spotify.com/artist/1ni1HXhCsqDdfPLnemc4Zr",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178cd10aaf281175c1d330bb2d4",
-     "tracks": [
-      {
-       "id": "5PWT6FhFPn2E5dv5tUuqNE",
-       "uri": "spotify:track:5PWT6FhFPn2E5dv5tUuqNE",
-       "name": "Deja Vu",
-       "popularity": null,
-       "album": "Deja Vu",
-       "album_type": "single",
-       "release_date": "2021-10-26",
-       "duration_ms": 201509,
-       "explicit": false
-      },
-      {
-       "id": "3cSTfKH138ZbIDdN5BZ39p",
-       "uri": "spotify:track:3cSTfKH138ZbIDdN5BZ39p",
-       "name": "Missing",
-       "popularity": null,
-       "album": "Missing",
-       "album_type": "single",
-       "release_date": "2023-02-22",
-       "duration_ms": 202409,
-       "explicit": false
-      }
-     ],
-     "rank_source": "lastfm",
-     "mbid": null,
-     "reach": {
-      "listeners": 113,
-      "playcount": 3398,
-      "tags": [],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Luvlee",
-      "mbid": null
-     },
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43407215",
-   "name": "Matthew Good @ Casino Vancouver",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T19:50:00",
-   "venue": "Casino Vancouver",
-   "venue_id": "casino-vancouver",
-   "locality": "Coquitlam",
-   "url": "https://www.songkick.com/concerts/43407215-matthew-good-at-casino-vancouver",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.22768,
-   "lng": -122.83765,
-   "headliner": "Matthew Good",
-   "artists": [
-    {
-     "name": "Matthew Good",
-     "spotify_name": "Matthew Good",
-     "spotify_id": "4EhvF0sd1sdEJ49h6AuWvB",
-     "url": "https://open.spotify.com/artist/4EhvF0sd1sdEJ49h6AuWvB",
-     "genres": [],
-     "songkick_genres": [
-      "rock",
-      "indie_alternative"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1786f9cc92f77d2ac157322dfb6",
-     "tracks": [
-      {
-       "id": "5aVefbHql7E4c0wvUTCQE3",
-       "uri": "spotify:track:5aVefbHql7E4c0wvUTCQE3",
-       "name": "Weapon",
-       "popularity": null,
-       "album": "Avalanche",
-       "album_type": "album",
-       "release_date": "2003",
-       "duration_ms": 358493,
-       "explicit": false
-      },
-      {
-       "id": "0Y2yTC68S6Dy6CRO1vzVba",
-       "uri": "spotify:track:0Y2yTC68S6Dy6CRO1vzVba",
-       "name": "Born Losers",
-       "popularity": null,
-       "album": "Hospital Music",
-       "album_type": "album",
-       "release_date": "2007-01-01",
-       "duration_ms": 319146,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "rock",
-      "indie"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43375551",
-   "name": "The Funk Hunters @ Commodore Ballroom",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T20:00:00",
-   "venue": "Commodore Ballroom",
-   "venue_id": "commodore-ballroom",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43375551-funk-hunters-at-commodore-ballroom",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.28065,
-   "lng": -123.12089,
-   "headliner": "The Funk Hunters",
-   "artists": [
-    {
-     "name": "The Funk Hunters",
-     "spotify_name": "The Funk Hunters",
-     "spotify_id": "5xwd7lKJeb2opUvYZnXFut",
-     "url": "https://open.spotify.com/artist/5xwd7lKJeb2opUvYZnXFut",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1783ac96a352f1a855472cab3e6",
-     "tracks": [
-      {
-       "id": "1DejEZmUS1GvDpkpakNhV1",
-       "uri": "spotify:track:1DejEZmUS1GvDpkpakNhV1",
-       "name": "Come Together",
-       "popularity": null,
-       "album": "Come Together",
-       "album_type": "single",
-       "release_date": "2026-07-31",
-       "duration_ms": 174285,
-       "explicit": false
-      },
-      {
-       "id": "5tjEaHKZIvp3i86BfhSOBx",
-       "uri": "spotify:track:5tjEaHKZIvp3i86BfhSOBx",
-       "name": "Empire - Dr. Fresch Remix",
-       "popularity": null,
-       "album": "Music w/ Friends",
-       "album_type": "album",
-       "release_date": "2022-07-22",
-       "duration_ms": 166989,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43478284",
-   "name": "Angry Snowmans @ Lanalou's",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T20:00:00",
-   "venue": "Lanalou's",
-   "venue_id": "lanalou-s",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43478284-angry-snowmans-at-lanalous",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.28303,
-   "lng": -123.09631,
-   "headliner": "Angry Snowmans",
-   "artists": [
-    {
-     "name": "Angry Snowmans",
-     "spotify_name": "Angry Snowmans",
-     "spotify_id": "42h6M0QaHFjJ9x57SGPKPi",
-     "url": "https://open.spotify.com/artist/42h6M0QaHFjJ9x57SGPKPi",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": null,
-     "tracks": [
-      {
-       "id": "0EmGz1oaxCzfyL5TAQNGru",
-       "uri": "spotify:track:0EmGz1oaxCzfyL5TAQNGru",
-       "name": "Drinkin' Rum & Egg Nog",
-       "popularity": null,
-       "album": "Cashing In On Christmas, Vol. 3",
+       "album": "Frozen (Original Motion Picture Soundtrack / Deluxe Edition)",
        "album_type": "compilation",
-       "release_date": "2011-12-09",
-       "duration_ms": 247146,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "The Rubes",
-     "spotify_name": "The Rubes",
-     "spotify_id": "0t2vUZOYgwOsv6vPnfsIiq",
-     "url": "https://open.spotify.com/artist/0t2vUZOYgwOsv6vPnfsIiq",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1782278a921ec539d4751320298",
-     "tracks": [
-      {
-       "id": "3zwC5mruTQAIB8R4LqDjtx",
-       "uri": "spotify:track:3zwC5mruTQAIB8R4LqDjtx",
-       "name": "Clown College",
-       "popularity": null,
-       "album": "Clown College",
-       "album_type": "album",
-       "release_date": "2003-03-15",
-       "duration_ms": 246230,
+       "release_date": "2013-01-01",
+       "duration_ms": 223840,
        "explicit": false
       },
       {
-       "id": "6vysQ8BgteLV5mvpHAzaWT",
-       "uri": "spotify:track:6vysQ8BgteLV5mvpHAzaWT",
-       "name": "The Guru Song",
+       "id": "1N3dZ7TTWO6VcD4Y3hHYLZ",
+       "uri": "spotify:track:1N3dZ7TTWO6VcD4Y3hHYLZ",
+       "name": "Try Everything",
        "popularity": null,
-       "album": "Mutiny To A Revolution",
+       "album": "Zootopia (Original Motion Picture Soundtrack)",
        "album_type": "album",
-       "release_date": "2005-01-01",
-       "duration_ms": 320750,
-       "explicit": true
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43564183",
-   "name": "Crankdat @ Harbour Event Centre",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18T22:00:00",
-   "venue": "Harbour Event Centre",
-   "venue_id": "harbour-event-centre",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43564183-crankdat-at-harbour-event-centre",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.27524,
-   "lng": -123.10983,
-   "headliner": "Crankdat",
-   "artists": [
-    {
-     "name": "Crankdat",
-     "spotify_name": "Crankdat",
-     "spotify_id": "5lCekoJW9jNq01B1wiqdAb",
-     "url": "https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17861da128d993e8ad92cf31e50",
-     "tracks": [
-      {
-       "id": "3b7doVly0rz4na3rqZUasE",
-       "uri": "spotify:track:3b7doVly0rz4na3rqZUasE",
-       "name": "Bass Cannon (Flux's Version) - Crankdat Remix",
-       "popularity": null,
-       "album": "Bass Cannon (Flux's Version - Crankdat Remix)",
-       "album_type": "single",
-       "release_date": "2026-06-18",
-       "duration_ms": 190801,
+       "release_date": "2016-02-12",
+       "duration_ms": 196853,
        "explicit": false
-      },
-      {
-       "id": "6aBm5lBiBcEBc8moW055LI",
-       "uri": "spotify:track:6aBm5lBiBcEBc8moW055LI",
-       "name": "TYPE SH*T",
-       "popularity": null,
-       "album": "TYPE SH*T",
-       "album_type": "single",
-       "release_date": "2025-06-06",
-       "duration_ms": 212870,
-       "explicit": true
       }
      ],
      "rank_source": "search",
@@ -1010,7 +401,10 @@
       "tags": []
      },
      "reach_unknown": true,
-     "genres_canon": []
+     "genres_canon": [
+      "pop",
+      "electronic"
+     ]
     }
    ]
   },
@@ -1024,12 +418,7 @@
    "venue_id": "fortune-sound-club",
    "locality": "Vancouver",
    "url": "https://www.songkick.com/concerts/43477828-lynnic-at-fortune-sound-club",
-   "also_listed": [
-    {
-     "source": "do604",
-     "url": "https://do604.com/events/2026/12/19/lynnic-itsarius-tickets"
-    }
-   ],
+   "also_listed": [],
    "price": null,
    "lat": 49.28053,
    "lng": -123.10075,
@@ -1122,74 +511,6 @@
      },
      "reach_unknown": true,
      "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43495998",
-   "name": "Disney @ Orpheum",
-   "source": "songkick",
-   "date": "2026-12-19",
-   "start": "2026-12-19T19:00:00",
-   "venue": "Orpheum",
-   "venue_id": "orpheum",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43495998-disney-at-orpheum",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.28038,
-   "lng": -123.1126,
-   "headliner": "Disney",
-   "artists": [
-    {
-     "name": "Disney",
-     "spotify_name": "Disney",
-     "spotify_id": "3xvaSlT4xsyk6lY1ESOspO",
-     "url": "https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO",
-     "genres": [],
-     "songkick_genres": [
-      "pop",
-      "electronic"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17822b3ecab62e376db39013a41",
-     "tracks": [
-      {
-       "id": "0qcr5FMsEO85NAQjrlDRKo",
-       "uri": "spotify:track:0qcr5FMsEO85NAQjrlDRKo",
-       "name": "Let It Go - From \"Frozen\"/Soundtrack Version",
-       "popularity": null,
-       "album": "Frozen (Original Motion Picture Soundtrack / Deluxe Edition)",
-       "album_type": "compilation",
-       "release_date": "2013-01-01",
-       "duration_ms": 223840,
-       "explicit": false
-      },
-      {
-       "id": "1N3dZ7TTWO6VcD4Y3hHYLZ",
-       "uri": "spotify:track:1N3dZ7TTWO6VcD4Y3hHYLZ",
-       "name": "Try Everything",
-       "popularity": null,
-       "album": "Zootopia (Original Motion Picture Soundtrack)",
-       "album_type": "album",
-       "release_date": "2016-02-12",
-       "duration_ms": 196853,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "pop",
-      "electronic"
-     ]
     }
    ]
   },
@@ -1390,7 +711,7 @@
    "name": "Łaszewo @ Celebrities",
    "source": "songkick",
    "date": "2026-12-19",
-   "start": "2026-12-19T21:00:00",
+   "start": "2026-12-19T22:00:00",
    "venue": "Celebrities",
    "venue_id": "celebrities",
    "locality": "Vancouver",
@@ -1615,25 +936,76 @@
       }
      ],
      "rank_source": "search",
-     "mbid": "613a5bd4-9166-44dc-a00b-045529d80084",
+     "mbid": null,
      "reach": {
-      "listeners": 92,
-      "playcount": 610,
-      "tags": [
-       "house",
-       "electronic",
-       "minimal techno",
-       "progressive house"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Kevin+Shiu",
-      "mbid": "613a5bd4-9166-44dc-a00b-045529d80084"
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
      },
-     "genres_canon": [
-      "house",
-      "electronic",
-      "techno"
-     ]
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43582879",
+   "name": "Chújú @ Red Gate Arts Society",
+   "source": "songkick",
+   "date": "2026-12-20",
+   "start": "2026-12-20",
+   "venue": "Red Gate Arts Society",
+   "venue_id": "red-gate-arts-society",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43582879-chuju-at-red-gate-arts-society",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.26769,
+   "lng": -123.10125,
+   "headliner": "Chújú",
+   "artists": [
+    {
+     "name": "Chújú",
+     "spotify_name": "Chújú",
+     "spotify_id": "1GQcpw5dQBwS8mXLkTjNkQ",
+     "url": "https://open.spotify.com/artist/1GQcpw5dQBwS8mXLkTjNkQ",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17815cc0db6f16f83fd4068a96a",
+     "tracks": [
+      {
+       "id": "41X56R9uz5ItpvgOl1uaXl",
+       "uri": "spotify:track:41X56R9uz5ItpvgOl1uaXl",
+       "name": "Too Far",
+       "popularity": null,
+       "album": "Acrylic",
+       "album_type": "single",
+       "release_date": "2026-09-04",
+       "duration_ms": 261333,
+       "explicit": false
+      },
+      {
+       "id": "61j3tqMzp5r9whqa0RrgRZ",
+       "uri": "spotify:track:61j3tqMzp5r9whqa0RrgRZ",
+       "name": "11:30",
+       "popularity": null,
+       "album": "Acrylic",
+       "album_type": "single",
+       "release_date": "2026-09-04",
+       "duration_ms": 214000,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
     }
    ]
   },
@@ -2128,17 +1500,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178142b0fbf9c27cbb189b61a6d",
      "tracks": [
       {
-       "id": "7mwvUDQpxBVt6u4l0YxeS9",
-       "uri": "spotify:track:7mwvUDQpxBVt6u4l0YxeS9",
-       "name": "Mercy",
-       "popularity": null,
-       "album": "Petunia & The Vipers",
-       "album_type": "album",
-       "release_date": "2011-09-28",
-       "duration_ms": 238348,
-       "explicit": false
-      },
-      {
        "id": "2cy3jbbGbY96edWQfSqbPE",
        "uri": "spotify:track:2cy3jbbGbY96edWQfSqbPE",
        "name": "The Cricket Song",
@@ -2148,28 +1509,28 @@
        "release_date": "2011-09-28",
        "duration_ms": 280906,
        "explicit": false
+      },
+      {
+       "id": "7mwvUDQpxBVt6u4l0YxeS9",
+       "uri": "spotify:track:7mwvUDQpxBVt6u4l0YxeS9",
+       "name": "Mercy",
+       "popularity": null,
+       "album": "Petunia & The Vipers",
+       "album_type": "album",
+       "release_date": "2011-09-28",
+       "duration_ms": 238348,
+       "explicit": false
       }
      ],
-     "rank_source": "lastfm",
+     "rank_source": "search",
      "mbid": null,
      "reach": {
-      "listeners": 2161,
-      "playcount": 22366,
-      "tags": [
-       "rockabilly",
-       "country",
-       "blues",
-       "canadien"
-      ],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Petunia+&+The+Vipers",
-      "mbid": null
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
      },
-     "genres_canon": [
-      "garage rock",
-      "country",
-      "blues"
-     ]
+     "reach_unknown": true,
+     "genres_canon": []
     },
     {
      "name": "Joe Abbott",
@@ -4120,38 +3481,36 @@
      "image": "https://i.scdn.co/image/ab6761610000f178be8cd2d2913885947042a2ac",
      "tracks": [
       {
-       "id": "3Epn4KaInL5sS6W3hMsgM0",
-       "uri": "spotify:track:3Epn4KaInL5sS6W3hMsgM0",
-       "name": "Colours",
+       "id": "2wrtZaw2AN68e8fD568TWZ",
+       "uri": "spotify:track:2wrtZaw2AN68e8fD568TWZ",
+       "name": "This Is What You Wanted",
        "popularity": null,
-       "album": "Chase the Bear",
+       "album": "This Is What You Wanted",
        "album_type": "single",
-       "release_date": "2019-02-15",
-       "duration_ms": 206226,
+       "release_date": "2026-09-25",
+       "duration_ms": 174613,
        "explicit": false
       },
       {
-       "id": "5lvpcVYNjRoaarM7WlDAPf",
-       "uri": "spotify:track:5lvpcVYNjRoaarM7WlDAPf",
-       "name": "Off Balance",
+       "id": "06yHfSbxtMrrFMbvzusHFN",
+       "uri": "spotify:track:06yHfSbxtMrrFMbvzusHFN",
+       "name": "Shit Show",
        "popularity": null,
-       "album": "Off Balance",
+       "album": "Shit Show",
        "album_type": "single",
-       "release_date": "2024-08-23",
-       "duration_ms": 166460,
-       "explicit": false
+       "release_date": "2024-10-04",
+       "duration_ms": 184482,
+       "explicit": true
       }
      ],
-     "rank_source": "lastfm",
+     "rank_source": "search",
      "mbid": null,
      "reach": {
-      "listeners": 1133,
-      "playcount": 4972,
-      "tags": [],
-      "tier": 1,
-      "lastfm_url": "https://www.last.fm/music/Chase+The+Bear",
-      "mbid": null
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
      },
+     "reach_unknown": true,
      "genres_canon": []
     },
     {
@@ -5136,7 +4495,7 @@
    "name": "CHXRRY @ Fortune Sound Club",
    "source": "songkick",
    "date": "2027-01-13",
-   "start": "2027-01-13T20:00:00",
+   "start": "2027-01-13T19:00:00",
    "venue": "Fortune Sound Club",
    "venue_id": "fortune-sound-club",
    "locality": "Vancouver",
@@ -5944,6 +5303,68 @@
    ]
   },
   {
+   "id": "43584553",
+   "name": "GAB RHOME @ Village Studios",
+   "source": "songkick",
+   "date": "2027-01-15",
+   "start": "2027-01-15T22:00:00",
+   "venue": "Village Studios",
+   "venue_id": "village-studios",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43584553-gab-rhome-at-village-studios",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.27939,
+   "lng": -123.13002,
+   "headliner": "GAB RHOME",
+   "artists": [
+    {
+     "name": "GAB RHOME",
+     "spotify_name": "Gab Rhome",
+     "spotify_id": "3VXMcHmS4xk3cacv4oXWKI",
+     "url": "https://open.spotify.com/artist/3VXMcHmS4xk3cacv4oXWKI",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1782002d6b618f049615d590cb5",
+     "tracks": [
+      {
+       "id": "0Rltr1aZbly34UNtJ0tsbY",
+       "uri": "spotify:track:0Rltr1aZbly34UNtJ0tsbY",
+       "name": "After All That",
+       "popularity": null,
+       "album": "Changing Lanes",
+       "album_type": "single",
+       "release_date": "2019-09-20",
+       "duration_ms": 306031,
+       "explicit": false
+      },
+      {
+       "id": "0aly47SIcrK4NIJF1oTGOx",
+       "uri": "spotify:track:0aly47SIcrK4NIJF1oTGOx",
+       "name": "Apres-Ski Nautique",
+       "popularity": null,
+       "album": "Volleyball in Space",
+       "album_type": "single",
+       "release_date": "2017-09-22",
+       "duration_ms": 403590,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
    "id": "434145003",
    "name": "3 Inches of Blood @ Commodore Ballroom",
    "source": "songkick",
@@ -6058,68 +5479,6 @@
    ]
   },
   {
-   "id": "43525230",
-   "name": "Crush Club @ Celebrities",
-   "source": "songkick",
-   "date": "2027-01-16",
-   "start": "2027-01-16T21:00:00",
-   "venue": "Celebrities",
-   "venue_id": "celebrities",
-   "locality": "Vancouver",
-   "url": "https://www.songkick.com/concerts/43525230-crush-club-at-celebrities",
-   "also_listed": [],
-   "price": null,
-   "lat": 49.27942,
-   "lng": -123.12994,
-   "headliner": "Crush Club",
-   "artists": [
-    {
-     "name": "Crush Club",
-     "spotify_name": "Crush Club",
-     "spotify_id": "3xxRhjD7z41Q0hnNEjIifc",
-     "url": "https://open.spotify.com/artist/3xxRhjD7z41Q0hnNEjIifc",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178d973e42eb760ffc74a257f07",
-     "tracks": [
-      {
-       "id": "7HXCqd8Y0fJZhEFRw3lWyX",
-       "uri": "spotify:track:7HXCqd8Y0fJZhEFRw3lWyX",
-       "name": "It's Coming",
-       "popularity": null,
-       "album": "It's Coming",
-       "album_type": "single",
-       "release_date": "2026-09-25",
-       "duration_ms": 225920,
-       "explicit": false
-      },
-      {
-       "id": "4m2txtigjHS3suGY4x1wiq",
-       "uri": "spotify:track:4m2txtigjHS3suGY4x1wiq",
-       "name": "Swing - Crush Club Remix",
-       "popularity": null,
-       "album": "Swing (Crush Club Remix)",
-       "album_type": "single",
-       "release_date": "2019-08-30",
-       "duration_ms": 348138,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
    "id": "43506482",
    "name": "Jason Ross @ Harbour Event Centre",
    "source": "songkick",
@@ -6228,6 +5587,68 @@
        "album_type": "single",
        "release_date": "2026-09-16",
        "duration_ms": 157241,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43525230",
+   "name": "Crush Club @ Celebrities",
+   "source": "songkick",
+   "date": "2027-01-16",
+   "start": "2027-01-16T22:00:00",
+   "venue": "Celebrities",
+   "venue_id": "celebrities",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43525230-crush-club-at-celebrities",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.27942,
+   "lng": -123.12994,
+   "headliner": "Crush Club",
+   "artists": [
+    {
+     "name": "Crush Club",
+     "spotify_name": "Crush Club",
+     "spotify_id": "3xxRhjD7z41Q0hnNEjIifc",
+     "url": "https://open.spotify.com/artist/3xxRhjD7z41Q0hnNEjIifc",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178d973e42eb760ffc74a257f07",
+     "tracks": [
+      {
+       "id": "7HXCqd8Y0fJZhEFRw3lWyX",
+       "uri": "spotify:track:7HXCqd8Y0fJZhEFRw3lWyX",
+       "name": "It's Coming",
+       "popularity": null,
+       "album": "It's Coming",
+       "album_type": "single",
+       "release_date": "2026-09-25",
+       "duration_ms": 225920,
+       "explicit": false
+      },
+      {
+       "id": "4m2txtigjHS3suGY4x1wiq",
+       "uri": "spotify:track:4m2txtigjHS3suGY4x1wiq",
+       "name": "Swing - Crush Club Remix",
+       "popularity": null,
+       "album": "Swing (Crush Club Remix)",
+       "album_type": "single",
+       "release_date": "2019-08-30",
+       "duration_ms": 348138,
        "explicit": false
       }
      ],
@@ -7164,7 +6585,7 @@
    "name": "City of the Sun @ Fox Cabaret",
    "source": "songkick",
    "date": "2027-01-21",
-   "start": "2027-01-21T19:00:00",
+   "start": "2027-01-21T20:00:00",
    "venue": "Fox Cabaret",
    "venue_id": "fox-cabaret",
    "locality": "Vancouver",
@@ -7229,21 +6650,1248 @@
      ]
     }
    ]
+  },
+  {
+   "id": "43547602",
+   "name": "Pernell Reichert @ Corky's Irish Pub",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T18:30:00",
+   "venue": "Corky's Irish Pub",
+   "venue_id": "corky-s-irish-pub",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43547602-pernell-reichert-at-corkys-irish-pub",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.16486,
+   "lng": -121.95781,
+   "headliner": "Pernell Reichert",
+   "artists": [
+    {
+     "name": "Pernell Reichert",
+     "spotify_name": "Pernell Reichert",
+     "spotify_id": "5GpD8pjBkiK8WIOgDbHm2Z",
+     "url": "https://open.spotify.com/artist/5GpD8pjBkiK8WIOgDbHm2Z",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": null,
+     "tracks": [
+      {
+       "id": "6qtySL9CUi4Vz44uD1xceU",
+       "uri": "spotify:track:6qtySL9CUi4Vz44uD1xceU",
+       "name": "Won't Back Down",
+       "popularity": null,
+       "album": "Country Fried Classics",
+       "album_type": "album",
+       "release_date": "2019-09-27",
+       "duration_ms": 141715,
+       "explicit": false
+      },
+      {
+       "id": "5Z08XVhHZrQtrQBVaxHQem",
+       "uri": "spotify:track:5Z08XVhHZrQtrQBVaxHQem",
+       "name": "Rocky Raccoon",
+       "popularity": null,
+       "album": "Country Fried Classics",
+       "album_type": "album",
+       "release_date": "2019-09-27",
+       "duration_ms": 217496,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43550191",
+   "name": "Concrete Vehicles @ The Pearl",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T19:00:00",
+   "venue": "The Pearl",
+   "venue_id": "the-pearl",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43550191-concrete-vehicles-at-pearl",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/22/concrete-vehicles-feat-semi-gnawing-infidelity-tickets"
+    }
+   ],
+   "price": null,
+   "lat": 49.28071,
+   "lng": -123.12143,
+   "headliner": "Concrete Vehicles",
+   "artists": [
+    {
+     "name": "Concrete Vehicles",
+     "spotify_name": "Concrete Vehicles",
+     "spotify_id": "1LGlGjoMOdMxYDOGjxZFCP",
+     "url": "https://open.spotify.com/artist/1LGlGjoMOdMxYDOGjxZFCP",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178c620a86a6e80e66815111ebb",
+     "tracks": [
+      {
+       "id": "0yQWVgWxRpAuWxyi3hJE0z",
+       "uri": "spotify:track:0yQWVgWxRpAuWxyi3hJE0z",
+       "name": "Text Stop",
+       "popularity": null,
+       "album": "Text Stop",
+       "album_type": "single",
+       "release_date": "2026-08-18",
+       "duration_ms": 316184,
+       "explicit": false
+      },
+      {
+       "id": "2W2mB9EKuiHZEUI2XJwP6i",
+       "uri": "spotify:track:2W2mB9EKuiHZEUI2XJwP6i",
+       "name": "Cut Ties",
+       "popularity": null,
+       "album": "Cut Ties",
+       "album_type": "single",
+       "release_date": "2026-07-09",
+       "duration_ms": 206198,
+       "explicit": false
+      }
+     ],
+     "rank_source": "lastfm",
+     "mbid": null,
+     "reach": {
+      "listeners": 3886,
+      "playcount": 22774,
+      "tags": [
+       "art rock",
+       "noise rock",
+       "post-punk",
+       "photographed"
+      ],
+      "tier": 1,
+      "lastfm_url": "https://www.last.fm/music/Concrete+Vehicles",
+      "mbid": null
+     },
+     "genres_canon": [
+      "prog",
+      "noise",
+      "post-punk"
+     ]
+    },
+    {
+     "name": "Gnawing",
+     "pending": true,
+     "spotify_name": null,
+     "spotify_id": null,
+     "url": null,
+     "genres": [],
+     "songkick_genres": [],
+     "image": null,
+     "tracks": [],
+     "genres_canon": [],
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     }
+    },
+    {
+     "name": "·infidelity·",
+     "spotify_name": "Infidelity",
+     "spotify_id": "58V849SCN7s8vh50uhWHBE",
+     "url": "https://open.spotify.com/artist/58V849SCN7s8vh50uhWHBE",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17862cf63b81bbe1392c07903a3",
+     "tracks": [
+      {
+       "id": "2ro6tYbvt6ZRIe2jvXbEUe",
+       "uri": "spotify:track:2ro6tYbvt6ZRIe2jvXbEUe",
+       "name": "Towers",
+       "popularity": null,
+       "album": "THE SWAN",
+       "album_type": "album",
+       "release_date": "2024-12-24",
+       "duration_ms": 193846,
+       "explicit": true
+      },
+      {
+       "id": "3hmaIhozrnMryzScV09LoP",
+       "uri": "spotify:track:3hmaIhozrnMryzScV09LoP",
+       "name": "ladybug (bad influence)",
+       "popularity": null,
+       "album": "fly, summer dragon",
+       "album_type": "album",
+       "release_date": "2023-01-08",
+       "duration_ms": 224000,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43489742",
+   "name": "Jon Bryant @ Fox Cabaret",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T20:00:00",
+   "venue": "Fox Cabaret",
+   "venue_id": "fox-cabaret",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43489742-jon-bryant-at-fox-cabaret",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/22/jon-bryant-tickets"
+    }
+   ],
+   "price": null,
+   "lat": 49.26426,
+   "lng": -123.10118,
+   "headliner": "Jon Bryant",
+   "artists": [
+    {
+     "name": "Jon Bryant",
+     "spotify_name": "Jon Bryant",
+     "spotify_id": "2gzH4rGNFJeNg13yv2uI4L",
+     "url": "https://open.spotify.com/artist/2gzH4rGNFJeNg13yv2uI4L",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17886ccc1a23f0a5428777a98d6",
+     "tracks": [
+      {
+       "id": "2Dzhwe90lhHXVU6lk7Nx0H",
+       "uri": "spotify:track:2Dzhwe90lhHXVU6lk7Nx0H",
+       "name": "At Home",
+       "popularity": null,
+       "album": "Cult Classic",
+       "album_type": "album",
+       "release_date": "2019-05-17",
+       "duration_ms": 226640,
+       "explicit": false
+      },
+      {
+       "id": "7yLbjJmGFZ9je1Lbz9ausL",
+       "uri": "spotify:track:7yLbjJmGFZ9je1Lbz9ausL",
+       "name": "Harbour",
+       "popularity": null,
+       "album": "Harbour",
+       "album_type": "album",
+       "release_date": "2026-11-27",
+       "duration_ms": 178480,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43513544",
+   "name": "Brother Ali @ Rickshaw Theatre",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T19:30:00",
+   "venue": "Rickshaw Theatre",
+   "venue_id": "rickshaw-theatre",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43513544-brother-ali-at-rickshaw-theatre",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/22/brother-ali-and-sage-francis-tickets"
+    }
+   ],
+   "price": null,
+   "lat": 49.28102,
+   "lng": -123.09853,
+   "headliner": "Brother Ali",
+   "artists": [
+    {
+     "name": "Brother Ali",
+     "spotify_name": "Brother Ali",
+     "spotify_id": "6CsleyOZtyt16saX8WhzDx",
+     "url": "https://open.spotify.com/artist/6CsleyOZtyt16saX8WhzDx",
+     "genres": [],
+     "songkick_genres": [
+      "hip_hop"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17863ed92a9f979d3e88f371bdf",
+     "tracks": [
+      {
+       "id": "42uXDKUhyAt5Exe1G5pKWJ",
+       "uri": "spotify:track:42uXDKUhyAt5Exe1G5pKWJ",
+       "name": "Forest Whitiker",
+       "popularity": null,
+       "album": "Shadows On The Sun",
+       "album_type": "album",
+       "release_date": "2003-05-02",
+       "duration_ms": 180066,
+       "explicit": true
+      },
+      {
+       "id": "06tMxo0sySSq4SkIS3xUsc",
+       "uri": "spotify:track:06tMxo0sySSq4SkIS3xUsc",
+       "name": "Uncle Sam Goddamn",
+       "popularity": null,
+       "album": "The Undisputed Truth",
+       "album_type": "album",
+       "release_date": "2007-04-10",
+       "duration_ms": 297173,
+       "explicit": true
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "hip hop"
+     ]
+    },
+    {
+     "name": "Sage Francis",
+     "spotify_name": "Sage Francis",
+     "spotify_id": "2E78kTKamtXgdRkK1jrc0f",
+     "url": "https://open.spotify.com/artist/2E78kTKamtXgdRkK1jrc0f",
+     "genres": [],
+     "songkick_genres": [
+      "hip_hop"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1783711882f051a1bf44050cdc4",
+     "tracks": [
+      {
+       "id": "3xnjFY6iwq7xzFBPEX6LUS",
+       "uri": "spotify:track:3xnjFY6iwq7xzFBPEX6LUS",
+       "name": "Escape Artist",
+       "popularity": null,
+       "album": "A Healthy Distrust",
+       "album_type": "album",
+       "release_date": "2005-02-08",
+       "duration_ms": 255640,
+       "explicit": false
+      },
+      {
+       "id": "4O8O4AHXZ5t336DAgp7SAZ",
+       "uri": "spotify:track:4O8O4AHXZ5t336DAgp7SAZ",
+       "name": "Sea Lion",
+       "popularity": null,
+       "album": "A Healthy Distrust",
+       "album_type": "album",
+       "release_date": "2005-02-08",
+       "duration_ms": 181320,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "hip hop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43044771",
+   "name": "Hilary Duff @ Rogers Arena",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T19:30:00",
+   "venue": "Rogers Arena",
+   "venue_id": "rogers-arena",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43044771-hilary-duff-at-rogers-arena",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.27766,
+   "lng": -123.10811,
+   "headliner": "Hilary Duff",
+   "artists": [
+    {
+     "name": "Hilary Duff",
+     "spotify_name": "Hilary Duff",
+     "spotify_id": "2S9W9aSAd7e5mp8WqWxN2h",
+     "url": "https://open.spotify.com/artist/2S9W9aSAd7e5mp8WqWxN2h",
+     "genres": [],
+     "songkick_genres": [
+      "pop"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1782082915576467f9d15d500e9",
+     "tracks": [
+      {
+       "id": "2TZ1apxMDlubCGMsOxcTbT",
+       "uri": "spotify:track:2TZ1apxMDlubCGMsOxcTbT",
+       "name": "Come Clean",
+       "popularity": null,
+       "album": "Metamorphosis",
+       "album_type": "album",
+       "release_date": "2003-01-01",
+       "duration_ms": 214560,
+       "explicit": false
+      },
+      {
+       "id": "7J1S5n6Kn4wZEu6xrBT0gk",
+       "uri": "spotify:track:7J1S5n6Kn4wZEu6xrBT0gk",
+       "name": "What Dreams Are Made Of",
+       "popularity": null,
+       "album": "The Lizzie McGuire Movie (Original Motion Picture Soundtrack)",
+       "album_type": "compilation",
+       "release_date": "2021-06-04",
+       "duration_ms": 242160,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "pop"
+     ]
+    },
+    {
+     "name": "Lauren Spencer-Smith",
+     "spotify_name": "Lauren Spencer Smith",
+     "spotify_id": "79AyR6ATpj2LTPxfb6FX50",
+     "url": "https://open.spotify.com/artist/79AyR6ATpj2LTPxfb6FX50",
+     "genres": [],
+     "songkick_genres": [
+      "pop"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1788764c0363f651648c05dc235",
+     "tracks": [
+      {
+       "id": "6Z165JvPnS8PYvGW8oLGLc",
+       "uri": "spotify:track:6Z165JvPnS8PYvGW8oLGLc",
+       "name": "Flowers",
+       "popularity": null,
+       "album": "Flowers",
+       "album_type": "single",
+       "release_date": "2022-04-14",
+       "duration_ms": 157373,
+       "explicit": true
+      },
+      {
+       "id": "7ggnnK9KC8ZKhahPdnY0c3",
+       "uri": "spotify:track:7ggnnK9KC8ZKhahPdnY0c3",
+       "name": "That Part",
+       "popularity": null,
+       "album": "Mirror",
+       "album_type": "album",
+       "release_date": "2023-07-14",
+       "duration_ms": 174050,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43498169",
+   "name": "Jacques Greene @ Fortune Sound Club",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T21:00:00",
+   "venue": "Fortune Sound Club",
+   "venue_id": "fortune-sound-club",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43498169-jacques-greene-at-fortune-sound-club",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/22/propagate-pres-jacques-greene-tickets"
+    }
+   ],
+   "price": null,
+   "lat": 49.28053,
+   "lng": -123.10075,
+   "headliner": "Jacques Greene",
+   "artists": [
+    {
+     "name": "Jacques Greene",
+     "spotify_name": "Jacques Greene",
+     "spotify_id": "0ygIgsjUzKivFgxgjQ9iV9",
+     "url": "https://open.spotify.com/artist/0ygIgsjUzKivFgxgjQ9iV9",
+     "genres": [],
+     "songkick_genres": [
+      "electronic",
+      "indie_alternative",
+      "funk_soul",
+      "r_and_b",
+      "pop"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178cced75f80321d6de65731d28",
+     "tracks": [
+      {
+       "id": "1dUMQ5YyJfxd7wYzmtXb0o",
+       "uri": "spotify:track:1dUMQ5YyJfxd7wYzmtXb0o",
+       "name": "Waiting - ft Sølv",
+       "popularity": null,
+       "album": "jg",
+       "album_type": "album",
+       "release_date": "2026-10-16",
+       "duration_ms": 236885,
+       "explicit": false
+      },
+      {
+       "id": "48KVxkjJ7PPN6akjzbVbqd",
+       "uri": "spotify:track:48KVxkjJ7PPN6akjzbVbqd",
+       "name": "Everyone - ft SEES00000",
+       "popularity": null,
+       "album": "jg",
+       "album_type": "album",
+       "release_date": "2026-10-16",
+       "duration_ms": 233015,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "electronic",
+      "indie",
+      "soul"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43510299",
+   "name": "Izzy Vadim @ Commodore Ballroom",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T22:00:00",
+   "venue": "Commodore Ballroom",
+   "venue_id": "commodore-ballroom",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43510299-izzy-vadim-at-commodore-ballroom",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.28065,
+   "lng": -123.12089,
+   "headliner": "Izzy Vadim",
+   "artists": [
+    {
+     "name": "Izzy Vadim",
+     "spotify_name": "Izzy Vadim",
+     "spotify_id": "3mEgLhTVxuUG4n1ezLNY5l",
+     "url": "https://open.spotify.com/artist/3mEgLhTVxuUG4n1ezLNY5l",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178589ee2c6505d73a496358f59",
+     "tracks": [
+      {
+       "id": "5l9wsGjzEvRT609tfBzM8A",
+       "uri": "spotify:track:5l9wsGjzEvRT609tfBzM8A",
+       "name": "Psych - Zouth, Eklypse Remix",
+       "popularity": null,
+       "album": "Psych Remix EP",
+       "album_type": "single",
+       "release_date": "2025-07-02",
+       "duration_ms": 159428,
+       "explicit": false
+      },
+      {
+       "id": "3MGgzQBgl3nnrqychGdTtw",
+       "uri": "spotify:track:3MGgzQBgl3nnrqychGdTtw",
+       "name": "Pop, Lock & Drop It",
+       "popularity": null,
+       "album": "Pop, Lock & Drop It",
+       "album_type": "single",
+       "release_date": "2024-07-05",
+       "duration_ms": 161600,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43569890",
+   "name": "Sev Lezu @ Bullys Studio",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23",
+   "venue": "Bullys Studio",
+   "venue_id": "bullys-studio",
+   "locality": "New Westminster",
+   "url": "https://www.songkick.com/concerts/43569890-sev-lezu-at-bullys-studio",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.20477,
+   "lng": -122.90954,
+   "headliner": "Sev Lezu",
+   "artists": [
+    {
+     "name": "Sev Lezu",
+     "spotify_name": "Sev Lezu",
+     "spotify_id": "7CBy7HrQtXssvajTRiJ6W9",
+     "url": "https://open.spotify.com/artist/7CBy7HrQtXssvajTRiJ6W9",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab67616d000048511086c8c970e7252250ac2a3f",
+     "tracks": [
+      {
+       "id": "51b7Zuiw9w50lZuFujrglN",
+       "uri": "spotify:track:51b7Zuiw9w50lZuFujrglN",
+       "name": "Corpse Step",
+       "popularity": null,
+       "album": "Blood Conscript",
+       "album_type": "album",
+       "release_date": "2026-08-28",
+       "duration_ms": 229121,
+       "explicit": false
+      },
+      {
+       "id": "0niqOSFcpULhurOjW3UXOf",
+       "uri": "spotify:track:0niqOSFcpULhurOjW3UXOf",
+       "name": "Man's Evil Gift",
+       "popularity": null,
+       "album": "Blood Conscript",
+       "album_type": "album",
+       "release_date": "2026-08-28",
+       "duration_ms": 261445,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43573292",
+   "name": "Nonbinary Girlfriend @ Rickshaw Theatre",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23T12:00:00",
+   "venue": "Rickshaw Theatre",
+   "venue_id": "rickshaw-theatre",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43573292-nonbinary-girlfriend-at-rickshaw-theatre",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.28102,
+   "lng": -123.09853,
+   "headliner": "Nonbinary Girlfriend",
+   "artists": [
+    {
+     "name": "Nonbinary Girlfriend",
+     "spotify_name": "NONBINARY GIRLFRIEND",
+     "spotify_id": "4i3JiS1urNPGIrIcho9UtU",
+     "url": "https://open.spotify.com/artist/4i3JiS1urNPGIrIcho9UtU",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17821856e3bc1100d594fa4c1d4",
+     "tracks": [
+      {
+       "id": "5MhYWXcl9CoyWSZ8QhTAdB",
+       "uri": "spotify:track:5MhYWXcl9CoyWSZ8QhTAdB",
+       "name": "Big and Kind",
+       "popularity": null,
+       "album": "BIG AND KIND",
+       "album_type": "album",
+       "release_date": "2023-02-14",
+       "duration_ms": 258874,
+       "explicit": false
+      },
+      {
+       "id": "6N3HuCjUVuB3ufUGMwc3tj",
+       "uri": "spotify:track:6N3HuCjUVuB3ufUGMwc3tj",
+       "name": "Tender Hand",
+       "popularity": null,
+       "album": "BIG AND KIND",
+       "album_type": "album",
+       "release_date": "2023-02-14",
+       "duration_ms": 257000,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "435481901573",
+   "name": "Daisycutter @ 1573 East Pender Street",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23T17:00:00",
+   "venue": "1573 East Pender Street",
+   "venue_id": "1573-east-pender-street",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43548190-daisycutter-at-1573-east-pender-street",
+   "also_listed": [],
+   "price": null,
+   "lat": null,
+   "lng": null,
+   "headliner": "Daisycutter",
+   "artists": [
+    {
+     "name": "Daisycutter",
+     "spotify_name": "Daisycutter",
+     "spotify_id": "5kXuccRibReJ2swpTrnmtk",
+     "url": "https://open.spotify.com/artist/5kXuccRibReJ2swpTrnmtk",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab67616d000048515f2f759278cba0ef281fbaf7",
+     "tracks": [
+      {
+       "id": "3nVNGbKcrQxDU4icNVG1sj",
+       "uri": "spotify:track:3nVNGbKcrQxDU4icNVG1sj",
+       "name": "Om Mani Padme Hum",
+       "popularity": null,
+       "album": "Om Mani Padme Hum",
+       "album_type": "single",
+       "release_date": "2023-12-21",
+       "duration_ms": 335608,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43443604",
+   "name": "Tara Clerkin Trio @ Fox Cabaret",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23T19:30:00",
+   "venue": "Fox Cabaret",
+   "venue_id": "fox-cabaret",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43443604-tara-clerkin-trio-at-fox-cabaret",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/23/tara-clerkin-trio-tickets"
+    }
+   ],
+   "price": null,
+   "lat": 49.26426,
+   "lng": -123.10118,
+   "headliner": "Tara Clerkin Trio",
+   "artists": [
+    {
+     "name": "Tara Clerkin Trio",
+     "spotify_name": "Tara Clerkin Trio",
+     "spotify_id": "0fSThWbCstAGqxZFUftX1F",
+     "url": "https://open.spotify.com/artist/0fSThWbCstAGqxZFUftX1F",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1789563ecece42055387512c3a3",
+     "tracks": [
+      {
+       "id": "4eeiBgYpKcdSeJGdNoXcIp",
+       "uri": "spotify:track:4eeiBgYpKcdSeJGdNoXcIp",
+       "name": "Lazy Daisy",
+       "popularity": null,
+       "album": "Somewhere Good",
+       "album_type": "album",
+       "release_date": "2026-06-05",
+       "duration_ms": 294936,
+       "explicit": false
+      },
+      {
+       "id": "0sodKgE7TFdqAYafYWFmsn",
+       "uri": "spotify:track:0sodKgE7TFdqAYafYWFmsn",
+       "name": "Somewhere Good",
+       "popularity": null,
+       "album": "Somewhere Good",
+       "album_type": "album",
+       "release_date": "2026-06-05",
+       "duration_ms": 359205,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43055717",
+   "name": "Hilary Duff @ Rogers Arena",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23T19:30:00",
+   "venue": "Rogers Arena",
+   "venue_id": "rogers-arena",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43055717-hilary-duff-at-rogers-arena",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.27766,
+   "lng": -123.10811,
+   "headliner": "Hilary Duff",
+   "artists": [
+    {
+     "name": "Hilary Duff",
+     "spotify_name": "Hilary Duff",
+     "spotify_id": "2S9W9aSAd7e5mp8WqWxN2h",
+     "url": "https://open.spotify.com/artist/2S9W9aSAd7e5mp8WqWxN2h",
+     "genres": [],
+     "songkick_genres": [
+      "pop"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1782082915576467f9d15d500e9",
+     "tracks": [
+      {
+       "id": "2TZ1apxMDlubCGMsOxcTbT",
+       "uri": "spotify:track:2TZ1apxMDlubCGMsOxcTbT",
+       "name": "Come Clean",
+       "popularity": null,
+       "album": "Metamorphosis",
+       "album_type": "album",
+       "release_date": "2003-01-01",
+       "duration_ms": 214560,
+       "explicit": false
+      },
+      {
+       "id": "7J1S5n6Kn4wZEu6xrBT0gk",
+       "uri": "spotify:track:7J1S5n6Kn4wZEu6xrBT0gk",
+       "name": "What Dreams Are Made Of",
+       "popularity": null,
+       "album": "The Lizzie McGuire Movie (Original Motion Picture Soundtrack)",
+       "album_type": "compilation",
+       "release_date": "2021-06-04",
+       "duration_ms": 242160,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "pop"
+     ]
+    },
+    {
+     "name": "Lauren Spencer-Smith",
+     "spotify_name": "Lauren Spencer Smith",
+     "spotify_id": "79AyR6ATpj2LTPxfb6FX50",
+     "url": "https://open.spotify.com/artist/79AyR6ATpj2LTPxfb6FX50",
+     "genres": [],
+     "songkick_genres": [
+      "pop"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1788764c0363f651648c05dc235",
+     "tracks": [
+      {
+       "id": "6Z165JvPnS8PYvGW8oLGLc",
+       "uri": "spotify:track:6Z165JvPnS8PYvGW8oLGLc",
+       "name": "Flowers",
+       "popularity": null,
+       "album": "Flowers",
+       "album_type": "single",
+       "release_date": "2022-04-14",
+       "duration_ms": 157373,
+       "explicit": true
+      },
+      {
+       "id": "7ggnnK9KC8ZKhahPdnY0c3",
+       "uri": "spotify:track:7ggnnK9KC8ZKhahPdnY0c3",
+       "name": "That Part",
+       "popularity": null,
+       "album": "Mirror",
+       "album_type": "album",
+       "release_date": "2023-07-14",
+       "duration_ms": 174050,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43417331",
+   "name": "Men Without Hats @ Casino Vancouver",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23T20:00:00",
+   "venue": "Casino Vancouver",
+   "venue_id": "casino-vancouver",
+   "locality": "Coquitlam",
+   "url": "https://www.songkick.com/concerts/43417331-men-without-hats-at-casino-vancouver",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.22768,
+   "lng": -122.83765,
+   "headliner": "Men Without Hats",
+   "artists": [
+    {
+     "name": "Men Without Hats",
+     "spotify_name": "Men Without Hats",
+     "spotify_id": "34PLzyi7CdXUekiLHYyqXq",
+     "url": "https://open.spotify.com/artist/34PLzyi7CdXUekiLHYyqXq",
+     "genres": [],
+     "songkick_genres": [
+      "pop",
+      "rock"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1789a6f79dcb87b0f3bb2abc097",
+     "tracks": [
+      {
+       "id": "5ZpDiWqCG93McsnuHu9uCR",
+       "uri": "spotify:track:5ZpDiWqCG93McsnuHu9uCR",
+       "name": "The Safety Dance",
+       "popularity": null,
+       "album": "Rhythm of Youth",
+       "album_type": "album",
+       "release_date": "1982",
+       "duration_ms": 277480,
+       "explicit": false
+      },
+      {
+       "id": "4IHEOKSPSnPzjKxBktZ4J7",
+       "uri": "spotify:track:4IHEOKSPSnPzjKxBktZ4J7",
+       "name": "Pop Goes The World",
+       "popularity": null,
+       "album": "Pop Goes The World",
+       "album_type": "album",
+       "release_date": "1987-06-29",
+       "duration_ms": 221426,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "pop",
+      "rock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43542807",
+   "name": "Arlo @ Village Studios",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23T21:00:00",
+   "venue": "Village Studios",
+   "venue_id": "village-studios",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43542807-arlo-at-village-studios",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.27939,
+   "lng": -123.13002,
+   "headliner": "Arlo",
+   "artists": [
+    {
+     "name": "Arlo",
+     "spotify_name": "Arlo",
+     "spotify_id": "2Ur1MpOU6IZEVyPvs2IBUW",
+     "url": "https://open.spotify.com/artist/2Ur1MpOU6IZEVyPvs2IBUW",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17846debf66f5c24400ddb3f6e5",
+     "tracks": [
+      {
+       "id": "5hSday9Ki5RhBOjIGErYzJ",
+       "uri": "spotify:track:5hSday9Ki5RhBOjIGErYzJ",
+       "name": "Nothing Left",
+       "popularity": null,
+       "album": "Nothing Left",
+       "album_type": "single",
+       "release_date": "2026-04-03",
+       "duration_ms": 191641,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43502371",
+   "name": "Romain Garcia @ Celebrities",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23T22:00:00",
+   "venue": "Celebrities",
+   "venue_id": "celebrities",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43502371-romain-garcia-at-celebrities",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.27942,
+   "lng": -123.12994,
+   "headliner": "Romain Garcia",
+   "artists": [
+    {
+     "name": "Romain Garcia",
+     "spotify_name": "Romain Garcia",
+     "spotify_id": "7iCW4xyVOIklzZ2qc7pS5h",
+     "url": "https://open.spotify.com/artist/7iCW4xyVOIklzZ2qc7pS5h",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178146f8239864dbfb4c67cb577",
+     "tracks": [
+      {
+       "id": "2mHYjjjoCvqF4ZFXY6CIZn",
+       "uri": "spotify:track:2mHYjjjoCvqF4ZFXY6CIZn",
+       "name": "Next To You",
+       "popularity": null,
+       "album": "EURÊKA!",
+       "album_type": "album",
+       "release_date": "2025-10-17",
+       "duration_ms": 203572,
+       "explicit": false
+      },
+      {
+       "id": "4l9sxrgb9YgenrrVGclaeg",
+       "uri": "spotify:track:4l9sxrgb9YgenrrVGclaeg",
+       "name": "Mysterious Bird",
+       "popularity": null,
+       "album": "Syamo",
+       "album_type": "single",
+       "release_date": "2021-12-17",
+       "duration_ms": 224322,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43506493",
+   "name": "Zingara @ Harbour Event Centre",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23T22:00:00",
+   "venue": "Harbour Event Centre",
+   "venue_id": "harbour-event-centre",
+   "locality": "Vancouver",
+   "url": "https://www.songkick.com/concerts/43506493-zingara-at-harbour-event-centre",
+   "also_listed": [],
+   "price": null,
+   "lat": 49.27524,
+   "lng": -123.10983,
+   "headliner": "Zingara",
+   "artists": [
+    {
+     "name": "Zingara",
+     "spotify_name": "Zingara",
+     "spotify_id": "5LxbXRVEMOw6i1WSa2YQn1",
+     "url": "https://open.spotify.com/artist/5LxbXRVEMOw6i1WSa2YQn1",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17825b5e5ae4092e8e4fdb2ee2b",
+     "tracks": [
+      {
+       "id": "6Vqk0CBLqt5i30gR3q5hWK",
+       "uri": "spotify:track:6Vqk0CBLqt5i30gR3q5hWK",
+       "name": "THE GIRLS ARE MAKING RIDDIM - Osyris Remix",
+       "popularity": null,
+       "album": "THE GIRLS ARE MAKING RIDDIM (Osyris Remix)",
+       "album_type": "single",
+       "release_date": "2026-10-16",
+       "duration_ms": 177931,
+       "explicit": true
+      },
+      {
+       "id": "6niRLPoOk9g29qJMdBobwg",
+       "uri": "spotify:track:6niRLPoOk9g29qJMdBobwg",
+       "name": "Space Candy",
+       "popularity": null,
+       "album": "Space Candy",
+       "album_type": "single",
+       "release_date": "2022-09-13",
+       "duration_ms": 172857,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
   }
  ],
  "unmatched": [
-  {
-   "artist": "User",
-   "event": "User @ NEW DCTRL",
-   "date": "2026-12-18",
-   "reason": "no_match",
-   "candidates": [
-    "USERx",
-    "User116",
-    "user2323",
-    "USHER"
-   ]
-  },
   {
    "artist": "Basic",
    "event": "Basic @ Fox Cabaret",
@@ -7350,27 +7998,47 @@
     "Ten Years After",
     "Stealers Wheel"
    ]
+  },
+  {
+   "artist": "S.e.m;i",
+   "event": "Concrete Vehicles @ The Pearl",
+   "date": "2027-01-22",
+   "reason": "no_match",
+   "candidates": [
+    "ET/Happer/無面小生/口古口古",
+    "Marty e i suoi amici",
+    "Background Music & Sounds From I’m In Records",
+    "Zara Larsson",
+    "Justin Bieber",
+    "Bruce Springsteen"
+   ]
+  },
+  {
+   "artist": "The Powder Blues Band",
+   "event": "The Powder Blues Band @ Hollywood Theatre",
+   "date": "2027-01-22",
+   "reason": "no_match",
+   "candidates": [
+    "Blues Power Band",
+    "The Jeff Healey Band",
+    "Blue Rodeo"
+   ]
+  },
+  {
+   "artist": "Splint",
+   "event": "Daisycutter @ 1573 East Pender Street",
+   "date": "2027-01-23",
+   "reason": "no_tracks",
+   "candidates": []
   }
  ],
  "pending": [],
  "stopped_reason": null,
  "skipped": [
   {
-   "name": "Shred The Halls 2026 @ Rickshaw Theatre",
-   "date": "2026-12-18",
-   "venue": "Rickshaw Theatre",
-   "reason": "no_performers"
-  },
-  {
-   "name": "The Jury Experience â The 20 Million Dollar Heist",
-   "date": "2026-12-20",
-   "venue": "Hollywood Theatre",
-   "reason": "tribute"
-  },
-  {
    "name": "TVB Power Of Live 2026 @ River Rock Casino Resort",
    "date": "2026-12-20",
-   "venue": "River Rock Casino Resort",
+   "venue": "River Rock Casino",
    "reason": "no_performers"
   },
   {
@@ -7382,6 +8050,12 @@
   {
    "name": "IN THIS BIH' 2026 @ Celebrities",
    "date": "2026-12-31",
+   "venue": "Celebrities",
+   "reason": "no_performers"
+  },
+  {
+   "name": "FOR REAL FRIDAYS: NEW YEAR NEW ME 2027 @ Celebrities",
+   "date": "2027-01-01",
    "venue": "Celebrities",
    "reason": "no_performers"
   }
