@@ -3,42 +3,18 @@
  "city_name": "Belfast, NI",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-19T19:47:43+00:00",
- "scraped_at": "2026-12-16T22:16:11+00:00",
+ "generated_at": "2026-12-20T19:47:44+00:00",
+ "scraped_at": "2026-12-20T18:41:23+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
  "venues": {
-  "telegraph-building": {
-   "name": "Telegraph Building",
-   "aliases": [],
-   "lat": 54.60309,
-   "lng": -5.93084
-  },
-  "empire-music-hall": {
-   "name": "Empire Music Hall",
-   "aliases": [],
-   "lat": 54.58827,
-   "lng": -5.93295
-  },
-  "voodoo": {
-   "name": "Voodoo",
-   "aliases": [],
-   "lat": 54.59865,
-   "lng": -5.93169
-  },
   "limelight-1": {
    "name": "Limelight 1",
    "aliases": [
     "Limelight 2"
    ],
-   "lat": 54.59351,
-   "lng": -5.92877
-  },
-  "ulster-sports-club": {
-   "name": "Ulster Sports Club",
-   "aliases": [],
-   "lat": 54.60074,
-   "lng": -5.92513
+   "lat": 54.59292,
+   "lng": -5.92898
   },
   "black-box": {
    "name": "Black Box",
@@ -46,11 +22,11 @@
    "lat": 54.60117,
    "lng": -5.92651
   },
-  "ulster-hall": {
-   "name": "Ulster Hall",
+  "empire-music-hall": {
+   "name": "Empire Music Hall",
    "aliases": [],
-   "lat": 54.59446,
-   "lng": -5.931
+   "lat": 54.58827,
+   "lng": -5.93295
   },
   "waterfront-hall": {
    "name": "Waterfront Hall",
@@ -58,11 +34,23 @@
    "lat": 54.59653,
    "lng": -5.92111
   },
+  "ulster-hall": {
+   "name": "Ulster Hall",
+   "aliases": [],
+   "lat": 54.59446,
+   "lng": -5.931
+  },
   "shorts-recreation-club": {
    "name": "Shorts Recreation Club",
    "aliases": [],
    "lat": 54.60823,
    "lng": -5.8695
+  },
+  "telegraph-building": {
+   "name": "Telegraph Building",
+   "aliases": [],
+   "lat": 54.60309,
+   "lng": -5.93084
   },
   "common-market": {
    "name": "Common Market",
@@ -94,6 +82,12 @@
    "lat": 54.59664,
    "lng": -5.92798
   },
+  "ulster-sports-club": {
+   "name": "Ulster Sports Club",
+   "aliases": [],
+   "lat": 54.60074,
+   "lng": -5.92513
+  },
   "the-points-live": {
    "name": "The Points Live",
    "aliases": [],
@@ -106,43 +100,25 @@
    "lat": 54.61462,
    "lng": -5.90435
   },
+  "voodoo": {
+   "name": "Voodoo",
+   "aliases": [
+    "Voodoo Belfast"
+   ],
+   "lat": 54.59865,
+   "lng": -5.93169
+  },
   "mandela-hall": {
    "name": "Mandela Hall",
    "aliases": [],
    "lat": 54.58605,
    "lng": -5.92928
   },
-  "the-barge-mv-confiance": {
-   "name": "The Barge MV Confiance",
+  "happy-s": {
+   "name": "Happy's",
    "aliases": [],
-   "lat": 54.59823,
-   "lng": -5.92114
-  },
-  "the-deer-s-head": {
-   "name": "The Deer's Head",
-   "aliases": [
-    "Deer's Head Music Hall"
-   ],
-   "lat": 54.60171,
-   "lng": -5.93078
-  },
-  "sunflower-public-house": {
-   "name": "Sunflower Public House",
-   "aliases": [],
-   "lat": 54.6031,
-   "lng": -5.93277
-  },
-  "the-harrison-chambers-of-distinction": {
-   "name": "The Harrison Chambers of Distinction",
-   "aliases": [],
-   "lat": 54.58015,
-   "lng": -5.93913
-  },
-  "crescent-arts-centre": {
-   "name": "Crescent Arts Centre",
-   "aliases": [],
-   "lat": 54.58626,
-   "lng": -5.93595
+   "lat": 54.5833491,
+   "lng": -5.9450819
   }
  },
  "big_venues": [
@@ -156,871 +132,10 @@
   "Waterfront Hall"
  ],
  "sources": [
+  "skiddle",
   "songkick"
  ],
  "events": [
-  {
-   "id": "42999765",
-   "name": "Mammoth @ Telegraph Building",
-   "source": "songkick",
-   "date": "2026-12-16",
-   "start": "2026-12-16T19:00:00",
-   "venue": "Telegraph Building",
-   "venue_id": "telegraph-building",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/42999765-mammoth-at-telegraph-building",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60309,
-   "lng": -5.93084,
-   "headliner": "Mammoth",
-   "artists": [
-    {
-     "name": "Mammoth",
-     "spotify_name": "Mammoth",
-     "spotify_id": "6WKdhhc03LqnixYI2ZzWzO",
-     "url": "https://open.spotify.com/artist/6WKdhhc03LqnixYI2ZzWzO",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1787117b96562a06485370d1879",
-     "tracks": [
-      {
-       "id": "7fvjnXSsWR8FppO0VmGMRN",
-       "uri": "spotify:track:7fvjnXSsWR8FppO0VmGMRN",
-       "name": "The End",
-       "popularity": null,
-       "album": "The End",
-       "album_type": "album",
-       "release_date": "2025-10-24",
-       "duration_ms": 213010,
-       "explicit": false
-      },
-      {
-       "id": "1SH9wSHJfwgYNcR6r2OZ8G",
-       "uri": "spotify:track:1SH9wSHJfwgYNcR6r2OZ8G",
-       "name": "The Spell",
-       "popularity": null,
-       "album": "The End",
-       "album_type": "album",
-       "release_date": "2025-10-24",
-       "duration_ms": 209229,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Florence Black",
-     "spotify_name": "Florence Black",
-     "spotify_id": "7ubhUvkY7FB68rfzz7DmW4",
-     "url": "https://open.spotify.com/artist/7ubhUvkY7FB68rfzz7DmW4",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178d8e05fcfa1762a355cd446e4",
-     "tracks": [
-      {
-       "id": "6xMUJhF0exmAkq5dnbXH4T",
-       "uri": "spotify:track:6xMUJhF0exmAkq5dnbXH4T",
-       "name": "SUN & MOON",
-       "popularity": null,
-       "album": "WEIGHT OF THE WORLD",
-       "album_type": "album",
-       "release_date": "2021-09-17",
-       "duration_ms": 245086,
-       "explicit": false
-      },
-      {
-       "id": "4elLmEx9JOvhWDnjXCDzXP",
-       "uri": "spotify:track:4elLmEx9JOvhWDnjXCDzXP",
-       "name": "Bird On A Chain",
-       "popularity": null,
-       "album": "Bird On A Chain",
-       "album_type": "single",
-       "release_date": "2020-08-21",
-       "duration_ms": 172571,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43364839",
-   "name": "World News (UK) @ Voodoo",
-   "source": "songkick",
-   "date": "2026-12-16",
-   "start": "2026-12-16T19:00:00",
-   "venue": "Voodoo",
-   "venue_id": "voodoo",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43364839-world-news-uk-at-voodoo",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59865,
-   "lng": -5.93169,
-   "headliner": "World News (UK)",
-   "artists": [
-    {
-     "name": "World News (UK)",
-     "spotify_name": "World News",
-     "spotify_id": "3VQXCMRCSzdKek71OkAL3Q",
-     "url": "https://open.spotify.com/artist/3VQXCMRCSzdKek71OkAL3Q",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17894c3d81e31b717a62419310d",
-     "tracks": [
-      {
-       "id": "4EJ3hgzvsx1EAcNeoUd0d8",
-       "uri": "spotify:track:4EJ3hgzvsx1EAcNeoUd0d8",
-       "name": "Sidestep",
-       "popularity": null,
-       "album": "In Purgatory",
-       "album_type": "album",
-       "release_date": "2026-10-16",
-       "duration_ms": 356146,
-       "explicit": false
-      },
-      {
-       "id": "5DF3wNvPgRcIOyKsSdUycz",
-       "uri": "spotify:track:5DF3wNvPgRcIOyKsSdUycz",
-       "name": "The Tinman",
-       "popularity": null,
-       "album": "The Tinman",
-       "album_type": "single",
-       "release_date": "2023-03-30",
-       "duration_ms": 252848,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43416114",
-   "name": "David Kitt @ Empire Music Hall",
-   "source": "songkick",
-   "date": "2026-12-16",
-   "start": "2026-12-16T19:30:00",
-   "venue": "Empire Music Hall",
-   "venue_id": "empire-music-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43416114-david-kitt-at-empire-music-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.58827,
-   "lng": -5.93295,
-   "headliner": "David Kitt",
-   "artists": [
-    {
-     "name": "David Kitt",
-     "spotify_name": "David Kitt",
-     "spotify_id": "28y00xccuksu45VpgNVo3E",
-     "url": "https://open.spotify.com/artist/28y00xccuksu45VpgNVo3E",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1787cad013751b77039f4408a3a",
-     "tracks": [
-      {
-       "id": "5xhsJidZi2UGeEEGicY6GH",
-       "uri": "spotify:track:5xhsJidZi2UGeEEGicY6GH",
-       "name": "You Know What I Want to Know",
-       "popularity": null,
-       "album": "The Big Romance (Expanded Edition)",
-       "album_type": "album",
-       "release_date": "2001-06-18",
-       "duration_ms": 231839,
-       "explicit": false
-      },
-      {
-       "id": "4Pd4Q5HEEmTsQCFvKOhnqH",
-       "uri": "spotify:track:4Pd4Q5HEEmTsQCFvKOhnqH",
-       "name": "Song from Hope St. - Brooklyn, Ny",
-       "popularity": null,
-       "album": "The Big Romance (Expanded Edition)",
-       "album_type": "album",
-       "release_date": "2001-06-18",
-       "duration_ms": 258200,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "433583722",
-   "name": "Aslan @ Limelight 2",
-   "source": "songkick",
-   "date": "2026-12-17",
-   "start": "2026-12-17T19:00:00",
-   "venue": "Limelight 1",
-   "venue_id": "limelight-1",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43358372-aslan-at-limelight-2",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59351,
-   "lng": -5.92877,
-   "headliner": "Aslan",
-   "artists": [
-    {
-     "name": "Aslan",
-     "spotify_name": "Aslan",
-     "spotify_id": "02pGsYqIR3RxXOflYYc4V7",
-     "url": "https://open.spotify.com/artist/02pGsYqIR3RxXOflYYc4V7",
-     "genres": [],
-     "songkick_genres": [
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178d4f4c8c8288e35a6e4f84dc3",
-     "tracks": [
-      {
-       "id": "5akihxQPVtNGkZV2uAImMY",
-       "uri": "spotify:track:5akihxQPVtNGkZV2uAImMY",
-       "name": "Crazy World",
-       "popularity": null,
-       "album": "Goodbye Charlie Moonhead",
-       "album_type": "album",
-       "release_date": "1994-05-12",
-       "duration_ms": 272026,
-       "explicit": false
-      },
-      {
-       "id": "1KUdgrswe1vYpTaYwfZjdp",
-       "uri": "spotify:track:1KUdgrswe1vYpTaYwfZjdp",
-       "name": "This Time",
-       "popularity": null,
-       "album": "Goodbye Charlie Moonhead",
-       "album_type": "album",
-       "release_date": "1994-05-12",
-       "duration_ms": 293133,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "rock"
-     ]
-    },
-    {
-     "name": "The Honeyfire",
-     "spotify_name": "The Honeyfire",
-     "spotify_id": "4y8HF9fu4BtNUx8bFZ6sg0",
-     "url": "https://open.spotify.com/artist/4y8HF9fu4BtNUx8bFZ6sg0",
-     "genres": [],
-     "songkick_genres": [
-      "rock"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d0000485149f529306e04d88904b92433",
-     "tracks": [
-      {
-       "id": "1uzl65vDTpgOdqeeyPRpDg",
-       "uri": "spotify:track:1uzl65vDTpgOdqeeyPRpDg",
-       "name": "What Is Left",
-       "popularity": null,
-       "album": "Come Undone / What Is Left",
-       "album_type": "single",
-       "release_date": "2015-09-04",
-       "duration_ms": 224067,
-       "explicit": false
-      },
-      {
-       "id": "5wDSVCJPPWlv9tlRl2iJEz",
-       "uri": "spotify:track:5wDSVCJPPWlv9tlRl2iJEz",
-       "name": "Dreams",
-       "popularity": null,
-       "album": "The Honeyfire",
-       "album_type": "album",
-       "release_date": "2014-12-11",
-       "duration_ms": 299921,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "rock"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "43411037",
-   "name": "Niall McNamee @ Ulster Sports Club",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18",
-   "venue": "Ulster Sports Club",
-   "venue_id": "ulster-sports-club",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43411037-niall-mcnamee-at-ulster-sports-club",
-   "also_listed": [
-    {
-     "source": "skiddle",
-     "url": "https://www.skiddle.com/whats-on/Belfast/Ulster-Sports-Club/Niall-McNamee---Limited-Edition-Tour/42729505/"
-    }
-   ],
-   "price": null,
-   "lat": 54.60074,
-   "lng": -5.92513,
-   "headliner": "Niall McNamee",
-   "artists": [
-    {
-     "name": "Niall McNamee",
-     "spotify_name": "Niall McNamee",
-     "spotify_id": "12ECCS26QfiL4LVEarRWGf",
-     "url": "https://open.spotify.com/artist/12ECCS26QfiL4LVEarRWGf",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17844e6cfcd3ba74e8fba973778",
-     "tracks": [
-      {
-       "id": "7FwRYYYUfIr6CPjXKGt0k7",
-       "uri": "spotify:track:7FwRYYYUfIr6CPjXKGt0k7",
-       "name": "Magpie With A Mullet (Wesport Harbour) - Live at the ICC",
-       "popularity": null,
-       "album": "Magpie With A Mullet (Wesport Harbour) [Live at the ICC]",
-       "album_type": "single",
-       "release_date": "2024-05-17",
-       "duration_ms": 312974,
-       "explicit": true
-      },
-      {
-       "id": "1u4yi2fzjEw9O4fLUO3dpu",
-       "uri": "spotify:track:1u4yi2fzjEw9O4fLUO3dpu",
-       "name": "Clapham Wine",
-       "popularity": null,
-       "album": "Glass and Mirrors",
-       "album_type": "album",
-       "release_date": "2025-10-10",
-       "duration_ms": 245426,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43565044",
-   "name": "Timmy Stewart @ Ulster Sports Club",
-   "source": "songkick",
-   "date": "2026-12-18",
-   "start": "2026-12-18",
-   "venue": "Ulster Sports Club",
-   "venue_id": "ulster-sports-club",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43565044-timmy-stewart-at-ulster-sports-club",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60074,
-   "lng": -5.92513,
-   "headliner": "Timmy Stewart",
-   "artists": [
-    {
-     "name": "Timmy Stewart",
-     "spotify_name": "Timmy Stewart",
-     "spotify_id": "7cfiylSsTa2fohO0lCmcg3",
-     "url": "https://open.spotify.com/artist/7cfiylSsTa2fohO0lCmcg3",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d000048511d8b1a4e98e2b2284f9061a5",
-     "tracks": [
-      {
-       "id": "6jKhqwvEyrwt0XsJoqnjif",
-       "uri": "spotify:track:6jKhqwvEyrwt0XsJoqnjif",
-       "name": "Dun Dun Heyabi - Shit Robot Remix",
-       "popularity": null,
-       "album": "Dun Dun Heyabi (Shit Robot Remix)",
-       "album_type": "single",
-       "release_date": "2026-11-19",
-       "duration_ms": 384985,
-       "explicit": false
-      },
-      {
-       "id": "6U7PxG5hwkUGIvaksxpvDl",
-       "uri": "spotify:track:6U7PxG5hwkUGIvaksxpvDl",
-       "name": "Hope Is The Last Thing To Die - Timmy Stewart's 11th Hour Mix",
-       "popularity": null,
-       "album": "Hope Is The Last Thing To Die Remixes",
-       "album_type": "single",
-       "release_date": "2021-10-21",
-       "duration_ms": 380093,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Jordan Nocturne",
-     "spotify_name": "Jordan Nocturne",
-     "spotify_id": "2yXuTkmZAi1D8vXJrRA72W",
-     "url": "https://open.spotify.com/artist/2yXuTkmZAi1D8vXJrRA72W",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17883b6f563e2945004e93d52a3",
-     "tracks": [
-      {
-       "id": "6AFAgbaL6keY0bf3vMky5B",
-       "uri": "spotify:track:6AFAgbaL6keY0bf3vMky5B",
-       "name": "XTC (Take Me Away)",
-       "popularity": null,
-       "album": "XTC (Take Me Away)",
-       "album_type": "single",
-       "release_date": "2026-09-11",
-       "duration_ms": 176640,
-       "explicit": false
-      },
-      {
-       "id": "6jKhqwvEyrwt0XsJoqnjif",
-       "uri": "spotify:track:6jKhqwvEyrwt0XsJoqnjif",
-       "name": "Dun Dun Heyabi - Shit Robot Remix",
-       "popularity": null,
-       "album": "Dun Dun Heyabi (Shit Robot Remix)",
-       "album_type": "single",
-       "release_date": "2026-11-19",
-       "duration_ms": 384985,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "433300811",
-   "name": "The Undertones @ Limelight 1",
-   "source": "songkick",
-   "date": "2026-12-19",
-   "start": "2026-12-19T18:00:00",
-   "venue": "Limelight 1",
-   "venue_id": "limelight-1",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43330081-undertones-at-limelight-1",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59292,
-   "lng": -5.92898,
-   "headliner": "The Undertones",
-   "artists": [
-    {
-     "name": "The Undertones",
-     "spotify_name": "The Undertones",
-     "spotify_id": "2WRStKp4ihGVUzlzWfv1Qt",
-     "url": "https://open.spotify.com/artist/2WRStKp4ihGVUzlzWfv1Qt",
-     "genres": [],
-     "songkick_genres": [
-      "rock",
-      "reggae",
-      "indie_alternative",
-      "funk_soul"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/49d563fa53667b63e1381e91f3b5bc330caee7f4",
-     "tracks": [
-      {
-       "id": "5TZcyH9biCPfH8WDiPk8WA",
-       "uri": "spotify:track:5TZcyH9biCPfH8WDiPk8WA",
-       "name": "Teenage Kicks",
-       "popularity": null,
-       "album": "The Undertones",
-       "album_type": "album",
-       "release_date": "1979-05-13",
-       "duration_ms": 148160,
-       "explicit": false
-      },
-      {
-       "id": "6Med83i9YAcd2OnOHXhRwo",
-       "uri": "spotify:track:6Med83i9YAcd2OnOHXhRwo",
-       "name": "My Perfect Cousin",
-       "popularity": null,
-       "album": "Hypnotised",
-       "album_type": "album",
-       "release_date": "1980-04-21",
-       "duration_ms": 156360,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "rock",
-      "reggae / dub",
-      "indie"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "432965042",
-   "name": "Sweet Savage @ Limelight 2",
-   "source": "songkick",
-   "date": "2026-12-19",
-   "start": "2026-12-19T18:30:00",
-   "venue": "Limelight 1",
-   "venue_id": "limelight-1",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43296504-sweet-savage-at-limelight-2",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59351,
-   "lng": -5.92877,
-   "headliner": "Sweet Savage",
-   "artists": [
-    {
-     "name": "Sweet Savage",
-     "spotify_name": "Sweet Savage",
-     "spotify_id": "0hEp1qn4hJLLi1jvvB2hiH",
-     "url": "https://open.spotify.com/artist/0hEp1qn4hJLLi1jvvB2hiH",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178b1356a84d8f3eb39a81b299b",
-     "tracks": [
-      {
-       "id": "5nQ9yhbHTxThaRKQLCr3QO",
-       "uri": "spotify:track:5nQ9yhbHTxThaRKQLCr3QO",
-       "name": "Warbird",
-       "popularity": null,
-       "album": "Regeneration",
-       "album_type": "album",
-       "release_date": "2011",
-       "duration_ms": 265373,
-       "explicit": false
-      },
-      {
-       "id": "4RPu9xMFs0vggIRGJFZFWy",
-       "uri": "spotify:track:4RPu9xMFs0vggIRGJFZFWy",
-       "name": "Killing Time",
-       "popularity": null,
-       "album": "Killing Time",
-       "album_type": "album",
-       "release_date": "1996-04-15",
-       "duration_ms": 159160,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43030860",
-   "name": "The Tumbling Paddies @ Ulster Hall",
-   "source": "songkick",
-   "date": "2026-12-19",
-   "start": "2026-12-19T19:00:00",
-   "venue": "Ulster Hall",
-   "venue_id": "ulster-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43030860-tumbling-paddies-at-ulster-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59446,
-   "lng": -5.931,
-   "headliner": "The Tumbling Paddies",
-   "artists": [
-    {
-     "name": "The Tumbling Paddies",
-     "spotify_name": "The Tumbling Paddies",
-     "spotify_id": "3zJZ2SqL2BycGCrNKopDhf",
-     "url": "https://open.spotify.com/artist/3zJZ2SqL2BycGCrNKopDhf",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1780f160edc6d6e9c467eca62f5",
-     "tracks": [
-      {
-       "id": "6vv3Ki4OJI5kGt10zBWQFs",
-       "uri": "spotify:track:6vv3Ki4OJI5kGt10zBWQFs",
-       "name": "The Way I Am",
-       "popularity": null,
-       "album": "The Way I Am",
-       "album_type": "single",
-       "release_date": "2022-02-23",
-       "duration_ms": 204000,
-       "explicit": false
-      },
-      {
-       "id": "5ogEXI3YmtsUoJyrTBrYWy",
-       "uri": "spotify:track:5ogEXI3YmtsUoJyrTBrYWy",
-       "name": "Closing Time",
-       "popularity": null,
-       "album": "Closing Time",
-       "album_type": "single",
-       "release_date": "2025-10-17",
-       "duration_ms": 222311,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Andrew Dolan",
-     "spotify_name": "Andrew Dolan",
-     "spotify_id": "74Vq2yie9cISoNQCZJ2Esn",
-     "url": "https://open.spotify.com/artist/74Vq2yie9cISoNQCZJ2Esn",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178c8ca2dba4d93a436ecaba754",
-     "tracks": [
-      {
-       "id": "5DmEmGwKvoTq4kd90g0KpP",
-       "uri": "spotify:track:5DmEmGwKvoTq4kd90g0KpP",
-       "name": "BEST 15",
-       "popularity": null,
-       "album": "BEST 15",
-       "album_type": "single",
-       "release_date": "2026-11-27",
-       "duration_ms": 180120,
-       "explicit": false
-      },
-      {
-       "id": "42Cjinfjtu9wANRrsWBdOe",
-       "uri": "spotify:track:42Cjinfjtu9wANRrsWBdOe",
-       "name": "Where I Wanna Be",
-       "popularity": null,
-       "album": "Where I Wanna Be",
-       "album_type": "single",
-       "release_date": "2026-08-21",
-       "duration_ms": 200880,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Jordan O'Keefe",
-     "spotify_name": "Jordan O'Keefe",
-     "spotify_id": "5fCQtP3FiwsFOv84fnPV8x",
-     "url": "https://open.spotify.com/artist/5fCQtP3FiwsFOv84fnPV8x",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1788a2c94cad2848d12669cc9cd",
-     "tracks": [
-      {
-       "id": "7nki95n3XOj7QvzdiHBrNs",
-       "uri": "spotify:track:7nki95n3XOj7QvzdiHBrNs",
-       "name": "If You Know",
-       "popularity": null,
-       "album": "If You Know",
-       "album_type": "single",
-       "release_date": "2026-04-03",
-       "duration_ms": 185467,
-       "explicit": false
-      },
-      {
-       "id": "0sYKHcNn4qMJ0AR6utkQQ4",
-       "uri": "spotify:track:0sYKHcNn4qMJ0AR6utkQQ4",
-       "name": "Good God",
-       "popularity": null,
-       "album": "Forever 23 / Good God",
-       "album_type": "single",
-       "release_date": "2026-11-06",
-       "duration_ms": 177357,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43193607",
-   "name": "The Stunning @ Black Box",
-   "source": "songkick",
-   "date": "2026-12-19",
-   "start": "2026-12-19T19:30:00",
-   "venue": "Black Box",
-   "venue_id": "black-box",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43193607-stunning-at-black-box",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60117,
-   "lng": -5.92651,
-   "headliner": "The Stunning",
-   "artists": [
-    {
-     "name": "The Stunning",
-     "spotify_name": "The Stunning",
-     "spotify_id": "1fEwGqdphBrvv5Vx79PjUi",
-     "url": "https://open.spotify.com/artist/1fEwGqdphBrvv5Vx79PjUi",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178c2fa6f312d720df785941165",
-     "tracks": [
-      {
-       "id": "5LY5IM7SeMbCHi11S4hIQw",
-       "uri": "spotify:track:5LY5IM7SeMbCHi11S4hIQw",
-       "name": "Brewing Up a Storm",
-       "popularity": null,
-       "album": "Paradise in the Picturehouse",
-       "album_type": "album",
-       "release_date": "1990-05-09",
-       "duration_ms": 206413,
-       "explicit": false
-      },
-      {
-       "id": "2eiHDCyTb8aguVTiVB9TjO",
-       "uri": "spotify:track:2eiHDCyTb8aguVTiVB9TjO",
-       "name": "Everything That Rises",
-       "popularity": null,
-       "album": "Twice Around the World",
-       "album_type": "album",
-       "release_date": "2018-03-16",
-       "duration_ms": 230649,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
   {
    "id": "433301601",
    "name": "The Undertones @ Limelight 1",
@@ -3106,20 +2221,551 @@
      ]
     }
    ]
+  },
+  {
+   "id": "432127421",
+   "name": "Ashley Cooke @ Limelight 1",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T19:00:00",
+   "venue": "Limelight 1",
+   "venue_id": "limelight-1",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43212742-ashley-cooke-at-limelight-1",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "headliner": "Ashley Cooke",
+   "artists": [
+    {
+     "name": "Ashley Cooke",
+     "spotify_name": "Ashley Cooke",
+     "spotify_id": "2qwXeRk8VBAegbUnf3xdyi",
+     "url": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178c5759acff776a651d20b2eb6",
+     "tracks": [
+      {
+       "id": "0gx2NKeIy2YCc1UaXkJmYI",
+       "uri": "spotify:track:0gx2NKeIy2YCc1UaXkJmYI",
+       "name": "baby blues",
+       "popularity": null,
+       "album": "ace",
+       "album_type": "album",
+       "release_date": "2025-11-14",
+       "duration_ms": 174748,
+       "explicit": false
+      },
+      {
+       "id": "3cylEHSZHyjUq0jB0a0tAO",
+       "uri": "spotify:track:3cylEHSZHyjUq0jB0a0tAO",
+       "name": "never til now",
+       "popularity": null,
+       "album": "Already Drank That Beer",
+       "album_type": "album",
+       "release_date": "2022-04-01",
+       "duration_ms": 173533,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "435231412",
+   "name": "The Brudi Brothers @ Limelight 2",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T19:00:00",
+   "venue": "Limelight 1",
+   "venue_id": "limelight-1",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43523141-brudi-brothers-at-limelight-2",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "headliner": "The Brudi Brothers",
+   "artists": [
+    {
+     "name": "The Brudi Brothers",
+     "spotify_name": "The Brudi Brothers",
+     "spotify_id": "7pOVIu213yYI9X7Ylfyh2K",
+     "url": "https://open.spotify.com/artist/7pOVIu213yYI9X7Ylfyh2K",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1786ee58080f2e09917ba420290",
+     "tracks": [
+      {
+       "id": "6NSbuiUAgbSdsz7fgCTFhO",
+       "uri": "spotify:track:6NSbuiUAgbSdsz7fgCTFhO",
+       "name": "Me More Cowboy Than You - Demo",
+       "popularity": null,
+       "album": "Me More Cowboy Than You (Demo)",
+       "album_type": "single",
+       "release_date": "2025-01-08",
+       "duration_ms": 163750,
+       "explicit": false
+      },
+      {
+       "id": "5Z8uy1B6IBaVV9MbpQpU4a",
+       "uri": "spotify:track:5Z8uy1B6IBaVV9MbpQpU4a",
+       "name": "Moon Over Montana",
+       "popularity": null,
+       "album": "Dark and Stormy",
+       "album_type": "single",
+       "release_date": "2026-04-17",
+       "duration_ms": 241760,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43489422",
+   "name": "Deer Tick @ Black Box",
+   "source": "songkick",
+   "date": "2027-01-22",
+   "start": "2027-01-22T19:30:00",
+   "venue": "Black Box",
+   "venue_id": "black-box",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43489422-deer-tick-at-black-box",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.60117,
+   "lng": -5.92651,
+   "headliner": "Deer Tick",
+   "artists": [
+    {
+     "name": "Deer Tick",
+     "spotify_name": "Deer Tick",
+     "spotify_id": "3rT8xTwSOMDURtWpPyoKIO",
+     "url": "https://open.spotify.com/artist/3rT8xTwSOMDURtWpPyoKIO",
+     "genres": [],
+     "songkick_genres": [
+      "indie_alternative",
+      "country",
+      "folk_blues",
+      "rock"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1786c030da78e9d727b5e0d2990",
+     "tracks": [
+      {
+       "id": "5fnUUhBWQONBUpnvG6Ghvu",
+       "uri": "spotify:track:5fnUUhBWQONBUpnvG6Ghvu",
+       "name": "Goodbye, Dear Friend",
+       "popularity": null,
+       "album": "The Black Dirt Sessions",
+       "album_type": "album",
+       "release_date": "2010-06-09",
+       "duration_ms": 298146,
+       "explicit": false
+      },
+      {
+       "id": "7fTgqRrWDvmGUUPzsR2ClQ",
+       "uri": "spotify:track:7fTgqRrWDvmGUUPzsR2ClQ",
+       "name": "Dirty Dishes",
+       "popularity": null,
+       "album": "War Elephant",
+       "album_type": "album",
+       "release_date": "2007-09-04",
+       "duration_ms": 197693,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "indie",
+      "country",
+      "blues"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skiddle-43352352",
+   "name": "Metal 2 the Masses NI - Heat One. Voodoo, Fri 22nd Jan 2027",
+   "source": "skiddle",
+   "date": "2027-01-22",
+   "start": "2027-01-22T20:00:00+00:00",
+   "venue": "Voodoo",
+   "venue_id": "voodoo",
+   "locality": "Belfast",
+   "url": "https://www.skiddle.com/whats-on/Belfast/Voodoo-Belfast/Metal-2-the-Masses-NI---Heat-One-Voodoo-Fri-22nd-Jan-2027/43352352/",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.5987873,
+   "lng": -5.9317424,
+   "headliner": "Gozer the Traveller",
+   "artists": [
+    {
+     "name": "Gozer the Traveller",
+     "spotify_name": "Gozer the Traveller",
+     "spotify_id": "3SLE78eKdXuiFJYlsQsa99",
+     "url": "https://open.spotify.com/artist/3SLE78eKdXuiFJYlsQsa99",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab67616d00004851fed05e247ab6929da5d1511d",
+     "tracks": [
+      {
+       "id": "721OT6EEEh1qvIVnbXQti7",
+       "uri": "spotify:track:721OT6EEEh1qvIVnbXQti7",
+       "name": "The Great Betrayal",
+       "popularity": null,
+       "album": "The Space Between",
+       "album_type": "album",
+       "release_date": "2025-02-15",
+       "duration_ms": 190000,
+       "explicit": false
+      },
+      {
+       "id": "6cgrSpdMixGrI8tPjsxoWN",
+       "uri": "spotify:track:6cgrSpdMixGrI8tPjsxoWN",
+       "name": "Quiet Rain",
+       "popularity": null,
+       "album": "The Space Between",
+       "album_type": "album",
+       "release_date": "2025-02-15",
+       "duration_ms": 263000,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    },
+    {
+     "name": "Talking Knives",
+     "spotify_name": "Talking Knives",
+     "spotify_id": "7tMgXKM9k65KMN2UKgPNJf",
+     "url": "https://open.spotify.com/artist/7tMgXKM9k65KMN2UKgPNJf",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178e9e313ceca4b59f9953f7dac",
+     "tracks": [
+      {
+       "id": "4scjJ7CbAiAasHz6ATS4zX",
+       "uri": "spotify:track:4scjJ7CbAiAasHz6ATS4zX",
+       "name": "Talking Knives",
+       "popularity": null,
+       "album": "Talking Knives",
+       "album_type": "single",
+       "release_date": "2020-01-01",
+       "duration_ms": 90000,
+       "explicit": false
+      },
+      {
+       "id": "2aOGLUqyqJ1r27m6MOvFFV",
+       "uri": "spotify:track:2aOGLUqyqJ1r27m6MOvFFV",
+       "name": "Huff",
+       "popularity": null,
+       "album": "Static Head",
+       "album_type": "album",
+       "release_date": "2024-10-04",
+       "duration_ms": 178683,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43539960",
+   "name": "Amble @ Ulster Hall",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23",
+   "venue": "Ulster Hall",
+   "venue_id": "ulster-hall",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43539960-amble-at-ulster-hall",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59446,
+   "lng": -5.931,
+   "headliner": "Amble",
+   "artists": [
+    {
+     "name": "Amble",
+     "spotify_name": "Amble",
+     "spotify_id": "5ZC7GPz5h9zkEfjZBUDNzI",
+     "url": "https://open.spotify.com/artist/5ZC7GPz5h9zkEfjZBUDNzI",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178477b744a08e226d71d789510",
+     "tracks": [
+      {
+       "id": "6QUuLk63S1azIQbmDEvpfS",
+       "uri": "spotify:track:6QUuLk63S1azIQbmDEvpfS",
+       "name": "The Swell",
+       "popularity": null,
+       "album": "The Swell",
+       "album_type": "single",
+       "release_date": "2026-06-26",
+       "duration_ms": 207959,
+       "explicit": false
+      },
+      {
+       "id": "3P9AM7Sm5DwwzGlTOwwCVl",
+       "uri": "spotify:track:3P9AM7Sm5DwwzGlTOwwCVl",
+       "name": "Tonnta",
+       "popularity": null,
+       "album": "Reverie",
+       "album_type": "album",
+       "release_date": "2025-05-23",
+       "duration_ms": 164181,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "434388761",
+   "name": "Anthony Gomes @ Limelight 1",
+   "source": "songkick",
+   "date": "2027-01-23",
+   "start": "2027-01-23T19:00:00",
+   "venue": "Limelight 1",
+   "venue_id": "limelight-1",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43438876-anthony-gomes-at-limelight-1",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "headliner": "Anthony Gomes",
+   "artists": [
+    {
+     "name": "Anthony Gomes",
+     "spotify_name": "Anthony Gomes",
+     "spotify_id": "0aBEiafPqEJ3o0yp6gFsHg",
+     "url": "https://open.spotify.com/artist/0aBEiafPqEJ3o0yp6gFsHg",
+     "genres": [],
+     "songkick_genres": [
+      "folk_blues",
+      "rock"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17857898d5ac173d14f0d57be04",
+     "tracks": [
+      {
+       "id": "0RF43Xscqmi23kjb9pcc4S",
+       "uri": "spotify:track:0RF43Xscqmi23kjb9pcc4S",
+       "name": "The Whiskey Made Me Do It",
+       "popularity": null,
+       "album": "Peace, Love & Loud Guitars",
+       "album_type": "album",
+       "release_date": "2018-10-19",
+       "duration_ms": 181363,
+       "explicit": false
+      },
+      {
+       "id": "0xD4vozlSDyMRBjXyAtScw",
+       "uri": "spotify:track:0xD4vozlSDyMRBjXyAtScw",
+       "name": "Painted Horse",
+       "popularity": null,
+       "album": "High Voltage Blues",
+       "album_type": "album",
+       "release_date": "2022-09-23",
+       "duration_ms": 225309,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "blues",
+      "rock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "432989712",
+   "name": "Two Door Cinema Club @ The O2 Belfast",
+   "source": "songkick",
+   "date": "2027-01-24",
+   "start": "2027-01-24T18:31:00",
+   "venue": "The O2 Belfast",
+   "venue_id": "the-o2-belfast",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43298971-two-door-cinema-club-at-o2-belfast",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.6041,
+   "lng": -5.91502,
+   "headliner": "Two Door Cinema Club",
+   "artists": [
+    {
+     "name": "Two Door Cinema Club",
+     "spotify_name": "Two Door Cinema Club",
+     "spotify_id": "536BYVgOnRky0xjsPT96zl",
+     "url": "https://open.spotify.com/artist/536BYVgOnRky0xjsPT96zl",
+     "genres": [],
+     "songkick_genres": [
+      "indie_alternative",
+      "rock",
+      "comedy"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17886faeb97a905a571b2c361a0",
+     "tracks": [
+      {
+       "id": "4JHg4nNYUJQ5HULcCmI18R",
+       "uri": "spotify:track:4JHg4nNYUJQ5HULcCmI18R",
+       "name": "What You Know",
+       "popularity": null,
+       "album": "Tourist History",
+       "album_type": "album",
+       "release_date": "2010-03-01",
+       "duration_ms": 189693,
+       "explicit": false
+      },
+      {
+       "id": "6GQLX6Z28fYwDNCrhaKzYF",
+       "uri": "spotify:track:6GQLX6Z28fYwDNCrhaKzYF",
+       "name": "Undercover Martyn",
+       "popularity": null,
+       "album": "Tourist History",
+       "album_type": "album",
+       "release_date": "2010-03-01",
+       "duration_ms": 166573,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "indie",
+      "rock",
+      "comedy / spoken"
+     ]
+    },
+    {
+     "name": "Heineken Lounge",
+     "spotify_name": "Heineken",
+     "spotify_id": "4OwkYh96srIeIGTppkzE9C",
+     "url": "https://open.spotify.com/artist/4OwkYh96srIeIGTppkzE9C",
+     "genres": [],
+     "songkick_genres": [
+      "indie_alternative",
+      "rock",
+      "comedy"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab67616d000048515a05235721ad9c3cc713fa30",
+     "tracks": [
+      {
+       "id": "2LvrONAmfQOm8Vp3aVkntE",
+       "uri": "spotify:track:2LvrONAmfQOm8Vp3aVkntE",
+       "name": "Nhớ Về Em (HeineKen Remix)",
+       "popularity": null,
+       "album": "Nhớ Về Em (HeineKen Remix)",
+       "album_type": "single",
+       "release_date": "2020-09-25",
+       "duration_ms": 267763,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "indie",
+      "rock",
+      "comedy / spoken"
+     ]
+    }
+   ]
   }
  ],
  "unmatched": [
-  {
-   "artist": "Raised on Rock",
-   "event": "Raised on Rock @ Empire Music Hall",
-   "date": "2026-12-18",
-   "reason": "no_match",
-   "candidates": [
-    "The Karma Effect",
-    "Raised on TV",
-    "Dwayne Johnson"
-   ]
-  },
   {
    "artist": "Kila",
    "event": "Kila @ Black Box",
@@ -3139,6 +2785,17 @@
    ]
   },
   {
+   "artist": "Raised on Rock",
+   "event": "Raised on Rock @ Empire Music Hall",
+   "date": "2026-12-30",
+   "reason": "no_match",
+   "candidates": [
+    "The Karma Effect",
+    "Raised on TV",
+    "Dwayne Johnson"
+   ]
+  },
+  {
    "artist": "Lp Rhythm",
    "event": "Lp Rhythm @ Telegraph Building",
    "date": "2026-12-31",
@@ -3148,23 +2805,44 @@
     "LP Norteño",
     "Rhythm On The Loose"
    ]
+  },
+  {
+   "artist": "The Chop Sueys",
+   "event": "The Chop Sueys @ Limelight 2",
+   "date": "2027-01-23",
+   "reason": "no_match",
+   "candidates": [
+    "The Snuts",
+    "Mud",
+    "Shed Seven"
+   ]
+  },
+  {
+   "artist": "Hard Bizkit",
+   "event": "The Chop Sueys @ Limelight 2",
+   "date": "2027-01-23",
+   "reason": "no_match",
+   "candidates": [
+    "Limp Bizkit",
+    "Eminem",
+    "Slipknot"
+   ]
+  },
+  {
+   "artist": "Heineken Green Room",
+   "event": "Two Door Cinema Club @ The O2 Belfast",
+   "date": "2027-01-24",
+   "reason": "no_match",
+   "candidates": [
+    "Rory Green",
+    "Henry Green",
+    "Henrik Schwarz"
+   ]
   }
  ],
  "pending": [],
  "stopped_reason": null,
  "skipped": [
-  {
-   "name": "Garron Noone @ Telegraph Building",
-   "date": "2026-12-18",
-   "venue": "Telegraph Building",
-   "reason": "non_music"
-  },
-  {
-   "name": "Garron Noone @ Telegraph Building",
-   "date": "2026-12-19",
-   "venue": "Telegraph Building",
-   "reason": "non_music"
-  },
   {
    "name": "Highstool Prophets @ Ulster Hall",
    "date": "2026-12-22",
@@ -3217,6 +2895,12 @@
    "name": "Josh Pugh @ Limelight 1",
    "date": "2027-01-17",
    "venue": "Limelight 1",
+   "reason": "non_music"
+  },
+  {
+   "name": "Paddy McDonnell @ Waterfront Hall",
+   "date": "2027-01-23",
+   "venue": "Waterfront Hall",
    "reason": "non_music"
   }
  ]
