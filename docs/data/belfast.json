@@ -3,31 +3,11 @@
  "city_name": "Belfast, NI",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-20T19:47:44+00:00",
- "scraped_at": "2026-12-20T18:41:23+00:00",
+ "generated_at": "2026-12-21T23:11:54+00:00",
+ "scraped_at": "2026-12-21T22:09:25+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
  "venues": {
-  "limelight-1": {
-   "name": "Limelight 1",
-   "aliases": [
-    "Limelight 2"
-   ],
-   "lat": 54.59292,
-   "lng": -5.92898
-  },
-  "black-box": {
-   "name": "Black Box",
-   "aliases": [],
-   "lat": 54.60117,
-   "lng": -5.92651
-  },
-  "empire-music-hall": {
-   "name": "Empire Music Hall",
-   "aliases": [],
-   "lat": 54.58827,
-   "lng": -5.93295
-  },
   "waterfront-hall": {
    "name": "Waterfront Hall",
    "aliases": [],
@@ -46,6 +26,14 @@
    "lat": 54.60823,
    "lng": -5.8695
   },
+  "limelight-1": {
+   "name": "Limelight 1",
+   "aliases": [
+    "Limelight 2"
+   ],
+   "lat": 54.59292,
+   "lng": -5.92898
+  },
   "telegraph-building": {
    "name": "Telegraph Building",
    "aliases": [],
@@ -57,6 +45,12 @@
    "aliases": [],
    "lat": 54.60245,
    "lng": -5.92623
+  },
+  "black-box": {
+   "name": "Black Box",
+   "aliases": [],
+   "lat": 54.60117,
+   "lng": -5.92651
   },
   "the-devenish-complex": {
    "name": "The Devenish Complex",
@@ -82,6 +76,12 @@
    "lat": 54.59664,
    "lng": -5.92798
   },
+  "empire-music-hall": {
+   "name": "Empire Music Hall",
+   "aliases": [],
+   "lat": 54.58827,
+   "lng": -5.93295
+  },
   "ulster-sports-club": {
    "name": "Ulster Sports Club",
    "aliases": [],
@@ -102,9 +102,7 @@
   },
   "voodoo": {
    "name": "Voodoo",
-   "aliases": [
-    "Voodoo Belfast"
-   ],
+   "aliases": [],
    "lat": 54.59865,
    "lng": -5.93169
   },
@@ -113,6 +111,12 @@
    "aliases": [],
    "lat": 54.58605,
    "lng": -5.92928
+  },
+  "the-barge-mv-confiance": {
+   "name": "The Barge MV Confiance",
+   "aliases": [],
+   "lat": 54.59823,
+   "lng": -5.92114
   },
   "happy-s": {
    "name": "Happy's",
@@ -136,333 +140,6 @@
   "songkick"
  ],
  "events": [
-  {
-   "id": "433301601",
-   "name": "The Undertones @ Limelight 1",
-   "source": "songkick",
-   "date": "2026-12-20",
-   "start": "2026-12-20T18:00:00",
-   "venue": "Limelight 1",
-   "venue_id": "limelight-1",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43330160-undertones-at-limelight-1",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59292,
-   "lng": -5.92898,
-   "headliner": "The Undertones",
-   "artists": [
-    {
-     "name": "The Undertones",
-     "spotify_name": "The Undertones",
-     "spotify_id": "2WRStKp4ihGVUzlzWfv1Qt",
-     "url": "https://open.spotify.com/artist/2WRStKp4ihGVUzlzWfv1Qt",
-     "genres": [],
-     "songkick_genres": [
-      "rock",
-      "reggae",
-      "indie_alternative",
-      "funk_soul"
-     ],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/49d563fa53667b63e1381e91f3b5bc330caee7f4",
-     "tracks": [
-      {
-       "id": "5TZcyH9biCPfH8WDiPk8WA",
-       "uri": "spotify:track:5TZcyH9biCPfH8WDiPk8WA",
-       "name": "Teenage Kicks",
-       "popularity": null,
-       "album": "The Undertones",
-       "album_type": "album",
-       "release_date": "1979-05-13",
-       "duration_ms": 148160,
-       "explicit": false
-      },
-      {
-       "id": "6Med83i9YAcd2OnOHXhRwo",
-       "uri": "spotify:track:6Med83i9YAcd2OnOHXhRwo",
-       "name": "My Perfect Cousin",
-       "popularity": null,
-       "album": "Hypnotised",
-       "album_type": "album",
-       "release_date": "1980-04-21",
-       "duration_ms": 156360,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": [
-      "rock",
-      "reggae / dub",
-      "indie"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "435020072026",
-   "name": "Hootenanny 2026 @ Empire Music Hall",
-   "source": "songkick",
-   "date": "2026-12-20",
-   "start": "2026-12-20T18:00:00",
-   "venue": "Empire Music Hall",
-   "venue_id": "empire-music-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/festivals/1115-hootenanny/id/43502007-hootenanny-2026",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.58827,
-   "lng": -5.93295,
-   "headliner": "Joshua Burnside",
-   "artists": [
-    {
-     "name": "Joshua Burnside",
-     "spotify_name": "Joshua Burnside",
-     "spotify_id": "244AFgFclA9c1IcjWOAqoV",
-     "url": "https://open.spotify.com/artist/244AFgFclA9c1IcjWOAqoV",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1783a39d736ad5e3aca9df93653",
-     "tracks": [
-      {
-       "id": "5JBK4HU3NZimthlUxfRomf",
-       "uri": "spotify:track:5JBK4HU3NZimthlUxfRomf",
-       "name": "Marching Round The Ladies",
-       "popularity": null,
-       "album": "Teeth of Time",
-       "album_type": "album",
-       "release_date": "2025-02-28",
-       "duration_ms": 197257,
-       "explicit": true
-      },
-      {
-       "id": "5gRoX3Zxumh7HrtyNWOXww",
-       "uri": "spotify:track:5gRoX3Zxumh7HrtyNWOXww",
-       "name": "Rana the Fortunate",
-       "popularity": null,
-       "album": "In the Half-light",
-       "album_type": "single",
-       "release_date": "2021-07-16",
-       "duration_ms": 200000,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Lemoncello",
-     "spotify_name": "Lemoncello",
-     "spotify_id": "3TzSVg2vePWnfYCTNo3Mx6",
-     "url": "https://open.spotify.com/artist/3TzSVg2vePWnfYCTNo3Mx6",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178892c90592ec471f6db89d4c7",
-     "tracks": [
-      {
-       "id": "69f9oFlnLJMIokAQefUTLR",
-       "uri": "spotify:track:69f9oFlnLJMIokAQefUTLR",
-       "name": "Meet Me Half Way",
-       "popularity": null,
-       "album": "Perfect Place",
-       "album_type": "album",
-       "release_date": "2026-05-08",
-       "duration_ms": 363400,
-       "explicit": false
-      },
-      {
-       "id": "4f6nP4tQfUteV9WBjzXe25",
-       "uri": "spotify:track:4f6nP4tQfUteV9WBjzXe25",
-       "name": "Articulate Animal",
-       "popularity": null,
-       "album": "Perfect Place",
-       "album_type": "album",
-       "release_date": "2026-05-08",
-       "duration_ms": 206986,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Rua Rí",
-     "spotify_name": "Rua Rí",
-     "spotify_id": "2QDqviufSdQFiUgF6HsvfM",
-     "url": "https://open.spotify.com/artist/2QDqviufSdQFiUgF6HsvfM",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17849775c9002fe3466938a7aa1",
-     "tracks": [
-      {
-       "id": "6GijZmd3tnT8BlRbZI6n5d",
-       "uri": "spotify:track:6GijZmd3tnT8BlRbZI6n5d",
-       "name": "Johnny Workman",
-       "popularity": null,
-       "album": "Tell Your Mother I Saved Your Life",
-       "album_type": "album",
-       "release_date": "2026-05-01",
-       "duration_ms": 216026,
-       "explicit": false
-      },
-      {
-       "id": "4aBF89koTy6qYwZbZQuYZQ",
-       "uri": "spotify:track:4aBF89koTy6qYwZbZQuYZQ",
-       "name": "Rolled and Boned and All Things Bitter",
-       "popularity": null,
-       "album": "Shepherd's Delight",
-       "album_type": "single",
-       "release_date": "2021-08-20",
-       "duration_ms": 202250,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Heron Red",
-     "spotify_name": "Heron Red",
-     "spotify_id": "581qvWhUwD7Lbu41uUDK7u",
-     "url": "https://open.spotify.com/artist/581qvWhUwD7Lbu41uUDK7u",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17894e21e2ddf283842affea521",
-     "tracks": [
-      {
-       "id": "5g0OuVhTiBgGhjxUP6K6PT",
-       "uri": "spotify:track:5g0OuVhTiBgGhjxUP6K6PT",
-       "name": "Not All Is Fair",
-       "popularity": null,
-       "album": "Not All Is Fair",
-       "album_type": "single",
-       "release_date": "2025-07-11",
-       "duration_ms": 185345,
-       "explicit": false
-      },
-      {
-       "id": "1YoNWXWgBQXdlXb3pJ1247",
-       "uri": "spotify:track:1YoNWXWgBQXdlXb3pJ1247",
-       "name": "Beneath the Elm",
-       "popularity": null,
-       "album": "Beneath the Elm",
-       "album_type": "single",
-       "release_date": "2025-08-29",
-       "duration_ms": 149861,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43455282",
-   "name": "Luke O'Loan @ Black Box",
-   "source": "songkick",
-   "date": "2026-12-20",
-   "start": "2026-12-20T20:00:00",
-   "venue": "Black Box",
-   "venue_id": "black-box",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43455282-luke-oloan-at-black-box",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60117,
-   "lng": -5.92651,
-   "headliner": "Luke O'Loan",
-   "artists": [
-    {
-     "name": "Luke O'Loan",
-     "spotify_name": "Luke O'Loan",
-     "spotify_id": "3dQHHqZuEVC6G4HEXCvixw",
-     "url": "https://open.spotify.com/artist/3dQHHqZuEVC6G4HEXCvixw",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1787194c7592670ca5036b7dc3f",
-     "tracks": [
-      {
-       "id": "1dAXEFf9jyxQfzLsr0JAuD",
-       "uri": "spotify:track:1dAXEFf9jyxQfzLsr0JAuD",
-       "name": "Dark Skies",
-       "popularity": null,
-       "album": "Dark Skies",
-       "album_type": "single",
-       "release_date": "2021-01-18",
-       "duration_ms": 197596,
-       "explicit": false
-      },
-      {
-       "id": "5ozfWSflB0u2YXoLoRPlKP",
-       "uri": "spotify:track:5ozfWSflB0u2YXoLoRPlKP",
-       "name": "When I'm Gone // Cup Song",
-       "popularity": null,
-       "album": "When I'm Gone // Cup Song",
-       "album_type": "single",
-       "release_date": "2018-04-22",
-       "duration_ms": 141975,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
   {
    "id": "43474028",
    "name": "Rachel Tucker @ Waterfront Hall",
@@ -2760,6 +2437,168 @@
       "indie",
       "rock",
       "comedy / spoken"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43338217",
+   "name": "Alestorm @ Ulster Hall",
+   "source": "songkick",
+   "date": "2027-01-25",
+   "start": "2027-01-25T19:00:00",
+   "venue": "Ulster Hall",
+   "venue_id": "ulster-hall",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43338217-alestorm-at-ulster-hall",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59446,
+   "lng": -5.931,
+   "headliner": "Alestorm",
+   "artists": [
+    {
+     "name": "Alestorm",
+     "spotify_name": "Alestorm",
+     "spotify_id": "3OpqU68JpZlzvjAJj3B2Da",
+     "url": "https://open.spotify.com/artist/3OpqU68JpZlzvjAJj3B2Da",
+     "genres": [],
+     "songkick_genres": [
+      "metal"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17827abfee8023478b2d8b5d058",
+     "tracks": [
+      {
+       "id": "0SPHbfBIe0mdRnae2MWuzr",
+       "uri": "spotify:track:0SPHbfBIe0mdRnae2MWuzr",
+       "name": "Drink",
+       "popularity": null,
+       "album": "Sunset on the Golden Age",
+       "album_type": "album",
+       "release_date": "2014-08-04",
+       "duration_ms": 202586,
+       "explicit": true
+      },
+      {
+       "id": "6ySfvnEGsR5keLq9f3i1AU",
+       "uri": "spotify:track:6ySfvnEGsR5keLq9f3i1AU",
+       "name": "Fucked with an Anchor",
+       "popularity": null,
+       "album": "No Grave but the Sea (Deluxe Edition)",
+       "album_type": "album",
+       "release_date": "2017-05-26",
+       "duration_ms": 207493,
+       "explicit": true
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "metal"
+     ]
+    },
+    {
+     "name": "Battle Beast",
+     "spotify_name": "Battle Beast",
+     "spotify_id": "7k5jeohQCF20a8foBD9ize",
+     "url": "https://open.spotify.com/artist/7k5jeohQCF20a8foBD9ize",
+     "genres": [],
+     "songkick_genres": [
+      "metal"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178736a6608998f7d7b5d8d3205",
+     "tracks": [
+      {
+       "id": "5uezGrwjyarcPOH8uYGdXk",
+       "uri": "spotify:track:5uezGrwjyarcPOH8uYGdXk",
+       "name": "Master of Illusion",
+       "popularity": null,
+       "album": "Circus Of Doom",
+       "album_type": "album",
+       "release_date": "2022-04-29",
+       "duration_ms": 248359,
+       "explicit": false
+      },
+      {
+       "id": "5CgFJ4mJ22XGN3JRj3XAg2",
+       "uri": "spotify:track:5CgFJ4mJ22XGN3JRj3XAg2",
+       "name": "Straight to the Heart",
+       "popularity": null,
+       "album": "Bringer of Pain",
+       "album_type": "album",
+       "release_date": "2017-02-17",
+       "duration_ms": 211300,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "metal"
+     ]
+    },
+    {
+     "name": "Wizardthrone",
+     "spotify_name": "Wizardthrone",
+     "spotify_id": "4ehqoVPYWvrKDUdmknHP1V",
+     "url": "https://open.spotify.com/artist/4ehqoVPYWvrKDUdmknHP1V",
+     "genres": [],
+     "songkick_genres": [
+      "metal"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17881a51bd277c02417b27b5834",
+     "tracks": [
+      {
+       "id": "0wlJ7bi7aMRDpswQNT2q1y",
+       "uri": "spotify:track:0wlJ7bi7aMRDpswQNT2q1y",
+       "name": "Beyond the Wizardthrone (Cryptopharmalogical Revelations of the Riemann Zeta Function)",
+       "popularity": null,
+       "album": "Hypercube Necrodimensions",
+       "album_type": "album",
+       "release_date": "2021-07-16",
+       "duration_ms": 792000,
+       "explicit": false
+      },
+      {
+       "id": "28IFpVF8z0ehQBxWhY5Xsv",
+       "uri": "spotify:track:28IFpVF8z0ehQBxWhY5Xsv",
+       "name": "Frozen Winds of Thyraxia",
+       "popularity": null,
+       "album": "Hypercube Necrodimensions",
+       "album_type": "album",
+       "release_date": "2021-07-16",
+       "duration_ms": 332600,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "metal"
      ]
     }
    ]

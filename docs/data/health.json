@@ -4,9 +4,9 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": true,
-     "error": null,
-     "checked_at": "2026-12-20T18:40:17+00:00",
+     "ok": false,
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/27398-canada-vancouver?page=2",
+     "checked_at": "2026-12-21T22:09:23+00:00",
      "last_ok": "2026-12-20T18:40:17+00:00",
      "events": 100
     },
@@ -26,16 +26,16 @@
      "first_seen": "2026-12-02T12:32:24+00:00",
      "ok": true,
      "error": null,
-     "checked_at": "2026-12-20T18:40:17+00:00",
+     "checked_at": "2026-12-21T22:09:23+00:00",
      "events": 50,
-     "last_ok": "2026-12-20T18:40:17+00:00"
+     "last_ok": "2026-12-21T22:09:23+00:00"
     },
     "skiddle": {
      "first_seen": "2026-12-04T22:04:49+00:00",
-     "ok": true,
+     "ok": false,
      "events": 3,
-     "error": null,
-     "checked_at": "2026-12-20T18:40:17+00:00",
+     "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+     "checked_at": "2026-12-21T22:09:23+00:00",
      "last_ok": "2026-12-20T18:40:17+00:00"
     }
    }
@@ -44,10 +44,10 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": true,
+     "ok": false,
      "events": 200,
-     "error": null,
-     "checked_at": "2026-12-20T18:40:17+00:00",
+     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24473-uk-glasgow?page=2",
+     "checked_at": "2026-12-21T22:09:23+00:00",
      "last_ok": "2026-12-20T18:40:17+00:00"
     },
     "skiddle": {
@@ -61,18 +61,13 @@
    }
   }
  },
- "checked_at": "2026-12-20T18:40:17+00:00",
+ "checked_at": "2026-12-21T22:09:23+00:00",
  "spotify": {
-  "at": "2026-12-20T18:41:32+00:00",
-  "calls": 96,
-  "lastfm_calls": 1830,
+  "at": "2026-12-21T22:09:28+00:00",
+  "calls": 0,
+  "lastfm_calls": 1647,
   "quota_hit": false,
   "recent": [
-   {
-    "at": "2026-12-04T22:04:55+00:00",
-    "calls": 164,
-    "quota_hit": false
-   },
    {
     "at": "2026-12-05T21:57:42+00:00",
     "calls": 42,
@@ -137,14 +132,19 @@
     "at": "2026-12-20T18:41:32+00:00",
     "calls": 96,
     "quota_hit": false
+   },
+   {
+    "at": "2026-12-21T22:09:28+00:00",
+    "calls": 0,
+    "quota_hit": false
    }
   ]
  },
  "lastfm": {
-  "at": "2026-12-20T18:41:32+00:00",
+  "at": "2026-12-21T22:09:28+00:00",
   "ok": false,
-  "calls": 1830,
-  "failed": 610,
+  "calls": 1647,
+  "failed": 549,
   "error": "Last.fm error 33: Pro Required - The owner of this API key must have an active Pro subscription to call this method",
   "enabled": true
  }
