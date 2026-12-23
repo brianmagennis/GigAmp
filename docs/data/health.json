@@ -4,19 +4,19 @@
    "sources": {
     "songkick": {
      "first_seen": "2026-12-02T12:32:24+00:00",
-     "ok": false,
-     "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/27398-canada-vancouver",
-     "checked_at": "2026-12-22T20:28:12+00:00",
-     "last_ok": "2026-12-20T18:40:17+00:00",
+     "ok": true,
+     "error": null,
+     "checked_at": "2026-12-23T20:01:47+00:00",
+     "last_ok": "2026-12-23T20:01:47+00:00",
      "events": 100
     },
     "do604": {
      "first_seen": "2026-12-03T16:42:52+00:00",
      "ok": true,
-     "events": 149,
+     "events": 157,
      "error": null,
-     "checked_at": "2026-12-20T18:40:17+00:00",
-     "last_ok": "2026-12-20T18:40:17+00:00"
+     "checked_at": "2026-12-23T20:01:47+00:00",
+     "last_ok": "2026-12-23T20:01:47+00:00"
     }
    }
   },
@@ -26,7 +26,7 @@
      "first_seen": "2026-12-02T12:32:24+00:00",
      "ok": false,
      "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24523-uk-belfast",
-     "checked_at": "2026-12-22T20:28:12+00:00",
+     "checked_at": "2026-12-23T20:01:47+00:00",
      "events": 50,
      "last_ok": "2026-12-21T22:09:23+00:00"
     },
@@ -47,7 +47,7 @@
      "ok": false,
      "events": 200,
      "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/24473-uk-glasgow",
-     "checked_at": "2026-12-22T20:28:12+00:00",
+     "checked_at": "2026-12-23T20:01:47+00:00",
      "last_ok": "2026-12-20T18:40:17+00:00"
     },
     "skiddle": {
@@ -61,7 +61,7 @@
    }
   }
  },
- "checked_at": "2026-12-22T20:28:12+00:00",
+ "checked_at": "2026-12-23T20:01:47+00:00",
  "spotify": {
   "at": "2026-12-22T20:28:13+00:00",
   "calls": 2,

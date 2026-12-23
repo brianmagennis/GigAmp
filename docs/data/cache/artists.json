@@ -61851,21 +61851,10 @@
 },
 "felix cartal": {
 "query": "Felix Cartal",
-"fetched_at": "2026-11-22T20:47:07+00:00",
-"reach": {
-"listeners": 337845,
-"playcount": 3212861,
-"tags": [
-"electro",
-"electronic",
-"dirty electro",
-"house"
-],
-"tier": 3,
-"lastfm_url": "https://www.last.fm/music/Felix+Cartal",
-"mbid": "7208d210-66d4-413a-90c3-167b2e6bd4fb"
-},
+"fetched_at": "2026-12-23T20:04:44+00:00",
+"reach": null,
 "matcher": 4,
+"lfm_checked": false,
 "spotify_id": "6roDXEmZ6AARdOUv6x5U2v",
 "spotify_name": "Felix Cartal",
 "url": "https://open.spotify.com/artist/6roDXEmZ6AARdOUv6x5U2v",
@@ -61874,6 +61863,17 @@
 "followers": null,
 "image": "https://i.scdn.co/image/ab6761610000f17845f2e8aaf2a8e9c2ad7fa43a",
 "tracks": [
+{
+"id": "0lPZ8UNB5bmvhn7ba8faJi",
+"uri": "spotify:track:0lPZ8UNB5bmvhn7ba8faJi",
+"name": "Mine",
+"popularity": null,
+"album": "Mine",
+"album_type": "single",
+"release_date": "2020-03-13",
+"duration_ms": 200747,
+"explicit": false
+},
 {
 "id": "53hNIcq8OLj9OUNvQ4ulFM",
 "uri": "spotify:track:53hNIcq8OLj9OUNvQ4ulFM",
@@ -61884,39 +61884,17 @@
 "release_date": "2019-02-14",
 "duration_ms": 194871,
 "explicit": false
-},
-{
-"id": "0DTtMH8wB4UiRCjk6NgWl5",
-"uri": "spotify:track:0DTtMH8wB4UiRCjk6NgWl5",
-"name": "Get What You Give",
-"popularity": null,
-"album": "Get What You Give",
-"album_type": "single",
-"release_date": "2017-03-24",
-"duration_ms": 219173,
-"explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "7208d210-66d4-413a-90c3-167b2e6bd4fb"
+"rank_source": "search",
+"mbid": null
 },
 "no thanks": {
 "query": "NO THANKS",
-"fetched_at": "2026-11-22T20:47:07+00:00",
-"reach": {
-"listeners": 15488,
-"playcount": 88185,
-"tags": [
-"hardcore punk",
-"hardcore",
-"punk",
-"punk rock"
-],
-"tier": 2,
-"lastfm_url": "https://www.last.fm/music/no+thanks",
-"mbid": null
-},
+"fetched_at": "2026-12-23T20:05:09+00:00",
+"reach": null,
 "matcher": 4,
+"lfm_checked": false,
 "spotify_id": "1RyEwwco6XV0jQnxLgCU34",
 "spotify_name": "No Thanks",
 "url": "https://open.spotify.com/artist/1RyEwwco6XV0jQnxLgCU34",
@@ -61926,29 +61904,29 @@
 "image": "https://i.scdn.co/image/ab6761610000f1789a44eaafba45eddc3e902b26",
 "tracks": [
 {
-"id": "59FXd5Osipx4kSAK2jhJlR",
-"uri": "spotify:track:59FXd5Osipx4kSAK2jhJlR",
-"name": "Bongo",
+"id": "2alxN3uT1DES1HspWPUjZW",
+"uri": "spotify:track:2alxN3uT1DES1HspWPUjZW",
+"name": "Where I Be",
 "popularity": null,
-"album": "Bongo",
+"album": "Where I Be",
 "album_type": "single",
-"release_date": "2021-11-19",
-"duration_ms": 142857,
+"release_date": "2026-02-27",
+"duration_ms": 167343,
 "explicit": false
 },
 {
-"id": "4jdCgcpJRwRZ59OJDJ2VnF",
-"uri": "spotify:track:4jdCgcpJRwRZ59OJDJ2VnF",
-"name": "Oldskool",
+"id": "1RuV6ibdjBiAyv3xS4RhI2",
+"uri": "spotify:track:1RuV6ibdjBiAyv3xS4RhI2",
+"name": "Tequila Bounce",
 "popularity": null,
-"album": "Oldskool",
+"album": "Tequila Bounce",
 "album_type": "single",
-"release_date": "2024-03-08",
-"duration_ms": 181874,
+"release_date": "2026-09-04",
+"duration_ms": 169846,
 "explicit": false
 }
 ],
-"rank_source": "lastfm",
+"rank_source": "search",
 "mbid": null
 },
 "punitive damage": {
