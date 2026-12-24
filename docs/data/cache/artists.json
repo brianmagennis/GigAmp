@@ -3865,51 +3865,6 @@
 "skip_reason": "not_on_lastfm",
 "matcher": 4
 },
-"andy davco": {
-"query": "Andy Davco",
-"fetched_at": "2026-09-07T06:59:17+00:00",
-"reach": {
-"listeners": 18,
-"playcount": 264,
-"tags": [],
-"tier": 1,
-"lastfm_url": "https://www.last.fm/music/Andy+Davco",
-"mbid": null
-},
-"spotify_id": "2BvsokvGcpwi1tb2yUP1le",
-"spotify_name": "Andy Davco",
-"url": "https://open.spotify.com/artist/2BvsokvGcpwi1tb2yUP1le",
-"genres": [],
-"popularity": null,
-"followers": null,
-"image": "https://i.scdn.co/image/ab6761610000f1786e53da8556314f20dc097515",
-"tracks": [
-{
-"id": "41Y33Kfn6DGxmz38fs6L1N",
-"uri": "spotify:track:41Y33Kfn6DGxmz38fs6L1N",
-"name": "Close to You",
-"popularity": null,
-"album": "Close to You",
-"album_type": "single",
-"release_date": "2021",
-"duration_ms": 227866,
-"explicit": false
-},
-{
-"id": "1jJk4vcFve11Zo2eiF2LQO",
-"uri": "spotify:track:1jJk4vcFve11Zo2eiF2LQO",
-"name": "Si Te Vas",
-"popularity": null,
-"album": "Si Te Vas",
-"album_type": "single",
-"release_date": "2025-08-20",
-"duration_ms": 176502,
-"explicit": false
-}
-],
-"rank_source": "lastfm",
-"matcher": 4
-},
 "seedhe maut": {
 "query": "Seedhe Maut",
 "fetched_at": "2026-09-07T06:59:18+00:00",
@@ -35671,29 +35626,29 @@
 },
 "mauvey": {
 "query": "Mauvey",
-"fetched_at": "2026-10-19T20:02:20+00:00",
-"reach": {
-"listeners": 4090,
-"playcount": 19025,
-"tags": [
-"soul",
-"hip hop",
-"rnb",
-"hip-hop"
-],
-"tier": 1,
-"lastfm_url": "https://www.last.fm/music/Mauvey",
-"mbid": "a711daa7-6e6f-4491-b1aa-f6e3158b6b9d"
-},
+"fetched_at": "2026-12-24T21:04:23+00:00",
+"reach": null,
 "matcher": 4,
+"lfm_checked": false,
 "spotify_id": "6AdFoQsWjrVfWwi4BWYXCH",
 "spotify_name": "MAUVEY",
 "url": "https://open.spotify.com/artist/6AdFoQsWjrVfWwi4BWYXCH",
 "genres": [],
 "popularity": null,
 "followers": null,
-"image": "https://i.scdn.co/image/ab6761610000f178cce01a83a4e9511862bf20d7",
+"image": "https://i.scdn.co/image/ab6761610000f17816553b3d3f08095590d626b2",
 "tracks": [
+{
+"id": "1bpbJwms5GlYoAfirz2Ygn",
+"uri": "spotify:track:1bpbJwms5GlYoAfirz2Ygn",
+"name": "I Won't Lie",
+"popularity": null,
+"album": "I Won't Lie",
+"album_type": "single",
+"release_date": "2021-10-22",
+"duration_ms": 203209,
+"explicit": false
+},
 {
 "id": "64XitVsVmZjgeFvS3HP4Jd",
 "uri": "spotify:track:64XitVsVmZjgeFvS3HP4Jd",
@@ -35704,21 +35659,10 @@
 "release_date": "2023-04-14",
 "duration_ms": 178510,
 "explicit": false
-},
-{
-"id": "4Y6OrEOO2tgvmLuqLPV7W8",
-"uri": "spotify:track:4Y6OrEOO2tgvmLuqLPV7W8",
-"name": "THE KING",
-"popularity": null,
-"album": "BEFORE THE ALBUM 2: a brief overview",
-"album_type": "album",
-"release_date": "2023-04-14",
-"duration_ms": 166560,
-"explicit": false
 }
 ],
-"rank_source": "lastfm",
-"mbid": "a711daa7-6e6f-4491-b1aa-f6e3158b6b9d"
+"rank_source": "search",
+"mbid": null
 },
 "dj habibeats": {
 "query": "DJ Habibeats",
@@ -85728,6 +85672,800 @@
 "release_date": "2025-07-25",
 "duration_ms": 157950,
 "explicit": true
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"practica": {
+"query": "Practica",
+"fetched_at": "2026-12-24T20:28:57+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "69xBE21GDDj06bTSlIL1Hu",
+"spotify_name": "Practica",
+"url": "https://open.spotify.com/artist/69xBE21GDDj06bTSlIL1Hu",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f1788d62bdef2f80fd67c58f4864",
+"tracks": [],
+"rank_source": "search",
+"mbid": null
+},
+"baggage claim": {
+"query": "Baggage Claim",
+"fetched_at": "2026-12-24T20:29:23+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "32ejHLjf2JSj46VwgHpdP8",
+"spotify_name": "Baggage Claim",
+"url": "https://open.spotify.com/artist/32ejHLjf2JSj46VwgHpdP8",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178c625589cef5651633484aaf0",
+"tracks": [
+{
+"id": "4D6ktJecs7nrIlusmwe01n",
+"uri": "spotify:track:4D6ktJecs7nrIlusmwe01n",
+"name": "Nothing New",
+"popularity": null,
+"album": "Nothing New",
+"album_type": "single",
+"release_date": "2026-04-03",
+"duration_ms": 325714,
+"explicit": false
+},
+{
+"id": "0yVkrh09SLHbP5mVAl4njN",
+"uri": "spotify:track:0yVkrh09SLHbP5mVAl4njN",
+"name": "Poetry Slam! (Live at Green Auto Studios)",
+"popularity": null,
+"album": "3 Songs with Gigpit (Live at Green Auto Studios)",
+"album_type": "single",
+"release_date": "2026-08-13",
+"duration_ms": 192214,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"dirty bellows": {
+"query": "Dirty Bellows",
+"fetched_at": "2026-12-24T20:37:28+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "23D5Et2Vs2e7UWIJMsfUm9",
+"spotify_name": "Dirty Bellows",
+"url": "https://open.spotify.com/artist/23D5Et2Vs2e7UWIJMsfUm9",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178dd24415f4f254ee484d7642e",
+"tracks": [
+{
+"id": "62uwuNKIuon1mEa6dZwrSV",
+"uri": "spotify:track:62uwuNKIuon1mEa6dZwrSV",
+"name": "Never Give Up",
+"popularity": null,
+"album": "Never Give Up",
+"album_type": "single",
+"release_date": "2026-12-05",
+"duration_ms": 117272,
+"explicit": false
+},
+{
+"id": "0TUq7ExnzOt24f0mNbr3Hw",
+"uri": "spotify:track:0TUq7ExnzOt24f0mNbr3Hw",
+"name": "Final Frog Bonita",
+"popularity": null,
+"album": "Final Frog Bonita",
+"album_type": "single",
+"release_date": "2022-11-07",
+"duration_ms": 131250,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"kim mitchell": {
+"query": "Kim Mitchell",
+"fetched_at": "2026-12-24T20:59:54+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "5P6mPJKEwpIgjFIIFZhEma",
+"spotify_name": "Kim Mitchell",
+"url": "https://open.spotify.com/artist/5P6mPJKEwpIgjFIIFZhEma",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab67616d000048519284ef018884f56cea5d4623",
+"tracks": [
+{
+"id": "2hBIsykg65uNCbWHqcI81n",
+"uri": "spotify:track:2hBIsykg65uNCbWHqcI81n",
+"name": "Easy To Tame",
+"popularity": null,
+"album": "Shakin' Like A Human Being",
+"album_type": "album",
+"release_date": "1986-06-13",
+"duration_ms": 254306,
+"explicit": false
+},
+{
+"id": "4kVGbzriXY198lnNeh3nAv",
+"uri": "spotify:track:4kVGbzriXY198lnNeh3nAv",
+"name": "Patio Lanterns",
+"popularity": null,
+"album": "Shakin' Like A Human Being",
+"album_type": "album",
+"release_date": "1986-06-13",
+"duration_ms": 208760,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"atmosphere": {
+"query": "Atmosphere",
+"fetched_at": "2026-12-24T21:00:19+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "1GAS0rb4L8VTPvizAx2O9J",
+"spotify_name": "Atmosphere",
+"url": "https://open.spotify.com/artist/1GAS0rb4L8VTPvizAx2O9J",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178b4a908c13fa0ab4cfd6fab4c",
+"tracks": [
+{
+"id": "76xfSfbw0byLqMHykJyPru",
+"uri": "spotify:track:76xfSfbw0byLqMHykJyPru",
+"name": "GodLovesUgly - Remix",
+"popularity": null,
+"album": "GodLovesUgly (Remix)",
+"album_type": "single",
+"release_date": "2020-06-23",
+"duration_ms": 184421,
+"explicit": true
+},
+{
+"id": "3iyrjnobBKSVcQvXrygk1b",
+"uri": "spotify:track:3iyrjnobBKSVcQvXrygk1b",
+"name": "The Loser Wins",
+"popularity": null,
+"album": "To All My Friends, Blood Makes The Blade Holy: The Atmosphere EPs",
+"album_type": "album",
+"release_date": "2010-09-07",
+"duration_ms": 216186,
+"explicit": true
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"souls of mischief": {
+"query": "Souls of Mischief",
+"fetched_at": "2026-12-24T21:00:43+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "5Rzqmz1zAszembFHGZQuAt",
+"spotify_name": "Souls Of Mischief",
+"url": "https://open.spotify.com/artist/5Rzqmz1zAszembFHGZQuAt",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f17877f22a53b5c7965572c5480c",
+"tracks": [
+{
+"id": "0PV1TFUMTBrDETzW6KQulB",
+"uri": "spotify:track:0PV1TFUMTBrDETzW6KQulB",
+"name": "93 'Til Infinity",
+"popularity": null,
+"album": "93 'til Infinity",
+"album_type": "album",
+"release_date": "1993-02-13",
+"duration_ms": 286440,
+"explicit": false
+},
+{
+"id": "2eNSieyqDoZMa3yOSagR4q",
+"uri": "spotify:track:2eNSieyqDoZMa3yOSagR4q",
+"name": "Step To My Girl",
+"popularity": null,
+"album": "Hiero Oldies: Volume One",
+"album_type": "compilation",
+"release_date": "2003-12-13",
+"duration_ms": 248800,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"mac lethal": {
+"query": "Mac Lethal",
+"fetched_at": "2026-12-24T21:01:08+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "37xeUAohEFPICmvIRw4jil",
+"spotify_name": "Mac Lethal",
+"url": "https://open.spotify.com/artist/37xeUAohEFPICmvIRw4jil",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f1783e13543f909ac32927bff8af",
+"tracks": [
+{
+"id": "7KOHzmLzRDR2mwbgQilAtj",
+"uri": "spotify:track:7KOHzmLzRDR2mwbgQilAtj",
+"name": "Angel of Death (feat. Tech N9ne)",
+"popularity": null,
+"album": "Congratulations",
+"album_type": "album",
+"release_date": "2016-09-13",
+"duration_ms": 187826,
+"explicit": true
+},
+{
+"id": "2AGw02FLregDr4QQ2LbzIq",
+"uri": "spotify:track:2AGw02FLregDr4QQ2LbzIq",
+"name": "Alphabet Insanity",
+"popularity": null,
+"album": "Alphabet Insanity",
+"album_type": "single",
+"release_date": "2014-02-20",
+"duration_ms": 114973,
+"explicit": true
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"blueprint": {
+"query": "Blueprint",
+"fetched_at": "2026-12-24T21:01:32+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "0oH5s9LtbS4emEnt90vY4s",
+"spotify_name": "Blueprint",
+"url": "https://open.spotify.com/artist/0oH5s9LtbS4emEnt90vY4s",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178900eaa7d6a6291dfd4534bbf",
+"tracks": [
+{
+"id": "2jPs3e818wRQElnJ3lBqag",
+"uri": "spotify:track:2jPs3e818wRQElnJ3lBqag",
+"name": "Persevere",
+"popularity": null,
+"album": "King No Crown",
+"album_type": "album",
+"release_date": "2015-04-28",
+"duration_ms": 270440,
+"explicit": true
+},
+{
+"id": "2h8VF6qMNVHT9a8VreLSQw",
+"uri": "spotify:track:2h8VF6qMNVHT9a8VreLSQw",
+"name": "No Half Smokin",
+"popularity": null,
+"album": "Iron & Niacin",
+"album_type": "album",
+"release_date": "2005",
+"duration_ms": 214426,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"simple plan": {
+"query": "Simple Plan",
+"fetched_at": "2026-12-24T21:02:33+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "2p4FqHnazRucYQHyDCdBrJ",
+"spotify_name": "Simple Plan",
+"url": "https://open.spotify.com/artist/2p4FqHnazRucYQHyDCdBrJ",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178f8a6c76b696c37d752a6797e",
+"tracks": [
+{
+"id": "4j3X4KX8rURekAVIFUhI23",
+"uri": "spotify:track:4j3X4KX8rURekAVIFUhI23",
+"name": "Perfect",
+"popularity": null,
+"album": "No Pads, No Helmets...Just Balls (15th Anniversary Tour Edition)",
+"album_type": "album",
+"release_date": "2002-03-19",
+"duration_ms": 277026,
+"explicit": false
+},
+{
+"id": "10rChmECwPcvTTj4w07hq4",
+"uri": "spotify:track:10rChmECwPcvTTj4w07hq4",
+"name": "Welcome to My Life",
+"popularity": null,
+"album": "Still Not Getting Any...",
+"album_type": "album",
+"release_date": "2004-10-25",
+"duration_ms": 206773,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"marianas trench": {
+"query": "Marianas Trench",
+"fetched_at": "2026-12-24T21:02:58+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "68EB3QvNdVLkC7SAgDbHIR",
+"spotify_name": "Marianas Trench",
+"url": "https://open.spotify.com/artist/68EB3QvNdVLkC7SAgDbHIR",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f1787cee9a357ad7f5b4cf26cc93",
+"tracks": [
+{
+"id": "4tXFBrAqgKv8NmpUKf4n3l",
+"uri": "spotify:track:4tXFBrAqgKv8NmpUKf4n3l",
+"name": "Fallout",
+"popularity": null,
+"album": "Ever After",
+"album_type": "album",
+"release_date": "2011-11-21",
+"duration_ms": 254346,
+"explicit": true
+},
+{
+"id": "0CDUAU4qdrBWhLUsaw4TLF",
+"uri": "spotify:track:0CDUAU4qdrBWhLUsaw4TLF",
+"name": "Desperate Measures",
+"popularity": null,
+"album": "Ever After",
+"album_type": "album",
+"release_date": "2011-11-21",
+"duration_ms": 228586,
+"explicit": true
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"bowling for soup": {
+"query": "Bowling for Soup",
+"fetched_at": "2026-12-24T21:03:22+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "5ND0mGcL9SKSjWIjPd0xIb",
+"spotify_name": "Bowling For Soup",
+"url": "https://open.spotify.com/artist/5ND0mGcL9SKSjWIjPd0xIb",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f1782636fa6bb6cb7eed65b3e80f",
+"tracks": [
+{
+"id": "5oQcOu1omDykbIPSdSQQNJ",
+"uri": "spotify:track:5oQcOu1omDykbIPSdSQQNJ",
+"name": "1985",
+"popularity": null,
+"album": "A Hangover You Don't Deserve",
+"album_type": "album",
+"release_date": "2004",
+"duration_ms": 193000,
+"explicit": false
+},
+{
+"id": "6TclVCUxDQm9s3Bey6Ao8H",
+"uri": "spotify:track:6TclVCUxDQm9s3Bey6Ao8H",
+"name": "Almost",
+"popularity": null,
+"album": "A Hangover You Don't Deserve",
+"album_type": "album",
+"release_date": "2004",
+"duration_ms": 206160,
+"explicit": true
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"talib kweli": {
+"query": "Talib Kweli",
+"fetched_at": "2026-12-24T21:03:59+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "0lEssBAxQl2In4RpaB1C2Y",
+"spotify_name": "Talib Kweli",
+"url": "https://open.spotify.com/artist/0lEssBAxQl2In4RpaB1C2Y",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178aa21eb7ae46564e77e8ec4bf",
+"tracks": [
+{
+"id": "1LM6EReMkAxuDXDF26ekl2",
+"uri": "spotify:track:1LM6EReMkAxuDXDF26ekl2",
+"name": "Get By",
+"popularity": null,
+"album": "Quality",
+"album_type": "album",
+"release_date": "2002-12-16",
+"duration_ms": 227426,
+"explicit": true
+},
+{
+"id": "4lHN90buToyId0wJsdl7ij",
+"uri": "spotify:track:4lHN90buToyId0wJsdl7ij",
+"name": "Just Begun (feat. Jay Electronica, J. Cole and Mos Def)",
+"popularity": null,
+"album": "Revolutions Per Minute",
+"album_type": "album",
+"release_date": "2010-05-18",
+"duration_ms": 227373,
+"explicit": true
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"bonnie prince billy": {
+"query": "Bonnie 'Prince' Billy",
+"fetched_at": "2026-12-24T21:05:24+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "2zAvisjImPICTNsRgagqlV",
+"spotify_name": "Bonnie Prince Billy",
+"url": "https://open.spotify.com/artist/2zAvisjImPICTNsRgagqlV",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f17845934d2ce0ce5e5a6299b2c3",
+"tracks": [
+{
+"id": "6M2zCT4fXGdtHu2E0yjiSj",
+"uri": "spotify:track:6M2zCT4fXGdtHu2E0yjiSj",
+"name": "The Dragon Song",
+"popularity": null,
+"album": "Pete's Dragon (Original Motion Picture Soundtrack)",
+"album_type": "compilation",
+"release_date": "2016-08-12",
+"duration_ms": 148346,
+"explicit": false
+},
+{
+"id": "6lXrcWWjAkQF4Qwiw5uqFI",
+"uri": "spotify:track:6lXrcWWjAkQF4Qwiw5uqFI",
+"name": "Intentional Injury - From The HBO Series True Detective",
+"popularity": null,
+"album": "Intentional Injury (From The HBO Series True Detective)",
+"album_type": "single",
+"release_date": "2015-07-07",
+"duration_ms": 144960,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"alien ant farm": {
+"query": "Alien Ant Farm",
+"fetched_at": "2026-12-24T21:05:49+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "6TZdvF1kFzwnQLgHQynzsO",
+"spotify_name": "Alien Ant Farm",
+"url": "https://open.spotify.com/artist/6TZdvF1kFzwnQLgHQynzsO",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178cd0da055d40b0dcd897bc261",
+"tracks": [
+{
+"id": "4kBVOtBs3YunWqXO7yD2Di",
+"uri": "spotify:track:4kBVOtBs3YunWqXO7yD2Di",
+"name": "Smooth Criminal - 2026 Remastered",
+"popularity": null,
+"album": "ANThology (2026 Remastered)",
+"album_type": "album",
+"release_date": "2001",
+"duration_ms": 209066,
+"explicit": false
+},
+{
+"id": "3TTOIyuNu8s4luIZyXcOYs",
+"uri": "spotify:track:3TTOIyuNu8s4luIZyXcOYs",
+"name": "Movies - 2026 Remastered",
+"popularity": null,
+"album": "ANThology (2026 Remastered)",
+"album_type": "album",
+"release_date": "2001",
+"duration_ms": 195600,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"red bull": {
+"query": "Red Bull",
+"fetched_at": "2026-12-24T21:06:38+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "3TvTKkstFvAp3rEz5BjznS",
+"spotify_name": "Red Bull",
+"url": "https://open.spotify.com/artist/3TvTKkstFvAp3rEz5BjznS",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab67616d000048515182e12df7693418d63020a2",
+"tracks": [],
+"rank_source": "search",
+"mbid": null
+},
+"snuts": {
+"query": "The Snuts",
+"fetched_at": "2026-12-24T21:16:45+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "4AzAfQNuAyKOFG4DZMsdAo",
+"spotify_name": "The Snuts",
+"url": "https://open.spotify.com/artist/4AzAfQNuAyKOFG4DZMsdAo",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178de735c4730913f4ad42621af",
+"tracks": [
+{
+"id": "77eb7DGxwuA3ID69HQeDsE",
+"uri": "spotify:track:77eb7DGxwuA3ID69HQeDsE",
+"name": "Always",
+"popularity": null,
+"album": "W.L. (Deluxe)",
+"album_type": "album",
+"release_date": "2021-04-02",
+"duration_ms": 203949,
+"explicit": false
+},
+{
+"id": "2yJrBMZpkZ1KvMYxYvRGOO",
+"uri": "spotify:track:2yJrBMZpkZ1KvMYxYvRGOO",
+"name": "Seasons",
+"popularity": null,
+"album": "Seasons",
+"album_type": "single",
+"release_date": "2018-06-22",
+"duration_ms": 199273,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"vnv nation": {
+"query": "VNV Nation",
+"fetched_at": "2026-12-24T21:17:09+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "4KlYg0F5KG9QNDFKaeTNAy",
+"spotify_name": "VNV Nation",
+"url": "https://open.spotify.com/artist/4KlYg0F5KG9QNDFKaeTNAy",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178345be110699a051c0c41815e",
+"tracks": [
+{
+"id": "273tTmuqkEXRpYdFKx9iKm",
+"uri": "spotify:track:273tTmuqkEXRpYdFKx9iKm",
+"name": "Illusion",
+"popularity": null,
+"album": "Judgement",
+"album_type": "album",
+"release_date": "2007-04-12",
+"duration_ms": 286960,
+"explicit": false
+},
+{
+"id": "4x14D154LPjxTIn0Li5kiF",
+"uri": "spotify:track:4x14D154LPjxTIn0Li5kiF",
+"name": "When Is the Future?",
+"popularity": null,
+"album": "Noire",
+"album_type": "album",
+"release_date": "2018-10-12",
+"duration_ms": 311333,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"contention": {
+"query": "Contention",
+"fetched_at": "2026-12-24T21:17:34+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "5uM6mGgoFoetH7VkSY5wIU",
+"spotify_name": "Contention",
+"url": "https://open.spotify.com/artist/5uM6mGgoFoetH7VkSY5wIU",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178a41f7b64a02211d07224e1d2",
+"tracks": [
+{
+"id": "2d62muhvrRKa8OWsN9G141",
+"uri": "spotify:track:2d62muhvrRKa8OWsN9G141",
+"name": "Contention",
+"popularity": null,
+"album": "Artillery From Heaven",
+"album_type": "album",
+"release_date": "2024-05-03",
+"duration_ms": 72612,
+"explicit": false
+},
+{
+"id": "4dsq0M0R3o4819OAcunrVR",
+"uri": "spotify:track:4dsq0M0R3o4819OAcunrVR",
+"name": "Second Sun",
+"popularity": null,
+"album": "Nuclear Summer",
+"album_type": "single",
+"release_date": "2026-08-21",
+"duration_ms": 131149,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"crowquill": {
+"query": "Crowquill",
+"fetched_at": "2026-12-24T21:17:58+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "6pUEVEFvxk4xakMzo6wHFR",
+"spotify_name": "Crowquill",
+"url": "https://open.spotify.com/artist/6pUEVEFvxk4xakMzo6wHFR",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f178f2121e034e0953507d3287d0",
+"tracks": [
+{
+"id": "3EvrbDoQB7nbKUdidOZfkr",
+"uri": "spotify:track:3EvrbDoQB7nbKUdidOZfkr",
+"name": "Everything (I Need To Know)",
+"popularity": null,
+"album": "Slept With Cannula",
+"album_type": "album",
+"release_date": "2026-11-20",
+"duration_ms": 235881,
+"explicit": false
+},
+{
+"id": "5pLFRWT6vXYrdInp3eFjMJ",
+"uri": "spotify:track:5pLFRWT6vXYrdInp3eFjMJ",
+"name": "Flatliner",
+"popularity": null,
+"album": "Slept With Cannula",
+"album_type": "album",
+"release_date": "2026-11-20",
+"duration_ms": 153300,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"scouting for girls": {
+"query": "Scouting for Girls",
+"fetched_at": "2026-12-24T21:18:48+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "2wpJOPmf1TIOzrB9mzHifd",
+"spotify_name": "Scouting For Girls",
+"url": "https://open.spotify.com/artist/2wpJOPmf1TIOzrB9mzHifd",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f1784a65fb59df4f6b05f924ee13",
+"tracks": [
+{
+"id": "0XXyGdcVEHZ6CnmAlNsqKl",
+"uri": "spotify:track:0XXyGdcVEHZ6CnmAlNsqKl",
+"name": "This Ain't a Love Song",
+"popularity": null,
+"album": "Everybody Wants To Be On TV",
+"album_type": "album",
+"release_date": "2010-06-23",
+"duration_ms": 210680,
+"explicit": false
+},
+{
+"id": "17leTzpwQBLeqJRYzhJKbi",
+"uri": "spotify:track:17leTzpwQBLeqJRYzhJKbi",
+"name": "Heartbeat",
+"popularity": null,
+"album": "Scouting For Girls (Expanded Edition)",
+"album_type": "album",
+"release_date": "2007-09-17",
+"duration_ms": 175906,
+"explicit": false
+}
+],
+"rank_source": "search",
+"mbid": null
+},
+"melrose avenue": {
+"query": "Melrose Avenue",
+"fetched_at": "2026-12-24T21:19:12+00:00",
+"reach": null,
+"matcher": 4,
+"lfm_checked": false,
+"spotify_id": "21VOqis8anMJTRx6GqI13b",
+"spotify_name": "Melrose Avenue",
+"url": "https://open.spotify.com/artist/21VOqis8anMJTRx6GqI13b",
+"genres": [],
+"popularity": null,
+"followers": null,
+"image": "https://i.scdn.co/image/ab6761610000f17887cee1a1825b453f7c5bc36e",
+"tracks": [
+{
+"id": "1kKqIOFSf44mhFdtqyq1z6",
+"uri": "spotify:track:1kKqIOFSf44mhFdtqyq1z6",
+"name": "Drown",
+"popularity": null,
+"album": "Drown",
+"album_type": "single",
+"release_date": "2026-09-18",
+"duration_ms": 235962,
+"explicit": false
+},
+{
+"id": "1f2nhQZWeOJqACj8WW71Rw",
+"uri": "spotify:track:1f2nhQZWeOJqACj8WW71Rw",
+"name": "Fool and The Beggar",
+"popularity": null,
+"album": "Fool and The Beggar",
+"album_type": "single",
+"release_date": "2023-12-08",
+"duration_ms": 228200,
+"explicit": false
 }
 ],
 "rank_source": "search",

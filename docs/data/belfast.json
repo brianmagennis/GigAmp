@@ -3,23 +3,11 @@
  "city_name": "Belfast, NI",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-22T21:30:55+00:00",
- "scraped_at": "2026-12-21T22:09:25+00:00",
+ "generated_at": "2026-12-24T21:19:37+00:00",
+ "scraped_at": "2026-12-24T20:05:12+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
  "venues": {
-  "waterfront-hall": {
-   "name": "Waterfront Hall",
-   "aliases": [],
-   "lat": 54.59653,
-   "lng": -5.92111
-  },
-  "ulster-hall": {
-   "name": "Ulster Hall",
-   "aliases": [],
-   "lat": 54.59446,
-   "lng": -5.931
-  },
   "shorts-recreation-club": {
    "name": "Shorts Recreation Club",
    "aliases": [],
@@ -100,11 +88,25 @@
    "lat": 54.61462,
    "lng": -5.90435
   },
+  "ulster-hall": {
+   "name": "Ulster Hall",
+   "aliases": [],
+   "lat": 54.59446,
+   "lng": -5.931
+  },
   "voodoo": {
    "name": "Voodoo",
-   "aliases": [],
+   "aliases": [
+    "Voodoo Belfast"
+   ],
    "lat": 54.59865,
    "lng": -5.93169
+  },
+  "waterfront-hall": {
+   "name": "Waterfront Hall",
+   "aliases": [],
+   "lat": 54.59653,
+   "lng": -5.92111
   },
   "mandela-hall": {
    "name": "Mandela Hall",
@@ -118,11 +120,25 @@
    "lat": 54.59823,
    "lng": -5.92114
   },
+  "the-deer-s-head": {
+   "name": "The Deer's Head",
+   "aliases": [
+    "Deer's Head Music Hall"
+   ],
+   "lat": 54.60171,
+   "lng": -5.93078
+  },
   "happy-s": {
    "name": "Happy's",
    "aliases": [],
    "lat": 54.5833491,
    "lng": -5.9450819
+  },
+  "lansdowne-court-hotel": {
+   "name": "Lansdowne Court Hotel",
+   "aliases": [],
+   "lat": 54.6337066,
+   "lng": -5.9357351
   }
  },
  "big_venues": [
@@ -140,68 +156,6 @@
   "songkick"
  ],
  "events": [
-  {
-   "id": "43474028",
-   "name": "Rachel Tucker @ Waterfront Hall",
-   "source": "songkick",
-   "date": "2026-12-21",
-   "start": "2026-12-21T18:30:00",
-   "venue": "Waterfront Hall",
-   "venue_id": "waterfront-hall",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43474028-rachel-tucker-at-waterfront-hall",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59653,
-   "lng": -5.92111,
-   "headliner": "Rachel Tucker",
-   "artists": [
-    {
-     "name": "Rachel Tucker",
-     "spotify_name": "Rachel Tucker",
-     "spotify_id": "35yUynoQatwpDffROfgeZY",
-     "url": "https://open.spotify.com/artist/35yUynoQatwpDffROfgeZY",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f1785e69751959375e8e66250ac3",
-     "tracks": [
-      {
-       "id": "7HxI51bKxmKyFJ1FT1MzFL",
-       "uri": "spotify:track:7HxI51bKxmKyFJ1FT1MzFL",
-       "name": "Happier Than Ever",
-       "popularity": null,
-       "album": "Happier Than Ever",
-       "album_type": "single",
-       "release_date": "2023-10-27",
-       "duration_ms": 320652,
-       "explicit": true
-      },
-      {
-       "id": "7Fkdo9dC2EHGn9cwt9rGqI",
-       "uri": "spotify:track:7Fkdo9dC2EHGn9cwt9rGqI",
-       "name": "Defying Gravity",
-       "popularity": null,
-       "album": "The Reason",
-       "album_type": "album",
-       "release_date": "2013-09-29",
-       "duration_ms": 251812,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
   {
    "id": "43540049",
    "name": "David Holmes @ Shorts Recreation Club",
@@ -2602,6 +2556,370 @@
      ]
     }
    ]
+  },
+  {
+   "id": "433404472",
+   "name": "The Snuts @ Limelight 2",
+   "source": "songkick",
+   "date": "2027-01-26",
+   "start": "2027-01-26T19:00:00",
+   "venue": "Limelight 1",
+   "venue_id": "limelight-1",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43340447-snuts-at-limelight-2",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "headliner": "The Snuts",
+   "artists": [
+    {
+     "name": "The Snuts",
+     "spotify_name": "The Snuts",
+     "spotify_id": "4AzAfQNuAyKOFG4DZMsdAo",
+     "url": "https://open.spotify.com/artist/4AzAfQNuAyKOFG4DZMsdAo",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178de735c4730913f4ad42621af",
+     "tracks": [
+      {
+       "id": "77eb7DGxwuA3ID69HQeDsE",
+       "uri": "spotify:track:77eb7DGxwuA3ID69HQeDsE",
+       "name": "Always",
+       "popularity": null,
+       "album": "W.L. (Deluxe)",
+       "album_type": "album",
+       "release_date": "2021-04-02",
+       "duration_ms": 203949,
+       "explicit": false
+      },
+      {
+       "id": "2yJrBMZpkZ1KvMYxYvRGOO",
+       "uri": "spotify:track:2yJrBMZpkZ1KvMYxYvRGOO",
+       "name": "Seasons",
+       "popularity": null,
+       "album": "Seasons",
+       "album_type": "single",
+       "release_date": "2018-06-22",
+       "duration_ms": 199273,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "42878309",
+   "name": "VNV Nation @ Voodoo",
+   "source": "songkick",
+   "date": "2027-01-27",
+   "start": "2027-01-27",
+   "venue": "Voodoo",
+   "venue_id": "voodoo",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/42878309-vnv-nation-at-voodoo",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59865,
+   "lng": -5.93169,
+   "headliner": "VNV Nation",
+   "artists": [
+    {
+     "name": "VNV Nation",
+     "spotify_name": "VNV Nation",
+     "spotify_id": "4KlYg0F5KG9QNDFKaeTNAy",
+     "url": "https://open.spotify.com/artist/4KlYg0F5KG9QNDFKaeTNAy",
+     "genres": [],
+     "songkick_genres": [
+      "electronic"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178345be110699a051c0c41815e",
+     "tracks": [
+      {
+       "id": "273tTmuqkEXRpYdFKx9iKm",
+       "uri": "spotify:track:273tTmuqkEXRpYdFKx9iKm",
+       "name": "Illusion",
+       "popularity": null,
+       "album": "Judgement",
+       "album_type": "album",
+       "release_date": "2007-04-12",
+       "duration_ms": 286960,
+       "explicit": false
+      },
+      {
+       "id": "4x14D154LPjxTIn0Li5kiF",
+       "uri": "spotify:track:4x14D154LPjxTIn0Li5kiF",
+       "name": "When Is the Future?",
+       "popularity": null,
+       "album": "Noire",
+       "album_type": "album",
+       "release_date": "2018-10-12",
+       "duration_ms": 311333,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "electronic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43542387",
+   "name": "Contention @ Oh Yeah Music Centre",
+   "source": "songkick",
+   "date": "2027-01-27",
+   "start": "2027-01-27",
+   "venue": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43542387-contention-at-oh-yeah-music-centre",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.60206,
+   "lng": -5.92644,
+   "headliner": "Contention",
+   "artists": [
+    {
+     "name": "Contention",
+     "spotify_name": "Contention",
+     "spotify_id": "5uM6mGgoFoetH7VkSY5wIU",
+     "url": "https://open.spotify.com/artist/5uM6mGgoFoetH7VkSY5wIU",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178a41f7b64a02211d07224e1d2",
+     "tracks": [
+      {
+       "id": "2d62muhvrRKa8OWsN9G141",
+       "uri": "spotify:track:2d62muhvrRKa8OWsN9G141",
+       "name": "Contention",
+       "popularity": null,
+       "album": "Artillery From Heaven",
+       "album_type": "album",
+       "release_date": "2024-05-03",
+       "duration_ms": 72612,
+       "explicit": false
+      },
+      {
+       "id": "4dsq0M0R3o4819OAcunrVR",
+       "uri": "spotify:track:4dsq0M0R3o4819OAcunrVR",
+       "name": "Second Sun",
+       "popularity": null,
+       "album": "Nuclear Summer",
+       "album_type": "single",
+       "release_date": "2026-08-21",
+       "duration_ms": 131149,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    },
+    {
+     "name": "Crowquill",
+     "spotify_name": "Crowquill",
+     "spotify_id": "6pUEVEFvxk4xakMzo6wHFR",
+     "url": "https://open.spotify.com/artist/6pUEVEFvxk4xakMzo6wHFR",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178f2121e034e0953507d3287d0",
+     "tracks": [
+      {
+       "id": "3EvrbDoQB7nbKUdidOZfkr",
+       "uri": "spotify:track:3EvrbDoQB7nbKUdidOZfkr",
+       "name": "Everything (I Need To Know)",
+       "popularity": null,
+       "album": "Slept With Cannula",
+       "album_type": "album",
+       "release_date": "2026-11-20",
+       "duration_ms": 235881,
+       "explicit": false
+      },
+      {
+       "id": "5pLFRWT6vXYrdInp3eFjMJ",
+       "uri": "spotify:track:5pLFRWT6vXYrdInp3eFjMJ",
+       "name": "Flatliner",
+       "popularity": null,
+       "album": "Slept With Cannula",
+       "album_type": "album",
+       "release_date": "2026-11-20",
+       "duration_ms": 153300,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "433886141",
+   "name": "Scouting for Girls @ Limelight 1",
+   "source": "songkick",
+   "date": "2027-01-28",
+   "start": "2027-01-28T19:00:00",
+   "venue": "Limelight 1",
+   "venue_id": "limelight-1",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43388614-scouting-for-girls-at-limelight-1",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "headliner": "Scouting for Girls",
+   "artists": [
+    {
+     "name": "Scouting for Girls",
+     "spotify_name": "Scouting For Girls",
+     "spotify_id": "2wpJOPmf1TIOzrB9mzHifd",
+     "url": "https://open.spotify.com/artist/2wpJOPmf1TIOzrB9mzHifd",
+     "genres": [],
+     "songkick_genres": [
+      "pop",
+      "folk_blues"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1784a65fb59df4f6b05f924ee13",
+     "tracks": [
+      {
+       "id": "0XXyGdcVEHZ6CnmAlNsqKl",
+       "uri": "spotify:track:0XXyGdcVEHZ6CnmAlNsqKl",
+       "name": "This Ain't a Love Song",
+       "popularity": null,
+       "album": "Everybody Wants To Be On TV",
+       "album_type": "album",
+       "release_date": "2010-06-23",
+       "duration_ms": 210680,
+       "explicit": false
+      },
+      {
+       "id": "17leTzpwQBLeqJRYzhJKbi",
+       "uri": "spotify:track:17leTzpwQBLeqJRYzhJKbi",
+       "name": "Heartbeat",
+       "popularity": null,
+       "album": "Scouting For Girls (Expanded Edition)",
+       "album_type": "album",
+       "release_date": "2007-09-17",
+       "duration_ms": 175906,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "pop",
+      "blues"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "432634462",
+   "name": "Melrose Avenue @ Limelight 2",
+   "source": "songkick",
+   "date": "2027-01-28",
+   "start": "2027-01-28T19:00:00",
+   "venue": "Limelight 1",
+   "venue_id": "limelight-1",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43263446-melrose-avenue-at-limelight-2",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "headliner": "Melrose Avenue",
+   "artists": [
+    {
+     "name": "Melrose Avenue",
+     "spotify_name": "Melrose Avenue",
+     "spotify_id": "21VOqis8anMJTRx6GqI13b",
+     "url": "https://open.spotify.com/artist/21VOqis8anMJTRx6GqI13b",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17887cee1a1825b453f7c5bc36e",
+     "tracks": [
+      {
+       "id": "1kKqIOFSf44mhFdtqyq1z6",
+       "uri": "spotify:track:1kKqIOFSf44mhFdtqyq1z6",
+       "name": "Drown",
+       "popularity": null,
+       "album": "Drown",
+       "album_type": "single",
+       "release_date": "2026-09-18",
+       "duration_ms": 235962,
+       "explicit": false
+      },
+      {
+       "id": "1f2nhQZWeOJqACj8WW71Rw",
+       "uri": "spotify:track:1f2nhQZWeOJqACj8WW71Rw",
+       "name": "Fool and The Beggar",
+       "popularity": null,
+       "album": "Fool and The Beggar",
+       "album_type": "single",
+       "release_date": "2023-12-08",
+       "duration_ms": 228200,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
   }
  ],
  "unmatched": [
@@ -2682,12 +3000,6 @@
  "pending": [],
  "stopped_reason": null,
  "skipped": [
-  {
-   "name": "Highstool Prophets @ Ulster Hall",
-   "date": "2026-12-22",
-   "venue": "Ulster Hall",
-   "reason": "non_music"
-  },
   {
    "name": "Share a Suite - Comedians Comedy 2026 @ The O2 Belfast",
    "date": "2026-12-27",

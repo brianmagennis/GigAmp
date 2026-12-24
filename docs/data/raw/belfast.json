@@ -2,12 +2,12 @@
  "city": "belfast",
  "city_name": "Belfast, NI",
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
- "scraped_at": "2026-12-21T22:09:25+00:00",
+ "scraped_at": "2026-12-24T20:05:12+00:00",
  "horizon_days": 35,
  "pages_fetched": 1,
  "do604_events": 0,
  "second_source_events": {
-  "skiddle": 3
+  "skiddle": 4
  },
  "outside_radius": 1,
  "sources": {
@@ -17,25 +17,13 @@
    "error": null
   },
   "skiddle": {
-   "ok": false,
-   "events": 3,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "events": 4,
+   "error": null
   }
  },
  "merged_duplicates": 1,
  "venues": {
-  "waterfront-hall": {
-   "name": "Waterfront Hall",
-   "aliases": [],
-   "lat": 54.59653,
-   "lng": -5.92111
-  },
-  "ulster-hall": {
-   "name": "Ulster Hall",
-   "aliases": [],
-   "lat": 54.59446,
-   "lng": -5.931
-  },
   "shorts-recreation-club": {
    "name": "Shorts Recreation Club",
    "aliases": [],
@@ -116,11 +104,25 @@
    "lat": 54.61462,
    "lng": -5.90435
   },
+  "ulster-hall": {
+   "name": "Ulster Hall",
+   "aliases": [],
+   "lat": 54.59446,
+   "lng": -5.931
+  },
   "voodoo": {
    "name": "Voodoo",
-   "aliases": [],
+   "aliases": [
+    "Voodoo Belfast"
+   ],
    "lat": 54.59865,
    "lng": -5.93169
+  },
+  "waterfront-hall": {
+   "name": "Waterfront Hall",
+   "aliases": [],
+   "lat": 54.59653,
+   "lng": -5.92111
   },
   "mandela-hall": {
    "name": "Mandela Hall",
@@ -134,36 +136,28 @@
    "lat": 54.59823,
    "lng": -5.92114
   },
+  "the-deer-s-head": {
+   "name": "The Deer's Head",
+   "aliases": [
+    "Deer's Head Music Hall"
+   ],
+   "lat": 54.60171,
+   "lng": -5.93078
+  },
   "happy-s": {
    "name": "Happy's",
    "aliases": [],
    "lat": 54.5833491,
    "lng": -5.9450819
+  },
+  "lansdowne-court-hotel": {
+   "name": "Lansdowne Court Hotel",
+   "aliases": [],
+   "lat": 54.6337066,
+   "lng": -5.9357351
   }
  },
  "events": [
-  {
-   "source": "songkick",
-   "id": "43474028",
-   "name": "Rachel Tucker @ Waterfront Hall",
-   "start": "2026-12-21T18:30:00",
-   "status": "EventScheduled",
-   "venue": "Waterfront Hall",
-   "venue_url": "http://www.waterfront.co.uk/",
-   "locality": "Belfast",
-   "lat": 54.59653,
-   "lng": -5.92111,
-   "url": "https://www.songkick.com/concerts/43474028-rachel-tucker-at-waterfront-hall",
-   "performers": [
-    {
-     "name": "Rachel Tucker",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/5068228-rachel-tucker?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Waterfront Hall",
-   "venue_id": "waterfront-hall"
-  },
   {
    "source": "songkick",
    "id": "43540049",
@@ -868,7 +862,7 @@
      "songkick_genres": []
     }
    ],
-   "venue_raw": "Voodoo",
+   "venue_raw": "Voodoo Belfast",
    "venue_id": "voodoo"
   },
   {
@@ -1026,34 +1020,157 @@
    ],
    "venue_raw": "Ulster Hall",
    "venue_id": "ulster-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "433404472",
+   "name": "The Snuts @ Limelight 2",
+   "start": "2027-01-26T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43340447-snuts-at-limelight-2",
+   "performers": [
+    {
+     "name": "The Snuts",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/9001789-snuts?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "42878309",
+   "name": "VNV Nation @ Voodoo",
+   "start": "2027-01-27",
+   "status": "EventScheduled",
+   "venue": "Voodoo",
+   "venue_url": "https://www.voodoobelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.59865,
+   "lng": -5.93169,
+   "url": "https://www.songkick.com/concerts/42878309-vnv-nation-at-voodoo",
+   "performers": [
+    {
+     "name": "VNV Nation",
+     "songkick_genres": [
+      "electronic"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/76089-vnv-nation?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Voodoo",
+   "venue_id": "voodoo"
+  },
+  {
+   "source": "songkick",
+   "id": "43542387",
+   "name": "Contention @ Oh Yeah Music Centre",
+   "start": "2027-01-27",
+   "status": "EventScheduled",
+   "venue": "Oh Yeah Music Centre",
+   "venue_url": "http://www.ohyeahbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60206,
+   "lng": -5.92644,
+   "url": "https://www.songkick.com/concerts/43542387-contention-at-oh-yeah-music-centre",
+   "performers": [
+    {
+     "name": "Contention",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/6221839-contention?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Crowquill",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10391481-crowquill?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre"
+  },
+  {
+   "source": "skiddle",
+   "id": "skiddle-43140745",
+   "name": "Evening of Mediumship, Lansdowne Hotel",
+   "start": "2027-01-27T19:30:00+00:00",
+   "status": "EventScheduled",
+   "venue": "Lansdowne Court Hotel",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.6337066,
+   "lng": -5.9357351,
+   "url": "https://www.skiddle.com/whats-on/Belfast/Lansdowne-Court-Hotel/Evening-of-Mediumship-Lansdowne-Hotel/43140745/",
+   "price": null,
+   "performers": [
+    {
+     "name": "Evening of Mediumship",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Lansdowne Hotel",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "venue_raw": "Lansdowne Court Hotel",
+   "venue_id": "lansdowne-court-hotel"
+  },
+  {
+   "source": "songkick",
+   "id": "433886141",
+   "name": "Scouting for Girls @ Limelight 1",
+   "start": "2027-01-28T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "url": "https://www.songkick.com/concerts/43388614-scouting-for-girls-at-limelight-1",
+   "performers": [
+    {
+     "name": "Scouting for Girls",
+     "songkick_genres": [
+      "pop",
+      "folk_blues"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/381079-scouting-for-girls?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 1",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "432634462",
+   "name": "Melrose Avenue @ Limelight 2",
+   "start": "2027-01-28T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43263446-melrose-avenue-at-limelight-2",
+   "performers": [
+    {
+     "name": "Melrose Avenue",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10390324-melrose-avenue?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
   }
  ],
  "skipped": [
-  {
-   "source": "songkick",
-   "id": "43148365",
-   "name": "Highstool Prophets @ Ulster Hall",
-   "start": "2026-12-22T20:00:00",
-   "status": "EventScheduled",
-   "venue": "Ulster Hall",
-   "venue_url": "https://www.ulsterhall.co.uk/",
-   "locality": "Belfast",
-   "lat": 54.59446,
-   "lng": -5.931,
-   "url": "https://www.songkick.com/concerts/43148365-highstool-prophets-at-ulster-hall",
-   "performers": [
-    {
-     "name": "Highstool Prophets",
-     "songkick_genres": [
-      "comedy"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/10322333-highstool-prophets?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Ulster Hall",
-   "venue_id": "ulster-hall",
-   "skip_reason": "non_music"
-  },
   {
    "source": "songkick",
    "id": "434300722026",

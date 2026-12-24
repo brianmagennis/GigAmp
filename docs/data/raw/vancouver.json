@@ -2,12 +2,12 @@
  "city": "vancouver",
  "city_name": "Vancouver, BC",
  "source": "https://www.songkick.com/metro-areas/27398-canada-vancouver",
- "scraped_at": "2026-12-23T20:01:47+00:00",
+ "scraped_at": "2026-12-24T20:04:04+00:00",
  "horizon_days": 35,
  "pages_fetched": 2,
- "do604_events": 157,
+ "do604_events": 163,
  "second_source_events": {
-  "do604": 157
+  "do604": 163
  },
  "outside_radius": 0,
  "sources": {
@@ -18,18 +18,12 @@
   },
   "do604": {
    "ok": true,
-   "events": 157,
+   "events": 163,
    "error": null
   }
  },
- "merged_duplicates": 29,
+ "merged_duplicates": 32,
  "venues": {
-  "major-leagues-2-taphouse": {
-   "name": "Major Leagues 2 Taphouse",
-   "aliases": [],
-   "lat": 49.13535,
-   "lng": -121.95756
-  },
   "smiths-irish-pub": {
    "name": "Smiths Irish Pub",
    "aliases": [],
@@ -307,28 +301,6 @@
   }
  },
  "events": [
-  {
-   "source": "songkick",
-   "id": "435806512",
-   "name": "Retrofit (Canada) @ Major Leagues 2 Taphouse",
-   "start": "2026-12-23T19:00:00",
-   "status": "EventScheduled",
-   "venue": "Major Leagues 2 Taphouse",
-   "venue_url": "http://majorleague2.com",
-   "locality": "Chilliwack",
-   "lat": 49.13535,
-   "lng": -121.95756,
-   "url": "https://www.songkick.com/concerts/43580651-retrofit-canada-at-major-leagues-2-taphouse",
-   "performers": [
-    {
-     "name": "Retrofit (Canada)",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10413931-retrofit-canada?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Major Leagues 2 Taphouse",
-   "venue_id": "major-leagues-2-taphouse"
-  },
   {
    "source": "songkick",
    "id": "43547597",
@@ -5838,6 +5810,210 @@
    ],
    "venue_raw": "Rogers Arena",
    "venue_id": "rogers-arena"
+  },
+  {
+   "source": "songkick",
+   "id": "43444347",
+   "name": "Talib Kweli @ Rickshaw Theatre",
+   "start": "2027-01-28T18:00:00",
+   "status": "EventScheduled",
+   "venue": "Rickshaw Theatre",
+   "venue_url": "http://www.liveatrickshaw.com",
+   "locality": "Vancouver",
+   "lat": 49.28102,
+   "lng": -123.09853,
+   "url": "https://www.songkick.com/concerts/43444347-talib-kweli-at-rickshaw-theatre",
+   "performers": [
+    {
+     "name": "Talib Kweli",
+     "songkick_genres": [
+      "hip_hop"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/362686-talib-kweli?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Mauvey",
+     "songkick_genres": [
+      "hip_hop"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10058301-mauvey?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "guests Split Sphere",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "venue_raw": "Rickshaw Theatre",
+   "venue_id": "rickshaw-theatre",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/28/talib-kweli-tickets"
+    }
+   ]
+  },
+  {
+   "source": "songkick",
+   "id": "43161047",
+   "name": "Bonnie 'Prince' Billy @ Hollywood Theatre",
+   "start": "2027-01-28T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Hollywood Theatre",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "lat": 49.26444,
+   "lng": -123.17453,
+   "url": "https://www.songkick.com/concerts/43161047-bonnie-prince-billy-at-hollywood-theatre",
+   "performers": [
+    {
+     "name": "Bonnie 'Prince' Billy",
+     "songkick_genres": [
+      "indie_alternative",
+      "folk_blues",
+      "country",
+      "rock",
+      "hip_hop"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/219341-bonnie-prince-billy?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Hollywood Theatre",
+   "venue_id": "hollywood-theatre",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/28/bonnie-prince-billy-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2027-01-28-early-show-sarah-stark-tickets",
+   "name": "Early Show: Sarah Stark",
+   "start": "2027-01-28T19:00-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/28/early-show-sarah-stark-tickets",
+   "performers": [
+    {
+     "name": "Sarah Stark",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "id": "do604-2027-01-28-groundup-feat-adam-robert-thomas-tickets",
+   "name": "GroundUp feat. Adam Robert Thomas",
+   "start": "2027-01-28T21:30-0700",
+   "status": "EventScheduled",
+   "venue": "Guilt & Company",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/28/groundup-feat-adam-robert-thomas-tickets",
+   "performers": [
+    {
+     "name": "GroundUp",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Adam Robert Thomas",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Guilt & Company",
+   "venue_id": "guilt-company",
+   "lat": 49.28379,
+   "lng": -123.10402
+  },
+  {
+   "source": "songkick",
+   "id": "43550265",
+   "name": "Alien Ant Farm @ The Pearl",
+   "start": "2027-01-28T20:00:00",
+   "status": "EventScheduled",
+   "venue": "The Pearl",
+   "venue_url": "https://thepearlvancouver.com/",
+   "locality": "Vancouver",
+   "lat": 49.28071,
+   "lng": -123.12143,
+   "url": "https://www.songkick.com/concerts/43550265-alien-ant-farm-at-pearl",
+   "performers": [
+    {
+     "name": "Alien Ant Farm",
+     "songkick_genres": [
+      "rock",
+      "metal",
+      "indie_alternative"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/381679-alien-ant-farm?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Moon Fever",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "venue_raw": "The Pearl",
+   "venue_id": "the-pearl",
+   "also_listed": [
+    {
+     "source": "do604",
+     "url": "https://do604.com/events/2027/1/28/alien-ant-farm-with-moon-fever-tickets"
+    }
+   ]
+  },
+  {
+   "id": "do604-2027-01-28-gergana-velinova-tickets",
+   "name": "Gergana Velinova",
+   "start": "2027-01-28T20:00-0700",
+   "status": "EventScheduled",
+   "venue": "Frankie's Jazz Club",
+   "venue_url": null,
+   "locality": "Vancouver",
+   "url": "https://do604.com/events/2027/1/28/gergana-velinova-tickets",
+   "performers": [
+    {
+     "name": "Gergana Velinova",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "source": "do604",
+   "venue_raw": "Frankie's Jazz Club",
+   "venue_id": "frankie-s-jazz-club"
+  },
+  {
+   "source": "songkick",
+   "id": "43575182",
+   "name": "Red Bull @ Commodore Ballroom",
+   "start": "2027-01-28T21:30:00",
+   "status": "EventScheduled",
+   "venue": "Commodore Ballroom",
+   "venue_url": "http://www.commodoreballroom.ca/",
+   "locality": "Vancouver",
+   "lat": 49.28065,
+   "lng": -123.12089,
+   "url": "https://www.songkick.com/concerts/43575182-red-bull-at-commodore-ballroom",
+   "performers": [
+    {
+     "name": "Red Bull",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/241317-red-bull?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Commodore Ballroom",
+   "venue_id": "commodore-ballroom"
   }
  ],
  "skipped": [
