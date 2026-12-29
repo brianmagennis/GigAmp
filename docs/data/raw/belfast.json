@@ -2,14 +2,14 @@
  "city": "belfast",
  "city_name": "Belfast, NI",
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
- "scraped_at": "2026-12-24T20:05:12+00:00",
+ "scraped_at": "2026-12-28T23:52:40+00:00",
  "horizon_days": 35,
  "pages_fetched": 1,
  "do604_events": 0,
  "second_source_events": {
-  "skiddle": 4
+  "skiddle": 7
  },
- "outside_radius": 1,
+ "outside_radius": 0,
  "sources": {
   "songkick": {
    "ok": true,
@@ -18,59 +18,17 @@
   },
   "skiddle": {
    "ok": true,
-   "events": 4,
+   "events": 7,
    "error": null
   }
  },
- "merged_duplicates": 1,
+ "merged_duplicates": 0,
  "venues": {
-  "shorts-recreation-club": {
-   "name": "Shorts Recreation Club",
-   "aliases": [],
-   "lat": 54.60823,
-   "lng": -5.8695
-  },
-  "limelight-1": {
-   "name": "Limelight 1",
-   "aliases": [
-    "Limelight 2"
-   ],
-   "lat": 54.59292,
-   "lng": -5.92898
-  },
-  "telegraph-building": {
-   "name": "Telegraph Building",
-   "aliases": [],
-   "lat": 54.60309,
-   "lng": -5.93084
-  },
-  "common-market": {
-   "name": "Common Market",
-   "aliases": [],
-   "lat": 54.60245,
-   "lng": -5.92623
-  },
-  "black-box": {
-   "name": "Black Box",
-   "aliases": [],
-   "lat": 54.60117,
-   "lng": -5.92651
-  },
-  "the-devenish-complex": {
-   "name": "The Devenish Complex",
-   "aliases": [],
-   "lat": 54.56438,
-   "lng": -5.98674
-  },
-  "the-o2-belfast": {
-   "name": "The O2 Belfast",
-   "aliases": [],
-   "lat": 54.6041,
-   "lng": -5.91502
-  },
   "oh-yeah-music-centre": {
    "name": "Oh Yeah Music Centre",
-   "aliases": [],
+   "aliases": [
+    "The Oh Yeah Centre"
+   ],
    "lat": 54.60206,
    "lng": -5.92644
   },
@@ -80,11 +38,23 @@
    "lat": 54.59664,
    "lng": -5.92798
   },
+  "the-devenish-complex": {
+   "name": "The Devenish Complex",
+   "aliases": [],
+   "lat": 54.56438,
+   "lng": -5.98674
+  },
   "empire-music-hall": {
    "name": "Empire Music Hall",
    "aliases": [],
    "lat": 54.58827,
    "lng": -5.93295
+  },
+  "telegraph-building": {
+   "name": "Telegraph Building",
+   "aliases": [],
+   "lat": 54.60309,
+   "lng": -5.93084
   },
   "ulster-sports-club": {
    "name": "Ulster Sports Club",
@@ -118,17 +88,37 @@
    "lat": 54.59865,
    "lng": -5.93169
   },
+  "black-box": {
+   "name": "Black Box",
+   "aliases": [],
+   "lat": 54.60117,
+   "lng": -5.92651
+  },
   "waterfront-hall": {
    "name": "Waterfront Hall",
    "aliases": [],
    "lat": 54.59653,
    "lng": -5.92111
   },
+  "limelight-1": {
+   "name": "Limelight 1",
+   "aliases": [
+    "Limelight 2"
+   ],
+   "lat": 54.59292,
+   "lng": -5.92898
+  },
   "mandela-hall": {
    "name": "Mandela Hall",
    "aliases": [],
    "lat": 54.58605,
    "lng": -5.92928
+  },
+  "the-o2-belfast": {
+   "name": "The O2 Belfast",
+   "aliases": [],
+   "lat": 54.6041,
+   "lng": -5.91502
   },
   "the-barge-mv-confiance": {
    "name": "The Barge MV Confiance",
@@ -144,6 +134,18 @@
    "lat": 54.60171,
    "lng": -5.93078
   },
+  "sunflower-public-house": {
+   "name": "Sunflower Public House",
+   "aliases": [],
+   "lat": 54.6031,
+   "lng": -5.93277
+  },
+  "the-harrison-chambers-of-distinction": {
+   "name": "The Harrison Chambers of Distinction",
+   "aliases": [],
+   "lat": 54.58015,
+   "lng": -5.93913
+  },
   "happy-s": {
    "name": "Happy's",
    "aliases": [],
@@ -158,204 +160,6 @@
   }
  },
  "events": [
-  {
-   "source": "songkick",
-   "id": "43540049",
-   "name": "David Holmes @ Shorts Recreation Club",
-   "start": "2026-12-26",
-   "status": "EventScheduled",
-   "venue": "Shorts Recreation Club",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.60823,
-   "lng": -5.8695,
-   "url": "https://www.songkick.com/concerts/43540049-david-holmes-at-shorts-recreation-club",
-   "performers": [
-    {
-     "name": "David Holmes",
-     "songkick_genres": [
-      "electronic"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/88477-david-holmes?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Timmy Stewart",
-     "songkick_genres": [
-      "electronic"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/853468-timmy-stewart?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Jordan Nocturne",
-     "songkick_genres": [
-      "electronic"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/10179147-jordan-nocturne?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Shorts Recreation Club",
-   "venue_id": "shorts-recreation-club"
-  },
-  {
-   "source": "songkick",
-   "id": "434615981",
-   "name": "Dave Clarke @ Limelight 1",
-   "start": "2026-12-26T21:30:00",
-   "status": "EventScheduled",
-   "venue": "Limelight 1",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.59292,
-   "lng": -5.92898,
-   "url": "https://www.songkick.com/concerts/43461598-dave-clarke-at-limelight-1",
-   "performers": [
-    {
-     "name": "Dave Clarke",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/458335-dave-clarke?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Limelight 1",
-   "venue_id": "limelight-1"
-  },
-  {
-   "source": "songkick",
-   "id": "43486627",
-   "name": "Onlynumbers @ Telegraph Building",
-   "start": "2026-12-26T22:00:00",
-   "status": "EventScheduled",
-   "venue": "Telegraph Building",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.60309,
-   "lng": -5.93084,
-   "url": "https://www.songkick.com/concerts/43486627-onlynumbers-at-telegraph-building",
-   "performers": [
-    {
-     "name": "Onlynumbers",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10348432-onlynumbers?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Telegraph Building",
-   "venue_id": "telegraph-building"
-  },
-  {
-   "source": "songkick",
-   "id": "43538750",
-   "name": "CamrinWatsin @ Common Market",
-   "start": "2026-12-26T22:00:00",
-   "status": "EventScheduled",
-   "venue": "Common Market",
-   "venue_url": "https://commonmarketbelfast.com/",
-   "locality": "Belfast",
-   "lat": 54.60245,
-   "lng": -5.92623,
-   "url": "https://www.songkick.com/concerts/43538750-camrinwatsin-at-common-market",
-   "performers": [
-    {
-     "name": "CamrinWatsin",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10343139-camrinwatsin?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Common Market",
-   "venue_id": "common-market"
-  },
-  {
-   "source": "songkick",
-   "id": "43433408",
-   "name": "Kila @ Black Box",
-   "start": "2026-12-27T14:00:00",
-   "status": "EventScheduled",
-   "venue": "Black Box",
-   "venue_url": "http://www.blackboxbelfast.com/",
-   "locality": "Belfast",
-   "lat": 54.60117,
-   "lng": -5.92651,
-   "url": "https://www.songkick.com/concerts/43433408-kila-at-black-box",
-   "performers": [
-    {
-     "name": "Kila",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/153005-kila?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Black Box",
-   "venue_id": "black-box",
-   "also_listed": [
-    {
-     "source": "songkick",
-     "url": "https://www.songkick.com/concerts/43433516-kila-at-black-box"
-    }
-   ]
-  },
-  {
-   "source": "songkick",
-   "id": "43533622",
-   "name": "The Dynamos @ Common Market",
-   "start": "2026-12-27T18:00:00",
-   "status": "EventScheduled",
-   "venue": "Common Market",
-   "venue_url": "https://commonmarketbelfast.com/",
-   "locality": "Belfast",
-   "lat": 54.60245,
-   "lng": -5.92623,
-   "url": "https://www.songkick.com/concerts/43533622-dynamos-at-common-market",
-   "performers": [
-    {
-     "name": "The Dynamos",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/966947-dynamos?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Common Market",
-   "venue_id": "common-market"
-  },
-  {
-   "source": "songkick",
-   "id": "43191372",
-   "name": "Dan McCabe @ The Devenish Complex",
-   "start": "2026-12-27T20:00:00",
-   "status": "EventScheduled",
-   "venue": "The Devenish Complex",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.56438,
-   "lng": -5.98674,
-   "url": "https://www.songkick.com/concerts/43191372-dan-mccabe-at-devenish-complex",
-   "performers": [
-    {
-     "name": "Dan McCabe",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10367211-dan-mccabe?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "The Devenish Complex",
-   "venue_id": "the-devenish-complex"
-  },
-  {
-   "source": "songkick",
-   "id": "43558408",
-   "name": "Tall Paul @ Telegraph Building",
-   "start": "2026-12-27T21:00:00",
-   "status": "EventScheduled",
-   "venue": "Telegraph Building",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.60309,
-   "lng": -5.93084,
-   "url": "https://www.songkick.com/concerts/43558408-tall-paul-at-telegraph-building",
-   "performers": [
-    {
-     "name": "Tall Paul",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/133632-tall-paul?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Telegraph Building",
-   "venue_id": "telegraph-building"
-  },
   {
    "source": "songkick",
    "id": "43505247",
@@ -1168,74 +972,375 @@
    ],
    "venue_raw": "Limelight 2",
    "venue_id": "limelight-1"
-  }
- ],
- "skipped": [
-  {
-   "source": "songkick",
-   "id": "434300722026",
-   "name": "Share a Suite - Comedians Comedy 2026 @ The O2 Belfast",
-   "start": "2026-12-27T18:30:00",
-   "status": "EventScheduled",
-   "venue": "The O2 Belfast",
-   "venue_url": "https://www.theo2belfast.com",
-   "locality": "Belfast",
-   "lat": 54.6041,
-   "lng": -5.91502,
-   "url": "https://www.songkick.com/festivals/3806612-share-a-suite-comedians-comedy/id/43430072-share-a-suite--comedians-comedy-2026",
-   "performers": [],
-   "venue_raw": "The O2 Belfast",
-   "venue_id": "the-o2-belfast",
-   "skip_reason": "non_music"
   },
   {
    "source": "songkick",
-   "id": "435081892026",
-   "name": "Heineken Lounge - Comedian's Comedy 2026 @ The O2 Belfast",
-   "start": "2026-12-27T18:30:00",
+   "id": "43464858",
+   "name": "Chuck Ragan @ The Barge MV Confiance",
+   "start": "2027-01-29T19:00:00",
    "status": "EventScheduled",
-   "venue": "The O2 Belfast",
-   "venue_url": "https://www.theo2belfast.com",
+   "venue": "The Barge MV Confiance",
+   "venue_url": null,
    "locality": "Belfast",
-   "lat": 54.6041,
-   "lng": -5.91502,
-   "url": "https://www.songkick.com/festivals/3813280-heineken-lounge-comedians-comedy/id/43508189-heineken-lounge--comedians-comedy-2026",
+   "lat": 54.59823,
+   "lng": -5.92114,
+   "url": "https://www.songkick.com/concerts/43464858-chuck-ragan-at-barge-mv-confiance",
    "performers": [
     {
-     "name": "Heineken Lounge",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10127828-heineken-lounge?utm_medium=organic&utm_source=microformat"
+     "name": "Chuck Ragan",
+     "songkick_genres": [
+      "indie_alternative",
+      "rock"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/76748-chuck-ragan?utm_medium=organic&utm_source=microformat"
     }
    ],
-   "venue_raw": "The O2 Belfast",
-   "venue_id": "the-o2-belfast",
-   "skip_reason": "non_music"
+   "venue_raw": "The Barge MV Confiance",
+   "venue_id": "the-barge-mv-confiance"
+  },
+  {
+   "source": "skiddle",
+   "id": "skiddle-43342048",
+   "name": "Volume Control Presents: Gig Indie Winter",
+   "start": "2027-01-29T19:30:00+00:00",
+   "status": "EventScheduled",
+   "venue": "Oh Yeah Music Centre",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.6026041,
+   "lng": -5.9272875,
+   "url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/Volume-Control-Presents-Gig-Indie-Winter/43342048/",
+   "price": null,
+   "performers": [
+    {
+     "name": "Gig Indie Winter",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "venue_raw": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre"
+  },
+  {
+   "source": "skiddle",
+   "id": "skiddle-43413090",
+   "name": "Metal 2 the Masses NI - Heat TWO. Voodoo, Fri 29th Jan 2027",
+   "start": "2027-01-29T20:00:00+00:00",
+   "status": "EventScheduled",
+   "venue": "Voodoo",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.5987873,
+   "lng": -5.9317424,
+   "url": "https://www.skiddle.com/whats-on/Belfast/Voodoo-Belfast/Metal-2-the-Masses-NI---Heat-TWO-Voodoo-Fri-29th-Jan-2027/43413090/",
+   "price": null,
+   "performers": [
+    {
+     "name": "Divides Unfold",
+     "songkick_genres": []
+    },
+    {
+     "name": "High Ryder",
+     "songkick_genres": []
+    },
+    {
+     "name": "Bourbon Gun",
+     "songkick_genres": []
+    },
+    {
+     "name": "Final Thirteen",
+     "songkick_genres": []
+    }
+   ],
+   "venue_raw": "Voodoo Belfast",
+   "venue_id": "voodoo"
   },
   {
    "source": "songkick",
-   "id": "433451471",
-   "name": "Roll With It @ Limelight 1",
-   "start": "2026-12-27T19:00:00",
+   "id": "43254930",
+   "name": "Gold Panda @ Deer's Head Music Hall",
+   "start": "2027-01-30",
+   "status": "EventScheduled",
+   "venue": "The Deer's Head",
+   "venue_url": "https://www.thedeersheadbelfast.com/music-hall/",
+   "locality": "Belfast",
+   "lat": 54.60171,
+   "lng": -5.93078,
+   "url": "https://www.songkick.com/concerts/43254930-gold-panda-at-deers-head-music-hall",
+   "performers": [
+    {
+     "name": "Gold Panda",
+     "songkick_genres": [
+      "electronic",
+      "indie_alternative"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/2332370-gold-panda?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Deer's Head Music Hall",
+   "venue_id": "the-deer-s-head"
+  },
+  {
+   "source": "songkick",
+   "id": "43382916",
+   "name": "Sabres Of Paradise @ Black Box",
+   "start": "2027-01-30",
+   "status": "EventScheduled",
+   "venue": "Black Box",
+   "venue_url": "http://www.blackboxbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60117,
+   "lng": -5.92651,
+   "url": "https://www.songkick.com/concerts/43382916-sabres-of-paradise-at-black-box",
+   "performers": [
+    {
+     "name": "Sabres Of Paradise",
+     "songkick_genres": [
+      "electronic",
+      "reggae"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/323951-sabres-of-paradise?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Black Box",
+   "venue_id": "black-box"
+  },
+  {
+   "source": "songkick",
+   "id": "43574779",
+   "name": "Cristina Vane @ Sunflower Public House",
+   "start": "2027-01-30",
+   "status": "EventScheduled",
+   "venue": "Sunflower Public House",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.6031,
+   "lng": -5.93277,
+   "url": "https://www.songkick.com/concerts/43574779-cristina-vane-at-sunflower-public-house",
+   "performers": [
+    {
+     "name": "Cristina Vane",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/5403438-cristina-vane?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Sunflower Public House",
+   "venue_id": "sunflower-public-house"
+  },
+  {
+   "source": "songkick",
+   "id": "435387152027",
+   "name": "Motion Sickness Festival 2027 @ Oh Yeah Music Centre",
+   "start": "2027-01-30T13:00:00",
+   "status": "EventScheduled",
+   "venue": "Oh Yeah Music Centre",
+   "venue_url": "http://www.ohyeahbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60206,
+   "lng": -5.92644,
+   "url": "https://www.songkick.com/festivals/3815627-motion-sickness/id/43538715-motion-sickness-festival-2027",
+   "performers": [
+    {
+     "name": "AoA (에이오에이)",
+     "songkick_genres": [
+      "pop"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10375779-aoa-eioei?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "North Ghost",
+     "songkick_genres": [
+      "pop"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10340857-north-ghost?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "ALCHEMIE",
+     "songkick_genres": [
+      "pop"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/9043824-alchemie?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre"
+  },
+  {
+   "source": "skiddle",
+   "id": "skiddle-43347367",
+   "name": "The Oozes + GABA Oolong + Éabha",
+   "start": "2027-01-30T20:00:00+00:00",
+   "status": "EventScheduled",
+   "venue": "Oh Yeah Music Centre",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.6020997,
+   "lng": -5.926407,
+   "url": "https://www.skiddle.com/whats-on/Belfast/The-Oh-Yeah-Centre/The-Oozes--GABA-Oolong--abha/43347367/",
+   "price": null,
+   "performers": [
+    {
+     "name": "The Oozes",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "GABA Oolong",
+     "songkick_genres": [],
+     "strict": true
+    },
+    {
+     "name": "Éabha",
+     "songkick_genres": [],
+     "strict": true
+    }
+   ],
+   "venue_raw": "The Oh Yeah Centre",
+   "venue_id": "oh-yeah-music-centre"
+  },
+  {
+   "source": "songkick",
+   "id": "43236488",
+   "name": "Good Health Good Wealth @ Ulster Sports Club",
+   "start": "2027-01-30T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Ulster Sports Club",
+   "venue_url": "https://www.facebook.com/ulstersports/",
+   "locality": "Belfast",
+   "lat": 54.60074,
+   "lng": -5.92513,
+   "url": "https://www.songkick.com/concerts/43236488-good-health-good-wealth-at-ulster-sports-club",
+   "performers": [
+    {
+     "name": "Good Health Good Wealth",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10206692-good-health-good-wealth?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Ulster Sports Club",
+   "venue_id": "ulster-sports-club"
+  },
+  {
+   "source": "songkick",
+   "id": "43388612",
+   "name": "ILLEGALS @ Empire Music Hall",
+   "start": "2027-01-30T19:30:00",
+   "status": "EventScheduled",
+   "venue": "Empire Music Hall",
+   "venue_url": "https://www.thebelfastempire.com/",
+   "locality": "Belfast",
+   "lat": 54.58827,
+   "lng": -5.93295,
+   "url": "https://www.songkick.com/concerts/43388612-illegals-at-empire-music-hall",
+   "performers": [
+    {
+     "name": "ILLEGALS",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/852551-illegals?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Empire Music Hall",
+   "venue_id": "empire-music-hall"
+  },
+  {
+   "source": "songkick",
+   "id": "43547823",
+   "name": "Morgan Seatree @ Telegraph Building",
+   "start": "2027-01-30T22:00:00",
+   "status": "EventScheduled",
+   "venue": "Telegraph Building",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.60309,
+   "lng": -5.93084,
+   "url": "https://www.songkick.com/concerts/43547823-morgan-seatree-at-telegraph-building",
+   "performers": [
+    {
+     "name": "Morgan Seatree",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10362795-morgan-seatree?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Telegraph Building",
+   "venue_id": "telegraph-building"
+  },
+  {
+   "source": "songkick",
+   "id": "435230342",
+   "name": "ODEN & Fatzo @ Limelight 2",
+   "start": "2027-01-30T22:30:00",
    "status": "EventScheduled",
    "venue": "Limelight 1",
    "venue_url": null,
    "locality": "Belfast",
-   "lat": 54.59292,
-   "lng": -5.92898,
-   "url": "https://www.songkick.com/concerts/43345147-roll-with-it-at-limelight-1",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43523034-oden-and-fatzo-at-limelight-2",
    "performers": [
     {
-     "name": "Roll With It",
-     "songkick_genres": [
-      "comedy"
-     ],
-     "songkick_url": "https://www.songkick.com/artists/6112399-roll-with-it?utm_medium=organic&utm_source=microformat"
+     "name": "ODEN & Fatzo",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/10074580-oden-and-fatzo?utm_medium=organic&utm_source=microformat"
     }
    ],
-   "venue_raw": "Limelight 1",
-   "venue_id": "limelight-1",
-   "skip_reason": "non_music"
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
   },
+  {
+   "source": "songkick",
+   "id": "434428172",
+   "name": "Nubiyan Twist @ Limelight 2",
+   "start": "2027-01-31T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43442817-nubiyan-twist-at-limelight-2",
+   "performers": [
+    {
+     "name": "Nubiyan Twist",
+     "songkick_genres": [],
+     "songkick_url": "https://www.songkick.com/artists/5358428-nubiyan-twist?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  },
+  {
+   "source": "songkick",
+   "id": "433637132",
+   "name": "Haken @ Limelight 2",
+   "start": "2027-02-01T19:00:00",
+   "status": "EventScheduled",
+   "venue": "Limelight 1",
+   "venue_url": null,
+   "locality": "Belfast",
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "url": "https://www.songkick.com/concerts/43363713-haken-at-limelight-2",
+   "performers": [
+    {
+     "name": "Haken",
+     "songkick_genres": [
+      "metal"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/625989-haken?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Black Orchid Empire",
+     "songkick_genres": [
+      "metal"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/5577918-black-orchid-empire?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Limelight 2",
+   "venue_id": "limelight-1"
+  }
+ ],
+ "skipped": [
   {
    "source": "songkick",
    "id": "43547865",
