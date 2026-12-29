@@ -3,25 +3,11 @@
  "city_name": "Belfast, NI",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-29T01:13:04+00:00",
- "scraped_at": "2026-12-28T23:52:40+00:00",
+ "generated_at": "2026-12-29T22:40:10+00:00",
+ "scraped_at": "2026-12-29T21:24:29+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
  "venues": {
-  "oh-yeah-music-centre": {
-   "name": "Oh Yeah Music Centre",
-   "aliases": [
-    "The Oh Yeah Centre"
-   ],
-   "lat": 54.60206,
-   "lng": -5.92644
-  },
-  "thompsons-garage": {
-   "name": "Thompsons Garage",
-   "aliases": [],
-   "lat": 54.59664,
-   "lng": -5.92798
-  },
   "the-devenish-complex": {
    "name": "The Devenish Complex",
    "aliases": [],
@@ -104,6 +90,14 @@
    "lat": 54.6041,
    "lng": -5.91502
   },
+  "oh-yeah-music-centre": {
+   "name": "Oh Yeah Music Centre",
+   "aliases": [
+    "The Oh Yeah Centre"
+   ],
+   "lat": 54.60206,
+   "lng": -5.92644
+  },
   "the-barge-mv-confiance": {
    "name": "The Barge MV Confiance",
    "aliases": [],
@@ -158,218 +152,6 @@
   "songkick"
  ],
  "events": [
-  {
-   "id": "43505247",
-   "name": "Language of Flowers @ Oh Yeah Music Centre",
-   "source": "songkick",
-   "date": "2026-12-28",
-   "start": "2026-12-28T20:00:00",
-   "venue": "Oh Yeah Music Centre",
-   "venue_id": "oh-yeah-music-centre",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43505247-language-of-flowers-at-oh-yeah-music-centre",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60206,
-   "lng": -5.92644,
-   "headliner": "Language of Flowers",
-   "artists": [
-    {
-     "name": "Language of Flowers",
-     "spotify_name": "Language of Flowers",
-     "spotify_id": "48f9sLvv4atTHDSHpYAff8",
-     "url": "https://open.spotify.com/artist/48f9sLvv4atTHDSHpYAff8",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178262d75afd629f72b9fd818bf",
-     "tracks": [
-      {
-       "id": "6nwhyV9p7fAaPkGE93SnWv",
-       "uri": "spotify:track:6nwhyV9p7fAaPkGE93SnWv",
-       "name": "If It's Not You",
-       "popularity": null,
-       "album": "Songs About You",
-       "album_type": "album",
-       "release_date": "2004-10-01",
-       "duration_ms": 188400,
-       "explicit": false
-      },
-      {
-       "id": "1adHvJRAT6sb8Qmw5Zni1V",
-       "uri": "spotify:track:1adHvJRAT6sb8Qmw5Zni1V",
-       "name": "Shimmer",
-       "popularity": null,
-       "album": "Shimmer",
-       "album_type": "single",
-       "release_date": "2026-09-24",
-       "duration_ms": 206976,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Bobsled Team",
-     "spotify_name": "Bobsled Team",
-     "spotify_id": "7hGp1ra1uFRUx5HH5dFxXU",
-     "url": "https://open.spotify.com/artist/7hGp1ra1uFRUx5HH5dFxXU",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178ef060bd6e07d94404952eacb",
-     "tracks": [
-      {
-       "id": "45MIfKMNdTmUyRWDuf9TY4",
-       "uri": "spotify:track:45MIfKMNdTmUyRWDuf9TY4",
-       "name": "Drive",
-       "popularity": null,
-       "album": "Drive",
-       "album_type": "single",
-       "release_date": "2020-10-23",
-       "duration_ms": 162000,
-       "explicit": false
-      },
-      {
-       "id": "6bWs5uwG0DFmZyjOCIAjkq",
-       "uri": "spotify:track:6bWs5uwG0DFmZyjOCIAjkq",
-       "name": "Wear it so Well",
-       "popularity": null,
-       "album": "All the Flowers Bloom",
-       "album_type": "album",
-       "release_date": "2024-04-26",
-       "duration_ms": 225055,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Barry Peak",
-     "spotify_name": "Barry Peak",
-     "spotify_id": "6PLhzRDeZoPdPkOkZndlun",
-     "url": "https://open.spotify.com/artist/6PLhzRDeZoPdPkOkZndlun",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d000048515ed43bc6ef991b750322f8d0",
-     "tracks": [
-      {
-       "id": "1r4gf9zb2nuXWmxUh7XEkH",
-       "uri": "spotify:track:1r4gf9zb2nuXWmxUh7XEkH",
-       "name": "Complexity",
-       "popularity": null,
-       "album": "Read Like Lisa, Skate Like Bart",
-       "album_type": "single",
-       "release_date": "2025-10-10",
-       "duration_ms": 201404,
-       "explicit": false
-      },
-      {
-       "id": "2TRz4BKyuVZ2uwhDQeZJfa",
-       "uri": "spotify:track:2TRz4BKyuVZ2uwhDQeZJfa",
-       "name": "Brand New Star",
-       "popularity": null,
-       "album": "Read Like Lisa, Skate Like Bart",
-       "album_type": "single",
-       "release_date": "2025-10-10",
-       "duration_ms": 425317,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43564220",
-   "name": "Sonny Kane @ Thompsons Garage",
-   "source": "songkick",
-   "date": "2026-12-28",
-   "start": "2026-12-28T22:00:00",
-   "venue": "Thompsons Garage",
-   "venue_id": "thompsons-garage",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43564220-sonny-kane-at-thompsons-garage",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59664,
-   "lng": -5.92798,
-   "headliner": "Sonny Kane",
-   "artists": [
-    {
-     "name": "Sonny Kane",
-     "spotify_name": "Sonny Kane",
-     "spotify_id": "5AAojYr0Ov163yqEVDi5l5",
-     "url": "https://open.spotify.com/artist/5AAojYr0Ov163yqEVDi5l5",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17874b471e2bdf353d599b1dd92",
-     "tracks": [
-      {
-       "id": "23khOJxVCE4SEDYCf4mZb8",
-       "uri": "spotify:track:23khOJxVCE4SEDYCf4mZb8",
-       "name": "Never Leave U",
-       "popularity": null,
-       "album": "Never Leave U",
-       "album_type": "single",
-       "release_date": "2026-07-10",
-       "duration_ms": 221787,
-       "explicit": false
-      },
-      {
-       "id": "6VTkTuuns7SryAAhDGcMct",
-       "uri": "spotify:track:6VTkTuuns7SryAAhDGcMct",
-       "name": "Jam On It",
-       "popularity": null,
-       "album": "Woodlands VA",
-       "album_type": "single",
-       "release_date": "2024-10-31",
-       "duration_ms": 309047,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
   {
    "id": "43525008",
    "name": "Logan Fisher @ Ulster Sports Club",
@@ -2957,6 +2739,68 @@
    ]
   },
   {
+   "id": "skiddle-43347367",
+   "name": "The Oozes + GABA Oolong + Éabha",
+   "source": "skiddle",
+   "date": "2027-01-30",
+   "start": "2027-01-30T20:00:00+00:00",
+   "venue": "Oh Yeah Music Centre",
+   "venue_id": "oh-yeah-music-centre",
+   "locality": "Belfast",
+   "url": "https://www.skiddle.com/whats-on/Belfast/The-Oh-Yeah-Centre/The-Oozes--GABA-Oolong--abha/43347367/",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.6020997,
+   "lng": -5.926407,
+   "headliner": "The Oozes",
+   "artists": [
+    {
+     "name": "The Oozes",
+     "spotify_name": "The Oozes",
+     "spotify_id": "48VgYEfRllDfyLl4BEMVSF",
+     "url": "https://open.spotify.com/artist/48VgYEfRllDfyLl4BEMVSF",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17852ae9aec7612d267841c58c2",
+     "tracks": [
+      {
+       "id": "58UF3UHd8BMCE3MAkM7ozl",
+       "uri": "spotify:track:58UF3UHd8BMCE3MAkM7ozl",
+       "name": "As Long As You Can Still Kneel",
+       "popularity": null,
+       "album": "As Long As You Can Still Kneel",
+       "album_type": "single",
+       "release_date": "2026-12-25",
+       "duration_ms": 118339,
+       "explicit": true
+      },
+      {
+       "id": "68zOCCxXsZGjKy8ucA3UeW",
+       "uri": "spotify:track:68zOCCxXsZGjKy8ucA3UeW",
+       "name": "Blah Blah Blah",
+       "popularity": null,
+       "album": "Blah Blah Blah",
+       "album_type": "single",
+       "release_date": "2020-01-01",
+       "duration_ms": 232000,
+       "explicit": true
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
    "id": "43236488",
    "name": "Good Health Good Wealth @ Ulster Sports Club",
    "source": "songkick",
@@ -3321,17 +3165,6 @@
  ],
  "unmatched": [
   {
-   "artist": "Near Broken Band",
-   "event": "Language of Flowers @ Oh Yeah Music Centre",
-   "date": "2026-12-28",
-   "reason": "no_match",
-   "candidates": [
-    "Stone Broken",
-    "BROK3N VOWS",
-    "Brookes Brothers"
-   ]
-  },
-  {
    "artist": "Raised on Rock",
    "event": "Raised on Rock @ Empire Music Hall",
    "date": "2026-12-30",
@@ -3442,6 +3275,12 @@
    "name": "Paddy McDonnell @ Waterfront Hall",
    "date": "2027-01-23",
    "venue": "Waterfront Hall",
+   "reason": "non_music"
+  },
+  {
+   "name": "Ray O'Leary @ Black Box",
+   "date": "2027-02-02",
+   "venue": "Black Box",
    "reason": "non_music"
   }
  ]

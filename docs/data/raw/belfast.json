@@ -2,7 +2,7 @@
  "city": "belfast",
  "city_name": "Belfast, NI",
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
- "scraped_at": "2026-12-28T23:52:40+00:00",
+ "scraped_at": "2026-12-29T21:24:29+00:00",
  "horizon_days": 35,
  "pages_fetched": 1,
  "do604_events": 0,
@@ -24,20 +24,6 @@
  },
  "merged_duplicates": 0,
  "venues": {
-  "oh-yeah-music-centre": {
-   "name": "Oh Yeah Music Centre",
-   "aliases": [
-    "The Oh Yeah Centre"
-   ],
-   "lat": 54.60206,
-   "lng": -5.92644
-  },
-  "thompsons-garage": {
-   "name": "Thompsons Garage",
-   "aliases": [],
-   "lat": 54.59664,
-   "lng": -5.92798
-  },
   "the-devenish-complex": {
    "name": "The Devenish Complex",
    "aliases": [],
@@ -120,6 +106,14 @@
    "lat": 54.6041,
    "lng": -5.91502
   },
+  "oh-yeah-music-centre": {
+   "name": "Oh Yeah Music Centre",
+   "aliases": [
+    "The Oh Yeah Centre"
+   ],
+   "lat": 54.60206,
+   "lng": -5.92644
+  },
   "the-barge-mv-confiance": {
    "name": "The Barge MV Confiance",
    "aliases": [],
@@ -160,65 +154,6 @@
   }
  },
  "events": [
-  {
-   "source": "songkick",
-   "id": "43505247",
-   "name": "Language of Flowers @ Oh Yeah Music Centre",
-   "start": "2026-12-28T20:00:00",
-   "status": "EventScheduled",
-   "venue": "Oh Yeah Music Centre",
-   "venue_url": "http://www.ohyeahbelfast.com/",
-   "locality": "Belfast",
-   "lat": 54.60206,
-   "lng": -5.92644,
-   "url": "https://www.songkick.com/concerts/43505247-language-of-flowers-at-oh-yeah-music-centre",
-   "performers": [
-    {
-     "name": "Language of Flowers",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/459761-language-of-flowers?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Bobsled Team",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10419220-bobsled-team?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Barry Peak",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10419221-barry-peak?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Near Broken Band",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10419219-near-broken-band?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Oh Yeah Music Centre",
-   "venue_id": "oh-yeah-music-centre"
-  },
-  {
-   "source": "songkick",
-   "id": "43564220",
-   "name": "Sonny Kane @ Thompsons Garage",
-   "start": "2026-12-28T22:00:00",
-   "status": "EventScheduled",
-   "venue": "Thompsons Garage",
-   "venue_url": null,
-   "locality": "Belfast",
-   "lat": 54.59664,
-   "lng": -5.92798,
-   "url": "https://www.songkick.com/concerts/43564220-sonny-kane-at-thompsons-garage",
-   "performers": [
-    {
-     "name": "Sonny Kane",
-     "songkick_genres": [],
-     "songkick_url": "https://www.songkick.com/artists/10263170-sonny-kane?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "venue_raw": "Thompsons Garage",
-   "venue_id": "thompsons-garage"
-  },
   {
    "source": "songkick",
    "id": "43462977",
@@ -1489,6 +1424,31 @@
    ],
    "venue_raw": "Waterfront Hall",
    "venue_id": "waterfront-hall",
+   "skip_reason": "non_music"
+  },
+  {
+   "source": "songkick",
+   "id": "43445456",
+   "name": "Ray O'Leary @ Black Box",
+   "start": "2027-02-02T20:00:00",
+   "status": "EventScheduled",
+   "venue": "Black Box",
+   "venue_url": "http://www.blackboxbelfast.com/",
+   "locality": "Belfast",
+   "lat": 54.60117,
+   "lng": -5.92651,
+   "url": "https://www.songkick.com/concerts/43445456-ray-oleary-at-black-box",
+   "performers": [
+    {
+     "name": "Ray O'Leary",
+     "songkick_genres": [
+      "comedy"
+     ],
+     "songkick_url": "https://www.songkick.com/artists/10319993-ray-oleary?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "venue_raw": "Black Box",
+   "venue_id": "black-box",
    "skip_reason": "non_music"
   }
  ]
