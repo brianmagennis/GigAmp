@@ -3,47 +3,11 @@
  "city_name": "Belfast, NI",
  "market": "GB",
  "timezone": "Europe/London",
- "generated_at": "2026-12-31T22:12:51+00:00",
- "scraped_at": "2026-12-29T21:24:29+00:00",
+ "generated_at": "2027-01-01T22:40:04+00:00",
+ "scraped_at": "2027-01-01T21:24:20+00:00",
  "horizon_days": 35,
  "source": "https://www.songkick.com/metro-areas/24523-uk-belfast",
  "venues": {
-  "the-devenish-complex": {
-   "name": "The Devenish Complex",
-   "aliases": [],
-   "lat": 54.56438,
-   "lng": -5.98674
-  },
-  "empire-music-hall": {
-   "name": "Empire Music Hall",
-   "aliases": [],
-   "lat": 54.58827,
-   "lng": -5.93295
-  },
-  "telegraph-building": {
-   "name": "Telegraph Building",
-   "aliases": [],
-   "lat": 54.60309,
-   "lng": -5.93084
-  },
-  "ulster-sports-club": {
-   "name": "Ulster Sports Club",
-   "aliases": [],
-   "lat": 54.60074,
-   "lng": -5.92513
-  },
-  "the-points-live": {
-   "name": "The Points Live",
-   "aliases": [],
-   "lat": 54.59118,
-   "lng": -5.93251
-  },
-  "titanic-distillers-pumphouse": {
-   "name": "Titanic Distillers Pumphouse",
-   "aliases": [],
-   "lat": 54.61462,
-   "lng": -5.90435
-  },
   "ulster-hall": {
    "name": "Ulster Hall",
    "aliases": [],
@@ -58,6 +22,12 @@
    "lat": 54.59865,
    "lng": -5.93169
   },
+  "empire-music-hall": {
+   "name": "Empire Music Hall",
+   "aliases": [],
+   "lat": 54.58827,
+   "lng": -5.93295
+  },
   "black-box": {
    "name": "Black Box",
    "aliases": [],
@@ -69,6 +39,12 @@
    "aliases": [],
    "lat": 54.59653,
    "lng": -5.92111
+  },
+  "thompsons": {
+   "name": "Thompsons",
+   "aliases": [],
+   "lat": 54.59699,
+   "lng": -5.92807
   },
   "limelight-1": {
    "name": "Limelight 1",
@@ -83,6 +59,12 @@
    "aliases": [],
    "lat": 54.58605,
    "lng": -5.92928
+  },
+  "5th-element": {
+   "name": "5th Element",
+   "aliases": [],
+   "lat": 54.60467,
+   "lng": -5.92836
   },
   "the-o2-belfast": {
    "name": "The O2 Belfast",
@@ -111,6 +93,18 @@
    ],
    "lat": 54.60171,
    "lng": -5.93078
+  },
+  "ulster-sports-club": {
+   "name": "Ulster Sports Club",
+   "aliases": [],
+   "lat": 54.60074,
+   "lng": -5.92513
+  },
+  "telegraph-building": {
+   "name": "Telegraph Building",
+   "aliases": [],
+   "lat": 54.60309,
+   "lng": -5.93084
   },
   "sunflower-public-house": {
    "name": "Sunflower Public House",
@@ -152,331 +146,6 @@
   "songkick"
  ],
  "events": [
-  {
-   "id": "43525008",
-   "name": "Logan Fisher @ Ulster Sports Club",
-   "source": "songkick",
-   "date": "2026-12-31",
-   "start": "2026-12-31",
-   "venue": "Ulster Sports Club",
-   "venue_id": "ulster-sports-club",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43525008-logan-fisher-at-ulster-sports-club",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60074,
-   "lng": -5.92513,
-   "headliner": "Logan Fisher",
-   "artists": [
-    {
-     "name": "Logan Fisher",
-     "spotify_name": "Logan Fisher",
-     "spotify_id": "0lR2w04KIXlqQuv0G0n1ke",
-     "url": "https://open.spotify.com/artist/0lR2w04KIXlqQuv0G0n1ke",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d00004851581b54627770629d956532b8",
-     "tracks": [
-      {
-       "id": "3xygk0bOkAo8S004xYfbzn",
-       "uri": "spotify:track:3xygk0bOkAo8S004xYfbzn",
-       "name": "Ministry of Yesterday",
-       "popularity": null,
-       "album": "Ministry of Yesterday",
-       "album_type": "single",
-       "release_date": "2022-03-27",
-       "duration_ms": 100834,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43556485",
-   "name": "The Subtrax @ The Points Live",
-   "source": "songkick",
-   "date": "2026-12-31",
-   "start": "2026-12-31",
-   "venue": "The Points Live",
-   "venue_id": "the-points-live",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43556485-subtrax-at-points-live",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.59118,
-   "lng": -5.93251,
-   "headliner": "The Subtrax",
-   "artists": [
-    {
-     "name": "The Subtrax",
-     "spotify_name": "Subtrax",
-     "spotify_id": "1li6c6TniSl5U8ABWQCNAD",
-     "url": "https://open.spotify.com/artist/1li6c6TniSl5U8ABWQCNAD",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178d613fef625b1ac1da987de70",
-     "tracks": [
-      {
-       "id": "3KcvhdB2XV8U0s6PbIy1bc",
-       "uri": "spotify:track:3KcvhdB2XV8U0s6PbIy1bc",
-       "name": "WFT",
-       "popularity": null,
-       "album": "WFT",
-       "album_type": "single",
-       "release_date": "2023-09-15",
-       "duration_ms": 211970,
-       "explicit": false
-      },
-      {
-       "id": "3YwSPMqATKaAWhQpR2T2oH",
-       "uri": "spotify:track:3YwSPMqATKaAWhQpR2T2oH",
-       "name": "Fall In Love",
-       "popularity": null,
-       "album": "Fall In Love",
-       "album_type": "single",
-       "release_date": "2026-11-27",
-       "duration_ms": 208000,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Cody Wong",
-     "spotify_name": "Cody Wong",
-     "spotify_id": "67JxELHA2es0ei0TSpGoSL",
-     "url": "https://open.spotify.com/artist/67JxELHA2es0ei0TSpGoSL",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178327a0cb4eb303c5b6a0ac87d",
-     "tracks": [
-      {
-       "id": "5flrtBzUCsYwCSoDA453Qw",
-       "uri": "spotify:track:5flrtBzUCsYwCSoDA453Qw",
-       "name": "GOT YO PLEASURE",
-       "popularity": null,
-       "album": "GOT YO PLEASURE",
-       "album_type": "single",
-       "release_date": "2026-09-25",
-       "duration_ms": 176200,
-       "explicit": false
-      },
-      {
-       "id": "7hzti26VHvicnH0waTU3zm",
-       "uri": "spotify:track:7hzti26VHvicnH0waTU3zm",
-       "name": "What Does It Take",
-       "popularity": null,
-       "album": "What Does It Take",
-       "album_type": "single",
-       "release_date": "2020-03-02",
-       "duration_ms": 317942,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43571076",
-   "name": "Timmy Stewart @ Titanic Distillers Pumphouse",
-   "source": "songkick",
-   "date": "2026-12-31",
-   "start": "2026-12-31",
-   "venue": "Titanic Distillers Pumphouse",
-   "venue_id": "titanic-distillers-pumphouse",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43571076-timmy-stewart-at-titanic-distillers-pumphouse",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.61462,
-   "lng": -5.90435,
-   "headliner": "Timmy Stewart",
-   "artists": [
-    {
-     "name": "Timmy Stewart",
-     "spotify_name": "Timmy Stewart",
-     "spotify_id": "7cfiylSsTa2fohO0lCmcg3",
-     "url": "https://open.spotify.com/artist/7cfiylSsTa2fohO0lCmcg3",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab67616d000048511d8b1a4e98e2b2284f9061a5",
-     "tracks": [
-      {
-       "id": "6jKhqwvEyrwt0XsJoqnjif",
-       "uri": "spotify:track:6jKhqwvEyrwt0XsJoqnjif",
-       "name": "Dun Dun Heyabi - Shit Robot Remix",
-       "popularity": null,
-       "album": "Dun Dun Heyabi (Shit Robot Remix)",
-       "album_type": "single",
-       "release_date": "2026-11-19",
-       "duration_ms": 384985,
-       "explicit": false
-      },
-      {
-       "id": "6U7PxG5hwkUGIvaksxpvDl",
-       "uri": "spotify:track:6U7PxG5hwkUGIvaksxpvDl",
-       "name": "Hope Is The Last Thing To Die - Timmy Stewart's 11th Hour Mix",
-       "popularity": null,
-       "album": "Hope Is The Last Thing To Die Remixes",
-       "album_type": "single",
-       "release_date": "2021-10-21",
-       "duration_ms": 380093,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    },
-    {
-     "name": "Jordan Nocturne",
-     "spotify_name": "Jordan Nocturne",
-     "spotify_id": "2yXuTkmZAi1D8vXJrRA72W",
-     "url": "https://open.spotify.com/artist/2yXuTkmZAi1D8vXJrRA72W",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f17883b6f563e2945004e93d52a3",
-     "tracks": [
-      {
-       "id": "6AFAgbaL6keY0bf3vMky5B",
-       "uri": "spotify:track:6AFAgbaL6keY0bf3vMky5B",
-       "name": "XTC (Take Me Away)",
-       "popularity": null,
-       "album": "XTC (Take Me Away)",
-       "album_type": "single",
-       "release_date": "2026-09-11",
-       "duration_ms": 176640,
-       "explicit": false
-      },
-      {
-       "id": "6jKhqwvEyrwt0XsJoqnjif",
-       "uri": "spotify:track:6jKhqwvEyrwt0XsJoqnjif",
-       "name": "Dun Dun Heyabi - Shit Robot Remix",
-       "popularity": null,
-       "album": "Dun Dun Heyabi (Shit Robot Remix)",
-       "album_type": "single",
-       "release_date": "2026-11-19",
-       "duration_ms": 384985,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
-  {
-   "id": "43510541",
-   "name": "Lp Rhythm @ Telegraph Building",
-   "source": "songkick",
-   "date": "2026-12-31",
-   "start": "2026-12-31T21:30:00",
-   "venue": "Telegraph Building",
-   "venue_id": "telegraph-building",
-   "locality": "Belfast",
-   "url": "https://www.songkick.com/concerts/43510541-lp-rhythm-at-telegraph-building",
-   "also_listed": [],
-   "price": null,
-   "lat": 54.60309,
-   "lng": -5.93084,
-   "headliner": "Joss Dean",
-   "artists": [
-    {
-     "name": "Joss Dean",
-     "spotify_name": "Joss Dean",
-     "spotify_id": "5wY7g9kThj0QTE33r30CXf",
-     "url": "https://open.spotify.com/artist/5wY7g9kThj0QTE33r30CXf",
-     "genres": [],
-     "songkick_genres": [],
-     "popularity": null,
-     "followers": null,
-     "image": "https://i.scdn.co/image/ab6761610000f178aa62a71c3c7058a9f416c7d6",
-     "tracks": [
-      {
-       "id": "1OXp5ZrI1JXY0xY5H4ql7z",
-       "uri": "spotify:track:1OXp5ZrI1JXY0xY5H4ql7z",
-       "name": "Was I Loved?",
-       "popularity": null,
-       "album": "Was I Loved?",
-       "album_type": "single",
-       "release_date": "2025-09-26",
-       "duration_ms": 193636,
-       "explicit": false
-      },
-      {
-       "id": "5w2J3jCuxhCKXSeAKooytB",
-       "uri": "spotify:track:5w2J3jCuxhCKXSeAKooytB",
-       "name": "GANGSTA",
-       "popularity": null,
-       "album": "GANGSTA",
-       "album_type": "single",
-       "release_date": "2026-06-19",
-       "duration_ms": 180451,
-       "explicit": false
-      }
-     ],
-     "rank_source": "search",
-     "mbid": null,
-     "reach": {
-      "listeners": 0,
-      "tier": 0,
-      "tags": []
-     },
-     "reach_unknown": true,
-     "genres_canon": []
-    }
-   ]
-  },
   {
    "id": "43558415",
    "name": "Nomadic Rituals @ Voodoo",
@@ -718,6 +387,68 @@
        "album_type": "album",
        "release_date": "1988",
        "duration_ms": 275173,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43596864",
+   "name": "Gordon Coutts @ Thompsons",
+   "source": "songkick",
+   "date": "2027-01-16",
+   "start": "2027-01-16T16:00:00",
+   "venue": "Thompsons",
+   "venue_id": "thompsons",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43596864-gordon-coutts-at-thompsons",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59699,
+   "lng": -5.92807,
+   "headliner": "Gordon Coutts",
+   "artists": [
+    {
+     "name": "Gordon Coutts",
+     "spotify_name": "Gordon Coutts",
+     "spotify_id": "1zLNPO3VDkcLrMDBbVDYPc",
+     "url": "https://open.spotify.com/artist/1zLNPO3VDkcLrMDBbVDYPc",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178264ce613232af29176258f8e",
+     "tracks": [
+      {
+       "id": "38P28oCBseIjtpfWKDis4T",
+       "uri": "spotify:track:38P28oCBseIjtpfWKDis4T",
+       "name": "Powerful - Ben van Gosh Remix",
+       "popularity": null,
+       "album": "Lead Line EP (Remixes)",
+       "album_type": "single",
+       "release_date": "2026-11-27",
+       "duration_ms": 174371,
+       "explicit": false
+      },
+      {
+       "id": "6NfoyTHmBeKdbOFXzPfyVK",
+       "uri": "spotify:track:6NfoyTHmBeKdbOFXzPfyVK",
+       "name": "We Are One - Radio Edit",
+       "popularity": null,
+       "album": "We Are One",
+       "album_type": "single",
+       "release_date": "2014-03-17",
+       "duration_ms": 246956,
        "explicit": false
       }
      ],
@@ -3161,30 +2892,379 @@
      ]
     }
    ]
+  },
+  {
+   "id": "432483201",
+   "name": "Tyler Braden @ Limelight 1",
+   "source": "songkick",
+   "date": "2027-02-03",
+   "start": "2027-02-03T19:00:00",
+   "venue": "Limelight 1",
+   "venue_id": "limelight-1",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43248320-tyler-braden-at-limelight-1",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "headliner": "Tyler Braden",
+   "artists": [
+    {
+     "name": "Tyler Braden",
+     "spotify_name": "Tyler Braden",
+     "spotify_id": "63wjVVauFUQ4gBw6QXTT5N",
+     "url": "https://open.spotify.com/artist/63wjVVauFUQ4gBw6QXTT5N",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17831c2435d67169ea18e762294",
+     "tracks": [
+      {
+       "id": "6tWGe6nvXFWT0KhGCXM89q",
+       "uri": "spotify:track:6tWGe6nvXFWT0KhGCXM89q",
+       "name": "DEVIL YOU KNOW",
+       "popularity": null,
+       "album": "DEVIL YOU KNOW",
+       "album_type": "single",
+       "release_date": "2024-02-02",
+       "duration_ms": 192693,
+       "explicit": false
+      },
+      {
+       "id": "5sNC8TarbUdne9YBjbfShs",
+       "uri": "spotify:track:5sNC8TarbUdne9YBjbfShs",
+       "name": "GOD & GUNS N’ ROSES",
+       "popularity": null,
+       "album": "devil and a prayer",
+       "album_type": "album",
+       "release_date": "2025-05-16",
+       "duration_ms": 216684,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    },
+    {
+     "name": "Chanel Yates",
+     "spotify_name": "Chanel Yates",
+     "spotify_id": "5YABtAJlBJAzqxfIJA4nQd",
+     "url": "https://open.spotify.com/artist/5YABtAJlBJAzqxfIJA4nQd",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178b6db24e895e115cbe786c11e",
+     "tracks": [
+      {
+       "id": "3KhEa6SCUPX0Fkma6j6qis",
+       "uri": "spotify:track:3KhEa6SCUPX0Fkma6j6qis",
+       "name": "Once Upon a Time",
+       "popularity": null,
+       "album": "Once Upon a Time",
+       "album_type": "single",
+       "release_date": "2026-05-22",
+       "duration_ms": 171734,
+       "explicit": false
+      },
+      {
+       "id": "6Utlqs7EQ5iZhWAIGZbbAj",
+       "uri": "spotify:track:6Utlqs7EQ5iZhWAIGZbbAj",
+       "name": "Char(lie)",
+       "popularity": null,
+       "album": "Char(lie)",
+       "album_type": "single",
+       "release_date": "2026-07-10",
+       "duration_ms": 165133,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "433933392",
+   "name": "BIG ASS TRUCK I.E. @ Limelight 2",
+   "source": "songkick",
+   "date": "2027-02-03",
+   "start": "2027-02-03T19:00:00",
+   "venue": "Limelight 1",
+   "venue_id": "limelight-1",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43393339-big-ass-truck-ie-at-limelight-2",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59351,
+   "lng": -5.92877,
+   "headliner": "BIG ASS TRUCK I.E.",
+   "artists": [
+    {
+     "name": "BIG ASS TRUCK I.E.",
+     "spotify_name": "BIG ASS TRUCK I.E.",
+     "spotify_id": "1IegtgbvrijV4Rzw07RYM2",
+     "url": "https://open.spotify.com/artist/1IegtgbvrijV4Rzw07RYM2",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17801460319e7994e854aeac978",
+     "tracks": [
+      {
+       "id": "3THbdt0Owpgu4xpBbHMgz6",
+       "uri": "spotify:track:3THbdt0Owpgu4xpBbHMgz6",
+       "name": "BIG ASS TRUCK",
+       "popularity": null,
+       "album": "BIG ASS TRUCK",
+       "album_type": "single",
+       "release_date": "2023-11-10",
+       "duration_ms": 175174,
+       "explicit": true
+      },
+      {
+       "id": "5PFyd8FKAei7gsIUS4oht1",
+       "uri": "spotify:track:5PFyd8FKAei7gsIUS4oht1",
+       "name": "BIG ASS GUN",
+       "popularity": null,
+       "album": "FOUND ON ROAD DEAD",
+       "album_type": "single",
+       "release_date": "2026-10-20",
+       "duration_ms": 118130,
+       "explicit": true
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "43425152",
+   "name": "Josh Ritter @ Mandela Hall",
+   "source": "songkick",
+   "date": "2027-02-04",
+   "start": "2027-02-04T19:00:00",
+   "venue": "Mandela Hall",
+   "venue_id": "mandela-hall",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43425152-josh-ritter-at-mandela-hall",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.58605,
+   "lng": -5.92928,
+   "headliner": "Josh Ritter",
+   "artists": [
+    {
+     "name": "Josh Ritter",
+     "spotify_name": "Josh Ritter",
+     "spotify_id": "6igfLpd8s6DBBAuwebRUuo",
+     "url": "https://open.spotify.com/artist/6igfLpd8s6DBBAuwebRUuo",
+     "genres": [],
+     "songkick_genres": [
+      "folk_blues",
+      "country",
+      "rock",
+      "indie_alternative",
+      "pop"
+     ],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f178ed624c42a7ab27a828d43e0e",
+     "tracks": [
+      {
+       "id": "5rUVftvUlGnfhjpyqQlSmx",
+       "uri": "spotify:track:5rUVftvUlGnfhjpyqQlSmx",
+       "name": "Homecoming",
+       "popularity": null,
+       "album": "Sermon on the Rocks",
+       "album_type": "album",
+       "release_date": "2015-10-16",
+       "duration_ms": 330942,
+       "explicit": false
+      },
+      {
+       "id": "046WBHjhJZXtAprWaaTugL",
+       "uri": "spotify:track:046WBHjhJZXtAprWaaTugL",
+       "name": "Change of Time",
+       "popularity": null,
+       "album": "So Runs The World Away",
+       "album_type": "album",
+       "release_date": "2010-05-04",
+       "duration_ms": 244360,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": [
+      "blues",
+      "country",
+      "rock"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "43567352",
+   "name": "David Geraghty @ The Harrison Chambers of Distinction",
+   "source": "songkick",
+   "date": "2027-02-04",
+   "start": "2027-02-04T20:00:00",
+   "venue": "The Harrison Chambers of Distinction",
+   "venue_id": "the-harrison-chambers-of-distinction",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43567352-david-geraghty-at-harrison-chambers-of-distinction",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.58015,
+   "lng": -5.93913,
+   "headliner": "David Geraghty",
+   "artists": [
+    {
+     "name": "David Geraghty",
+     "spotify_name": "David Geraghty",
+     "spotify_id": "7xWhVsrT4sUnO0q1FxJ1Ja",
+     "url": "https://open.spotify.com/artist/7xWhVsrT4sUnO0q1FxJ1Ja",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f17845400379022a6a39575cc9e1",
+     "tracks": [
+      {
+       "id": "6RVQnPgBgLiiaDprhSpG7a",
+       "uri": "spotify:track:6RVQnPgBgLiiaDprhSpG7a",
+       "name": "All the Kings Horses",
+       "popularity": null,
+       "album": "Kill Your Darlings",
+       "album_type": "album",
+       "release_date": "2007-09-07",
+       "duration_ms": 342666,
+       "explicit": false
+      },
+      {
+       "id": "05NdtA1yfojbjFGgA8BMHJ",
+       "uri": "spotify:track:05NdtA1yfojbjFGgA8BMHJ",
+       "name": "Valentine",
+       "popularity": null,
+       "album": "Valentine",
+       "album_type": "single",
+       "release_date": "2026-02-13",
+       "duration_ms": 268863,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
+  },
+  {
+   "id": "435686881",
+   "name": "So Juice @ Limelight 1",
+   "source": "songkick",
+   "date": "2027-02-05",
+   "start": "2027-02-05T22:30:00",
+   "venue": "Limelight 1",
+   "venue_id": "limelight-1",
+   "locality": "Belfast",
+   "url": "https://www.songkick.com/concerts/43568688-so-juice-at-limelight-1",
+   "also_listed": [],
+   "price": null,
+   "lat": 54.59292,
+   "lng": -5.92898,
+   "headliner": "So Juice",
+   "artists": [
+    {
+     "name": "So Juice",
+     "spotify_name": "So Juice",
+     "spotify_id": "7MBMIGBbRcIAn4zZPOMNKR",
+     "url": "https://open.spotify.com/artist/7MBMIGBbRcIAn4zZPOMNKR",
+     "genres": [],
+     "songkick_genres": [],
+     "popularity": null,
+     "followers": null,
+     "image": "https://i.scdn.co/image/ab6761610000f1782e7b2a8c66f408b44ad57166",
+     "tracks": [
+      {
+       "id": "70pJxqGDPWQj3dku0Hpt84",
+       "uri": "spotify:track:70pJxqGDPWQj3dku0Hpt84",
+       "name": "On Fire",
+       "popularity": null,
+       "album": "On Fire",
+       "album_type": "single",
+       "release_date": "2025-02-21",
+       "duration_ms": 144374,
+       "explicit": false
+      },
+      {
+       "id": "6TS3TG10lBnBOJuEdQHDLc",
+       "uri": "spotify:track:6TS3TG10lBnBOJuEdQHDLc",
+       "name": "Ambulance",
+       "popularity": null,
+       "album": "Ambulance",
+       "album_type": "single",
+       "release_date": "2026-12-18",
+       "duration_ms": 162000,
+       "explicit": false
+      }
+     ],
+     "rank_source": "search",
+     "mbid": null,
+     "reach": {
+      "listeners": 0,
+      "tier": 0,
+      "tags": []
+     },
+     "reach_unknown": true,
+     "genres_canon": []
+    }
+   ]
   }
  ],
  "unmatched": [
   {
-   "artist": "Raised on Rock",
-   "event": "Raised on Rock @ Empire Music Hall",
-   "date": "2026-12-30",
-   "reason": "no_match",
-   "candidates": [
-    "The Karma Effect",
-    "Raised on TV",
-    "Dwayne Johnson"
-   ]
-  },
-  {
-   "artist": "Lp Rhythm",
-   "event": "Lp Rhythm @ Telegraph Building",
-   "date": "2026-12-31",
-   "reason": "no_match",
-   "candidates": [
-    "L.P. Rhythm",
-    "LP Norteño",
-    "Rhythm On The Loose"
-   ]
+   "artist": "PlanB",
+   "event": "PlanB @ 5th Element",
+   "date": "2027-01-22",
+   "reason": "no_tracks",
+   "candidates": []
   },
   {
    "artist": "The Chop Sueys",
@@ -3242,12 +3322,6 @@
  "stopped_reason": null,
  "skipped": [
   {
-   "name": "Andrew Ryan @ The Devenish Complex",
-   "date": "2026-12-29",
-   "venue": "The Devenish Complex",
-   "reason": "non_music"
-  },
-  {
    "name": "Stephen Lynch @ Ulster Hall",
    "date": "2027-01-05",
    "venue": "Ulster Hall",
@@ -3281,6 +3355,24 @@
    "name": "Ray O'Leary @ Black Box",
    "date": "2027-02-02",
    "venue": "Black Box",
+   "reason": "non_music"
+  },
+  {
+   "name": "Dan and phil @ Waterfront Hall",
+   "date": "2027-02-03",
+   "venue": "Waterfront Hall",
+   "reason": "non_music"
+  },
+  {
+   "name": "Mo Gilligan @ Mandela Hall",
+   "date": "2027-02-05",
+   "venue": "Mandela Hall",
+   "reason": "non_music"
+  },
+  {
+   "name": "Larry Dean @ Limelight 2",
+   "date": "2027-02-05",
+   "venue": "Limelight 1",
    "reason": "non_music"
   }
  ]
